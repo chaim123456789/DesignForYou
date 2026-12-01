@@ -79,7 +79,7 @@ noscript p { margin: 0; padding: var(--space-3) var(--space-4); }
 h1, h2, h3 { font-family: var(--font-display); font-weight: var(--weight-display); letter-spacing: var(--tracking-display); line-height: 1.2; margin: 0; }
 h1 { font-size: var(--text-h1); }
 h2 { font-size: var(--text-h2); }
-h3 { font-size: var(--text-lead); }
+h3 { font-size: var(--text-h3); }
 .screen h1, .workspace-page h1 { overflow-wrap: anywhere; }
 .lead { font-size: var(--text-lead); color: var(--text-muted); }
 .hint { color: var(--text-muted); }
@@ -152,6 +152,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); }
   background: var(--surface);
   border: var(--line-width) solid var(--line);
   border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
 }
 .panel h2 { margin: 0; }
 .panel label { display: block; margin-top: var(--space-2); font-weight: var(--weight-strong); }
@@ -532,3 +533,9 @@ body[data-expanded="yes"] .workspace-body, body[data-expanded="yes"] .workspace 
 .summary-agent-name { font-weight: var(--weight-strong); }
 .summary-agent-status { color: var(--text-muted); }
 .file-status-bad { color: var(--danger); }
+
+/* ------------------------------------------------------------------ Depth: hairlines and soft shadows */
+.ribbon, .agent-card { box-shadow: var(--shadow-1); }
+#col-side { box-shadow: var(--shadow-2); }
+.viewer-panel[data-expanded="yes"] .ribbon { box-shadow: var(--shadow-2); }
+#settings-agents .agents-settings { padding: 0; border: 0; background: transparent; box-shadow: none; }

@@ -88,7 +88,7 @@ test('L1: dark is the default, the light theme defines every colour the dark the
   assert.ok(lum(dark['--text']) > 0.7);
   assert.ok(lum(light['--bg']) > 0.8);
   // The first colour block of the theme is the dark one and applies with no attribute at all (so a page with no script is dark too).
-  assert.match(theme, /:root,\s*:root\[data-theme="dark"\] \{[\s\S]*?--bg: #0b0c0e;/);
+  assert.match(theme, /:root,\s*:root\[data-theme="dark"\] \{[\s\S]*?--bg: #08090b;/);
   assert.match(theme, /:root\[data-theme="light"\] \{/);
   assert.match(html, /<html lang="en" data-theme="dark">/);
   assert.match(html, /<meta name="color-scheme" content="dark light">/);

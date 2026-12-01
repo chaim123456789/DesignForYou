@@ -20,13 +20,15 @@
   --weight-display: 300;
   --weight-text: 400;
   --weight-strong: 600;
-  --tracking-display: -0.025em;
+  --tracking-display: -0.03em;
   --tracking-label: 0.08em;
 
+  /* The type scale: body 1, h3 1.125, lead 1.25, h2 1.5, h1 2, hero. Nothing on the page is smaller than the body size. */
   --text-base: 1rem;
   --text-small: 1rem;
+  --text-h3: 1.125rem;
   --text-lead: 1.25rem;
-  --text-h2: 1.375rem;
+  --text-h2: 1.5rem;
   --text-h1: 2rem;
   --text-hero: clamp(2.75rem, 7.5vw, 6.25rem);
   --leading-text: 1.55;
@@ -42,16 +44,16 @@
   --space-8: 5rem;
 
   --radius-sm: 0.5rem;
-  --radius: 0.875rem;
-  --radius-lg: 1.5rem;
+  --radius: 0.75rem;
+  --radius-lg: 1.25rem;
   --radius-pill: 999px;
 
   --radius-xs: 0.2rem;
   --line-width: 1px;
   --line-width-strong: 2px;
   --line-width-bar: 3px;
-  --line-width-edge: 4px;
-  --line-width-card: 6px;
+  --line-width-edge: 3px;
+  --line-width-card: 3px;
   --focus-width: 3px;
   --focus-offset: 2px;
 
@@ -101,29 +103,34 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
 
-  --bg: #0b0c0e;
-  --bg-glow: #1a2430;
-  --surface: #14171b;
-  --surface-2: #1a1e23;
-  --surface-3: #20252b;
-  --line: #2a2f36;
-  --line-control: #6b7480;
+  /* Premium dark: a near-black page, surfaces that step up a little in lightness, hairline lines, and one restrained accent. */
+  --bg: #08090b;
+  --bg-glow: #121a23;
+  --surface: #0e1013;
+  --surface-2: #14171b;
+  --surface-3: #1a1d22;
+  --line: #1f2328;
+  --line-control: #606a76;
   --text: #eceef1;
-  --text-muted: #a3acb8;
-  --text-faint: #8c96a3;
-  --accent: #8ab4f8;
-  --accent-ink: #0b0c0e;
-  --accent-soft: #1b2a3f;
+  --text-muted: #a1a9b4;
+  --text-faint: #8a94a1;
+  --accent: #9bb7da;
+  --accent-ink: #08090b;
+  --accent-soft: #121c28;
   --focus: #ffffff;
 
-  --bar-bg: #0e1013;
+  --bar-bg: #0a0b0d;
   --bar-text: #eceef1;
+
+  /* Depth: a thin lit edge and a soft shadow, never a heavy box. */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --shadow-2: 0 14px 36px rgba(0, 0, 0, 0.55);
 
   --danger: #ff8a80;
   --danger-bg: #2a1214;
   --danger-line: #ff8a80;
-  --note-bg: #14232f;
-  --note-line: #8ab4f8;
+  --note-bg: #111d28;
+  --note-line: #9bb7da;
   --note-text: #d6e6fb;
 
   /* The eight agents: fill colour, and the letter colour on that fill. */
@@ -135,20 +142,20 @@
   --agent-decor: #cc79a7;
   --agent-style: #9aa4b0;
   --agent-reviewer: #f4f5f7;
-  --agent-ink: #0b0c0e;
+  --agent-ink: #08090b;
   --agent-neutral: #6b7480;
 
   /* The top-down plan of a room (the "Place" step). */
-  --plan-room-fill: #14171b;
+  --plan-room-fill: #0e1013;
   --plan-room-line: #8c96a3;
   --plan-locked-fill: #1d2b45;
-  --plan-locked-line: #8ab4f8;
+  --plan-locked-line: #9bb7da;
   --plan-unsure-fill: #33270f;
   --plan-unsure-line: #e8b45a;
   --plan-ink: #eceef1;
 
   /* The 3D view. Hex only: Three.js reads these. */
-  --three-background: #0f1317;
+  --three-background: #0b0e11;
   --three-slab: #20262d;
   --three-slab-edge: #3a434d;
   --three-room: #6f7b88;
@@ -181,13 +188,16 @@
   --text: #16181c;
   --text-muted: #4a525c;
   --text-faint: #5c6670;
-  --accent: #1f5fa8;
+  --accent: #2d5d93;
   --accent-ink: #ffffff;
   --accent-soft: #e2ecf8;
   --focus: #0b3d91;
 
   --bar-bg: #ffffff;
   --bar-text: #16181c;
+
+  --shadow-1: 0 1px 2px rgba(22, 24, 28, 0.08);
+  --shadow-2: 0 14px 36px rgba(22, 24, 28, 0.16);
 
   --danger: #b3261e;
   --danger-bg: #fde8e8;

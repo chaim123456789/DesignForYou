@@ -173,9 +173,9 @@ test('Place Task 13: the plan colours reach the contrast limits in both themes, 
     }
   }
   // The stylesheet's .plan border is the control-line colour tested above.
-  assert.match(placeCss, /\.plan \{[^}]*border: 1px solid #6b7480;/);
+  assert.match(placeCss, /\.plan \{[^}]*border: 1px solid #606a76;/);
   // The plan's own parts take their colours from classes in the stylesheet, not from attributes in the drawing.
-  assert.match(placeCss, /\.plan-locked \{ fill: #1d2b45; stroke: #8ab4f8; \}/);
+  assert.match(placeCss, /\.plan-locked \{ fill: #1d2b45; stroke: #9bb7da; \}/);
   // Not by colour alone: different dash, different thickness.
   assert.equal(Locked.dash, 'none');
   assert.notEqual(Unsure.dash, 'none');

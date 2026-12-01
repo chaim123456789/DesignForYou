@@ -264,7 +264,7 @@ test('F3: the 3D view takes nearly the full height: only a slim head and the thi
   const main = html.slice(html.indexOf('<div id="col-main">'), html.indexOf('<div id="col-side">'));
   assert.doesNotMatch(main, /how-to-use/, 'no line of text sits above the 3D view');
   assert.ok(html.slice(html.indexOf('<div id="col-side">')).startsWith('<div id="col-side">\n            <p id="how-to-use">'));
-  assert.match(rule('.result-head h1'), /font-size: 1\.375rem;/);
+  assert.match(rule('.result-head h1'), /font-size: 1\.5rem;/); // the theme's h2 size
 });
 
 test('F3: panels scroll inside themselves: the details panel, the strip, the pages and the project area scroll; the page itself does not', () => {
