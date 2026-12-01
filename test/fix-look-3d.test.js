@@ -355,7 +355,7 @@ test('F4: no file is read for a floor: the picture code has no image, fetch, add
 
 // ---- Light and shadows -----------------------------------------------------------------------------------------------------------
 
-test('F4: the light is warm and the shadows are soft: a warm light from the theme casts blurred shadows, and the renderer draws the soft kind', async () => {
+test('F4: the light is warm and the shadows are soft: a warm light from the theme casts blurred shadows, and the renderer draws the filtered (soft) kind', async () => {
   await withLook({}, async (page) => {
     page.el('choose-sample').click();
     const sun = page.scene.children.find((c) => c.type === 'DirectionalLight');
@@ -366,7 +366,8 @@ test('F4: the light is warm and the shadows are soft: a warm light from the them
     assert.ok(sun.intensity < 1.2, 'gentle');
     const THREE = await import('three');
     assert.equal(page.renderer.shadowMap.enabled, true);
-    assert.equal(page.renderer.shadowMap.type, THREE.PCFSoftShadowMap);
+    assert.equal(page.renderer.shadowMap.type, THREE.PCFShadowMap, 'the filtered kind, which is the soft one in the Three.js copy used here');
+    assert.notEqual(THREE.PCFShadowMap, THREE.BasicShadowMap);
     // The shadow light looks at the whole home.
     const cam = sun.shadow.camera;
     assert.ok(cam.right > 4 && cam.left < -4 && cam.far > cam.near);

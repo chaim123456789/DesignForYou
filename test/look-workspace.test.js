@@ -199,7 +199,8 @@ test('L3: your own result has a Report tab with the summary and the design team\
 // ---- Protected steps -------------------------------------------------------------------------------------------------------------
 
 test('L3: if a workspace file cannot load (each of shell.js, agents-page.js, settings.js and store.js in turn), the red message names the step and the project steps still work', async () => {
-  for (const broken of ['shell.js', 'agents-page.js', 'settings.js', 'store.js']) {
+  // Workspace fixes: the new workspace files are in the same check, so a missing one gives the red message and the steps still work.
+  for (const broken of ['shell.js', 'agents-page.js', 'settings.js', 'store.js', 'settings-page.js', 'project-page.js', 'project-file.js', 'agent-status.js']) {
     globalThis.__breakWorkspace = broken;
     try {
       await withLook({}, async (page) => {

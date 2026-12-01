@@ -705,10 +705,11 @@ async function startScene() {
     view.sun.shadow.bias = -0.0005;
     view.sun.shadow.normalBias = 0.03;
     view.scene.add(view.sun, view.sun.target);
-    // Shadows are switched on when the renderer can draw them (the soft kind).
+    // Shadows are switched on when the renderer can draw them. In the Three.js copy used here the filtered kind (PCFShadowMap) is the soft one: the
+    // light's shadow.radius sets how much its edge is blurred. (PCFSoftShadowMap was removed from that library.)
     if (view.renderer.shadowMap) {
       view.renderer.shadowMap.enabled = true;
-      view.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      view.renderer.shadowMap.type = THREE.PCFShadowMap;
     }
     view.camera = new THREE.PerspectiveCamera(45, 1, 0.1, 200);
     area.replaceChildren(view.renderer.domElement);

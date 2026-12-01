@@ -147,5 +147,8 @@ export function setUpProjectPage(tools) {
     el('project-file').addEventListener('change', guarded('Project file chosen', openChosen));
   });
 
+  // The two view buttons are offered only now that they work (if this file cannot load, the steps still work without them).
+  attempt('Project page: offering the view buttons', () => { el('project-views').hidden = false; });
+
   return { setView, refresh, getView: () => view };
 }

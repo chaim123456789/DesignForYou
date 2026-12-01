@@ -409,7 +409,6 @@ test('F6: "Open a project file" replaces the project with the file\'s, shows the
     input.click = () => { dialogs += 1; realClick(); };
     page.el('project-open').click();
     assert.equal(dialogs, 1);
-    page.document.defaultConfirms = [];
     globalThis.confirm = () => false;
     await chooseFile(page, fileOf(text));
     assert.equal(page.el('summary-name').textContent, 'My home', 'declined: nothing was replaced');

@@ -236,6 +236,17 @@ test('F2: the floor buttons use the short words (Ground, Upper) for the sample\'
   });
 });
 
+test('F2: no button on the page does nothing: every button in the page has a click listener once the workspace is open', async () => {
+  await withLook({}, async (page) => {
+    page.el('choose-sample').click();
+    const buttons = page.elements.filter((e) => e.tagName === 'BUTTON' && e.id);
+    assert.ok(buttons.length >= 40, `${buttons.length} buttons`);
+    const dead = buttons.filter((b) => (b.listeners.click || []).length === 0).map((b) => b.id);
+    assert.deepEqual(dead, []);
+    assert.deepEqual(page.problemLines(), []);
+  });
+});
+
 // ---- F3: size ---------------------------------------------------------------------------------------------------------------------
 
 test('F3: on a desktop the 3D view gets at least 70% of the width: the rail and the slim agent strip are all that sit beside it, and the panels float over it', () => {
