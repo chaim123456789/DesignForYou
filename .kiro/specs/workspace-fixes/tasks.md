@@ -12,3 +12,5 @@ Built straight away, one task at a time, with no stop unless a task fails twice.
 - **Task 7. Dark theme** (R7)
 
 Tests live in `test/fix-look-*.test.js`; their names start with `F1:` to `F7:` and `F0:`.
+
+Status: all seven tasks built on 2026-12-01 with no stop (none failed). Proof is in `acceptance-checklist.md`.
