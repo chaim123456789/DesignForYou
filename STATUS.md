@@ -1,0 +1,38 @@
+# Status
+
+Last updated: 1 Dec 2026. Checked against the code, `KIRO_LOG.md` (Sessions 1 to 37) and a test run (1087 of 1087 pass).
+
+## Deadline
+4 Dec 2026, 10pm UK.
+
+## Built and merged
+- Project Brain: one shared record with owners, version history and a gatekeeper. Locked items are never overwritten.
+- Eight-agent design team (Walls, Doors and windows, Floors and ceilings, Lighting and electrical, Furniture, Decor, Style, Reviewer) run in order by a Coordinator. A change to earlier work triggers a re-check of later work.
+- Sample project that runs through the team with scripted answers, labelled as a sample.
+- Browser app in `docs/`: intake screens, place-items screen with a plan, 3D room viewer, project summary page, settings page, project file download and open, dark and light themes.
+- AI gate with a spending cap of zero, so AI is off.
+- Two helper agents and two hooks in `.kiro/`.
+- The latest merged work is pull request 38 (Session 37: Expand button, ribbon, larger 3D view, clearer shapes, settings, dark theme).
+
+## Not built or not checked
+- Not checked: how any page looks in a real browser (colours, spacing, layout at 1280 x 800 and on a phone, 3D shapes, shadows). Only automated tests have run. The checks to do by hand are in `.kiro/specs/workspace-fixes/acceptance-checklist.md`.
+- Not checked: real keyboard and screen reader use, colour-blind viewing, a real file dialog and download.
+- Not built: a "change the plan" demo where agents react and the 3D updates.
+- Not built: visible agent activity on screen.
+- Not built: live AI use.
+- Not built: SketchUp, Revit or MCP connections. These are only planned as a short video clip, not part of the app.
+
+## Agreed decisions
+- AI is off.
+- Locked is a minor tag, not a core feature.
+- Never claim "first", or CAD or MCP features that are not built.
+- Plans are "concept designs, not construction documents".
+- The old build-shell-1 prompt was never sent.
+
+## This week's plan
+1. Screen layout.
+2. A "change the plan" demo: the user changes the plan, agents react, the user confirms, and the 3D updates.
+3. Visible agent activity and a better look.
+
+## Next step
+Agree the screen layout.
