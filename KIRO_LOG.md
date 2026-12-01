@@ -440,3 +440,11 @@ One entry per session.
 - **How it was verified:** `npm test`: 1087 tests, 1087 passed, 0 failed (1028 at the start). New files: `test/fix-look-view.test.js` (F0 to F3, 15 tests), `fix-look-3d` (F4, 21), `fix-look-pages` (F5 and F6, 20), `fix-look-theme` (F7, 8). `node test-helpers/check-checklist.js` matches every quoted name for the `workspace-fixes`, `look-and-feel` and `place-items` checklists. NOT checked without a real browser: how any page looks, the real layout and the 70% width (worked out from the theme sizes: 1280 px gives about 89%), whether the new shapes read as furniture, how the floors and shadows look, a real file dialog and download, a real keyboard and screen reader, a phone. The list is in `.kiro/specs/workspace-fixes/acceptance-checklist.md` (P1 to P6).
 - **Credits used:** ___
 - **Next step:** The owner opens the pull request, merges it, waits a minute, opens the published page and works through P1 to P6 of the acceptance checklist.
+
+## 2026-12-01, Session 38
+- **Kiro app used:** Web
+- **Kiro feature used:** Steering (read all four files first; added a "Status file" rule to `working-rules.md`). Why: so every session keeps one short, honest status page.
+- **Result:** Created `STATUS.md` in the repo root (deadline, built and merged, not built or not checked, agreed decisions, this week's plan, next step). Added the rule "In every session, update STATUS.md in the same pull request. Record new decisions stated in the prompt. Mark things as checked or not checked." to `.kiro/steering/working-rules.md`. No app code or tests changed.
+- **How it was verified:** "Built and merged" was compared with `KIRO_LOG.md`, `git log` and the `docs/` and `src/` folders. `npm test`: 1087 tests, 1087 passed. `git diff --stat` shows only `STATUS.md`, `working-rules.md` and `KIRO_LOG.md`. Not checked: how the app looks in a real browser.
+- **Credits used:** ___
+- **Next step:** The owner merges the pull request, then agrees the screen layout.

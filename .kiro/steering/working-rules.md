@@ -19,6 +19,9 @@ The owner is a non-coder. Explain in plain language. End every reply with the ex
 ## Agent ownership
 Each agent owns separate files and items so agents never edit the same thing. Locked items are never overwritten.
 
+## Status file
+In every session, update STATUS.md in the same pull request. Record new decisions stated in the prompt. Mark things as checked or not checked.
+
 ## Logging
 Add one entry per session to `KIRO_LOG.md` with: date; Kiro app used (Web/IDE); Kiro feature used (steering, spec, hook, MCP, custom agent) and why; result; how it was verified; a line `Credits used: ___` for the owner to fill in; next step.
 
