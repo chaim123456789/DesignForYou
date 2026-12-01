@@ -2,7 +2,7 @@
 // the agent settings and the chosen theme (dark or light). Nothing about the user's project is stored here, and nothing is sent anywhere.
 // If the browser has no storage, or refuses it (a private window, a full disk), the page works as before and the choice lasts until the
 // page is closed. Reading and writing can never throw out of this file.
-import { normalise, defaultSettings } from './settings.js?v=build-look-1';
+import { normalise, defaultSettings } from './settings.js?v=fix-look-2';
 
 export const SETTINGS_KEY = 'designforyou.agent-settings';
 export const THEME_KEY = 'designforyou.theme';

@@ -179,12 +179,12 @@ function listFiles(dir, out = []) {
 }
 
 test('L1: every page file carries the cache tag build-look-1: the links, the scripts, every import of a page script, and the status lines', async () => {
-  assert.match(html, /theme\.css\?v=build-look-1/);
-  assert.match(html, /styles\.css\?v=build-look-1/);
-  assert.match(html, /viewer\.js\?v=build-look-1/);
-  assert.match(html, /intake\/screens\.js\?v=build-look-1/);
+  assert.match(html, /theme\.css\?v=fix-look-2/);
+  assert.match(html, /styles\.css\?v=fix-look-2/);
+  assert.match(html, /viewer\.js\?v=fix-look-2/);
+  assert.match(html, /intake\/screens\.js\?v=fix-look-2/);
   assert.doesNotMatch(html, /v=build-(?!look-1)/, 'no other tag in the page');
-  for (const name of ['viewer.js', 'intake/screens.js']) assert.match(readDoc(name), /const PAGE_VERSION = 'build-look-1'/);
+  for (const name of ['viewer.js', 'intake/screens.js']) assert.match(readDoc(name), /const PAGE_VERSION = 'fix-look-2'/);
   // Every file that the two entry scripts load on their own, and every import inside the new workspace files, has the tag in its address.
   for (const [name, pattern] of [['viewer.js', /await import\((\w+_FILE)\)/g], ['intake/screens.js', /await (?:attempt\([^,]+, \(\) => )?import\((\w+_FILE)\)/g]]) {
     const text = readDoc(name);
@@ -195,13 +195,13 @@ test('L1: every page file carries the cache tag build-look-1: the links, the scr
   }
   for (const name of readdirSync(new URL('../docs/workspace/', import.meta.url))) {
     for (const [, spec] of readDoc(`workspace/${name}`).matchAll(/^import [^\n]* from '([^']+)';/gm)) {
-      assert.match(spec, /\?v=build-look-1$/, `${name} imports ${spec} with the tag`);
+      assert.match(spec, /\?v=fix-look-2$/, `${name} imports ${spec} with the tag`);
     }
   }
   assert.match(readDoc('viewer.js'), /THEME_COLOURS_FILE = `\.\/workspace\/theme-colours\.js\?v=\$\{PAGE_VERSION\}`/);
   await withLook({}, async (page) => {
-    assert.equal(page.el('script-status').textContent, 'Page script build-look-1: finished setting up.');
-    assert.equal(page.el('intake-script-status').textContent, 'Page script build-look-1 (screens): finished setting up.');
+    assert.equal(page.el('script-status').textContent, 'Page script fix-look-2: finished setting up.');
+    assert.equal(page.el('intake-script-status').textContent, 'Page script fix-look-2 (screens): finished setting up.');
   });
   // The old tags are gone from every page file.
   for (const file of listFiles('../docs/').filter((f) => /\.(js|html|css)$/.test(f))) {

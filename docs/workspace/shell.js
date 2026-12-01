@@ -3,9 +3,9 @@
 // and the slim agent strip on the right. The page itself does not scroll: each page scrolls inside its own area.
 //
 // It changes nothing about a project. Every part is its own protected step (attempt and guarded come from screens.js).
-import { AGENT_INFO, makeBadge } from './agents-info.js?v=build-look-1';
-import { statusOf } from './agent-status.js?v=build-look-1';
-import { DEFAULT_THEME, THEMES, loadTheme, saveTheme } from './store.js?v=build-look-1';
+import { AGENT_INFO, makeBadge } from './agents-info.js?v=fix-look-2';
+import { statusOf } from './agent-status.js?v=fix-look-2';
+import { DEFAULT_THEME, THEMES, loadTheme, saveTheme } from './store.js?v=fix-look-2';
 
 const PAGES = Object.freeze(['project', 'agents', 'materials', 'settings']);
 const PAGE_HEADINGS = Object.freeze({ project: null, agents: 'heading-agents', materials: 'heading-materials', settings: 'heading-settings' });
