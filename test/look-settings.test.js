@@ -279,7 +279,7 @@ test('L5: "Reset my settings" on the Settings page forgets the saved settings an
     assert.equal(opened.recorder.data.has(THEME_KEY), false);
     assert.equal(page.el('settings-level-ask').checked, true);
     assert.equal(page.document.documentElement.getAttribute('data-theme'), 'dark');
-    assert.equal(page.el('settings-reset-done').textContent, 'Your saved settings were cleared.');
+    assert.equal(page.el('settings-reset-done').textContent, 'Everything this browser kept was cleared and the page is back to its start.');
   });
 });
 

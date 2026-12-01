@@ -60,7 +60,11 @@
         </nav>
 
         <div id="workspace-main" class="workspace-main">
-          <section id="page-project" class="workspace-page page-project" aria-label="Project">
+          <section id="page-project" class="workspace-page page-project" aria-label="Project" data-view="work">
+            <div id="project-views" class="project-views" role="group" aria-label="What to show on the Project page">
+              <button type="button" id="project-view-work" class="tab-button" aria-pressed="true">Steps and result</button>
+              <button type="button" id="project-view-summary" class="tab-button" aria-pressed="false">Project summary</button>
+            </div>
             <p id="step-text" class="step-text" hidden></p>
             <p id="action-status" class="action-status" role="status" aria-live="polite"></p>
             <div id="project-scroll" class="project-scroll">
@@ -525,26 +529,57 @@
               <button type="button" id="start-again" class="nav-button">Start again</button>
               <button type="button" id="next-button" class="nav-button nav-primary">Next</button>
             </div>
+
+            <div id="project-summary" class="project-summary" role="region" aria-labelledby="heading-summary">
+              <div class="page-scroll">
+                <h1 id="heading-summary" tabindex="-1">Project summary</h1>
+                <p id="summary-source" class="lead"></p>
+                <p id="summary-concept" class="hint">Plans are concept designs, not construction documents. They are drafts for professional review and are not verified engineering.</p>
+
+                <section class="panel" aria-labelledby="summary-name-heading">
+                  <h2 id="summary-name-heading">Name</h2>
+                  <p id="summary-name"></p>
+                </section>
+
+                <section class="panel" aria-labelledby="summary-floors-heading">
+                  <h2 id="summary-floors-heading">Floors and rooms</h2>
+                  <p id="summary-floors-empty" class="hint"></p>
+                  <ul id="summary-floors" class="entry-list"></ul>
+                </section>
+
+                <section class="panel" aria-labelledby="summary-agents-heading">
+                  <h2 id="summary-agents-heading">The agents</h2>
+                  <ol id="summary-agents" class="entry-list"></ol>
+                </section>
+
+                <section class="panel" aria-labelledby="summary-versions-heading">
+                  <h2 id="summary-versions-heading">Version history</h2>
+                  <p id="summary-versions-empty" class="hint"></p>
+                  <ol id="summary-versions" class="entry-list"></ol>
+                </section>
+
+                <section class="panel" aria-labelledby="summary-file-heading">
+                  <h2 id="summary-file-heading">Project file</h2>
+                  <p id="summary-file-note" class="hint">The file is made and read in this browser and never leaves it. Images are not in the file. The design team's run is not in the file either: run the team again after opening one.</p>
+                  <div class="button-row">
+                    <button type="button" id="project-download" class="action-button" aria-describedby="project-file-status">Download project as a file</button>
+                    <button type="button" id="project-open" class="action-button" aria-describedby="project-file-status">Open a project file</button>
+                  </div>
+                  <label id="project-file-label" class="visually-hidden" for="project-file">Project file to open</label>
+                  <input type="file" id="project-file" class="visually-hidden" accept=".json,application/json" tabindex="-1">
+                  <p id="project-file-status" class="hint" role="status" aria-live="polite"></p>
+                </section>
+              </div>
+            </div>
           </section>
 
           <section id="page-agents" class="workspace-page page-agents" aria-labelledby="heading-agents" hidden>
             <div class="page-scroll">
               <h1 id="heading-agents" tabindex="-1">Agents</h1>
               <p id="agents-intro" class="lead">Eight agents work one after another on your project. Each one owns its own items and only suggests changes. You decide what is applied, or you choose how much to be asked.</p>
+              <p id="agents-settings-pointer" class="hint">How much you are asked is chosen in Settings, under Agents. Each agent card below can also have its own choice.</p>
+              <button type="button" id="agents-open-settings" class="action-button">Open the agent settings</button>
 
-              <section id="agents-settings" class="agents-settings" aria-labelledby="agents-settings-heading">
-                <h2 id="agents-settings-heading">How proposals are confirmed</h2>
-                <p id="agents-settings-note" class="hint">These choices only change how a proposal is confirmed. They never change who owns an item, and a Locked item is still protected by the same rule. They are saved in this browser only.</p>
-                <fieldset id="settings-global" class="choice-group">
-                  <legend>For all agents</legend>
-                  <div class="choice-row"><label class="choice-label" for="settings-level-ask"><input type="radio" id="settings-level-ask" name="settings-level" value="ask" checked><span><strong>Always ask me</strong><span class="choice-help">Every proposal waits for your answer.</span></span></label></div>
-                  <div class="choice-row"><label class="choice-label" for="settings-level-recommended"><input type="radio" id="settings-level-recommended" name="settings-level" value="recommended"><span><strong>Recommended</strong><span class="choice-help">Asks you when a change affects another agent's work, causes a clash, or touches a Locked item. Otherwise it applies the change and tells you.</span></span></label></div>
-                  <div class="choice-row"><label class="choice-label" for="settings-level-auto"><input type="radio" id="settings-level-auto" name="settings-level" value="auto"><span><strong>Do it and tell me</strong><span class="choice-help">Applies each proposal and tells you what it did.</span></span></label></div>
-                </fieldset>
-                <p id="settings-unsure-note" class="hint">When an agent is unsure and shows two options, you are always asked to pick one.</p>
-                <div class="choice-row"><label class="choice-label" for="settings-doors-follow"><input type="checkbox" id="settings-doors-follow" checked><span><strong>Doors and windows move with their wall</strong><span class="choice-help">When a wall changes, the follow-up for its doors and windows is confirmed together with it (except when you chose Always ask me for that agent, or when it would cause a clash or touch a Locked item).</span></span></label></div>
-                <p id="settings-saved" class="hint" role="status" aria-live="polite"></p>
-              </section>
 
               <section id="agents-legend" class="agents-legend" aria-labelledby="agents-legend-heading">
                 <h2 id="agents-legend-heading">Legend</h2>
@@ -585,22 +620,69 @@
           <section id="page-settings" class="workspace-page page-settings" aria-labelledby="heading-settings" hidden>
             <div class="page-scroll">
               <h1 id="heading-settings" tabindex="-1">Settings</h1>
-              <section class="panel" aria-labelledby="settings-look-heading">
-                <h2 id="settings-look-heading">Look</h2>
-                <p class="hint">The page starts in dark mode. You can also use the button in the top bar.</p>
-                <div class="button-row">
-                  <button type="button" id="settings-theme-dark" class="action-button" aria-pressed="true">Dark</button>
-                  <button type="button" id="settings-theme-light" class="action-button" aria-pressed="false">Light</button>
+              <p id="settings-storage-note" class="hint">Everything on this page is saved in this browser only. Nothing you enter about your project is saved, and nothing is sent anywhere.</p>
+
+              <section id="settings-appearance" class="panel" aria-labelledby="settings-appearance-heading">
+                <h2 id="settings-appearance-heading">Appearance</h2>
+                <div class="settings-row" role="group" aria-labelledby="settings-theme-label">
+                  <p id="settings-theme-label" class="settings-label">Theme</p>
+                  <div class="button-row">
+                    <button type="button" id="settings-theme-dark" class="action-button" aria-pressed="true">Dark</button>
+                    <button type="button" id="settings-theme-light" class="action-button" aria-pressed="false">Light</button>
+                  </div>
                 </div>
-                <p id="settings-motion" class="hint">Motion follows your device setting "Reduce motion".</p>
+                <div class="settings-row" role="group" aria-labelledby="settings-text-label">
+                  <p id="settings-text-label" class="settings-label">Text size</p>
+                  <div class="button-row">
+                    <button type="button" id="settings-text-small" class="action-button" data-text-size="small" aria-pressed="false">Small</button>
+                    <button type="button" id="settings-text-medium" class="action-button" data-text-size="medium" aria-pressed="true">Medium</button>
+                    <button type="button" id="settings-text-large" class="action-button" data-text-size="large" aria-pressed="false">Large</button>
+                  </div>
+                </div>
+                <div class="choice-row"><label class="choice-label" for="settings-reduce-motion"><input type="checkbox" id="settings-reduce-motion"><span><strong>Reduce motion</strong><span class="choice-help">Switches off animation and movement. It is also switched off when your device is set to reduce motion.</span></span></label></div>
               </section>
-              <section class="panel" aria-labelledby="settings-saved-heading">
-                <h2 id="settings-saved-heading">Saved in this browser</h2>
-                <p id="settings-storage-note" class="hint">Only your look and your agent settings are kept in this browser. Nothing you enter about your project is saved, and nothing is sent anywhere.</p>
-                <button type="button" id="settings-reset" class="action-button">Reset my settings</button>
+
+              <section id="settings-units" class="panel" aria-labelledby="settings-units-heading">
+                <h2 id="settings-units-heading">Units</h2>
+                <p class="hint">Sizes on the Project page and in the project file are shown in these units. You still type room sizes in metres and objects in centimetres.</p>
+                <div class="button-row" role="group" aria-labelledby="settings-units-heading">
+                  <button type="button" id="settings-units-metric" class="action-button" data-units="metric" aria-pressed="true">Metric (metres)</button>
+                  <button type="button" id="settings-units-imperial" class="action-button" data-units="imperial" aria-pressed="false">Imperial (feet and inches)</button>
+                </div>
+              </section>
+
+              <section id="settings-region" class="panel" aria-labelledby="settings-region-heading">
+                <h2 id="settings-region-heading">Region</h2>
+                <p class="hint">The region sets a few spellings (metre or meter) and the order of a date (day first or month first) on the Project page and in the project file.</p>
+                <div class="button-row" role="group" aria-labelledby="settings-region-heading">
+                  <button type="button" id="settings-region-uk" class="action-button" data-region="uk" aria-pressed="true">UK (United Kingdom)</button>
+                  <button type="button" id="settings-region-us" class="action-button" data-region="us" aria-pressed="false">US (United States)</button>
+                </div>
+              </section>
+
+              <section id="settings-agents" class="panel" aria-labelledby="settings-agents-heading">
+                <h2 id="settings-agents-heading">Agents</h2>
+              <section id="agents-settings" class="agents-settings" aria-labelledby="agents-settings-heading">
+                  <h2 id="agents-settings-heading">How proposals are confirmed</h2>
+                  <p id="agents-settings-note" class="hint">These choices only change how a proposal is confirmed. They never change who owns an item, and a Locked item is still protected by the same rule. They are saved in this browser only.</p>
+                  <fieldset id="settings-global" class="choice-group">
+                    <legend>For all agents</legend>
+                    <div class="choice-row"><label class="choice-label" for="settings-level-ask"><input type="radio" id="settings-level-ask" name="settings-level" value="ask" checked><span><strong>Always ask me</strong><span class="choice-help">Every proposal waits for your answer.</span></span></label></div>
+                    <div class="choice-row"><label class="choice-label" for="settings-level-recommended"><input type="radio" id="settings-level-recommended" name="settings-level" value="recommended"><span><strong>Recommended</strong><span class="choice-help">Asks you when a change affects another agent's work, causes a clash, or touches a Locked item. Otherwise it applies the change and tells you.</span></span></label></div>
+                    <div class="choice-row"><label class="choice-label" for="settings-level-auto"><input type="radio" id="settings-level-auto" name="settings-level" value="auto"><span><strong>Do it and tell me</strong><span class="choice-help">Applies each proposal and tells you what it did.</span></span></label></div>
+                  </fieldset>
+                  <p id="settings-unsure-note" class="hint">When an agent is unsure and shows two options, you are always asked to pick one.</p>
+                  <div class="choice-row"><label class="choice-label" for="settings-doors-follow"><input type="checkbox" id="settings-doors-follow" checked><span><strong>Doors and windows move with their wall</strong><span class="choice-help">When a wall changes, the follow-up for its doors and windows is confirmed together with it (except when you chose Always ask me for that agent, or when it would cause a clash or touch a Locked item).</span></span></label></div>
+                  <p id="settings-saved" class="hint" role="status" aria-live="polite"></p>
+                </section>
+              </section>
+
+              <section id="settings-data" class="panel" aria-labelledby="settings-data-heading">
+                <h2 id="settings-data-heading">Data</h2>
+                <p class="hint">"Reset everything" forgets every choice on this page that this browser has kept: the theme, the text size, reduce motion, the units, the region, the ribbon and the agent settings. Your project is not kept, so it is not touched.</p>
+                <button type="button" id="settings-reset" class="action-button">Reset everything</button>
                 <p id="settings-reset-done" class="hint" role="status" aria-live="polite"></p>
               </section>
-              <p class="hint">Agent settings are on the Agents page.</p>
             </div>
           </section>
         </div>

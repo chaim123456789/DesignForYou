@@ -219,6 +219,7 @@ export function setUpShell(tools) {
 
   return {
     showPage,
+    setRibbon,
     onScreen,
     applyTheme,
     refreshStrip,

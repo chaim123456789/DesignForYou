@@ -4,7 +4,7 @@
 */
 * { box-sizing: border-box; }
 html, body { height: 100%; margin: 0; }
-html { background: var(--bg); }
+html { font-size: var(--root-size); background: var(--bg); }
 
 /* The page itself does not scroll. Each area scrolls inside its own box. */
 body {
@@ -295,6 +295,9 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); }
 .home-inner > :nth-child(6) { animation-delay: calc(var(--stagger) * 5); }
 @keyframes rise { from { opacity: 0; transform: translateY(1.25rem); } to { opacity: 1; transform: none; } }
 @keyframes glow-drift { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(-6%, 8%, 0) scale(1.12); } }
+/* "Reduce motion" chosen in Settings: the same switch-off as the device setting. */
+:root[data-reduce-motion="yes"] *, :root[data-reduce-motion="yes"] *::before, :root[data-reduce-motion="yes"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+:root[data-reduce-motion="yes"] .choice-primary:hover, :root[data-reduce-motion="yes"] .nav-primary:hover { transform: none; }
 /* "Reduce motion": no animation and no movement on hover, whatever the page does. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
@@ -512,3 +515,20 @@ body[data-expanded="yes"] .workspace-body, body[data-expanded="yes"] .workspace 
   .home { padding: var(--space-5) var(--space-4); align-items: flex-start; }
   .choice-button { flex: 1 1 100%; }
 }
+
+/* ------------------------------------------------------------------ Settings and Project summary */
+.visually-hidden { position: absolute; width: 0.0625rem; height: 0.0625rem; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.settings-row { display: grid; gap: var(--space-2); }
+.settings-label { margin: 0; font-weight: var(--weight-strong); }
+.page-settings .panel { display: grid; gap: var(--space-3); }
+.page-settings .panel > * { margin: 0; }
+.project-views { flex: 0 0 auto; display: flex; flex-wrap: wrap; gap: var(--space-2); padding: var(--space-2) var(--space-4) 0; }
+.project-summary { display: none; flex: 1 1 auto; min-height: 0; flex-direction: column; }
+.page-project[data-view="summary"] .project-summary { display: flex; }
+.page-project[data-view="summary"] > :not(.project-views):not(.project-summary) { display: none; }
+.summary-rooms { list-style: none; margin: var(--space-1) 0 0; padding-left: var(--space-4); }
+.summary-agent { display: flex; align-items: center; gap: var(--space-3); }
+.summary-agent .agent-badge { flex: 0 0 auto; }
+.summary-agent-name { font-weight: var(--weight-strong); }
+.summary-agent-status { color: var(--text-muted); }
+.file-status-bad { color: var(--danger); }

@@ -52,7 +52,8 @@ test('Task 4: no outside addresses, storage, form, file upload, eval or innerHTM
     }
     // Approved change (intake Task 8): exactly ONE file input is allowed, only in index.html, and it needs a visible label.
     const fileInputs = text.match(/type="file"/g) || [];
-    assert.equal(fileInputs.length, name === 'index.html' ? 1 : 0, `${name} has ${fileInputs.length} file inputs`);
+    // Workspace fixes F6: a second file input, for "Open a project file" (a project file made in this browser; read here, never sent).
+    assert.equal(fileInputs.length, name === 'index.html' ? 2 : 0, `${name} has ${fileInputs.length} file inputs`);
     if (name === 'index.html') {
       const id = text.match(/<input type="file" id="([^"]+)"/);
       assert.ok(id, 'the file input has an id');

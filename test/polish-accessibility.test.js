@@ -88,7 +88,10 @@ function labelSizes(cssText, viewerSrc) {
 }
 
 test('Polish 2: every block name in the 3D view (item, room, clash and floor labels) is at least 16 px', () => {
-  assert.doesNotMatch(css.replace(/\/\*[\s\S]*?\*\//g, ''), /html\s*\{[^}]*font-size/, 'the page root size is the browser default');
+  // Workspace fixes F5: the text size choice sets the root size through the theme's --root-size, which is 100% (the browser's own size) unless the visitor chooses.
+  assert.doesNotMatch(css.replace(/\/\*[\s\S]*?\*\//g, ''), /html\s*\{[^}]*font-size:\s*(?!100%|\s)/, 'the page root size is the browser default');
+  assert.match(read('theme.css'), /--root-size: 100%;/);
+  assert.match(read('theme.css'), /:root\[data-text-size="medium"\] \{ --root-size: 100%; \}/);
   assert.match(css, /body\s*\{[^}]*font-size:\s*1rem/);
   assert.deepEqual(labelSizes(css, viewer), []);
   assert.equal(sizeInPx(/font-size:\s*([^;]+);/.exec(ruleBody(css, '.scene-label'))[1]), 16);

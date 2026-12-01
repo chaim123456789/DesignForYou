@@ -12,6 +12,7 @@
 
 /* ---------------------------------------------------------------- Shared: type, space, shape, motion */
 :root {
+  --root-size: 100%;
   --font-text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-display: "Segoe UI Variable Display", "SF Pro Display", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -72,6 +73,18 @@
   --dur-glow: 18s;
   --stagger: 80ms;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Text size (Settings): the page is built in rem, so one number on the root element scales every size. */
+:root[data-text-size="small"] { --root-size: 87.5%; }
+:root[data-text-size="medium"] { --root-size: 100%; }
+:root[data-text-size="large"] { --root-size: 118.75%; }
+
+/* "Reduce motion" chosen in Settings: the same as the device setting below. */
+:root[data-reduce-motion="yes"] {
+  --dur-fast: 0.01ms;
+  --dur: 0.01ms;
+  --dur-slow: 0.01ms;
 }
 
 /* "Reduce motion": every duration becomes (almost) nothing. styles.css also switches animations off. */
