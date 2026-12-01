@@ -40,7 +40,7 @@ test('Task 7b step 1: the page draws the labels itself, with textContent', () =>
   assert.match(js, /separateLabels/);
   assert.match(js, /add\(b, b\.label/);
   assert.match(js, /element\.textContent = text/);
-  assert.doesNotMatch(js, /sprite|CanvasTexture|FontLoader/i);
+  assert.doesNotMatch(js, /sprite|FontLoader/i); // workspace fixes F4: the floor patterns use a canvas picture, but labels never do
 });
 
 import { wallPanel } from '../docs/scene-data.js';
@@ -144,7 +144,7 @@ test('Task 7b step 5: the floors are labelled "Ground floor" and "Upper floor"',
 test('Task 7b step 5: the page has the three floor buttons: Both, Ground floor, Upper floor', () => {
   const html = read('index.html');
   const buttons = [...html.matchAll(/<button type="button" id="(floor-[a-z]+)"[^>]*data-floor="([^"]+)"[^>]*>([^<]*)<\/button>/g)];
-  assert.deepEqual(buttons.map((m) => m[3]), ['Both', 'Ground floor', 'Upper floor']);
+  assert.deepEqual(buttons.map((m) => m[3]), ['Both floors', 'Ground', 'Upper']); // workspace fixes F2: the ribbon words
   assert.deepEqual(buttons.map((m) => m[2]), ['all', '1', '2']);
   assert.match(html.slice(html.indexOf('id="view-controls"'), html.indexOf('id="scene-area"')), /floor-all[\s\S]*floor-ground[\s\S]*floor-upper/);
   assert.ok(html.indexOf('id="view-controls"') > html.indexOf('</header>') && html.indexOf('id="view-controls"') < html.indexOf('<footer'));

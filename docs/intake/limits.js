@@ -41,16 +41,21 @@ export const STYLE_CONFLICTS = Object.freeze([
   Object.freeze(['linen', 'glossy chrome']),
 ]);
 
-// The nine fixed types of placed object (cm, width by depth, with the back at the top of the plan when turn is 0).
+// The fourteen fixed types of placed object (cm, width by depth, with the back at the top of the plan when turn is 0).
 // The sizes are made-up placeholders. The visitor can change every one.
 export const PLACE_TYPES = Object.freeze({
   sofa: Object.freeze({ kind: 'layout', name: 'Sofa', width: 200, depth: 90 }),
   bed: Object.freeze({ kind: 'layout', name: 'Bed', width: 160, depth: 200 }),
   table: Object.freeze({ kind: 'layout', name: 'Table', width: 140, depth: 80 }),
+  armchair: Object.freeze({ kind: 'layout', name: 'Armchair', width: 90, depth: 85 }),
+  'dining table': Object.freeze({ kind: 'layout', name: 'Dining table', width: 180, depth: 100 }),
+  'coffee table': Object.freeze({ kind: 'layout', name: 'Coffee table', width: 100, depth: 55 }),
   wardrobe: Object.freeze({ kind: 'layout', name: 'Wardrobe', width: 120, depth: 60 }),
   desk: Object.freeze({ kind: 'layout', name: 'Desk', width: 120, depth: 60 }),
   bath: Object.freeze({ kind: 'layout', name: 'Bath', width: 170, depth: 75 }),
   'kitchen unit': Object.freeze({ kind: 'layout', name: 'Kitchen unit', width: 240, depth: 60 }),
+  toilet: Object.freeze({ kind: 'layout', name: 'Toilet', width: 40, depth: 70 }),
+  basin: Object.freeze({ kind: 'layout', name: 'Basin', width: 55, depth: 45 }),
   door: Object.freeze({ kind: 'door', name: 'Door', width: 90, depth: 10 }),
   window: Object.freeze({ kind: 'window', name: 'Window', width: 120, depth: 10 }),
 });

@@ -4,9 +4,9 @@
 // The cards are made once. The live proposals of the agent that is working now are put into its card by the design team screen
 // (team-screen.js), through mountProposals: they are the same Confirm / Custom / Skip buttons as before, in the agent's card.
 // Nothing here changes a project. The settings only change how proposals are confirmed (docs/workspace/settings.js).
-import { AGENT_INFO, makeBadge } from './agents-info.js?v=build-look-1';
-import { statusOf, proposalRows, noteRows, logFromTeam, logFromRows } from './agent-status.js?v=build-look-1';
-import { LEVELS, USE_GLOBAL, levelLabel, levelFor, withGlobal, withAgentLevel, withDoorsFollowWall } from './settings.js?v=build-look-1';
+import { AGENT_INFO, makeBadge } from './agents-info.js?v=fix-look-2';
+import { statusOf, proposalRows, noteRows, logFromTeam, logFromRows } from './agent-status.js?v=fix-look-2';
+import { LEVELS, USE_GLOBAL, levelLabel, levelFor, withGlobal, withAgentLevel, withDoorsFollowWall } from './settings.js?v=fix-look-2';
 
 const make = (tag, className, text) => {
   const node = document.createElement(tag);

@@ -9,6 +9,13 @@ DesignForYou is for two groups of people:
 
 Entering a project goes: home page, then portfolio, then projects. Each project has its own setup pages. The app has a dark mode and a light mode. It should look professional and high-end, and it should not feel like a list of tick boxes.
 
+## Positioning
+DesignForYou is a design-coordination workspace where specialist agents own their domains, ask for approval, and re-check dependent work when the design changes.
+
+- Never claim it is the first multi-agent design tool.
+- Never claim CAD features or MCP features that are not built.
+- Plans are "concept designs, not construction documents".
+
 ## Inputs
 - Inspiration images and notes. First for the whole project, then per room.
 - Real measurements or a floor plan upload. Or start from zero with rough templates.
@@ -40,6 +47,7 @@ Specialist agents work in dependency order:
 ## Honesty
 - The screen says clearly what is rule-based and what is AI.
 - Plans are drafts for professional review. They are never claimed as verified engineering.
+- Plans are "concept designs, not construction documents".
 
 ## Knowledge files
 - Written in our own words, from open sources only.

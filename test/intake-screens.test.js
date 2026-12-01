@@ -269,17 +269,17 @@ test('Task 6: an unusable red box is not fatal (the error goes to the browser co
 // ---- The cache tag and the status line -----------------------------------------------------
 
 test('Task 6: the page files carry the cache tag build-intake-1, and the grey status lines name it', async () => {
-  assert.match(html, /styles\.css\?v=build-look-1/);
-  assert.match(html, /viewer\.js\?v=build-look-1/);
-  assert.match(html, /intake\/screens\.js\?v=build-look-1/);
-  assert.match(html, /theme\.css\?v=build-look-1/);
+  assert.match(html, /styles\.css\?v=fix-look-2/);
+  assert.match(html, /viewer\.js\?v=fix-look-2/);
+  assert.match(html, /intake\/screens\.js\?v=fix-look-2/);
+  assert.match(html, /theme\.css\?v=fix-look-2/);
   assert.match(html, /id="script-status" class="status-line">Page script: not started yet/);
   assert.match(html, /id="intake-script-status" class="status-line">Screens script: not started yet/);
   for (const text of [html, readDoc('viewer.js'), readDoc('intake/screens.js')]) assert.doesNotMatch(text, /build-viewer-3/);
-  assert.match(readDoc('viewer.js'), /const PAGE_VERSION = 'build-look-1'/);
-  assert.match(readDoc('intake/screens.js'), /const PAGE_VERSION = 'build-look-1'/);
+  assert.match(readDoc('viewer.js'), /const PAGE_VERSION = 'fix-look-2'/);
+  assert.match(readDoc('intake/screens.js'), /const PAGE_VERSION = 'fix-look-2'/);
   await withScreens(() => {}, async (page) => {
-    assert.equal(page.el('intake-script-status').textContent, 'Page script build-look-1 (screens): finished setting up.');
+    assert.equal(page.el('intake-script-status').textContent, 'Page script fix-look-2 (screens): finished setting up.');
   });
 });
 

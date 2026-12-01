@@ -274,7 +274,7 @@ test('Task 12: the 3D viewer shows the visitor\'s data, not the sample', async (
     assert.equal(page.el('col-side').hidden, false);
     assert.equal(page.el('own-viewer-note').hidden, true);
     assert.equal(page.el('floor-upper').hidden, true, 'one floor: no second floor button');
-    assert.equal(page.el('floor-ground').textContent, 'Ground floor');
+    assert.equal(page.el('floor-ground').textContent, 'Ground');
   });
 });
 

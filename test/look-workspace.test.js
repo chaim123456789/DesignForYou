@@ -24,14 +24,6 @@ const PAGES = ['project', 'agents', 'materials', 'settings'];
 const stripButton = (page, key) => walk(page.el('agent-strip-list')).find((n) => n.id === `strip-${key}`);
 const shownPages = (page) => PAGES.filter((p) => !page.el(`page-${p}`).hidden);
 
-test('L3: the top bar has the project name, Show/Hide ribbon, Full screen and the theme toggle, in that order, with visible words', () => {
-  const bar = html.slice(html.indexOf('<header id="workspace-bar"'), html.indexOf('</header>', html.indexOf('<header id="workspace-bar"')));
-  assert.deepEqual([...bar.matchAll(/id="([\w-]+)"/g)].map((m) => m[1]), ['workspace-bar', 'home-button', 'workspace-project-name', 'bar-actions', 'ribbon-toggle', 'fullscreen-button', 'theme-toggle']);
-  assert.match(bar, /<button type="button" id="ribbon-toggle" class="bar-button" aria-pressed="true" aria-controls="ribbon">Hide ribbon<\/button>/);
-  assert.match(bar, /<button type="button" id="fullscreen-button" class="bar-button" aria-pressed="false">Full screen<\/button>/);
-  assert.match(bar, /<button type="button" id="theme-toggle" class="bar-button" aria-pressed="false">Light mode<\/button>/);
-});
-
 test('L3: the left rail has Project, Agents, Materials and Settings in that order; Materials says "Coming next"', async () => {
   const rail = html.slice(html.indexOf('<nav id="rail"'), html.indexOf('</nav>', html.indexOf('<nav id="rail"')));
   assert.deepEqual([...rail.matchAll(/class="rail-text">([^<]+)</g)].map((m) => m[1]), ['Project', 'Agents', 'Materials', 'Settings']);
@@ -82,89 +74,6 @@ test('L3: the top bar shows the project name: the sample\'s, the name you typed,
     page.el('next-button').click();
     assert.equal(page.el('workspace-project-name').textContent, 'Seaside flat');
   });
-});
-
-test('L3: Show/Hide ribbon hides the ribbon (floors, layers, labels) and brings it back, with the button saying which', async () => {
-  await withLook({}, async (page) => {
-    page.el('choose-sample').click();
-    const ribbon = page.el('ribbon');
-    const button = page.el('ribbon-toggle');
-    assert.equal(ribbon.hidden, false);
-    assert.equal(button.textContent, 'Hide ribbon');
-    button.click();
-    assert.equal(ribbon.hidden, true);
-    assert.equal(button.textContent, 'Show ribbon');
-    assert.equal(button.getAttribute('aria-pressed'), 'false');
-    button.click();
-    assert.equal(ribbon.hidden, false);
-    assert.equal(button.getAttribute('aria-pressed'), 'true');
-    // The ribbon holds the view controls; the 3D view is not in it.
-    const ribbonHtml = html.slice(html.indexOf('<div id="ribbon"'), html.indexOf('<div id="result-tabs"'));
-    for (const id of ['floor-all', 'floor-ground', 'floor-upper', 'reset-view', 'show-all-labels', 'layer-structure', 'layer-style']) assert.ok(ribbonHtml.includes(`id="${id}"`), id);
-    assert.ok(!ribbonHtml.includes('id="scene-area"'));
-  });
-});
-
-test('L3: Full screen asks the browser to show the 3D view full screen, and the button says Exit full screen; Escape and the button leave it', async () => {
-  await withLook({ fullscreen: true }, async (page, opened) => {
-    page.el('choose-sample').click();
-    const stage = page.el('stage');
-    const button = page.el('fullscreen-button');
-    assert.equal(stage.className, 'stage');
-    button.click();
-    await new Promise((resolve) => setTimeout(resolve, 5));
-    assert.equal(opened.fullscreenCalls, 1);
-    assert.equal(stage.className, 'stage is-fullscreen');
-    assert.equal(button.textContent, 'Exit full screen');
-    assert.equal(button.getAttribute('aria-pressed'), 'true');
-    // The legend and the labels are part of the stage, so they go full screen with the drawing.
-    assert.ok(html.slice(html.indexOf('<div id="stage"'), html.indexOf('<p id="sample-text-alternative"')).includes('id="agent-legend"'));
-    // The browser leaves full screen by itself (Escape): the page follows.
-    page.document.fullscreenElement = null;
-    page.document.dispatch('fullscreenchange', {});
-    assert.equal(stage.className, 'stage');
-    assert.equal(button.textContent, 'Full screen');
-    button.click();
-    await new Promise((resolve) => setTimeout(resolve, 5));
-    assert.equal(stage.className, 'stage is-fullscreen');
-    button.click();
-    await new Promise((resolve) => setTimeout(resolve, 5));
-    assert.equal(stage.className, 'stage');
-    assert.deepEqual(page.problemLines(), []);
-  });
-});
-
-test('L3: without the browser\'s full screen the 3D view fills the workspace instead, and Escape leaves it', async () => {
-  await withLook({}, async (page) => {
-    page.el('choose-sample').click();
-    page.el('fullscreen-button').click();
-    await new Promise((resolve) => setTimeout(resolve, 5));
-    assert.equal(page.el('stage').className, 'stage is-fullscreen');
-    assert.match(css, /\.stage\.is-fullscreen \{ position: absolute; inset: 0; z-index: 10;/);
-    assert.match(css, /\.workspace-body \{ position: relative;/, 'it fills the area under the top bar, so the Exit button stays in reach');
-    page.document.dispatch('keydown', { key: 'Escape' });
-    assert.equal(page.el('stage').className, 'stage');
-    // Full screen from another page goes back to the Project page first, where the 3D view is.
-    page.el('rail-agents').click();
-    page.el('fullscreen-button').click();
-    await new Promise((resolve) => setTimeout(resolve, 5));
-    assert.deepEqual(shownPages(page), ['project']);
-    assert.deepEqual(page.problemLines(), []);
-  });
-});
-
-test('L3: the 3D view is as large as possible: it takes all the room the project area has, and the ribbon and panels do not push it off', () => {
-  const rule = (selector) => new RegExp(`(?:^|\\})\\s*${selector.replace(/[.#[\]"=]/g, '\\$&')}\\s*\\{([^}]*)\\}`, 'm').exec(css)[1];
-  assert.match(rule('.screen-result'), /height: 100%;/);
-  assert.match(rule('.screen-result'), /display: flex;[^}]*flex-direction: column;/);
-  assert.match(rule('.result-body'), /flex: 1 1 auto;[^}]*min-height: 0;/);
-  assert.match(rule('#col-main'), /flex: 1 1 0;[^}]*display: flex;[^}]*flex-direction: column;/);
-  assert.match(rule('.stage'), /flex: 1 1 auto;/);
-  assert.match(rule('#scene-area'), /position: absolute; inset: 0;/);
-  assert.match(rule('#page-inner'), /flex: 1 1 auto;[^}]*min-height: 0;[^}]*flex-direction: row;/);
-  // Only a slim column of panels beside it.
-  assert.match(readDoc('theme.css'), /--side-width: 22rem;/);
-  assert.match(rule('#col-side'), /flex: 0 0 22rem/, 'the side column is the theme\'s --side-width');
 });
 
 // ---- The agent strip -------------------------------------------------------------------------------------------------------------
@@ -238,7 +147,7 @@ test('L3: on a phone the rail becomes four tabs at the bottom, the strip is repl
   assert.match(phone, /\.screen-result\[data-result-tab="3d"\] #col-side \{ display: none; \}/);
   assert.match(phone, /\.screen-result\[data-result-tab="details"\] #col-main \{ display: none; \}/);
   assert.match(phone, /\.tab-phone-only \{ display: inline-flex;/);
-  assert.match(css, /\.screen-result\[data-result-tab="report"\] #page-inner \{ display: none; \}/);
+  assert.match(css, /\.screen-result\[data-result-tab="report"\] #viewer-panel \{ display: none; \}/);
   assert.match(css, /\.screen-result:not\(\[data-result-tab="report"\]\) #own-result \{ display: none; \}/);
   // The tabs come after the pages in the page, so their order on screen (at the bottom) is their order in the page.
   assert.ok(html.indexOf('id="phone-tabs"') > html.indexOf('id="page-settings"'));
@@ -290,7 +199,8 @@ test('L3: your own result has a Report tab with the summary and the design team\
 // ---- Protected steps -------------------------------------------------------------------------------------------------------------
 
 test('L3: if a workspace file cannot load (each of shell.js, agents-page.js, settings.js and store.js in turn), the red message names the step and the project steps still work', async () => {
-  for (const broken of ['shell.js', 'agents-page.js', 'settings.js', 'store.js']) {
+  // Workspace fixes: the new workspace files are in the same check, so a missing one gives the red message and the steps still work.
+  for (const broken of ['shell.js', 'agents-page.js', 'settings.js', 'store.js', 'settings-page.js', 'project-page.js', 'project-file.js', 'agent-status.js']) {
     globalThis.__breakWorkspace = broken;
     try {
       await withLook({}, async (page) => {

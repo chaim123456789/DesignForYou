@@ -1,11 +1,11 @@
 // The workspace around the project (look-and-feel L1 to L3): the home page and workspace switch, the top bar (project name,
-// Show/Hide ribbon, Full screen, theme toggle), the left rail (Project, Agents, Materials, Settings), the phone tabs, the result tabs,
+// Show/Hide ribbon, Expand, theme toggle), the left rail (Project, Agents, Materials, Settings), the phone tabs, the result tabs,
 // and the slim agent strip on the right. The page itself does not scroll: each page scrolls inside its own area.
 //
 // It changes nothing about a project. Every part is its own protected step (attempt and guarded come from screens.js).
-import { AGENT_INFO, makeBadge } from './agents-info.js?v=build-look-1';
-import { statusOf } from './agent-status.js?v=build-look-1';
-import { DEFAULT_THEME, THEMES, loadTheme, saveTheme } from './store.js?v=build-look-1';
+import { AGENT_INFO, makeBadge } from './agents-info.js?v=fix-look-2';
+import { statusOf } from './agent-status.js?v=fix-look-2';
+import { DEFAULT_THEME, THEMES, loadPrefs, loadTheme, savePrefs, saveTheme } from './store.js?v=fix-look-2';
 
 const PAGES = Object.freeze(['project', 'agents', 'materials', 'settings']);
 const PAGE_HEADINGS = Object.freeze({ project: null, agents: 'heading-agents', materials: 'heading-materials', settings: 'heading-settings' });
@@ -24,7 +24,7 @@ export function setUpShell(tools) {
   let page = 'project';
   let theme = DEFAULT_THEME;
   let ribbonShown = true;
-  let fullscreen = false;
+  let expanded = false;
   let onPage = () => {};
 
   // ---- Theme ---------------------------------------------------------------------------------------------------------------------
@@ -75,6 +75,13 @@ export function setUpShell(tools) {
     attempt('Workspace: project name', updateProjectName);
     if (id !== 'start') showPage('project');
     attempt('Workspace: result tabs', () => updateResultTabs(id));
+    attempt('Workspace: tools for the 3D view', () => {
+      // The ribbon and Expand belong to the 3D view, so they are only offered where the 3D view is.
+      const onResult = id === 'result';
+      el('ribbon-toggle').hidden = !onResult;
+      el('expand-button').hidden = !onResult;
+      if (!onResult && expanded) setExpanded(false);
+    });
     attempt('Workspace: strip', refreshStrip);
   }
 
@@ -99,43 +106,42 @@ export function setUpShell(tools) {
     if (id === 'result' && own && resultTab !== 'report' && resultTab !== '3d') setResultTab('3d');
   }
 
-  // ---- Ribbon and full screen ----------------------------------------------------------------------------------------------------
+  // ---- Ribbon and expanded view --------------------------------------------------------------------------------------------------
 
-  function setRibbon(shown) {
-    ribbonShown = shown;
-    el('ribbon').hidden = !shown;
+  // The ribbon is the thin toolbar above the 3D view. "Hide ribbon" / "Show ribbon" collapses and expands it, and the choice is kept in this
+  // browser (store.js). While the view is expanded the ribbon is always shown, so the views, layers and details stay in reach; the kept choice
+  // is not changed by that.
+  function paintRibbon() {
+    const visible = ribbonShown || expanded;
+    el('ribbon').hidden = !visible;
     const button = el('ribbon-toggle');
-    button.textContent = shown ? 'Hide ribbon' : 'Show ribbon';
-    button.setAttribute('aria-pressed', String(shown));
+    button.textContent = ribbonShown ? 'Hide ribbon' : 'Show ribbon';
+    button.setAttribute('aria-pressed', String(ribbonShown));
   }
 
-  function setFullscreen(on) {
-    fullscreen = on;
-    const stage = el('stage');
-    stage.className = on ? 'stage is-fullscreen' : 'stage';
-    const button = el('fullscreen-button');
-    button.textContent = on ? 'Exit full screen' : 'Full screen';
+  function setRibbon(shown, { save = true } = {}) {
+    ribbonShown = shown;
+    paintRibbon();
+    if (save) savePrefs({ ...loadPrefs(), ribbon: shown });
+  }
+
+  // "Expand" is a layout change only: the 3D panel (ribbon, 3D view and details) fills the whole browser tab. It never asks the browser or the
+  // computer for full screen. "Close expanded view" and the Escape key put it back.
+  function setExpanded(on) {
+    expanded = on;
+    el('viewer-panel').setAttribute('data-expanded', on ? 'yes' : 'no');
+    document.body.dataset.expanded = on ? 'yes' : 'no';
+    el('close-expanded').hidden = !on;
+    const button = el('expand-button');
     button.setAttribute('aria-pressed', String(on));
+    paintRibbon();
+    // The keyboard goes with the view: to the Close button when it opens, back to Expand when it closes.
+    (on ? el('close-expanded') : button).focus();
   }
 
-  // The browser's full screen is tried first. If it is not there or is refused, the 3D view fills the workspace instead.
-  async function toggleFullscreen() {
-    const stage = el('stage');
-    const real = typeof document.fullscreenElement !== 'undefined' && typeof stage.requestFullscreen === 'function';
-    if (fullscreen) {
-      if (real && document.fullscreenElement && typeof document.exitFullscreen === 'function') await document.exitFullscreen();
-      setFullscreen(false);
-      return;
-    }
-    if (page !== 'project') showPage('project');
-    setFullscreen(true);
-    if (real) {
-      try {
-        await stage.requestFullscreen();
-      } catch {
-        // refused: the in-page full view stays
-      }
-    }
+  function toggleExpanded() {
+    if (!expanded && page !== 'project') showPage('project');
+    setExpanded(!expanded);
   }
 
   // ---- The agent strip -----------------------------------------------------------------------------------------------------------
@@ -148,6 +154,7 @@ export function setUpShell(tools) {
       const button = make('button', 'strip-button');
       button.type = 'button';
       button.id = `strip-${info.key}`;
+      button.title = info.name;
       button.append(makeBadge(document, info.name));
       const text = make('span', 'strip-text');
       const name = make('span', 'strip-name', info.name);
@@ -171,6 +178,7 @@ export function setUpShell(tools) {
       if (!parts) return;
       const s = statusOf(info.name, index, { live, team, hasRun: Boolean(team) || Boolean(live) });
       parts.status.textContent = s.short;
+      parts.button.title = `${info.name}: ${s.short}`;
       parts.button.setAttribute('aria-label', `${info.name}. ${s.short}. Open the Agents page.`);
       parts.button.setAttribute('data-state', s.state);
     });
@@ -189,7 +197,8 @@ export function setUpShell(tools) {
   });
   attempt('Workspace: home button', () => el('home-button').addEventListener('click', guarded('Home button', () => tools.showStart())));
   attempt('Workspace: ribbon button', () => el('ribbon-toggle').addEventListener('click', guarded('Show or hide the ribbon', () => setRibbon(!ribbonShown))));
-  attempt('Workspace: full screen button', () => el('fullscreen-button').addEventListener('click', guarded('Full screen button', toggleFullscreen)));
+  attempt('Workspace: expand button', () => el('expand-button').addEventListener('click', guarded('Expand button', toggleExpanded)));
+  attempt('Workspace: close expanded view button', () => el('close-expanded').addEventListener('click', guarded('Close expanded view button', () => setExpanded(false))));
   attempt('Workspace: theme buttons', () => {
     el('theme-toggle').addEventListener('click', guarded('Theme button', () => applyTheme(theme === 'dark' ? 'light' : 'dark')));
     el('settings-theme-dark').addEventListener('click', guarded('Theme: dark', () => applyTheme('dark')));
@@ -200,20 +209,17 @@ export function setUpShell(tools) {
       el(id).addEventListener('click', guarded(`Result tab ${id}`, () => setResultTab(el(id).dataset.tab)));
     }
   });
-  attempt('Workspace: leaving full screen', () => {
-    // Escape leaves the in-page full view too. The browser's own full screen reports itself through fullscreenchange.
-    document.addEventListener('keydown', guarded('Full screen: Escape', (event) => {
-      if (event && event.key === 'Escape' && fullscreen && !document.fullscreenElement) setFullscreen(false);
-    }));
-    document.addEventListener('fullscreenchange', guarded('Full screen: change', () => {
-      if (fullscreen && !document.fullscreenElement) setFullscreen(false);
+  attempt('Workspace: leaving the expanded view', () => {
+    document.addEventListener('keydown', guarded('Expanded view: Escape', (event) => {
+      if (event && event.key === 'Escape' && expanded) setExpanded(false);
     }));
   });
-  attempt('Workspace: ribbon', () => setRibbon(true));
+  attempt('Workspace: ribbon', () => setRibbon(loadPrefs().ribbon, { save: false }));
   attempt('Workspace: first page', () => showPage('project'));
 
   return {
     showPage,
+    setRibbon,
     onScreen,
     applyTheme,
     refreshStrip,
@@ -223,6 +229,7 @@ export function setUpShell(tools) {
     getPage: () => page,
     getTheme: () => theme,
     isRibbonShown: () => ribbonShown,
-    isFullscreen: () => fullscreen,
+    isExpanded: () => expanded,
+    setExpanded,
   };
 }

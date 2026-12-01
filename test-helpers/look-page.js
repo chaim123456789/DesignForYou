@@ -125,3 +125,4 @@ export async function runToEnd(page, how = 'confirm') {
 export const SETTINGS_KEY = 'designforyou.agent-settings';
 export const THEME_KEY = 'designforyou.theme';
 export const savedSettings = (level, extra = {}) => ({ [SETTINGS_KEY]: JSON.stringify({ version: 1, global: level, perAgent: {}, doorsFollowWall: true, ...extra }) });
+export const PREFS_KEY = 'designforyou.preferences';

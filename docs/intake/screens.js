@@ -7,7 +7,7 @@
 // run. Unexpected page errors are already shown by viewer.js, so this file does not add a second handler.
 //
 // Visitor text is only ever put on the page with textContent. Nothing here reads files, stores or sends anything.
-const PAGE_VERSION = 'build-look-1';
+const PAGE_VERSION = 'fix-look-2';
 
 // The screens in the order Back and Next move through them. `step` is the number shown in the step text.
 // Start and Result are outside the numbered steps.
@@ -70,6 +70,11 @@ const SHELL_FILE = `../workspace/shell.js?v=${PAGE_VERSION}`;
 const AGENTS_PAGE_FILE = `../workspace/agents-page.js?v=${PAGE_VERSION}`;
 const SETTINGS_FILE = `../workspace/settings.js?v=${PAGE_VERSION}`;
 const STORE_FILE = `../workspace/store.js?v=${PAGE_VERSION}`;
+const SETTINGS_PAGE_FILE = `../workspace/settings-page.js?v=${PAGE_VERSION}`;
+const PROJECT_PAGE_FILE = `../workspace/project-page.js?v=${PAGE_VERSION}`;
+const PROJECT_FILE_FILE = `../workspace/project-file.js?v=${PAGE_VERSION}`;
+const AGENT_STATUS_FILE = `../workspace/agent-status.js?v=${PAGE_VERSION}`;
+const AGENTS_INFO_FILE = `../workspace/agents-info.js?v=${PAGE_VERSION}`;
 
 // ---- Problems and protected steps (same pattern as viewer.js, own red box) -------------------
 
@@ -252,6 +257,16 @@ function startAgain() {
   show('start');
 }
 
+// Opens a project that was read from a project file: it replaces the project in the page (the images with it) and shows the first step.
+function openLoadedProject(state) {
+  if (appState && appStateCode) releaseImages(appStateCode.allImages(appState));
+  appState = state;
+  for (const reset of resetHandlers) attempt('Showing the opened project on a screen', reset);
+  // The other screens draw themselves from the project each time they are shown; the name box is the one that keeps its own text.
+  attempt('Showing the opened project\'s name', () => { el('project-name').value = state.name; });
+  show('setup');
+}
+
 // What the screens share: the status line that announces additions and removals (role="status").
 function announce(text) {
   attempt('Status line', () => { el('action-status').textContent = text; });
@@ -284,10 +299,16 @@ async function loadWorkspace() {
   const { setUpAgentsPage } = await import(AGENTS_PAGE_FILE);
   const settingsCode = await import(SETTINGS_FILE);
   const store = await import(STORE_FILE);
-  const parts = { shell: null, agents: null, settingsCode };
+  const { setUpSettingsPage } = await import(SETTINGS_PAGE_FILE);
+  const { setUpProjectPage } = await import(PROJECT_PAGE_FILE);
+  const projectFile = await import(PROJECT_FILE_FILE);
+  const { statusOf } = await import(AGENT_STATUS_FILE);
+  const { AGENT_INFO } = await import(AGENTS_INFO_FILE);
+  const parts = { shell: null, agents: null, settings: null, project: null, settingsCode };
   const refreshAll = () => {
     attempt('Agents page', () => { if (parts.agents) parts.agents.refresh(); });
     attempt('Agent strip', () => { if (parts.shell) parts.shell.refreshStrip(); });
+    attempt('Project summary', () => { if (parts.project && parts.project.getView() === 'summary') parts.project.refresh(); });
   };
   parts.shell = setUpShell({
     el, attempt, guarded,
@@ -303,18 +324,50 @@ async function loadWorkspace() {
     getLive: () => (teamScreenApi ? teamScreenApi.getLive() : null),
     getTeamData: currentTeamData,
   });
+  parts.settings = setUpSettingsPage({ el, attempt, guarded });
+  // The Project summary: where its facts come from (the sample's run, or the visitor's own project) and what "Open a project file" does.
+  const summarySource = () => {
+    const viewer = globalThis.designForYouViewer;
+    const run = viewer && typeof viewer.getRun === 'function' ? viewer.getRun() : null;
+    const onResult = currentScreen === 'result';
+    const own = document.body.dataset.run === 'own';
+    if (onResult && !own && run) return { kind: 'sample', name: projectName(), summary: projectFile.summaryOfRun(run, projectName()), history: projectFile.historyOfRun(run), state: null };
+    if (appState && appStateCode && appStateCode.hasEntries(appState)) {
+      return { kind: 'own', name: appState.name, summary: projectFile.summaryOfState(appState), history: onResult && own && run ? projectFile.historyOfRun(run) : [], state: appState };
+    }
+    return { kind: 'none', name: '', summary: null, history: [], state: null };
+  };
+  parts.project = setUpProjectPage({
+    el, attempt, guarded,
+    getSource: summarySource,
+    getStatuses: () => {
+      const { live, team } = { live: teamScreenApi ? teamScreenApi.getLive() : null, team: currentTeamData() };
+      return AGENT_INFO.map((info, index) => ({ name: info.name, ...statusOf(info.name, index, { live, team, hasRun: Boolean(team) || Boolean(live) }) }));
+    },
+    getPrefs: () => parts.settings.getPrefs(),
+    getApi: () => appStateCode,
+    hasEntries: () => Boolean(appState && appStateCode && appStateCode.hasEntries(appState)),
+    openState: (state) => openLoadedProject(state),
+    now: () => new Date(),
+  });
+  parts.settings.onChange(() => { if (parts.project.getView() === 'summary') parts.project.refresh(); });
+  attempt('Agents page: open the agent settings', () => {
+    el('agents-open-settings').addEventListener('click', guarded('Open the agent settings', () => parts.shell.showPage('settings', { moveFocus: true })));
+  });
   parts.shell.onPage((page) => { if (page === 'agents') refreshAll(); });
   attempt('Settings page: reset button', () => {
-    el('settings-reset').addEventListener('click', guarded('Reset my settings', () => {
+    el('settings-reset').addEventListener('click', guarded('Reset everything', () => {
       const ok = store.clearSaved();
       parts.agents.resetSettings(settingsCode.defaultSettings());
       parts.shell.applyTheme('dark', { save: false });
-      el('settings-reset-done').textContent = ok ? 'Your saved settings were cleared.' : 'Your settings were put back to the start. This browser had nothing saved.';
+      parts.shell.setRibbon(true, { save: false });
+      parts.settings.reset(store.DEFAULT_PREFS);
+      el('settings-reset-done').textContent = ok ? 'Everything this browser kept was cleared and the page is back to its start.' : 'The page is back to its start. This browser had nothing saved.';
     }));
   });
   parts.refreshAll = refreshAll;
   workspace = {
-    onScreen: (id) => { parts.shell.onScreen(id); refreshAll(); },
+    onScreen: (id) => { parts.shell.onScreen(id); attempt('Project page view', () => parts.project.setView('work')); refreshAll(); },
     showPage: (page) => parts.shell.showPage(page),
     decide: (session, proposal, kind) => settingsCode.decide(parts.agents.getSettings(), proposal, {
       kind, getEffect: () => teamRunCode.describeEffect(session, proposal),

@@ -20,7 +20,7 @@ let caseNumber = 40000;
 // the parts of the typed furniture, the small marks, edges and clash outlines.
 // Look-and-feel L6: 65 objects in the group at the start (it was 118). The Lighting and Decor layers are off, so the lights, switches, sockets and
 // the rug are not drawn, and a Locked item has an extra edge line. The count with every layer on is checked in look-3d.test.js.
-const SAMPLE_MESH_COUNT = 65;
+const SAMPLE_MESH_COUNT = 84; // workspace fixes F4: 65 before; pillows, handles, door lines and a tap add parts, and the coffee table has a shelf
 
 function ownRun(placeThem) {
   const s = createState();

@@ -26,6 +26,12 @@ export const THREE_NAMES = Object.freeze({
   sky: '--three-sky',
   ground: '--three-ground',
   neutral: '--three-neutral',
+  warm: '--three-warm',
+  glass: '--three-glass',
+  floorWood: '--three-floor-wood',
+  floorWoodDark: '--three-floor-wood-dark',
+  floorTile: '--three-floor-tile',
+  floorGrout: '--three-floor-grout',
 });
 
 export function readThreeColours() {

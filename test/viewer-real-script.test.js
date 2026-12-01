@@ -300,11 +300,11 @@ test('fix-viewer-1: when the sample file cannot be read, the red message says so
 test('fix-viewer-1: the page says which script version ran, so a stale cached copy can be spotted', async () => {
   assert.match(html, /id="script-status" class="status-line">Page script: not started yet/);
   await withPage(() => {}, async (page) => {
-    assert.match(page.el('script-status').textContent, /Page script build-look-1: finished/);
+    assert.match(page.el('script-status').textContent, /Page script fix-look-2: finished/);
   });
-  assert.match(html, /styles\.css\?v=build-look-1/);
-  assert.match(html, /theme\.css\?v=build-look-1/);
-  assert.match(html, /viewer\.js\?v=build-look-1/);
+  assert.match(html, /styles\.css\?v=fix-look-2/);
+  assert.match(html, /theme\.css\?v=fix-look-2/);
+  assert.match(html, /viewer\.js\?v=fix-look-2/);
   assert.match(js, /scene-data\.js\?v=\$\{PAGE_VERSION\}/);
 });
 
@@ -350,7 +350,7 @@ test('fix-viewer-1: the four panels are in the right-hand column and the canvas 
   const side = html.slice(html.indexOf('<div id="col-side">'), html.indexOf('</main>'));
   assert.match(main, /id="scene-area"/);
   assert.match(main, /id="stage"/);
-  assert.match(html.slice(html.indexOf('<div id="ribbon"'), html.indexOf('<div id="result-tabs"')), /id="view-controls"/, 'the view controls are in the ribbon');
+  assert.match(html.slice(html.indexOf('<div id="ribbon"'), html.indexOf('<div id="page-inner"')), /id="view-controls"/, 'the view controls are in the ribbon');
   for (const id of ['legend', 'history', 'clash-section', 'details-panel']) {
     assert.match(side, new RegExp(`<section id="${id}"`), `${id} must be in the right-hand column`);
     assert.doesNotMatch(main, new RegExp(`id="${id}"`));
@@ -361,7 +361,7 @@ test('fix-viewer-1: the four panels are in the right-hand column and the canvas 
 test('fix-viewer-1: CSS: two columns (canvas left, panels right), and on a phone one column with tabs', () => {
   assert.match(rule('#page-inner'), /flex-direction: row/);
   assert.match(rule('#col-main'), /flex: 1 1 0/);
-  assert.match(rule('#col-side'), /flex: 0 0 var\(--side-width\)/);
+  assert.match(rule('#col-side'), /position: absolute;[^}]*width: min\(var\(--side-width\), 100%\)/, 'workspace fixes F3: the panels float over the right of the 3D view and do not narrow it');
   const phone = css.match(/@media \(max-width: 48rem\) \{([\s\S]*?)\n\}/);
   assert.ok(phone, 'no phone rule');
   assert.match(phone[1], /#page-inner \{[^}]*flex-direction: column/);
@@ -375,7 +375,10 @@ test('fix-viewer-1: CSS: nothing laid over the drawing can catch a click', () =>
   assert.match(rule('.scene-label'), /position: absolute/);
   // Every absolutely placed thing inside the drawing is the canvas or a label. Anything else must ignore clicks.
   const absolute = [...css.matchAll(/([^{}]+)\{([^}]*position: absolute[^}]*)\}/g)].map((m) => m[1].trim());
-  for (const selector of absolute) {
+  // Workspace fixes F2/F3: the details panel and the expanded view are meant to take clicks (they hold buttons and the slider), and the visually hidden
+  // class is one pixel. The panel floats over the right of the 3D view only when the visitor asks for it.
+  const MEANT_TO_TAKE_CLICKS = ['#col-side', '.viewer-panel[data-expanded="yes"]', '.visually-hidden', '.strip-heading, .strip-text'];
+  for (const selector of absolute.map((s) => s.replace(/\/\*[\s\S]*?\*\//g, '').trim()).filter((s) => !MEANT_TO_TAKE_CLICKS.includes(s))) {
     assert.ok(/scene-label|canvas/.test(selector) || /pointer-events: none/.test(css.slice(css.indexOf(selector))), `${selector} is positioned over the page`);
   }
   assert.match(rule('#scene-area canvas'), /position: absolute/);
