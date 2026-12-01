@@ -35,7 +35,7 @@ test('place-items Task 7: sofa has a seat, a back and two arms', () => {
 
 test('place-items Task 7: bed has a mattress and a headboard taller than the mattress', () => {
   const parts = shapeParts(furnitureBox('bed'));
-  assert.deepEqual(roles(parts).sort(), ['headboard', 'mattress']);
+  assert.deepEqual(roles(parts).sort(), ['headboard', 'mattress', 'pillow', 'pillow']); // workspace fixes F4: a double bed has two pillows
   const head = parts.find((p) => p.role === 'headboard');
   const mat = parts.find((p) => p.role === 'mattress');
   assert.ok(head.height > mat.height);
@@ -55,7 +55,7 @@ test('place-items Task 7: table has a top and four legs', () => {
 
 test('place-items Task 7: wardrobe is one tall box with a thin door line', () => {
   const parts = shapeParts(furnitureBox('wardrobe'));
-  assert.deepEqual(roles(parts).sort(), ['body', 'doorline']);
+  assert.deepEqual(roles(parts).sort(), ['body', 'doorline', 'handle', 'handle']); // workspace fixes F4: two small handles
   assert.ok(Math.abs(parts.find((p) => p.role === 'body').height - 2.0) < EPS);
   assert.ok(parts.find((p) => p.role === 'doorline').width <= 0.04 + EPS, 'the line is thin');
   insideFootprint(furnitureBox('wardrobe'), parts);
@@ -85,7 +85,10 @@ test('place-items Task 7: bath is a low tub with a lower inner part marked light
 
 test('place-items Task 7: kitchen unit has a base cabinet with a thin worktop on top', () => {
   const parts = shapeParts(furnitureBox('kitchen unit'));
-  assert.deepEqual(roles(parts).sort(), ['base', 'worktop']);
+  // Workspace fixes F4: a thin line on the front every 60 cm shows where one cabinet door ends.
+  assert.deepEqual([...new Set(roles(parts))].sort(), ['base', 'doorline', 'worktop']);
+  assert.equal(count(parts, 'base'), 1);
+  assert.equal(count(parts, 'worktop'), 1);
   const base = parts.find((p) => p.role === 'base');
   const top = parts.find((p) => p.role === 'worktop');
   assert.ok(Math.abs(top.y - (base.y + base.height)) < EPS, 'the worktop sits on the base');
@@ -203,10 +206,10 @@ test('place-items Task 7: the sample\'s boxes are identical to before (same fing
   const all = run.snapshots.map((s) => buildScene(run, s.version));
   const hash = createHash('sha256').update(JSON.stringify(all)).digest('hex');
   // D6: new value for the design-team sample (old value d04a5af0...e58f42 for the four-agent sample).
-  assert.equal(hash, 'f1e6e3906fedd2dcc2fa9e9a15898b77292ee99c8c0ed9a8c3b6aa768a62ebaf');
+  assert.equal(hash, '169108bc4c40f4cfd486b0c4b722f07747aba21ce39ee9192bb35d2dfa535e2c'); // workspace fixes F4: the sample's coffee table is now drawn as a coffee table (new type and lower height)
   // D6: the design-team sample's furniture has a type, so it gets a shape; its doors and windows are still plain panels (not own).
   for (const box of all.flat()) {
-    if (box.type === 'furniture') { assert.ok(['sofa', 'table', 'kitchen unit', 'bed', 'wardrobe', 'bath'].includes(box.furnitureType)); continue; }
+    if (box.type === 'furniture') { assert.ok(['sofa', 'coffee table', 'kitchen unit', 'bed', 'wardrobe', 'bath'].includes(box.furnitureType)); continue; }
     assert.equal('furnitureType' in box, false);
     assert.equal('turn' in box, false);
     assert.deepEqual(shapeParts(box), []);

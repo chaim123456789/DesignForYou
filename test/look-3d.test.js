@@ -104,7 +104,7 @@ test('L6: the clash list still names every finding when a layer is off, and says
 
 // ---- Soft light ------------------------------------------------------------------------------------------------------------------
 
-test('L6: the light is soft: a sky-and-ground light and one gentle light, no hard ambient flood, no shadows', async () => {
+test('L6: the light is soft: a sky-and-ground light and one gentle light, no hard ambient flood, no shadows', async () => { // workspace fixes F4: the gentle light now casts soft shadows (see F4 tests)
   await withLook({}, async (page) => {
     const lights = page.scene.children.filter((c) => c.isLight);
     assert.deepEqual(lights.map((l) => l.type).sort(), ['DirectionalLight', 'HemisphereLight']);
@@ -113,7 +113,7 @@ test('L6: the light is soft: a sky-and-ground light and one gentle light, no har
     assert.equal(hemisphere.color.getHex(), hex(dark['--three-sky']));
     assert.equal(hemisphere.groundColor.getHex(), hex(dark['--three-ground']));
     assert.ok(sun.intensity < 1, `the directional light is gentle (${sun.intensity})`);
-    assert.equal(sun.castShadow, false);
+    assert.equal(sun.castShadow, true, 'workspace fixes F4: soft shadows');
     assert.equal(hemisphere.castShadow === true, false);
     assert.equal(page.scene.background.getHex(), hex(dark['--three-background']));
   });
@@ -176,7 +176,7 @@ test('L6: a bed has a rounded mattress and a rounded headboard that is taller th
   await withLook({}, async (page) => {
     await globalThis.designForYouViewer.showRunData(run, { kind: 'own' });
     const meshes = meshesOf(page, bed.itemId);
-    assert.deepEqual(meshes.map((m) => m.userData.part).sort(), ['headboard', 'mattress']);
+    assert.deepEqual(meshes.map((m) => m.userData.part).sort(), ['headboard', 'mattress', 'pillow', 'pillow']);
     const height = (m) => { m.geometry.computeBoundingBox(); return m.geometry.boundingBox.max.y - m.geometry.boundingBox.min.y; };
     for (const m of meshes) assert.equal(m.geometry.type, 'ExtrudeGeometry');
     assert.ok(height(meshes.find((m) => m.userData.part === 'headboard')) > height(meshes.find((m) => m.userData.part === 'mattress')));

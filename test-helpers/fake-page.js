@@ -79,6 +79,18 @@ export class FakeElement {
   }
   get ownerDocument() { return this.page.document; }
   getRootNode() { return this.page.document; }
+  // A canvas gives a drawing surface that only records what was drawn on it (the page's floor patterns are drawn on one). page.noCanvas makes it refuse.
+  getContext(kind) {
+    if (this.tagName !== 'CANVAS' || this.page.noCanvas) return null;
+    if (!this.ctx) {
+      const calls = [];
+      const record = (name) => (...args) => { calls.push([name, ...args]); };
+      this.ctx = { kind, calls };
+      for (const name of ['fillRect', 'beginPath', 'moveTo', 'lineTo', 'quadraticCurveTo', 'stroke']) this.ctx[name] = record(name);
+      this.page.canvases.push(this);
+    }
+    return this.ctx;
+  }
   setPointerCapture() {}
   releasePointerCapture() {}
   hasPointerCapture() { return false; }
@@ -100,6 +112,8 @@ export function createFakePage({ sampleRunText = readDoc('sample-run.json') } = 
     canvas: null,
     controls: null,
     consoleErrors: [],
+    canvases: [],         // the canvases the page asked a drawing surface of (the floor patterns)
+    noCanvas: false,
   };
 
   for (const m of html.matchAll(/<(\w+)([^>]*\sid="[^"]+"[^>]*|[^>]*\sclass="[^"]*(?:floor-button|label-sample|label-own)[^"]*"[^>]*)>/g)) {

@@ -30,11 +30,13 @@ function refused(state, call, pattern) {
 
 const sofa = (room, extra = {}) => ({ type: 'sofa', room, status: 'Unsure', ...extra });
 
-test('place-items Task 2: the nine types give the right kind, start name and start size', () => {
-  assert.deepEqual(Object.keys(PLACE_TYPES), ['sofa', 'bed', 'table', 'wardrobe', 'desk', 'bath', 'kitchen unit', 'door', 'window']);
+test('place-items Task 2: the fourteen types give the right kind, start name and start size', () => {
+  assert.deepEqual(Object.keys(PLACE_TYPES), ['sofa', 'bed', 'table', 'armchair', 'dining table', 'coffee table', 'wardrobe', 'desk', 'bath', 'kitchen unit', 'toilet', 'basin', 'door', 'window']);
   const expected = {
     sofa: ['layout', 'Sofa', 200, 90], bed: ['layout', 'Bed', 160, 200], table: ['layout', 'Table', 140, 80],
     wardrobe: ['layout', 'Wardrobe', 120, 60], desk: ['layout', 'Desk', 120, 60], bath: ['layout', 'Bath', 170, 75],
+    armchair: ['layout', 'Armchair', 90, 85], 'dining table': ['layout', 'Dining table', 180, 100], 'coffee table': ['layout', 'Coffee table', 100, 55],
+    toilet: ['layout', 'Toilet', 40, 70], basin: ['layout', 'Basin', 55, 45],
     'kitchen unit': ['layout', 'Kitchen unit', 240, 60], door: ['door', 'Door', 90, 10], window: ['window', 'Window', 120, 10],
   };
   const { s, kitchen } = withRooms();

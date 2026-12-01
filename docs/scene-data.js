@@ -129,13 +129,27 @@ const round = (n) => Math.round(n * 1e6) / 1e6;
 // Viewer-only heights in metres, one fixed table. The run data does not change.
 export const SHAPE_HEIGHTS = Object.freeze({
   sofa: { seat: 0.45, back: 0.85, arm: 0.6 },
-  bed: { mattress: 0.5, headboard: 1.0 },
+  armchair: { seat: 0.42, back: 0.85, arm: 0.58 },
+  bed: { mattress: 0.5, headboard: 1.0, pillow: 0.62 },
   table: { top: 0.75, topThickness: 0.05 },
   wardrobe: { body: 2.0 },
   desk: { top: 0.75, topThickness: 0.04 },
   bath: { outer: 0.55, inner: 0.3 },
   'kitchen unit': { base: 0.86, worktop: 0.9 },
+  'dining table': { top: 0.75, topThickness: 0.05, seat: 0.45, chairBack: 0.9 },
+  'coffee table': { top: 0.42, topThickness: 0.04, shelf: 0.14 },
+  toilet: { bowl: 0.4, cistern: 0.78 },
+  basin: { pedestal: 0.72, bowl: 0.85 },
 });
+
+// The type a piece is DRAWN as. The sample's "Coffee table" has the general type table, so a table with "coffee" in its name is drawn as a low coffee
+// table. Any other type is drawn as itself.
+export function shapeTypeOf(item) {
+  if (item.type === 'table' && typeof item.name === 'string') {
+    if (/\bcoffee\b/i.test(item.name)) return 'coffee table';
+  }
+  return item.type;
+}
 
 // The full height of a typed piece of furniture (used for its overall box and clash outline).
 export function shapeHeight(type) {
@@ -160,6 +174,16 @@ function furnitureLocalParts(type, W, D) {
   const small = Math.min(W, D);
   // [role, left, back, width, depth, bottom, top, extra]
   switch (type) {
+    case 'armchair': {
+      const arm = Math.max(MIN_PART, 0.16 * W);
+      const back = Math.max(MIN_PART, 0.22 * D);
+      return [
+        ['seat', arm, back, W - 2 * arm, D - back, 0, H.seat],
+        ['back', 0, 0, W, back, 0, H.back],
+        ['arm', 0, back, arm, D - back, 0, H.arm],
+        ['arm', W - arm, back, arm, D - back, 0, H.arm],
+      ];
+    }
     case 'sofa': {
       const arm = Math.max(MIN_PART, 0.1 * W);
       const back = Math.max(MIN_PART, 0.2 * D);
@@ -172,9 +196,16 @@ function furnitureLocalParts(type, W, D) {
     }
     case 'bed': {
       const head = Math.max(MIN_PART, 0.06 * D);
+      // Two pillows at the head of a double bed, one on a single bed.
+      const pillowW = Math.min(0.62, W * 0.4);
+      const pillowD = Math.min(0.38, (D - head) * 0.22);
+      const pillows = W >= 1.3
+        ? [[W * 0.25 - pillowW / 2, 0.06], [W * 0.75 - pillowW / 2, 0.06]]
+        : [[W / 2 - pillowW / 2, 0.06]];
       return [
         ['mattress', 0, head, W, D - head, 0, H.mattress],
         ['headboard', 0, 0, W, head, 0, H.headboard],
+        ...pillows.map(([x, z]) => ['pillow', x, head + z, pillowW, pillowD, H.mattress, H.pillow]),
       ];
     }
     case 'table': {
@@ -189,10 +220,12 @@ function furnitureLocalParts(type, W, D) {
       ];
     }
     case 'wardrobe':
-      // The thin line sticks out 2 cm from the front face to show where the doors meet.
+      // The thin line sticks out 2 cm from the front face to show where the doors meet, with a small handle each side of it.
       return [
         ['body', 0, 0, W, D - 0.02, 0, H.body],
         ['doorline', W / 2 - 0.02, D - 0.04, MIN_PART, MIN_PART, 0, H.body],
+        ['handle', W / 2 - 0.12, D - 0.04, MIN_PART, MIN_PART, 0.95, 1.2],
+        ['handle', W / 2 + 0.08, D - 0.04, MIN_PART, MIN_PART, 0.95, 1.2],
       ];
     case 'desk': {
       const under = H.top - H.topThickness;
@@ -212,12 +245,65 @@ function furnitureLocalParts(type, W, D) {
         ['outer', 0, t, t, D - 2 * t, 0, H.outer],
         ['outer', W - t, t, t, D - 2 * t, 0, H.outer],
         ['inner', t, t, W - 2 * t, D - 2 * t, 0, H.inner],
+        ['tap', t, D / 2 - 0.03, MIN_PART, MIN_PART, H.outer, H.outer + 0.12],
       ];
     }
-    case 'kitchen unit':
+    case 'kitchen unit': {
+      // A run of cabinets: the base, the worktop, and a thin line on the front every 60 cm where one door ends and the next begins.
+      const lines = [];
+      for (let x = 0.6; x < W - 0.3; x += 0.6) lines.push(['doorline', x - 0.02, D - 0.04, MIN_PART, MIN_PART, 0.1, H.base - 0.05]);
       return [
-        ['base', 0, 0, W, D, 0, H.base],
+        ['base', 0, 0, W, D - 0.02, 0, H.base],
         ['worktop', 0, 0, W, D, H.base, H.worktop],
+        ...lines,
+      ];
+    }
+    case 'dining table': {
+      const topFrom = 0.1; // the top is set in from the long sides, so the chairs tuck in under it and their backs stand at its edge
+      const leg = Math.max(MIN_PART, 0.05 * small);
+      const under = H.top - H.topThickness;
+      const rect = [
+        ['top', 0, topFrom, W, D - 2 * topFrom, under, H.top],
+        ['leg', 0.03, topFrom + 0.03, leg, leg, 0, under],
+        ['leg', W - 0.03 - leg, topFrom + 0.03, leg, leg, 0, under],
+        ['leg', 0.03, D - topFrom - 0.03 - leg, leg, leg, 0, under],
+        ['leg', W - 0.03 - leg, D - topFrom - 0.03 - leg, leg, leg, 0, under],
+      ];
+      const perSide = Math.max(1, Math.min(3, Math.floor(W / 0.7)));
+      const chairW = Math.min(0.42, (W / perSide) * 0.8);
+      const seatDepth = 0.38;
+      const backThick = Math.max(MIN_PART, 0.04);
+      for (let i = 0; i < perSide; i += 1) {
+        const left = (W / perSide) * (i + 0.5) - chairW / 2;
+        // One chair on the near long side and one on the far long side. The seat is under the table; the back is at the outer edge.
+        rect.push(['seat', left, 0.02, chairW, seatDepth, 0, H.seat], ['chairback', left, 0, chairW, backThick, 0, H.chairBack]);
+        rect.push(['seat', left, D - 0.02 - seatDepth, chairW, seatDepth, 0, H.seat], ['chairback', left, D - backThick, chairW, backThick, 0, H.chairBack]);
+      }
+      return rect;
+    }
+    case 'coffee table': {
+      const leg = Math.max(MIN_PART, 0.07 * small);
+      const under = H.top - H.topThickness;
+      return [
+        ['top', 0, 0, W, D, under, H.top],
+        ['leg', 0.02, 0.02, leg, leg, 0, under],
+        ['leg', W - 0.02 - leg, 0.02, leg, leg, 0, under],
+        ['leg', 0.02, D - 0.02 - leg, leg, leg, 0, under],
+        ['leg', W - 0.02 - leg, D - 0.02 - leg, leg, leg, 0, under],
+        ['shelf', 0.04, 0.04, W - 0.08, D - 0.08, H.shelf, H.shelf + 0.03],
+      ];
+    }
+    case 'toilet':
+      // The cistern against the wall (low z), the bowl in front of it.
+      return [
+        ['cistern', W * 0.1, 0, W * 0.8, D * 0.25, 0, H.cistern],
+        ['bowl', W * 0.05, D * 0.2, W * 0.9, D * 0.8, 0, H.bowl],
+      ];
+    case 'basin':
+      return [
+        ['pedestal', W * 0.35, D * 0.1, W * 0.3, D * 0.3, 0, H.pedestal],
+        ['bowl', 0, 0, W, D, H.pedestal, H.bowl],
+        ['tap', W / 2 - 0.02, 0.02, MIN_PART, MIN_PART, H.bowl, H.bowl + 0.1],
       ];
     default:
       return [];
@@ -342,7 +428,7 @@ export function ownersAt(sampleRun, version) {
 // How one part of a piece of furniture is drawn: 'box' (a plain block), 'rounded' (a block with rounded upright corners, radius in
 // metres) or 'cylinder' (round, scaled to the part's width and depth). A sofa, a table and a bed are soft; other pieces keep a small
 // rounding. Returns a list of { part, form, radius } for the parts that are drawn. A round table gets one pedestal in place of its four legs.
-const SOFT_RADIUS = Object.freeze({ seat: 0.08, back: 0.1, arm: 0.08, mattress: 0.06, headboard: 0.05 });
+const SOFT_RADIUS = Object.freeze({ seat: 0.08, back: 0.1, arm: 0.08, mattress: 0.06, headboard: 0.05, pillow: 0.08, bowl: 0.12, cistern: 0.02, chairback: 0.02 });
 export function softShapes(box, parts) {
   if (box.type !== 'furniture' || !Array.isArray(parts)) return parts.map((part) => ({ part, form: 'box', radius: 0 }));
   const shapes = [];
@@ -371,7 +457,8 @@ export function softShapes(box, parts) {
       const r = Math.min(SOFT_RADIUS[part.role], part.width / 2.2, part.depth / 2.2);
       shapes.push({ part, form: 'rounded', radius: round(Math.max(r, 0)) });
     } else if ((part.role === 'body' || part.role === 'base' || part.role === 'worktop' || part.role === 'top') && box.furnitureType) {
-      const r = Math.min(0.03, part.width / 2.2, part.depth / 2.2);
+      // A coffee table has a softer top than the other pieces.
+      const r = Math.min(part.role === 'top' && box.furnitureType === 'coffee table' ? 0.1 : 0.03, part.width / 2.2, part.depth / 2.2);
       shapes.push({ part, form: 'rounded', radius: round(Math.max(r, 0)) });
     } else {
       shapes.push({ part, form: 'box', radius: 0 });
@@ -578,8 +665,9 @@ export function buildScene(sampleRun, version) {
         };
         // Only a piece with a known type gets a shape. Its overall box is as tall as the shape.
         if (item.type !== undefined) {
-          box.furnitureType = item.type;
-          const tall = shapeHeight(item.type);
+          const drawnAs = shapeTypeOf(item);
+          box.furnitureType = drawnAs;
+          const tall = shapeHeight(drawnAs);
           if (tall) box.height = tall;
         }
         if (item.turn !== undefined) box.turn = item.turn;

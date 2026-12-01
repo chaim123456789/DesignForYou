@@ -144,7 +144,7 @@ test('Place Task 10: the form appears once a room is chosen, with the room size 
     assert.equal(page.el('place-list-panel').hidden, false);
     assert.equal(page.el('place-room-size').textContent, 'Room size: 4.0 m by 4.0 m (as entered in setup).');
     assert.match(status(page), /Kitchen chosen/);
-    assert.deepEqual(page.el('place-type').children.map((o) => o.value), ['', 'sofa', 'bed', 'table', 'wardrobe', 'desk', 'bath', 'kitchen unit', 'door', 'window']);
+    assert.deepEqual(page.el('place-type').children.map((o) => o.value), ['', 'sofa', 'bed', 'table', 'armchair', 'dining table', 'coffee table', 'wardrobe', 'desk', 'bath', 'kitchen unit', 'toilet', 'basin', 'door', 'window']);
   });
 });
 

@@ -246,7 +246,7 @@ test('Task 12 accessibility: the stylesheet and the page scripts write no colour
   assert.doesNotMatch(plain(html), /#[0-9a-fA-F]{6}\b/, 'index.html has a colour of its own');
   // Every colour variable of the theme is in the table (a decoration-only colour is listed on purpose), in both themes.
   const used = new Set(themePairs().flatMap(([, fg, bg]) => [fg, bg]));
-  const DECORATION = ['--bg-glow', '--line', '--three-slab-edge', '--three-door-edge', '--three-window-edge', '--three-sky', '--three-ground', '--three-neutral',
+  const DECORATION = ['--bg-glow', '--line', '--three-slab-edge', '--three-door-edge', '--three-window-edge', '--three-sky', '--three-ground', '--three-warm', '--three-glass', '--three-floor-wood', '--three-floor-wood-dark', '--three-floor-tile', '--three-floor-grout', '--three-neutral',
     '--agent-neutral', '--accent-soft', '--note-line', '--plan-room-fill', '--plan-room-line', '--plan-locked-fill', '--plan-locked-line', '--plan-unsure-fill',
     '--plan-unsure-line', '--plan-ink', '--three-locked-edge'];
   for (const theme of ['dark', 'light']) {

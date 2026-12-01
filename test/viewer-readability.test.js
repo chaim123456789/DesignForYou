@@ -40,7 +40,7 @@ test('Task 7b step 1: the page draws the labels itself, with textContent', () =>
   assert.match(js, /separateLabels/);
   assert.match(js, /add\(b, b\.label/);
   assert.match(js, /element\.textContent = text/);
-  assert.doesNotMatch(js, /sprite|CanvasTexture|FontLoader/i);
+  assert.doesNotMatch(js, /sprite|FontLoader/i); // workspace fixes F4: the floor patterns use a canvas picture, but labels never do
 });
 
 import { wallPanel } from '../docs/scene-data.js';

@@ -65,11 +65,45 @@ test('build-viewer-3 labels: by default only blocks in a clash have a visible la
   });
 });
 
-test('build-viewer-3 labels: room names and floor names stay visible by default', async () => {
-  await withPage((page) => {
-    const names = shown(page).map((l) => l.textContent);
-    for (const room of buildScene(run, LAST).filter((b) => b.type === 'room')) assert.ok(names.includes(room.label), `room ${room.label} hidden`);
-    assert.ok(names.includes('Ground floor') && names.includes('Upper floor'));
+// Workspace fixes F4: labels show only on hover, on selection and for clashes. A room's name shows while the mouse is over its floor; a floor's name
+// shows while only that floor is shown. (This replaces "room names and floor names stay visible by default".)
+// The pixels of a grid of points on one room's floor, seen from the camera. Some of them are hidden behind furniture, so the test tries them in turn.
+async function pixelsOnFloor(page, roomLabel) {
+  const THREE = await import('three');
+  const room = buildScene(run, LAST).find((b) => b.type === 'room' && b.label === roomLabel);
+  const camera = page.controls.object;
+  camera.updateMatrixWorld();
+  const out = [];
+  for (let x = 0.3; x < room.width; x += 0.5) {
+    for (let z = 0.3; z < room.depth; z += 0.5) {
+      const v = new THREE.Vector3(room.x + x, room.y, room.z + z).project(camera);
+      out.push({ clientX: (v.x * 0.5 + 0.5) * 900, clientY: (-v.y * 0.5 + 0.5) * 600 });
+    }
+  }
+  return out;
+}
+
+test('build-viewer-3 labels: room names and floor names are hidden by default, a room name shows while the mouse is over its floor, a floor name when only that floor is shown', async () => {
+  await withPage(async (page) => {
+    const names = () => shown(page).map((l) => l.textContent);
+    for (const room of buildScene(run, LAST).filter((b) => b.type === 'room')) assert.ok(!names().includes(room.label), `room ${room.label} is hidden at the start`);
+    assert.ok(!names().includes('Ground floor') && !names().includes('Upper floor'));
+    let found = false;
+    for (const at of await pixelsOnFloor(page, 'Bedroom')) {
+      page.canvas.dispatch('pointermove', { ...at, buttons: 0 });
+      if (names().includes('Bedroom')) { found = true; break; }
+    }
+    assert.ok(found, 'the room name shows over its floor');
+    assert.ok(!names().includes('Kitchen'), 'and only that room');
+    page.canvas.dispatch('pointerleave');
+    assert.ok(!names().includes('Bedroom'), 'it goes when the mouse leaves');
+    page.el('floor-ground').click();
+    assert.ok(names().includes('Ground floor'), 'a floor name shows when only that floor is shown');
+    page.el('floor-all').click();
+    assert.ok(!names().includes('Ground floor'));
+    page.el('show-all-labels').checked = true;
+    page.el('show-all-labels').dispatch('change');
+    assert.ok(names().includes('Kitchen') && names().includes('Ground floor') && names().includes('Upper floor'), 'Show all labels shows every name');
   });
 });
 

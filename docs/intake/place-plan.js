@@ -18,6 +18,30 @@ export const PLAN_STYLES = Object.freeze({
   Unsure: Object.freeze({ strokeWidth: 3, dash: '12 8' }),
 });
 
+// The swing of a door on the plan (workspace fixes F4): the open leaf and a quarter-circle arc into the room, in the same centimetres as the
+// door. A door in a top or bottom wall (wider than deep) is hinged at its left end and opens toward the middle of the room; a door in a left or
+// right wall is hinged at its top end. Returns { hinge, closed, open, radius, sweep, path } or null when the object is not a door.
+export function doorSwing(object, room) {
+  if (!object || object.kind !== 'door') return null;
+  const horizontal = object.width >= object.depth;
+  const radius = horizontal ? object.width : object.depth;
+  if (!(radius > 0)) return null;
+  if (horizontal) {
+    const hinge = { x: object.x, y: object.y + object.depth / 2 };
+    const dir = hinge.y < room.depth / 2 ? 1 : -1; // into the room: down from a top wall, up from a bottom wall
+    const closed = { x: hinge.x + radius, y: hinge.y };
+    const open = { x: hinge.x, y: hinge.y + dir * radius };
+    const sweep = dir === 1 ? 1 : 0;
+    return { hinge, closed, open, radius, sweep, path: `M ${closed.x} ${closed.y} A ${radius} ${radius} 0 0 ${sweep} ${open.x} ${open.y}` };
+  }
+  const hinge = { x: object.x + object.width / 2, y: object.y };
+  const dir = hinge.x < room.width / 2 ? 1 : -1;
+  const closed = { x: hinge.x, y: hinge.y + radius };
+  const open = { x: hinge.x + dir * radius, y: hinge.y };
+  const sweep = dir === 1 ? 0 : 1;
+  return { hinge, closed, open, radius, sweep, path: `M ${closed.x} ${closed.y} A ${radius} ${radius} 0 0 ${sweep} ${open.x} ${open.y}` };
+}
+
 export function planLabel(object, selected) {
   return `${object.name}, ${object.status}${selected ? ', selected' : ''}`;
 }
@@ -61,6 +85,12 @@ export function drawPlan(geometry, { room, objects, selectedId }) {
       'stroke-width': style.strokeWidth,
       'stroke-dasharray': style.dash,
     }));
+    const swing = doorSwing(object, size);
+    if (swing) {
+      // The open leaf (a line) and the arc it sweeps. They are decoration: the label and the list say the same in words.
+      group.append(node('line', { class: 'plan-leaf', x1: swing.hinge.x, y1: swing.hinge.y, x2: swing.open.x, y2: swing.open.y, 'stroke-width': 3, 'aria-hidden': 'true' }));
+      group.append(node('path', { class: 'plan-swing', d: swing.path, 'stroke-width': 2, 'stroke-dasharray': '8 6', 'aria-hidden': 'true' }));
+    }
     if (selected) {
       group.append(node('rect', {
         class: 'plan-selected', x: object.x - 6, y: object.y - 6, width: object.width + 12, height: object.depth + 12,

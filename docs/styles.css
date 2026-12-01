@@ -232,6 +232,8 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); }
 .plan-locked { fill: var(--plan-locked-fill); stroke: var(--plan-locked-line); }
 .plan-unsure { fill: var(--plan-unsure-fill); stroke: var(--plan-unsure-line); }
 .plan-selected { fill: none; stroke: var(--plan-ink); }
+.plan-leaf { stroke: var(--plan-ink); }
+.plan-swing { fill: none; stroke: var(--plan-ink); }
 .plan-label { fill: var(--plan-ink); font-family: var(--font-text); }
 
 /* The design team step by step: the panel on the Agents page, and the proposals inside the cards. */

@@ -15,6 +15,7 @@ const PAGE_VERSION = 'fix-look-2';
 const SCENE_DATA_FILE = `./scene-data.js?v=${PAGE_VERSION}`;
 const THEME_COLOURS_FILE = `./workspace/theme-colours.js?v=${PAGE_VERSION}`;
 const AGENTS_INFO_FILE = `./workspace/agents-info.js?v=${PAGE_VERSION}`;
+const FLOOR_TEXTURE_FILE = `./floor-texture.js?v=${PAGE_VERSION}`;
 
 // Filled in by start(). These come from scene-data.js.
 let buildScene;
@@ -36,6 +37,10 @@ let readThreeColours;
 let readColour;
 let AGENT_INFO;
 let infoFor;
+// Floor patterns drawn in code (docs/floor-texture.js).
+let floorKindFor;
+let makeFloorCanvas;
+let FLOOR_REPEAT_METRES;
 
 // The colours in use now, read from the theme. They are read again when the theme changes (refreshTheme).
 let COLOURS = {};
@@ -52,6 +57,7 @@ let openItemId = null;
 let userMovedCamera = false; // true once the visitor turns or zooms; the view then stops refitting itself
 let shownFloor = 'all'; // 'all', or a floor's order number
 let hoveredItemId = null; // the block under the mouse, if any
+let hoveredRoomId = null; // the room whose floor is under the mouse, if no block is
 let showAllLabels = false; // the "Show all labels" checkbox
 
 // The colours of the theme, read once at the start and again whenever the theme changes. Agent colours are kept by the agent's name.
@@ -235,9 +241,50 @@ function showSceneMessage(text) {
 function disposeGroup(group) {
   group.traverse((obj) => {
     if (obj.geometry) obj.geometry.dispose();
-    if (obj.material) obj.material.dispose();
+    // A slab has a list of materials (its top has the floor pattern). The patterns themselves are shared and are kept until the theme changes.
+    if (obj.material) for (const material of new Set(Array.isArray(obj.material) ? obj.material : [obj.material])) material.dispose();
   });
   group.clear();
+}
+
+// The floor pattern of a room: a repeating picture (boards or tiles) on the top face of its slab. One picture covers FLOOR_REPEAT_METRES, so a
+// bigger room shows more repeats and the boards keep one size everywhere. Returns null when no picture could be drawn.
+const floorTextures = new Map(); // kind of floor -> texture (or null)
+function floorColours() {
+  return { wood: COLOURS.floorWood, woodDark: COLOURS.floorWoodDark, tile: COLOURS.floorTile, grout: COLOURS.floorGrout };
+}
+function floorTexture(THREE, kind) {
+  if (floorTextures.has(kind)) return floorTextures.get(kind);
+  const canvas = makeFloorCanvas(document, kind, floorColours());
+  let texture = null;
+  if (canvas) {
+    texture = new THREE.CanvasTexture(canvas);
+    texture.wrapS = THREE.RepeatWrapping;
+    texture.wrapT = THREE.RepeatWrapping;
+    texture.colorSpace = THREE.SRGBColorSpace;
+  }
+  floorTextures.set(kind, texture);
+  return texture;
+}
+function clearFloorTextures() {
+  for (const texture of floorTextures.values()) if (texture) texture.dispose();
+  floorTextures.clear();
+}
+function roomNameOf(roomId) {
+  for (const floor of sampleRun.floors) {
+    const room = floor.rooms.find((r) => r.id === roomId);
+    if (room) return room.name;
+  }
+  return undefined;
+}
+function floorMaterial(THREE, geometry, b, roomId) {
+  const texture = floorTexture(THREE, floorKindFor(roomNameOf(roomId)));
+  if (!texture) return null;
+  // The top face of a box is its third face (four corners each): stretch its picture coordinates to the room's size.
+  const uv = geometry.attributes.uv;
+  for (let i = 8; i < 12; i += 1) uv.setXY(i, uv.getX(i) * (b.width / FLOOR_REPEAT_METRES), uv.getY(i) * (b.depth / FLOOR_REPEAT_METRES));
+  uv.needsUpdate = true;
+  return new THREE.MeshLambertMaterial({ map: texture });
 }
 
 function addBox(THREE, group, b) {
@@ -245,10 +292,14 @@ function addBox(THREE, group, b) {
   const geometry = new THREE.BoxGeometry(b.width, b.height, b.depth);
 
   if (b.type === 'floor-slab') {
-    // A solid pale slab, so furniture and panels stand out against it.
-    const slab = new THREE.Mesh(geometry, new THREE.MeshLambertMaterial({ color: COLOURS.slab }));
+    // A solid slab. Its top shows a floor pattern drawn in code (boards or tiles) when the page can draw one; the sides are plain.
+    const roomId = b.key.slice('slab:'.length);
+    const top = attempt('Floor pattern', () => floorMaterial(THREE, geometry, b, roomId));
+    const plain = new THREE.MeshLambertMaterial({ color: COLOURS.slab });
+    const slab = new THREE.Mesh(geometry, top && top !== FAILED ? [plain, plain, top, plain, plain, plain] : plain);
     slab.position.set(...centre);
-    slab.userData = { boxKey: b.key, type: b.type };
+    slab.receiveShadow = true;
+    slab.userData = { boxKey: b.key, type: b.type, roomId };
     group.add(slab);
     const rim = new THREE.LineSegments(new THREE.EdgesGeometry(geometry), new THREE.LineBasicMaterial({ color: COLOURS.slabEdge }));
     rim.position.set(...centre);
@@ -281,6 +332,8 @@ function addBox(THREE, group, b) {
     opacity: isWindow ? 0.6 : 1,
   }));
   mesh.position.set(...centre);
+  mesh.castShadow = !isWindow;
+  mesh.receiveShadow = true;
   mesh.userData = { boxKey: b.key, type: b.type, itemId: b.itemId };
   group.add(mesh);
 
@@ -352,13 +405,17 @@ function addShapeParts(THREE, group, b, parts) {
   const shapes = softShapes(b, parts);
   for (const { part, form, radius } of shapes) {
     const geometry = partGeometry(THREE, part, form, radius);
-    const colour = new THREE.Color(bodyColour(b));
+    // Window glass has its own tint from the theme; every other part has the colour of the agent that owns the object.
+    const colour = new THREE.Color(part.seeThrough ? COLOURS.glass : bodyColour(b));
     if (part.lighter) colour.lerp(new THREE.Color(COLOURS.sky), 0.45);
     const mesh = new THREE.Mesh(geometry, new THREE.MeshLambertMaterial({
       color: colour,
       transparent: Boolean(part.seeThrough),
-      opacity: part.seeThrough ? 0.4 : 1,
+      opacity: part.seeThrough ? 0.35 : 1,
+      depthWrite: !part.seeThrough,
     }));
+    mesh.castShadow = !part.seeThrough;
+    mesh.receiveShadow = true;
     const partCentre = [part.x + part.width / 2, part.y + part.height / 2, part.z + part.depth / 2];
     mesh.position.set(...partCentre);
     if (form === 'cylinder' && part.depth !== part.width) mesh.scale.z = part.depth / part.width;
@@ -377,11 +434,14 @@ function addShapeParts(THREE, group, b, parts) {
 
 // Text labels are page elements laid over the drawing, so they are always readable.
 // Room names, then item names. Item labels sit above the top of their block.
-// Which labels are shown: room and floor names always; a block's label only when it is under
-// the mouse, selected, part of a clash, or when "Show all labels" is ticked.
+// Which labels are shown (workspace fixes F4): a block's label only when the mouse is over it, when it is selected, or when it is part of a clash.
+// A room's name shows while the mouse is over that room's floor, and a floor's name while only that floor is shown. "Show all labels" shows every one.
 function labelIsWanted(label) {
-  if (label.always || showAllLabels || label.clash) return true;
-  return label.itemId !== undefined && (label.itemId === hoveredItemId || label.itemId === openItemId);
+  if (showAllLabels || label.clash) return true;
+  if (label.itemId !== undefined) return label.itemId === hoveredItemId || label.itemId === openItemId;
+  if (label.roomId !== undefined) return label.roomId === hoveredRoomId;
+  if (label.floorLabel) return shownFloor !== 'all';
+  return false;
 }
 
 // Show or hide labels after the hover, selection or checkbox changed.
@@ -413,10 +473,10 @@ function addLabels(boxes) {
     add(b, b.label, `${b.type}-label${b.clash ? ' clash-label' : ''}`, b.y + b.height, { itemId: b.itemId, clash: Boolean(b.clash) });
   }
   for (const b of boxes) {
-    if (b.type === 'room') add(b, b.label, 'room-label', b.y + b.height, { always: true });
+    if (b.type === 'room') add(b, b.label, 'room-label', b.y + b.height, { roomId: b.key.slice('room:'.length) });
   }
   for (const f of filterByFloor(floorLabels(sampleRun), shownFloor)) {
-    add({ x: f.x, z: f.z, width: 0, depth: 0 }, f.text, 'floor-label', f.y, { always: true });
+    add({ x: f.x, z: f.z, width: 0, depth: 0 }, f.text, 'floor-label', f.y, { floorLabel: true });
   }
 }
 
@@ -455,6 +515,22 @@ function placeLabels() {
 
 // Place the camera so everything shown is completely inside the drawing, at an angle
 // that shows both floors. The maths is in scene-data.js (fitCamera) so it can be tested.
+// The shadow light looks at the whole home: its view is made just large enough to hold it.
+function fitShadow(boxes) {
+  const { sun } = view;
+  if (!sun || boxes.length === 0) return;
+  const b = viewBounds(boxes);
+  const centre = [(b.min[0] + b.max[0]) / 2, (b.min[1] + b.max[1]) / 2, (b.min[2] + b.max[2]) / 2];
+  const radius = Math.max(1, Math.hypot(b.max[0] - b.min[0], b.max[1] - b.min[1], b.max[2] - b.min[2]) / 2);
+  sun.position.set(centre[0] - radius * 0.5, centre[1] + radius * 1.4, centre[2] + radius * 1.0);
+  sun.target.position.set(...centre);
+  const cam = sun.shadow.camera;
+  cam.left = -radius; cam.right = radius; cam.top = radius; cam.bottom = -radius;
+  cam.near = 0.5; cam.far = radius * 5;
+  cam.updateProjectionMatrix();
+  sun.target.updateMatrixWorld();
+}
+
 function frameHome(boxes) {
   const { camera, controls } = view;
   const labels = filterByFloor(floorLabels(sampleRun), shownFloor);
@@ -489,6 +565,7 @@ function drawScene(version) {
   for (const b of boxes) addBox(view.THREE, view.group, b);
   view.scene.add(view.group);
   view.boxes = boxes;
+  attempt('Shadow light', () => fitShadow(boxes));
   attempt('Text labels on the blocks', () => addLabels(boxes));
   return boxes;
 }
@@ -521,11 +598,29 @@ function pickAt(event) {
   else closePanel();
 }
 
-// The block under the mouse gets its label shown while the mouse is over it.
-function setHovered(itemId) {
+// The room whose floor is under the pointer (when no block is in front of it).
+function roomUnder(event) {
+  const { THREE, renderer, camera, group } = view;
+  if (!group) return undefined;
+  const rect = renderer.domElement.getBoundingClientRect();
+  const pointer = new THREE.Vector2(
+    ((event.clientX - rect.left) / rect.width) * 2 - 1,
+    -((event.clientY - rect.top) / rect.height) * 2 + 1,
+  );
+  const raycaster = new THREE.Raycaster();
+  raycaster.setFromCamera(pointer, camera);
+  const slabs = group.children.filter((obj) => obj.userData && obj.userData.type === 'floor-slab');
+  const hit = raycaster.intersectObjects(slabs, false)[0];
+  return hit ? hit.object.userData.roomId : undefined;
+}
+
+// The block under the mouse gets its label shown while the mouse is over it; with no block under it, the room whose floor it is over.
+function setHovered(itemId, roomId) {
   const next = itemId === undefined ? null : itemId;
-  if (next === hoveredItemId) return;
+  const nextRoom = itemId === undefined && roomId !== undefined ? roomId : null;
+  if (next === hoveredItemId && nextRoom === hoveredRoomId) return;
   hoveredItemId = next;
+  hoveredRoomId = nextRoom;
   refreshLabels();
 }
 
@@ -552,7 +647,8 @@ function setUpClicks() {
   canvas.addEventListener('pointerdown', (event) => { pressed = { x: event.clientX, y: event.clientY }; });
   canvas.addEventListener('pointermove', guarded('Hovering over a block', (event) => {
     if (event.buttons) return; // turning the view, not pointing
-    setHovered(itemUnder(event));
+    const itemId = itemUnder(event);
+    setHovered(itemId, itemId === undefined ? roomUnder(event) : undefined);
   }));
   canvas.addEventListener('pointerleave', guarded('Mouse leaving the drawing', () => setHovered(undefined)));
   canvas.addEventListener('pointerup', guarded('Clicking a block', (event) => {
@@ -598,12 +694,22 @@ async function startScene() {
     view.THREE = THREE;
     view.scene = new THREE.Scene();
     view.scene.background = new THREE.Color(COLOURS.background);
-    // Soft light: a sky-and-ground light from all sides and one gentle light from above, with no hard shadows.
-    view.hemisphere = new THREE.HemisphereLight(COLOURS.sky, COLOURS.ground, 1.9);
+    // Warm, soft light: a sky-and-ground light from all sides, and one warm light from above and the side that casts soft shadows.
+    view.hemisphere = new THREE.HemisphereLight(COLOURS.sky, COLOURS.ground, 1.8);
     view.scene.add(view.hemisphere);
-    view.sun = new THREE.DirectionalLight(COLOURS.sky, 0.8);
+    view.sun = new THREE.DirectionalLight(COLOURS.warm, 0.95);
     view.sun.position.set(-4, 12, 10);
-    view.scene.add(view.sun);
+    view.sun.castShadow = true;
+    view.sun.shadow.mapSize.set(2048, 2048);
+    view.sun.shadow.radius = 4; // the blur of the shadow edge: soft, not hard
+    view.sun.shadow.bias = -0.0005;
+    view.sun.shadow.normalBias = 0.03;
+    view.scene.add(view.sun, view.sun.target);
+    // Shadows are switched on when the renderer can draw them (the soft kind).
+    if (view.renderer.shadowMap) {
+      view.renderer.shadowMap.enabled = true;
+      view.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    }
     view.camera = new THREE.PerspectiveCamera(45, 1, 0.1, 200);
     area.replaceChildren(view.renderer.domElement);
   });
@@ -647,7 +753,8 @@ function refreshTheme() {
     view.scene.background = new view.THREE.Color(COLOURS.background);
     view.hemisphere.color.set(COLOURS.sky);
     view.hemisphere.groundColor.set(COLOURS.ground);
-    view.sun.color.set(COLOURS.sky);
+    view.sun.color.set(COLOURS.warm);
+    clearFloorTextures();
     if (view.group) drawScene(currentVersion);
     drawFrame();
   });
@@ -719,6 +826,7 @@ function setUpResetButton() {
 // The camera is left where the visitor put it. Past views are read only.
 function changeVersion(version) {
   hoveredItemId = null;
+  hoveredRoomId = null;
   render(version);
   if (!view.THREE || !view.group) return; // without 3D only the text parts change
   attempt('Redrawing the blocks for this version', () => {
@@ -837,6 +945,7 @@ async function showRunData(run, { kind } = {}) {
   sampleRun = run;
   openItemId = null;
   hoveredItemId = null;
+  hoveredRoomId = null;
   shownFloor = 'all';
   userMovedCamera = false;
   const last = sampleRun.versions.length;
@@ -896,6 +1005,7 @@ async function start() {
     ({ buildScene, describeItem, separateLabels, floorLabels, filterByFloor, viewBounds, fitCamera, floorLabelText, floorButtonText, shapeParts, LAYERS, layerOf, ownersAt, softShapes } = await import(SCENE_DATA_FILE));
     ({ readThreeColours, readColour } = await import(THEME_COLOURS_FILE));
     ({ AGENT_INFO, infoFor } = await import(AGENTS_INFO_FILE));
+    ({ floorKindFor, makeFloorCanvas, FLOOR_REPEAT_METRES } = await import(FLOOR_TEXTURE_FILE));
     loadColours();
     for (const layer of LAYERS) layersOn[layer.id] = layer.on;
   });

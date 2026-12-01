@@ -102,8 +102,8 @@ test('place-items Task 14: the run data carries type and turn for the placed fur
   assert.deepEqual([box('Door').furnitureType, box('Window').furnitureType], ['door', 'window']);
   const roles = (label) => shapeParts(box(label)).map((p) => p.role);
   assert.deepEqual(roles('Sofa'), ['seat', 'back', 'arm', 'arm']);
-  assert.deepEqual(roles('Bed'), ['mattress', 'headboard']);
-  assert.deepEqual(roles('Wardrobe'), ['body', 'doorline']);
+  assert.deepEqual(roles('Bed'), ['mattress', 'headboard', 'pillow', 'pillow']);
+  assert.deepEqual(roles('Wardrobe'), ['body', 'doorline', 'handle', 'handle']);
   assert.deepEqual(roles('Door'), ['frame', 'frame', 'frame', 'leaf']);
   assert.deepEqual(roles('Window'), ['frame', 'frame', 'frame', 'frame', 'glass']);
   // Every part carries its object's id, colour and clash flag, and the clash flags match the clash report.

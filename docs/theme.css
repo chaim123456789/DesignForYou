@@ -143,9 +143,15 @@
   --three-door-edge: #f4e3c8;
   --three-window-edge: #ffffff;
   --three-locked-edge: #ffffff;
-  --three-sky: #dfe9f5;
+  --three-sky: #f6ead8;
   --three-ground: #3b342c;
   --three-neutral: #8a929c;
+  --three-warm: #ffddb0;
+  --three-glass: #7fb4d6;
+  --three-floor-wood: #7a5638;
+  --three-floor-wood-dark: #4a321f;
+  --three-floor-tile: #9aa2aa;
+  --three-floor-grout: #4d545b;
 }
 
 /* ---------------------------------------------------------------- Light theme (a toggle) */
@@ -204,7 +210,13 @@
   --three-door-edge: #5a3a1a;
   --three-window-edge: #ffffff;
   --three-locked-edge: #16181c;
-  --three-sky: #ffffff;
+  --three-sky: #fff7ea;
   --three-ground: #c9c2b4;
   --three-neutral: #8a929c;
+  --three-warm: #ffe9c8;
+  --three-glass: #8fc1e0;
+  --three-floor-wood: #c19a6b;
+  --three-floor-wood-dark: #8f6a45;
+  --three-floor-tile: #e8e6df;
+  --three-floor-grout: #aaa59a;
 }

@@ -7,6 +7,9 @@ export class WebGLRenderer {
     const page = globalThis.__fakePage;
     if (page.failRenderer) throw new Error('WebGL is not available');
     this.domElement = page.makeCanvas();
+    page.renderer = this;
+    // Like the real renderer, it has a shadow map the page can switch on.
+    this.shadowMap = { enabled: false, type: 0 };
   }
   setSize() {}
   // The real renderer also brings every object's position up to date before drawing; the picking code relies on that.
