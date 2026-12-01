@@ -144,7 +144,7 @@ test('Task 7b step 5: the floors are labelled "Ground floor" and "Upper floor"',
 test('Task 7b step 5: the page has the three floor buttons: Both, Ground floor, Upper floor', () => {
   const html = read('index.html');
   const buttons = [...html.matchAll(/<button type="button" id="(floor-[a-z]+)"[^>]*data-floor="([^"]+)"[^>]*>([^<]*)<\/button>/g)];
-  assert.deepEqual(buttons.map((m) => m[3]), ['Both', 'Ground floor', 'Upper floor']);
+  assert.deepEqual(buttons.map((m) => m[3]), ['Both floors', 'Ground', 'Upper']); // workspace fixes F2: the ribbon words
   assert.deepEqual(buttons.map((m) => m[2]), ['all', '1', '2']);
   assert.match(html.slice(html.indexOf('id="view-controls"'), html.indexOf('id="scene-area"')), /floor-all[\s\S]*floor-ground[\s\S]*floor-upper/);
   assert.ok(html.indexOf('id="view-controls"') > html.indexOf('</header>') && html.indexOf('id="view-controls"') < html.indexOf('<footer'));

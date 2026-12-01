@@ -436,9 +436,10 @@ test('Task 12 accessibility: the tab order follows the order on screen (controls
     items: ['item-text', 'item-room', 'item-status-locked', 'item-status-unsure', 'item-tag', 'add-item'],
     place: ['place-room', 'place-type', 'place-name', 'place-status-locked', 'place-status-unsure', 'place-x', 'place-y', 'place-width', 'place-depth', 'add-placed', 'sel-name', 'sel-x', 'sel-y', 'sel-width', 'sel-depth', 'sel-save', 'sel-status', 'nudge-left', 'nudge-right', 'nudge-up', 'nudge-down', 'sel-turn', 'sel-wall'],
     review: ['run-design-team'],
-    // Look-and-feel L3 and L6: the ribbon (floors, reset, labels, the six layers) and the result tabs come before the 3D view and the panels.
-    result: ['result-back', 'floor-all', 'floor-ground', 'floor-upper', 'reset-view', 'show-all-labels', 'layer-structure', 'layer-openings', 'layer-lighting', 'layer-furniture',
-      'layer-decor', 'layer-style', 'tab-3d', 'tab-details', 'tab-report', 'version-slider', 'result-start-again'],
+    // Workspace fixes F2: the result tabs come first, then the ribbon (views, the six layers and the labels box, details, and the close button of the
+    // expanded view), then the version slider in the details panel.
+    result: ['result-back', 'tab-3d', 'tab-details', 'tab-report', 'floor-all', 'floor-ground', 'floor-upper', 'reset-view', 'show-all-labels', 'layer-structure', 'layer-openings', 'layer-lighting',
+      'layer-furniture', 'layer-decor', 'layer-style', 'details-toggle', 'close-expanded', 'version-slider', 'result-start-again'],
   };
   for (const id of screenIds) assert.deepEqual(controlsIn(blockOf(id)), expected[id], `order on the ${id} screen`);
   const nav = html.indexOf('<div id="step-nav"');
@@ -515,10 +516,10 @@ test('Task 12 privacy: no page file stores anything, sends anything, holds a web
   assert.ok(files.length >= 30, `${files.length} files searched`);
   assert.deepEqual(privacyProblems(files), []);
   assert.ok(names.includes(STORAGE_FILE), 'the one file that may use browser storage is searched too');
-  // That file keeps only the two named things, under names that start with "designforyou.", and nothing else.
+  // That file keeps only the three named things (workspace fixes F2 and F5 added the page preferences), under names that start with "designforyou.", and nothing else.
   const store = plainJs(readDoc(STORAGE_FILE));
-  assert.deepEqual([...store.matchAll(/export const (\w+_KEY) = '([^']+)'/g)].map((m) => m[2]), ['designforyou.agent-settings', 'designforyou.theme']);
-  assert.equal((store.match(/\.setItem\(/g) || []).length, 2, 'two places write: the settings and the theme');
+  assert.deepEqual([...store.matchAll(/export const (\w+_KEY) = '([^']+)'/g)].map((m) => m[2]), ['designforyou.agent-settings', 'designforyou.theme', 'designforyou.preferences']);
+  assert.equal((store.match(/\.setItem\(/g) || []).length, 3, 'three places write: the settings, the theme and the preferences');
   assert.doesNotMatch(store, /getState|appState|\.items\b|\.floors\b|\.brief\b|\.images\b/, 'nothing of the project is read in the storage file');
   const viewer = files.find((f) => f.name === 'viewer.js').text;
   assert.match(viewer, /const SAMPLE_RUN_FILE = 'sample-run\.json'/);

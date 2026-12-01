@@ -45,8 +45,8 @@
         <button type="button" id="home-button" class="bar-button bar-brand">DesignForYou</button>
         <p id="workspace-project-name" class="bar-project">Sample project</p>
         <div id="bar-actions" class="bar-actions" role="group" aria-label="View options">
-          <button type="button" id="ribbon-toggle" class="bar-button" aria-pressed="true" aria-controls="ribbon">Hide ribbon</button>
-          <button type="button" id="fullscreen-button" class="bar-button" aria-pressed="false">Full screen</button>
+          <button type="button" id="ribbon-toggle" class="bar-button" aria-pressed="true" aria-controls="ribbon" hidden>Hide ribbon</button>
+          <button type="button" id="expand-button" class="bar-button" aria-pressed="false" aria-controls="viewer-panel" hidden>Expand</button>
           <button type="button" id="theme-toggle" class="bar-button" aria-pressed="false">Light mode</button>
         </div>
       </header>
@@ -395,25 +395,6 @@
         <p id="sample-fixed-rules" class="setup-needs"></p>
       </div>
 
-      <div id="ribbon" class="ribbon">
-        <div id="view-controls" role="group" aria-label="Choose what to show">
-          <button type="button" id="floor-all" class="floor-button" data-floor="all" aria-pressed="true">Both</button>
-          <button type="button" id="floor-ground" class="floor-button" data-floor="1" aria-pressed="false">Ground floor</button>
-          <button type="button" id="floor-upper" class="floor-button" data-floor="2" aria-pressed="false">Upper floor</button>
-          <button type="button" id="reset-view" class="ribbon-button">Reset view</button>
-          <label id="show-all-labels-label" for="show-all-labels"><input type="checkbox" id="show-all-labels"> Show all labels</label>
-        </div>
-        <fieldset id="layer-controls" class="layer-controls">
-          <legend>Layers</legend>
-          <label class="layer-label" for="layer-structure"><input type="checkbox" id="layer-structure" checked> Structure</label>
-          <label class="layer-label" for="layer-openings"><input type="checkbox" id="layer-openings" checked> Openings</label>
-          <label class="layer-label" for="layer-lighting"><input type="checkbox" id="layer-lighting"> Lighting</label>
-          <label class="layer-label" for="layer-furniture"><input type="checkbox" id="layer-furniture" checked> Furniture</label>
-          <label class="layer-label" for="layer-decor"><input type="checkbox" id="layer-decor"> Decor</label>
-          <label class="layer-label" for="layer-style"><input type="checkbox" id="layer-style" checked> Style</label>
-        </fieldset>
-      </div>
-
       <div id="result-tabs" class="result-tabs" role="group" aria-label="Choose a part of the result">
         <button type="button" id="tab-3d" class="tab-button" data-tab="3d" aria-pressed="true">3D view</button>
         <button type="button" id="tab-details" class="tab-button tab-phone-only" data-tab="details" aria-pressed="false">Details</button>
@@ -421,9 +402,34 @@
       </div>
 
       <div id="result-body" class="result-body">
+        <div id="viewer-panel" class="viewer-panel" data-details="off" data-expanded="no">
+        <div id="ribbon" class="ribbon" role="toolbar" aria-label="Tools for the 3D view">
+          <div id="view-controls" class="ribbon-group" role="group" aria-label="Views">
+            <span class="ribbon-title">Views</span>
+            <button type="button" id="floor-all" class="floor-button" data-floor="all" aria-pressed="true">Both floors</button>
+            <button type="button" id="floor-ground" class="floor-button" data-floor="1" aria-pressed="false">Ground</button>
+            <button type="button" id="floor-upper" class="floor-button" data-floor="2" aria-pressed="false">Upper</button>
+            <button type="button" id="reset-view" class="ribbon-button">Reset view</button>
+            <label id="show-all-labels-label" for="show-all-labels"><input type="checkbox" id="show-all-labels"> Show all labels</label>
+          </div>
+          <fieldset id="layer-controls" class="layer-controls ribbon-group">
+            <legend class="ribbon-title">Layers</legend>
+            <label class="layer-label" for="layer-structure"><input type="checkbox" id="layer-structure" checked> Structure</label>
+            <label class="layer-label" for="layer-openings"><input type="checkbox" id="layer-openings" checked> Openings</label>
+            <label class="layer-label" for="layer-lighting"><input type="checkbox" id="layer-lighting"> Lighting</label>
+            <label class="layer-label" for="layer-furniture"><input type="checkbox" id="layer-furniture" checked> Furniture</label>
+            <label class="layer-label" for="layer-decor"><input type="checkbox" id="layer-decor"> Decor</label>
+            <label class="layer-label" for="layer-style"><input type="checkbox" id="layer-style" checked> Style</label>
+          </fieldset>
+          <div id="details-controls" class="ribbon-group" role="group" aria-label="Details">
+            <span class="ribbon-title">Details</span>
+            <button type="button" id="details-toggle" class="ribbon-button" aria-pressed="false" aria-controls="col-side">Show details</button>
+          </div>
+          <button type="button" id="close-expanded" class="ribbon-button close-expanded" hidden>Close expanded view</button>
+        </div>
+
         <div id="page-inner">
           <div id="col-main">
-            <p id="how-to-use">How to use this: drag to turn, scroll to zoom, click a block for details, use the slider for history.</p>
             <div id="stage" class="stage">
               <div id="scene-area" aria-label="3D view of the sample home">Loading the 3D view.</div>
               <section id="agent-legend" class="agent-legend" aria-label="Agent legend">
@@ -435,6 +441,7 @@
           </div>
 
           <div id="col-side">
+            <p id="how-to-use">How to use this: drag to turn, scroll to zoom, click a block for details, use the slider for history.</p>
             <section id="legend" aria-label="Legend">
               <h2>Legend</h2>
               <ul>
@@ -473,6 +480,7 @@
               <div id="details-text"><p>Click a block to see its details.</p></div>
             </section>
           </div>
+        </div>
         </div>
 
 <div id="own-result" class="own-result" hidden>

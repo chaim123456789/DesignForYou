@@ -126,7 +126,7 @@ test('Task 11: the floor buttons are named after the visitor\'s floors, and a bu
   const oneFloor = ownRun({ floors: [['Level one', ['Studio']]] });
   const two = ownRun({ floors: [['Ground floor', ['Kitchen']], ['Loft', ['Bedroom']]] });
   await withPage(async (page, viewer) => {
-    assert.deepEqual(floorButtons(page).map((b) => b.textContent), ['Both', 'Ground floor', 'Upper floor']);
+    assert.deepEqual(floorButtons(page).map((b) => b.textContent), ['Both floors', 'Ground', 'Upper']);
     await viewer.showRunData(oneFloor, { kind: 'own' });
     assert.equal(page.el('floor-ground').textContent, 'Level one');
     assert.equal(page.el('floor-ground').hidden, false);
@@ -150,7 +150,7 @@ test('Task 11: going from the sample to an own project and back gives the sample
     assert.equal(await viewer.showSample(), true);
     assert.deepEqual(drawing(page), first, 'the same blocks in the same places as the first time');
     assert.equal(outlines(page), firstOutlines);
-    assert.deepEqual(floorButtons(page).map((b) => b.textContent), ['Both', 'Ground floor', 'Upper floor']);
+    assert.deepEqual(floorButtons(page).map((b) => b.textContent), ['Both floors', 'Ground', 'Upper']);
     assert.deepEqual(floorButtons(page).map((b) => b.hidden), [false, false, false]);
     assert.deepEqual(floorButtons(page).map((b) => b.getAttribute('aria-pressed')), ['true', 'false', 'false'], 'back to showing both floors');
     assert.equal(page.el('scene-area').getAttribute('aria-label'), '3D view of the sample home');

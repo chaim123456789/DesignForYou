@@ -350,7 +350,7 @@ test('fix-viewer-1: the four panels are in the right-hand column and the canvas 
   const side = html.slice(html.indexOf('<div id="col-side">'), html.indexOf('</main>'));
   assert.match(main, /id="scene-area"/);
   assert.match(main, /id="stage"/);
-  assert.match(html.slice(html.indexOf('<div id="ribbon"'), html.indexOf('<div id="result-tabs"')), /id="view-controls"/, 'the view controls are in the ribbon');
+  assert.match(html.slice(html.indexOf('<div id="ribbon"'), html.indexOf('<div id="page-inner"')), /id="view-controls"/, 'the view controls are in the ribbon');
   for (const id of ['legend', 'history', 'clash-section', 'details-panel']) {
     assert.match(side, new RegExp(`<section id="${id}"`), `${id} must be in the right-hand column`);
     assert.doesNotMatch(main, new RegExp(`id="${id}"`));
@@ -361,7 +361,7 @@ test('fix-viewer-1: the four panels are in the right-hand column and the canvas 
 test('fix-viewer-1: CSS: two columns (canvas left, panels right), and on a phone one column with tabs', () => {
   assert.match(rule('#page-inner'), /flex-direction: row/);
   assert.match(rule('#col-main'), /flex: 1 1 0/);
-  assert.match(rule('#col-side'), /flex: 0 0 var\(--side-width\)/);
+  assert.match(rule('#col-side'), /position: absolute;[^}]*width: min\(var\(--side-width\), 100%\)/, 'workspace fixes F3: the panels float over the right of the 3D view and do not narrow it');
   const phone = css.match(/@media \(max-width: 48rem\) \{([\s\S]*?)\n\}/);
   assert.ok(phone, 'no phone rule');
   assert.match(phone[1], /#page-inner \{[^}]*flex-direction: column/);

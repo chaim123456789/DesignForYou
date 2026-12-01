@@ -386,6 +386,13 @@ export function floorLabelText(floor) {
   return name.charAt(0).toUpperCase() + name.slice(1).toLowerCase();
 }
 
+// The words on a floor button in the ribbon: "Ground floor" becomes "Ground", "Upper Floor" becomes "Upper". A floor with any other name keeps it.
+export function floorButtonText(floor) {
+  const text = floorLabelText(floor);
+  const short = text.replace(/\s+floor$/i, '').trim();
+  return short === '' ? text : short;
+}
+
 const FLOOR_LABEL_SPACE = 1.4; // metres left of the home where a floor's label is placed
 
 // One label per floor, placed to the left of the home at that floor's height.

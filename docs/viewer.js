@@ -25,6 +25,7 @@ let filterByFloor;
 let viewBounds;
 let fitCamera;
 let floorLabelText;
+let floorButtonText;
 let shapeParts;
 let LAYERS;
 let layerOf;
@@ -157,6 +158,7 @@ function showDetails(itemId) {
   const d = describeItem(sampleRun, currentVersion, itemId);
   if (!d) { closePanel(); return; }
   openItemId = itemId;
+  attempt('Opening the details panel', () => setDetailsShown(true));
   const lines = [`Name: ${d.name}`, `Status: ${d.status}`, `Owner: ${d.owner}`, `Kind: ${d.kind}`];
   if (d.room) lines.push(`Room: ${d.room}`);
   for (const sentence of d.clashes) lines.push(sentence);
@@ -684,6 +686,20 @@ function setUpFloorButtons() {
   }
 }
 
+// The Details group of the ribbon: the panel beside the 3D view (legend, history, clashes, details of the selected item) is shown or hidden.
+// It starts hidden so the 3D view has the room, and it opens by itself when a block is selected. It floats over the 3D view and never makes it smaller.
+function setDetailsShown(shown) {
+  el('viewer-panel').setAttribute('data-details', shown ? 'on' : 'off');
+  const button = el('details-toggle');
+  button.textContent = shown ? 'Hide details' : 'Show details';
+  button.setAttribute('aria-pressed', String(shown));
+}
+
+function setUpDetailsToggle() {
+  const button = el('details-toggle');
+  button.addEventListener('click', guarded('Details button', () => setDetailsShown(el('viewer-panel').getAttribute('data-details') !== 'on')));
+}
+
 // The "Show all labels" checkbox (off by default).
 function setUpLabelsCheckbox() {
   const box = el('show-all-labels');
@@ -795,7 +811,7 @@ function nameFloorButtons(run) {
     if (button.dataset.floor === 'all') continue;
     const floor = run.floors.find((f) => f.order === Number(button.dataset.floor));
     button.hidden = !floor;
-    if (floor) button.textContent = floorLabelText(floor);
+    if (floor) button.textContent = floorButtonText(floor);
   }
 }
 
@@ -836,6 +852,7 @@ async function showRunData(run, { kind } = {}) {
     attempt('Floor buttons', setUpFloorButtons);
     attempt('Reset view button', setUpResetButton);
     attempt('Show all labels checkbox', setUpLabelsCheckbox);
+    attempt('Details button', setUpDetailsToggle);
     attempt('Layer check boxes', setUpLayerToggles);
   } else {
     attempt('Version slider', () => configureSlider(last));
@@ -876,7 +893,7 @@ globalThis.designForYouViewer = { showRunData: showRunDataSafely, showSample, ge
 async function start() {
   setScriptStatus('started.');
   helpersLoading = attempt('Loading scene-data.js', async () => {
-    ({ buildScene, describeItem, separateLabels, floorLabels, filterByFloor, viewBounds, fitCamera, floorLabelText, shapeParts, LAYERS, layerOf, ownersAt, softShapes } = await import(SCENE_DATA_FILE));
+    ({ buildScene, describeItem, separateLabels, floorLabels, filterByFloor, viewBounds, fitCamera, floorLabelText, floorButtonText, shapeParts, LAYERS, layerOf, ownersAt, softShapes } = await import(SCENE_DATA_FILE));
     ({ readThreeColours, readColour } = await import(THEME_COLOURS_FILE));
     ({ AGENT_INFO, infoFor } = await import(AGENTS_INFO_FILE));
     loadColours();
