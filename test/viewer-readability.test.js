@@ -142,7 +142,7 @@ test('Task 7b step 5: the floors are labelled "Ground floor" and "Upper floor"',
 });
 
 test('Task 7b step 5: the page has the three floor buttons: Both, Ground floor, Upper floor', () => {
-  const html = read('index.html');
+  const html = read('old-flow.html');
   const buttons = [...html.matchAll(/<button type="button" id="(floor-[a-z]+)"[^>]*data-floor="([^"]+)"[^>]*>([^<]*)<\/button>/g)];
   assert.deepEqual(buttons.map((m) => m[3]), ['Both floors', 'Ground', 'Upper']); // workspace fixes F2: the ribbon words
   assert.deepEqual(buttons.map((m) => m[2]), ['all', '1', '2']);
@@ -214,7 +214,7 @@ test('Task 7b step 6: the starting camera looks from the front and above, at a m
 
 // Look-and-feel L3: the 3D view fills its stage, which grows to take all the room the workspace has (it used to be 70% of the screen height).
 test('Task 7b step 6: the page has a "Reset view" button, wired to the starting camera, and the 3D view fills its stage', () => {
-  const html = read('index.html');
+  const html = read('old-flow.html');
   assert.match(html, /<button type="button" id="reset-view" class="ribbon-button">Reset view<\/button>/);
   const js = read('viewer.js');
   assert.match(js, /el\('reset-view'\)\.addEventListener\('click', guarded\('Reset view button', resetView\)\)/);
@@ -243,7 +243,7 @@ test('Task 7b step 7: the page has margins, a 1400 px maximum width and readable
   const sizes = [...css.matchAll(/font-size: ([\d.]+)rem/g), ...theme.matchAll(/--text-[\w-]+: ([\d.]+)rem/g)].map((m) => Number(m[1]));
   assert.ok(sizes.length > 0 && Math.min(...sizes) >= 1, `smallest font ${Math.min(...sizes)}rem`);
   // The bars are the page's top and bottom siblings of <main>, not inside it.
-  const html = read('index.html');
+  const html = read('old-flow.html');
   const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
   assert.ok(!main.includes('label-bar'));
   assert.ok(html.indexOf('</header>') < html.indexOf('<main') && html.indexOf('</main>') < html.indexOf('<footer'));
@@ -251,7 +251,7 @@ test('Task 7b step 7: the page has margins, a 1400 px maximum width and readable
 
 // Look-and-feel L6: furniture is drawn rounded, so the line says "solid and rounded".
 test('Task 7b step 8: the legend has the line about thin panels, solid furniture and flat patches', () => {
-  const html = read('index.html');
+  const html = read('old-flow.html');
   const legend = html.slice(html.indexOf('<section id="legend"'), html.indexOf('</section>', html.indexOf('<section id="legend"')));
   assert.ok(legend.includes('<p id="legend-shapes">Doors and windows are thin panels; furniture is solid and rounded; style items are flat patches</p>'));
   assert.equal((legend.match(/legend-shapes/g) || []).length, 1);

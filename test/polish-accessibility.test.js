@@ -8,7 +8,7 @@ const read = (name) => readFileSync(new URL(`../docs/${name}`, import.meta.url),
 // Look-and-feel L1: the sizes and colours live in docs/theme.css, so the stylesheet is read with every var(--name) replaced by its theme value.
 const css = readStyles();
 const viewer = read('viewer.js');
-const html = read('index.html');
+const html = read('old-flow.html');
 
 const channel = (v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
 const luminance = (hex) => {

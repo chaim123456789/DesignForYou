@@ -9,7 +9,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createFakePage, installFakePage, waitFor, readDoc } from '../test-helpers/fake-page.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 let caseNumber = 0;
 
 async function openOwn({ failListenerOn = null } = {}) {

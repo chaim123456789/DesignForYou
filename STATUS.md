@@ -1,10 +1,9 @@
-STATUS — Tue 2 Dec. 15h total, freeze Hour 12.
+STATUS — Wed 2 Dec. 15h total, freeze Hour 12.
 Done: PR 38 merged. PR 36 closed (ignore). Category B merged: PRs 40, 41, 42, 43.
-Now: Category B (Structure / Layout: B0, B1, B2, B3) is done and merged. Next: Category C, not started.
-Demo: browser app, 2 samples (Apartment + Villa), Living + Bedroom only.
-Not started: Categories C, D, E, F, G.
-Open (not locked): ribbon tabs, project steps, agent placement, approvals (to be designed in Category C), skills, brands, Ready Prompts wording.
-Steering audit (cat-b-steering-audit): one old line fixed in `.kiro/steering/product.md` (1 sample became 2 samples). Other steering files already matched the new rules. Spec and README mentions of Confirm / Custom / Skip left unchanged, owner to decide.
+Now: Category B fix (flow and mic) done, pending merge (branch `cat-b-fix-flow-mic`). Categories C, D, E, F, G: not started.
+Demo: the shell (`docs/app.html`) is the app. "Try the sample" on the landing page opens it at Projects (Apartment + Villa), Living + Bedroom only. "Start my own project" shows "Roadmap — not in this demo" and opens nothing. The old sample flow is kept as `docs/old-flow.html` (its tests still run) but is not linked from the landing page.
+Mic: heard words go into the chat text box (editable, not sent). A status line shows "Listening...", "Mic not available, please type", or a plain reason. Not checked with a real microphone.
+Open (not locked): ribbon tabs, project steps, agent placement, approval styles (to be designed in Category C), skills, brands, Ready Prompts wording.
 
 ---
 

@@ -69,7 +69,7 @@ test('D6 / R12: .kiro is not in .gitignore, LICENSE is unchanged, package.json i
 });
 
 test('D6: the page code uses the cache tag build-look-1 everywhere', () => {
-  const html = readFileSync(new URL('../docs/index.html', import.meta.url), 'utf8');
+  const html = readFileSync(new URL('../docs/old-flow.html', import.meta.url), 'utf8');
   for (const f of ['theme.css', 'styles.css', 'viewer.js', 'intake/screens.js']) assert.match(html, new RegExp(`${f.replace('.', '\\.')}\\?v=fix-look-2`));
   assert.match(readFileSync(new URL('../docs/viewer.js', import.meta.url), 'utf8'), /const PAGE_VERSION = 'fix-look-2'/);
   assert.match(readFileSync(new URL('../docs/intake/screens.js', import.meta.url), 'utf8'), /const PAGE_VERSION = 'fix-look-2'/);

@@ -6,7 +6,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { readDoc, readStyles, themeVariables } from '../test-helpers/fake-page.js';
 import { withLook, walk, PREFS_KEY } from '../test-helpers/look-page.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const css = readStyles();
 const rule = (selector) => {
   const escaped = selector.replace(/[.#[\]"=()]/g, '\\$&');

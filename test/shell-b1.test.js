@@ -3,8 +3,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readDoc } from '../test-helpers/fake-page.js';
-import { parseHash, toHash, parentRoute, breadcrumb } from '../docs/app/routes.js?v=B3';
-import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=B3';
+import { parseHash, toHash, parentRoute, breadcrumb } from '../docs/app/routes.js?v=B4';
+import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=B4';
 
 const count = (html, re) => (html.match(re) || []).length;
 

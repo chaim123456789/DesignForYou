@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 import { SAMPLE_LABEL, DRAFT_STATEMENT } from '../src/label.js';
 
 const read = (name) => readFileSync(new URL(`../docs/${name}`, import.meta.url), 'utf8');
-const html = read('index.html');
+const html = read('old-flow.html');
 const sampleRun = JSON.parse(read('sample-run.json'));
 
 // The text of the elements with a given class inside one block of the page.
@@ -45,7 +45,7 @@ test('Task 4: the content security rule is present', () => {
 });
 
 test('Task 4: no outside addresses, storage, form, file upload, eval or innerHTML in the page files', () => {
-  for (const name of ['index.html', 'viewer.js', 'scene-data.js']) {
+  for (const name of ['old-flow.html', 'viewer.js', 'scene-data.js']) {
     const text = read(name);
     for (const banned of ['http://', 'https://', 'localStorage', '<form', 'eval(', 'innerHTML']) {
       assert.ok(!text.includes(banned), `${name} contains ${banned}`);
@@ -53,8 +53,8 @@ test('Task 4: no outside addresses, storage, form, file upload, eval or innerHTM
     // Approved change (intake Task 8): exactly ONE file input is allowed, only in index.html, and it needs a visible label.
     const fileInputs = text.match(/type="file"/g) || [];
     // Workspace fixes F6: a second file input, for "Open a project file" (a project file made in this browser; read here, never sent).
-    assert.equal(fileInputs.length, name === 'index.html' ? 2 : 0, `${name} has ${fileInputs.length} file inputs`);
-    if (name === 'index.html') {
+    assert.equal(fileInputs.length, name === 'old-flow.html' ? 2 : 0, `${name} has ${fileInputs.length} file inputs`);
+    if (name === 'old-flow.html') {
       const id = text.match(/<input type="file" id="([^"]+)"/);
       assert.ok(id, 'the file input has an id');
       assert.match(text, new RegExp(`<label for="${id[1]}">[^<]+</label>`), 'the file input has a visible label');

@@ -16,7 +16,7 @@ installImportHooks();
 
 const run = JSON.parse(readDoc('sample-run.json'));
 const LAST = run.versions.length;
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const js = readDoc('viewer.js');
 const css = readDoc('styles.css');
 

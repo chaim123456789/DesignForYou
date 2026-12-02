@@ -16,7 +16,7 @@ import { buildBrain } from '../docs/intake/build-brain.js';
 import { getEffectiveInspiration } from '../src/brain/inspiration.js';
 import { setUpInspirationScreens } from '../docs/intake/inspiration-screen.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 
 let caseNumber = 0;
 

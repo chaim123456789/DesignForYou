@@ -11,7 +11,7 @@ import { withLook, walk, savedSettings, THEME_KEY } from '../test-helpers/look-p
 const plain = (text) => text.replace(/\/\*[\s\S]*?\*\//g, '');
 const theme = plain(readDoc('theme.css'));
 const styles = plain(readDoc('styles.css'));
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 
 // Every declaration of a stylesheet as [property, value], with the selector, in file order. Rules inside @media are included.
 function declarations(text) {
@@ -160,7 +160,7 @@ test('L1: the page itself does not scroll: the body is fixed to the screen and o
   assert.deepEqual([...new Set(scrolling)].sort(), [...ALLOWED].sort());
   assert.doesNotMatch(styles, /overflow-x\s*:\s*(scroll|auto)/, 'no sideways scrolling');
   // The top bar, the bars with the two labels and the bottom tabs are outside every scrolling area, so they are always visible.
-  const html = readDoc('index.html');
+  const html = readDoc('old-flow.html');
   const workspace = html.slice(html.indexOf('<div id="workspace"'), html.indexOf('</main>'));
   assert.ok(workspace.indexOf('id="workspace-bar"') < workspace.indexOf('id="project-scroll"'));
   assert.ok(workspace.indexOf('id="phone-tabs"') > workspace.indexOf('id="page-settings"'));

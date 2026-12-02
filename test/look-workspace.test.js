@@ -17,7 +17,7 @@ registerHooks({
     return nextResolve(specifier, context);
   },
 });
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const css = readStyles();
 const PAGES = ['project', 'agents', 'materials', 'settings'];
 // The strip's buttons are made by the page's script, so the stand-in finds them by walking down from the list.

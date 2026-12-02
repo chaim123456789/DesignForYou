@@ -97,7 +97,7 @@ export class FakeElement {
 }
 
 export function createFakePage({ sampleRunText = readDoc('sample-run.json') } = {}) {
-  const html = readDoc('index.html');
+  const html = readDoc('old-flow.html');
   const page = {
     html,
     log: [],
