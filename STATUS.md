@@ -1,9 +1,3 @@
-# Status
-
-Last updated: 1 Dec 2026. Checked against the code, `KIRO_LOG.md` (Sessions 1 to 37) and a test run (1087 of 1087 pass).
-
-## Deadline
-4 Dec 2026, 10pm UK.
 
 ## Built and merged
 - Project Brain: one shared record with owners, version history and a gatekeeper. Locked items are never overwritten.
