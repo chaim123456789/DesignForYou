@@ -1,9 +1,13 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=B4';
-import { breadcrumbHtml, screenHtml } from './views.js?v=B4';
-import { CONFIG } from './config.js?v=B4';
-import { startMic } from './chat.js?v=B4';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=B4';
+import { parseHash, toHash } from './routes.js?v=design-tokens-only';
+import { breadcrumbHtml, screenHtml } from './views.js?v=design-tokens-only';
+import { CONFIG } from './config.js?v=design-tokens-only';
+import { startMic } from './chat.js?v=design-tokens-only';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=design-tokens-only';
+import { loadTheme } from '../workspace/store.js?v=design-tokens-only';
+
+// The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
+document.documentElement.setAttribute('data-theme', loadTheme());
 
 const crumbs = document.getElementById('breadcrumb');
 const screen = document.getElementById('app-screen');

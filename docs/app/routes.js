@@ -1,6 +1,6 @@
 // B1 hash routes: #/home, #/profile, #/projects, #/settings, #/project/<id>, #/workspace/<id>/<room>.
 // Pure functions, no browser needed. An unknown project or room gives { name: 'notfound' }.
-import { PROJECTS, ROOMS } from './data.js?v=B4';
+import { PROJECTS, ROOMS } from './data.js?v=design-tokens-only';
 
 export const projectById = (id) => PROJECTS.find((p) => p.id === id) || null;
 export const roomById = (id) => ROOMS.find((r) => r.id === id) || null;

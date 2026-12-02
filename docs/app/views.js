@@ -1,9 +1,9 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote } from './data.js?v=B4';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=B4';
-import { ANSWER_LATER } from './chat.js?v=B4';
-import { CONFIG } from './config.js?v=B4';
-import { createState } from './workspace-state.js?v=B4';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote } from './data.js?v=design-tokens-only';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=design-tokens-only';
+import { ANSWER_LATER } from './chat.js?v=design-tokens-only';
+import { CONFIG } from './config.js?v=design-tokens-only';
+import { createState } from './workspace-state.js?v=design-tokens-only';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 

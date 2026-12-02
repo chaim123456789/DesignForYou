@@ -11,7 +11,7 @@ import * as stateApi from '../docs/intake/state.js';
 
 const html = readDoc('old-flow.html');
 const css = readStyles();
-const theme = readDoc('theme.css');
+const theme = readDoc('tokens.css');
 const tick = (ms = 10) => new Promise((resolve) => setTimeout(resolve, ms));
 const kept = (opened) => JSON.parse(opened.recorder.data.get(PREFS_KEY));
 

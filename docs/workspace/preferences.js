@@ -1,5 +1,5 @@
 // What the page preferences do (workspace fixes F5). Pure functions: no page code, no storage, no network.
-//   Text size    : small, medium or large. The whole page is built in rem, so one number on the page's root scales everything (theme.css).
+//   Text size    : small, medium or large. The whole page is built in rem, so one number on the page's root scales everything (tokens.css).
 //   Reduce motion: switches animation and movement off, as the device setting does.
 //   Units        : metric (metres) or imperial (feet and inches). Sizes are SHOWN in the chosen units on the Project page and in the project file's
 //                  summary. Sizes are still typed in metres (rooms) and centimetres (objects), because the boxes are labelled that way.

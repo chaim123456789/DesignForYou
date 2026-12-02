@@ -12,7 +12,7 @@ export const SVG_NS = ['http:', '', ['www', 'w3', 'org'].join('.'), '2000', 'svg
 
 // Locked: a solid, thick outline. Unsure: a thinner, dashed outline. The line style and the words in the label carry the meaning, not colour.
 // The colours are not written here: the classes plan-room, plan-locked, plan-unsure, plan-selected and plan-label take them from the
-// --plan-* names in docs/theme.css (through docs/styles.css), so the plan follows the theme, dark or light.
+// --plan-* names in docs/tokens.css (through docs/styles.css), so the plan follows the theme, dark or light.
 export const PLAN_STYLES = Object.freeze({
   Locked: Object.freeze({ strokeWidth: 6, dash: 'none' }),
   Unsure: Object.freeze({ strokeWidth: 3, dash: '12 8' }),
