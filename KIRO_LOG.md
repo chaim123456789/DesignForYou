@@ -493,3 +493,11 @@ One entry per session.
 - **How it was verified:** `npm test` on this branch: 1106 tests, 1106 passed, 0 failed. `git diff --stat` shows only `STATUS.md` and `KIRO_LOG.md`. Not checked: how the app looks in a real browser (still in the "Not checked" list).
 - **Credits used:** ___
 - **Next step:** The owner merges this pull request, then Category C.
+
+## 2026-12-02, Session 44
+- **Kiro app used:** Web
+- **Kiro feature used:** Steering (audit of `.kiro/steering/`, agents and hooks against the old-rule list).
+- **Result:** Audit only. One line changed: `.kiro/steering/product.md` HACKATHON MODE demo plan, from "one pre-run sample project" to two samples (Apartment warm timeless, Villa dark luxury, Living + Bedroom only). `vision.md`, `rules.md`, `tech.md`, `working-rules.md`, both agents and both hooks needed no change. Not changed, flagged for the owner: Confirm / Custom / Skip wording in `.kiro/specs/design-team/` and `README.md` (describes built behaviour and passed checks), and `tech.md` "Agents only return proposals" (gatekeeper rule). No app code or tests changed.
+- **How it was verified:** `git diff --stat` shows only `product.md`, `STATUS.md`, `KIRO_LOG.md`. `npm test` result recorded in the pull request.
+- **Credits used:** ___
+- **Next step:** The owner decides on the flagged lines, then Category C.
