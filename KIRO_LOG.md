@@ -456,3 +456,12 @@ One entry per session.
 - **How it was verified:** `git diff --stat` shows only `vision.md`, `rules.md`, `STATUS.md` and `KIRO_LOG.md`. Tests not run (no code changed). Not checked: how any page looks in a real browser.
 - **Credits used:** ___
 - **Next step:** The owner merges the pull request, then B1.
+
+## 2026-12-02, Session 40
+- **Kiro app used:** Web
+- **Kiro feature used:** None (plain code and tests).
+- **Result:** Category B1, the app shell. New page `docs/app.html` (cache tag `?v=B1` on its three local links and on the module imports) with `docs/app/data.js` (the two projects, two rooms and six workspace box names as plain lists), `routes.js` (hash routes `#/home`, `#/projects`, `#/project/<id>`, `#/workspace/<id>/<room>`, parent route and breadcrumb), `views.js` (screens as escaped text), `app.js` and `app.css` (responsive grid, one 150 ms fade, off for "reduce motion"). The six workspace boxes say only their region name and "Placeholder — built later". No ribbon tab, step or agent is named. New test file `test/shell-b1.test.js` with the five named tests and one cache tag test. The existing `docs/index.html` and its tests were not touched, so the shell is a separate page for now; joining it to the start page is not done.
+  - `app.js` parses the screen text with `DOMParser` because the privacy test bans `innerHTML`. Only fixed lists reach it and unknown routes show "Page not found". No existing test was edited.
+- **How it was verified:** `npm test`: 1093 tests, 1093 passed, 0 failed (1087 before). `node --check docs/app/app.js`. Not checked: the page in a real browser (layout, fade, focus, back links), a phone.
+- **Credits used:** ___
+- **Next step:** The owner opens `docs/app.html` in a browser, then B2.
