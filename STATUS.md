@@ -3,7 +3,8 @@ Done: PR 38 merged. PR 36 closed (ignore). Category B merged: PRs 40, 41, 42, 43
 Now: Category B (Structure / Layout: B0, B1, B2, B3) is done and merged. Next: Category C, not started.
 Demo: browser app, 2 samples (Apartment + Villa), Living + Bedroom only.
 Not started: Categories C, D, E, F, G.
-Open (not locked): ribbon tabs, project steps, agent placement, approvals, skills, brands, Ready Prompts wording.
+Open (not locked): ribbon tabs, project steps, agent placement, approvals (to be designed in Category C), skills, brands, Ready Prompts wording.
+Steering audit (cat-b-steering-audit): one old line fixed in `.kiro/steering/product.md` (1 sample became 2 samples). Other steering files already matched the new rules. Spec and README mentions of Confirm / Custom / Skip left unchanged, owner to decide.
 
 ---
 
