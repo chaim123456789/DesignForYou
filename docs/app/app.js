@@ -1,8 +1,9 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=B1';
-import { breadcrumbHtml, screenHtml } from './views.js?v=B2';
-import { CONFIG } from './config.js?v=B2';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=B2';
+import { parseHash, toHash } from './routes.js?v=B3';
+import { breadcrumbHtml, screenHtml } from './views.js?v=B3';
+import { CONFIG } from './config.js?v=B3';
+import { startMic } from './chat.js?v=B3';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=B3';
 
 const crumbs = document.getElementById('breadcrumb');
 const screen = document.getElementById('app-screen');
@@ -19,10 +20,12 @@ function drawWorkspace() {
   const wrap = document.getElementById('workspace-wrap');
   const doc = new DOMParser().parseFromString(screenHtml(route, { state, config: CONFIG }), 'text/html');
   wrap.replaceWith(document.importNode(doc.getElementById('workspace-wrap'), true));
+  const list = document.getElementById('chat-list');
+  if (list) list.scrollTop = list.scrollHeight;
 }
 
 function focusAfter(action, id) {
-  const next = { expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]' }[action]
+  const next = { send: '#chat-input', 'mic-text': '#chat-input', 'mic-failed': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]' }[action]
     || `[data-action="${action}"][data-id="${id}"]`;
   const el = document.querySelector(next);
   if (el) el.focus({ preventScroll: true });
@@ -42,10 +45,28 @@ function render() {
   if (heading) heading.focus({ preventScroll: true });
 }
 
+function act(action) {
+  if (state && dispatch(state, action, CONFIG)) { drawWorkspace(); focusAfter(action.type, action.id); }
+}
+
+// Typing is remembered as it happens, so the words survive a redraw (for example when Expand is pressed).
+screen.addEventListener('input', (event) => {
+  if (state && event.target.id === 'chat-input') state.chat.draft = event.target.value;
+});
+
+screen.addEventListener('submit', (event) => {
+  event.preventDefault();
+  if (state && event.target.id === 'chat-form') act({ type: 'send', text: document.getElementById('chat-input').value });
+});
+
 screen.addEventListener('click', (event) => {
   const el = state && event.target.closest ? event.target.closest('[data-action]') : null;
   if (!el) return;
   const action = el.dataset.action;
+  if (action === 'mic') {
+    startMic(window, { onText: (text) => act({ type: 'mic-text', text }), onFail: () => act({ type: 'mic-failed' }) });
+    return;
+  }
   if (dispatch(state, { type: action, id: el.dataset.id }, CONFIG)) { drawWorkspace(); focusAfter(action, el.dataset.id); }
 });
 

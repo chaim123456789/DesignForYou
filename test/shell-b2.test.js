@@ -4,10 +4,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { readDoc } from '../test-helpers/fake-page.js';
-import { buildConfig, CONFIG } from '../docs/app/config.js?v=B2';
-import { createState, dispatch, handleKey } from '../docs/app/workspace-state.js?v=B2';
-import { screenHtml, workspaceHtml } from '../docs/app/views.js?v=B2';
-import { PREFS_KEY } from '../docs/workspace/store.js?v=B2';
+import { buildConfig, CONFIG } from '../docs/app/config.js?v=B3';
+import { createState, dispatch, handleKey } from '../docs/app/workspace-state.js?v=B3';
+import { screenHtml, workspaceHtml } from '../docs/app/views.js?v=B3';
+import { PREFS_KEY } from '../docs/workspace/store.js?v=B3';
 
 const route = { name: 'workspace', project: 'villa', room: 'living' };
 const count = (html, re) => (html.match(re) || []).length;
