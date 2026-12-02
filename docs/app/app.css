@@ -1,0 +1,28 @@
+/* B1 shell. Uses the colours and sizes from theme.css. One light fade between screens, off for "reduce motion". */
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-text); line-height: var(--leading-text); }
+#breadcrumb { padding: 0.75rem 1rem; border-bottom: var(--line-width) solid var(--line); background: var(--surface); }
+#breadcrumb ol { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
+#breadcrumb li + li::before { content: "/"; margin-right: 0.25rem; color: var(--text-faint); }
+#breadcrumb a, .app-button, .app-card { color: var(--accent); }
+#app-screen { padding: 1.5rem 1rem; max-width: var(--page-max); margin: 0 auto; }
+#app-screen.fade { animation: app-fade 150ms ease-out; }
+@keyframes app-fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { #app-screen.fade { animation: none; } }
+h1 { font-family: var(--font-display); font-weight: var(--weight-display); margin: 0 0 1rem; }
+.lead { font-size: var(--text-lead); color: var(--text-muted); }
+.app-button { display: inline-flex; align-items: center; min-height: var(--control-height); padding: 0 1.25rem; border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: var(--weight-strong); }
+.app-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.app-card { display: flex; flex-direction: column; gap: 0.25rem; padding: 1.25rem; border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius); background: var(--surface); text-decoration: none; }
+.app-card strong { color: var(--text); font-size: var(--text-lead); }
+.app-card span { color: var(--text-muted); }
+a:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
+.workspace-grid { display: grid; gap: 0.75rem; grid-template-columns: 1fr; grid-template-areas: "ribbon" "steps" "view" "agents" "chat" "libraries"; }
+.ws-box { border: var(--line-width-strong) dashed var(--line-control); border-radius: var(--radius-sm); padding: 0.75rem; background: var(--surface); min-height: 4rem; }
+.ws-box h2 { margin: 0; font-size: var(--text-base); }
+.ws-box p { margin: 0.25rem 0 0; color: var(--text-muted); }
+.ws-ribbon { grid-area: ribbon; } .ws-steps { grid-area: steps; } .ws-view { grid-area: view; min-height: 14rem; }
+.ws-agents { grid-area: agents; } .ws-chat { grid-area: chat; } .ws-libraries { grid-area: libraries; }
+@media (min-width: 56rem) {
+  .workspace-grid { grid-template-columns: 1fr 2fr 1fr; grid-template-areas: "ribbon ribbon ribbon" "steps steps steps" "libraries view agents" "libraries chat agents"; }
+  .ws-view { min-height: 22rem; }
+}

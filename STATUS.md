@@ -10,7 +10,7 @@ Open (not locked): ribbon tabs, project steps, agent placement, approvals, skill
 # Previous — kept for history
 # Status
 
-Last updated: 1 Dec 2026. Checked against the code, `KIRO_LOG.md` (Sessions 1 to 37) and a test run (1087 of 1087 pass).
+Last updated: 2 Dec 2026 (B1). Checked against the code, `KIRO_LOG.md` (Sessions 1 to 37) and a test run (1087 of 1087 pass).
 
 ## Deadline
 4 Dec 2026, 10pm UK.
@@ -22,10 +22,12 @@ Last updated: 1 Dec 2026. Checked against the code, `KIRO_LOG.md` (Sessions 1 to
 - Browser app in `docs/`: intake screens, place-items screen with a plan, 3D room viewer, project summary page, settings page, project file download and open, dark and light themes.
 - AI gate with a spending cap of zero, so AI is off.
 - Two helper agents and two hooks in `.kiro/`.
+- B1 (open pull request, not merged): app shell at `docs/app.html` with hash routes Home, Projects, Project folder, Workspace, a breadcrumb and six labelled placeholder boxes. The existing start page is unchanged. Tests: 1093 of 1093 pass.
 - The latest merged work is pull request 38 (Session 37: Expand button, ribbon, larger 3D view, clearer shapes, settings, dark theme).
 
 ## Not built or not checked
 - Not checked: how any page looks in a real browser (colours, spacing, layout at 1280 x 800 and on a phone, 3D shapes, shadows). Only automated tests have run. The checks to do by hand are in `.kiro/specs/workspace-fixes/acceptance-checklist.md`.
+- Not checked: how `docs/app.html` looks and behaves in a real browser (layout, the fade, the back links).
 - Not checked: real keyboard and screen reader use, colour-blind viewing, a real file dialog and download.
 - Not built: a "change the plan" demo where agents react and the 3D updates.
 - Not built: visible agent activity on screen.
