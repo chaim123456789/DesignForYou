@@ -1,5 +1,6 @@
 /* B1 shell. Uses the colours and sizes from theme.css. One light fade between screens, off for "reduce motion". */
 body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-text); line-height: var(--leading-text); }
+#honest-banner { position: sticky; top: 0; z-index: 20; margin: 0; padding: 0.5rem 1rem; background: var(--accent-soft); color: var(--text); border-bottom: var(--line-width-strong) solid var(--accent); font-size: var(--text-small); }
 #breadcrumb { padding: 0.75rem 1rem; border-bottom: var(--line-width) solid var(--line); background: var(--surface); }
 #breadcrumb ol { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
 #breadcrumb li + li::before { content: "/"; margin-right: 0.25rem; color: var(--text-faint); }
@@ -17,7 +18,7 @@ h1 { font-family: var(--font-display); font-weight: var(--weight-display); margi
 .app-card span { color: var(--text-muted); }
 a:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
 /* The width of the 2D/3D area in the normal view. Change this one value (60% to 70% is the plan). */
-:root { --view-width: 65%; --app-chrome: 13rem; }
+:root { --view-width: 65%; --app-chrome: 17rem; --chat-width: 22rem; --chat-height: 18rem; }
 [hidden] { display: none !important; }
 .workspace-wrap { position: relative; }
 .ws-tools { margin-bottom: 0.5rem; }
@@ -37,10 +38,27 @@ a:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offse
 button:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
 /* Expanded: the 2D/3D area covers the workspace area inside the page. It never uses the browser's full screen. */
 .ws-view[data-expanded="true"] { position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: 5; min-height: 0; background: var(--bg); }
-.workspace-wrap[data-expanded="true"] { min-height: 24rem; }
+.workspace-wrap[data-expanded="true"] { min-height: 36rem; }
+/* The chat panel stays visible next to the expanded view: the view leaves room for it (below on a narrow screen, to the right on a wide one). */
+.workspace-wrap[data-expanded="true"] .ws-view[data-expanded="true"] { bottom: var(--chat-height); }
+.workspace-wrap[data-expanded="true"] .ws-chat { position: absolute; right: 0; bottom: 0; left: 0; height: var(--chat-height); z-index: 6; }
+.ws-chat { display: flex; flex-direction: column; min-height: 16rem; }
+.chat-label { margin: 0.25rem 0; color: var(--text-muted); }
+.chat-list { flex: 1 1 auto; min-height: 3rem; overflow-y: auto; margin: 0.25rem 0; padding: 0; list-style: none; }
+.msg { padding: 0.25rem 0; overflow-wrap: anywhere; }
+.msg-chat { color: var(--text-muted); }
+.who { font-weight: var(--weight-strong); margin-right: 0.25rem; }
+.chat-mic-note { margin: 0 0 0.25rem; min-height: 1.5rem; color: var(--text); }
+.chat-form { display: flex; gap: 0.5rem; }
+.chat-form input { flex: 1 1 auto; min-width: 0; min-height: var(--control-height); padding: 0 0.75rem; border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font: inherit; }
+.chat-send, .chat-mic { min-height: var(--control-height); padding: 0 1rem; border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+input:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
 @media (min-width: 56rem) {
   .workspace-grid { height: calc(100dvh - var(--app-chrome)); min-height: 32rem; grid-template-columns: minmax(0, 1fr) var(--view-width) minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 2fr) minmax(0, 1fr); grid-template-areas: "ribbon ribbon ribbon" "steps steps steps" "libraries view agents" "libraries chat agents"; }
   .workspace-grid[data-ribbon="hidden"] { grid-template-rows: auto minmax(0, 2fr) minmax(0, 1fr); grid-template-areas: "steps steps steps" "libraries view agents" "libraries chat agents"; }
   .ws-view, .workspace-grid[data-ribbon="hidden"] .ws-view { min-height: 0; }
   .workspace-wrap[data-expanded="true"] { min-height: calc(100dvh - var(--app-chrome) + 3.5rem); }
+  .ws-chat { min-height: 0; }
+  .workspace-wrap[data-expanded="true"] .ws-view[data-expanded="true"] { bottom: 0; right: var(--chat-width); }
+  .workspace-wrap[data-expanded="true"] .ws-chat { top: 0; left: auto; width: var(--chat-width); height: auto; }
 }

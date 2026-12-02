@@ -10,7 +10,7 @@ Open (not locked): ribbon tabs, project steps, agent placement, approvals, skill
 # Previous — kept for history
 # Status
 
-Last updated: 2 Dec 2026 (B2). Checked against the code, `KIRO_LOG.md` (Sessions 1 to 37) and a test run (1087 of 1087 pass).
+Last updated: 2 Dec 2026 (B3). Checked against the code, `KIRO_LOG.md` (Sessions 1 to 37) and a test run (1087 of 1087 pass).
 
 ## Deadline
 4 Dec 2026, 10pm UK.
@@ -23,12 +23,16 @@ Last updated: 2 Dec 2026 (B2). Checked against the code, `KIRO_LOG.md` (Sessions
 - AI gate with a spending cap of zero, so AI is off.
 - Two helper agents and two hooks in `.kiro/`.
 - B1 (merged, pull request 41): app shell at `docs/app.html` with hash routes Home, Projects, Project folder, Workspace, a breadcrumb and six labelled placeholder boxes. The existing start page is unchanged. Tests: 1093 of 1093 pass.
-- B2 (open pull request 42, not merged, rebased onto main after B1 merged): ribbon (tabs from `docs/config/ribbon.json`, Show/Hide kept in the browser), steps bar (from `docs/config/steps.json`, click moves the highlight only), and an in-page Expand with X and Esc. Neutral names only (Tab 1 to 3, Step 1 to 5). Tests: 1100 of 1100 pass.
+- B2 (merged, pull request 42): ribbon (tabs from `docs/config/ribbon.json`, Show/Hide kept in the browser), steps bar (from `docs/config/steps.json`, click moves the highlight only), and an in-page Expand with X and Esc. Neutral names only (Tab 1 to 3, Step 1 to 5). Tests: 1100 of 1100 pass.
+- B3 (open pull request 43, not merged, rebased onto main after B2 merged): docked Chat / Ask panel (message list, text box, Send, Mic) that stays visible when the 2D/3D area is expanded; messages only echo, with the line "Chat answers come later" and a hidden empty "why" slot; typing always works, and the mic uses the browser's own speech recognition or shows "Mic not available, please type". The honest banner is at the top of `docs/app.html`, exact text. Tests: 1106 of 1106 pass.
+
+**Category B: done, pending the owner's merge of the B3 pull request (43); pull requests 40, 41 and 42 are merged. Categories C, D, E, F and G: not started.**
 - The latest merged work is pull request 38 (Session 37: Expand button, ribbon, larger 3D view, clearer shapes, settings, dark theme).
 
 ## Not built or not checked
 - Not checked: how any page looks in a real browser (colours, spacing, layout at 1280 x 800 and on a phone, 3D shapes, shadows). Only automated tests have run. The checks to do by hand are in `.kiro/specs/workspace-fixes/acceptance-checklist.md`.
-- Not checked: how `docs/app.html` looks and behaves in a real browser (layout, the fade, the back links, whether the 2D/3D area really grows when the ribbon is hidden, the 65% width, Expand, X and Esc).
+- Not checked: how `docs/app.html` looks and behaves in a real browser (layout, the fade, the back links, whether the 2D/3D area really grows when the ribbon is hidden, the 65% width, Expand, X and Esc, the chat beside the expanded view, the banner staying on screen).
+- Not checked: the mic with a real microphone. In some browsers (Chrome) the browser itself may send speech to its own online service; the page makes no request of its own.
 - Not checked: real keyboard and screen reader use, colour-blind viewing, a real file dialog and download.
 - Not built: a "change the plan" demo where agents react and the 3D updates.
 - Not built: visible agent activity on screen.

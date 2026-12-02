@@ -1,8 +1,9 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT } from './data.js?v=B1';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=B1';
-import { CONFIG } from './config.js?v=B2';
-import { createState } from './workspace-state.js?v=B2';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT } from './data.js?v=B3';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=B3';
+import { ANSWER_LATER } from './chat.js?v=B3';
+import { CONFIG } from './config.js?v=B3';
+import { createState } from './workspace-state.js?v=B3';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -55,13 +56,24 @@ function stepsBody(state, config) {
   return `<ol class="steps">${steps.join('')}</ol>`;
 }
 
+function chatBody(chat) {
+  const items = chat.messages.map((m) => (m.who === 'you'
+    ? `<li class="msg msg-you"><span class="who">You</span> ${esc(m.text)}</li>`
+    : `<li class="msg msg-chat"><span class="who">Chat</span> ${esc(m.text)}<p class="why" hidden></p></li>`));
+  const note = chat.micNote ? esc(chat.micNote) : '';
+  return `<p class="chat-label">Chat / Ask. ${esc(ANSWER_LATER)}.</p><ul class="chat-list" id="chat-list" aria-live="polite">${items.join('')}</ul>`
+    + `<p class="chat-mic-note" id="chat-mic-note" role="status">${note}</p>`
+    + `<form class="chat-form" id="chat-form" novalidate><input type="text" id="chat-input" name="message" maxlength="500" autocomplete="off" aria-label="Type a message" value="${esc(chat.draft)}">`
+    + '<button type="submit" class="chat-send">Send</button><button type="button" class="chat-mic" data-action="mic" aria-label="Speak a message">Mic</button></form>';
+}
+
 function viewBody(state) {
   return state.expanded
     ? `${placeholder}<button type="button" class="view-close" data-action="collapse" aria-label="Close the expanded view">X</button>`
     : `${placeholder}<button type="button" class="view-expand" data-action="expand">Expand</button>`;
 }
 
-// The six boxes keep their labels. Ribbon and Steps bar are real; the other four say "Placeholder — built later".
+// The six boxes keep their labels. Ribbon, Steps bar and Chat are real; the other three say "Placeholder — built later".
 export function workspaceHtml(state, config) {
   const lock = state.expanded ? ' inert' : '';
   const box = (id, label, body, extra = '') => `<section class="ws-box ws-${esc(id)}" data-box="${esc(id)}" aria-label="${esc(label)}"${extra}><h2>${esc(label)}</h2>${body}</section>`;
@@ -69,6 +81,7 @@ export function workspaceHtml(state, config) {
     if (b.id === 'ribbon') return box(b.id, b.label, ribbonBody(state, config), state.ribbonShown ? lock : ' hidden');
     if (b.id === 'steps') return box(b.id, b.label, stepsBody(state, config), lock);
     if (b.id === 'view') return box(b.id, b.label, viewBody(state), state.expanded ? ' data-expanded="true"' : '');
+    if (b.id === 'chat') return box(b.id, b.label, chatBody(state.chat), '');
     return box(b.id, b.label, placeholder, lock);
   });
   const toggle = `<button type="button" class="ribbon-toggle" data-action="toggle-ribbon" aria-expanded="${state.ribbonShown}">${state.ribbonShown ? 'Hide ribbon' : 'Show ribbon'}</button>`;

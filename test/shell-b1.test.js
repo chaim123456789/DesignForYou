@@ -3,8 +3,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readDoc } from '../test-helpers/fake-page.js';
-import { parseHash, toHash, parentRoute, breadcrumb } from '../docs/app/routes.js?v=B1';
-import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=B1';
+import { parseHash, toHash, parentRoute, breadcrumb } from '../docs/app/routes.js?v=B3';
+import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=B3';
 
 const count = (html, re) => (html.match(re) || []).length;
 
@@ -57,28 +57,31 @@ test('folder_shows_living_and_bedroom_only', () => {
 });
 
 test('workspace_has_six_placeholders', () => {
-  // B2 rule: still exactly six boxes with the same labels. Only the four unfilled boxes say "Placeholder — built later"; Ribbon and Steps bar hold the real ribbon and steps.
+  // B3 rule: still exactly six boxes with the same labels. Only the three unfilled boxes say "Placeholder — built later"; Ribbon, Steps bar and Chat hold the real ribbon, steps and chat panel.
   const html = screenHtml({ name: 'workspace', project: 'apartment', room: 'living' });
   assert.deepEqual([...html.matchAll(/<h2>([^<]*)<\/h2>/g)].map((m) => m[1]), ['Ribbon', 'Steps bar', '2D/3D area', 'Agents', 'Chat', 'Libraries']);
   assert.equal(count(html, /data-box=/g), 6);
-  assert.equal(count(html, /<p>Placeholder — built later<\/p>/g), 4);
-  for (const label of ['2D/3D area', 'Agents', 'Chat', 'Libraries']) {
+  assert.equal(count(html, /<p>Placeholder — built later<\/p>/g), 3);
+  for (const label of ['2D/3D area', 'Agents', 'Libraries']) {
     const box = new RegExp(`<section[^>]*aria-label="${label}"[^>]*>[\\s\\S]*?</section>`).exec(html)[0];
     assert.match(box, /<p>Placeholder — built later<\/p>/, label);
   }
-  for (const label of ['Ribbon', 'Steps bar']) {
+  for (const label of ['Ribbon', 'Steps bar', 'Chat']) {
     const box = new RegExp(`<section[^>]*aria-label="${label}"[^>]*>[\\s\\S]*?</section>`).exec(html)[0];
     assert.doesNotMatch(box, /Placeholder/, label);
   }
   assert.match(html, /data-action="select-tab"/);
   assert.match(html, /data-action="select-step"/);
+  assert.match(html, /id="chat-form"/);
 });
 
-test('B1: the page uses the cache tag B2 on every local script and style link, and has no outside link', () => {
+test('B1: the page uses one cache tag on every local script and style link, and has no outside link', () => {
   const html = readDoc('app.html');
   const links = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(links.length, 3);
-  for (const l of links) assert.match(l, /\?v=B2$/, l);
+  // One shared cache tag (B1, B2, B3 ...) on every link, so a later category can bump it without editing this test.
+  for (const l of links) assert.match(l, /\?v=B\d+$/, l);
+  assert.equal(new Set(links.map((l) => l.split('?v=')[1])).size, 1);
   assert.doesNotMatch(html, /https?:\/\//);
   assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)/);
 });
