@@ -448,3 +448,11 @@ One entry per session.
 - **How it was verified:** "Built and merged" was compared with `KIRO_LOG.md`, `git log` and the `docs/` and `src/` folders. `npm test`: 1087 tests, 1087 passed. `git diff --stat` shows only `STATUS.md`, `working-rules.md` and `KIRO_LOG.md`. Not checked: how the app looks in a real browser.
 - **Credits used:** ___
 - **Next step:** The owner merges the pull request, then agrees the screen layout.
+
+## 2026-12-02, Session 39
+- **Kiro app used:** Web
+- **Kiro feature used:** Steering (replaced `.kiro/steering/vision.md`; added `.kiro/steering/rules.md`). Why: so every session starts from the demo scope and the ten rules.
+- **Result:** Category B0. `vision.md` replaced in full with the demo vision. New `rules.md` holds the ten rules and says it wins over `working-rules.md` on conflict; `working-rules.md` is unchanged. `STATUS.md` has a new top status; the old sections are kept under "Previous — kept for history". No code, tests or `docs/` files changed.
+- **How it was verified:** `git diff --stat` shows only `vision.md`, `rules.md`, `STATUS.md` and `KIRO_LOG.md`. Tests not run (no code changed). Not checked: how any page looks in a real browser.
+- **Credits used:** ___
+- **Next step:** The owner merges the pull request, then B1.
