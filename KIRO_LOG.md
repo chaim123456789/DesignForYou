@@ -485,3 +485,11 @@ One entry per session.
 - **Credits used:** ___
 - **Next step:** The owner checks the page in a browser, then merges 40, 41, 42 and this pull request in order.
 - **Session 42 note (owner decision):** a first review asked for no Mic and for fixed-rule answers and chips. On comparing prompts, the owner confirmed the B3 text this session received is the right B3. The one commit that removed the Mic was reverted, so the Mic button, the browser's `SpeechRecognition` use, the "Mic not available, please type" message and the test `mic_missing_shows_message_and_typing_still_works` are back exactly as first built. No fixed answers and no chips were added. The chat still only echoes with "Chat answers come later"; history is in memory in this tab only; there is no storage and no web request from our code. `npm test`: 1106 tests, 1106 passed, 0 failed. Still true: in some browsers (for example Chrome) the browser's own speech service may send audio online; our code makes no request.
+
+## 2026-12-02, Session 43
+- **Kiro app used:** Web
+- **Kiro feature used:** None (a status update only).
+- **Result:** `STATUS.md` now says Category B is done and merged (B0 to B3, pull requests 40, 41, 42 and 43), that the B3 line is merged, and that Categories C to G are not started. The top block, the B3 line and the Category B line were stale after pull request 43 merged. No code, tests or `docs/` files changed.
+- **How it was verified:** `npm test` on this branch: 1106 tests, 1106 passed, 0 failed. `git diff --stat` shows only `STATUS.md` and `KIRO_LOG.md`. Not checked: how the app looks in a real browser (still in the "Not checked" list).
+- **Credits used:** ___
+- **Next step:** The owner merges this pull request, then Category C.
