@@ -11,7 +11,7 @@ import { LIMITS } from '../docs/intake/limits.js';
 import * as stateApi from '../docs/intake/state.js';
 import { buildBrain } from '../docs/intake/build-brain.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 let caseNumber = 0;
 
 async function openOwn() {

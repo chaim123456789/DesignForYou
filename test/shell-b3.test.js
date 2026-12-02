@@ -5,10 +5,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync } from 'node:fs';
 import { readDoc } from '../test-helpers/fake-page.js';
-import { CONFIG } from '../docs/app/config.js?v=B3';
-import { createState, dispatch } from '../docs/app/workspace-state.js?v=B3';
-import { workspaceHtml } from '../docs/app/views.js?v=B3';
-import { createChat, sendMessage, startMic, ANSWER_LATER, MIC_MISSING } from '../docs/app/chat.js?v=B3';
+import { CONFIG } from '../docs/app/config.js?v=B4';
+import { createState, dispatch } from '../docs/app/workspace-state.js?v=B4';
+import { workspaceHtml } from '../docs/app/views.js?v=B4';
+import { createChat, sendMessage, startMic, ANSWER_LATER, MIC_MISSING, MIC_MESSAGES, MIC_LISTENING } from '../docs/app/chat.js?v=B4';
 
 const BANNER = 'Demo mode: live AI generation is built but switched off to avoid API charges during judging. These samples are real outputs from the same engine, and every change you make here runs live in your browser.';
 const count = (html, re) => (html.match(re) || []).length;
@@ -97,7 +97,7 @@ test('mic_missing_shows_message_and_typing_still_works', () => {
   assert.equal(MIC_MISSING, 'Mic not available, please type');
   withStorage(() => {
     const state = createState(CONFIG);
-    const fail = () => dispatch(state, { type: 'mic-failed' }, CONFIG);
+    const fail = (code) => dispatch(state, { type: 'mic-failed', code }, CONFIG);
     // 1. The browser has no speech recognition.
     assert.equal(startMic({}, { onText: () => assert.fail('no words'), onFail: fail }), false);
     assert.match(chatBox(workspaceHtml(state, CONFIG)), /<p class="chat-mic-note" id="chat-mic-note" role="status">Mic not available, please type<\/p>/);
@@ -117,7 +117,7 @@ test('mic_missing_shows_message_and_typing_still_works', () => {
     class Errors { constructor() { made = this; } start() {} }
     assert.equal(startMic({ webkitSpeechRecognition: Errors }, { onText: () => {}, onFail: fail }), true);
     made.onerror({ error: 'network' });
-    assert.equal(state.chat.micNote, MIC_MISSING);
+    assert.equal(state.chat.micNote, MIC_MESSAGES.network);
     assert.equal(dispatch(state, { type: 'send', text: 'still typing' }, CONFIG), true);
     // 4. It works: the heard words go into the text box, not straight into the list.
     class Hears { constructor() { made = this; } start() {} }
@@ -126,8 +126,9 @@ test('mic_missing_shows_message_and_typing_still_works', () => {
     assert.equal(state.chat.draft, 'add a lamp');
     assert.equal(state.chat.micNote, '');
     // Empty speech counts as a failure.
+    startMic({ SpeechRecognition: Hears }, { onText: () => assert.fail('no words'), onFail: fail });
     made.onresult({ results: [[{ transcript: '  ' }]] });
-    assert.equal(state.chat.micNote, MIC_MISSING);
+    assert.equal(state.chat.micNote, MIC_MESSAGES['no-speech']);
   });
 });
 

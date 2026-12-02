@@ -286,7 +286,7 @@ test('Place Task 11: the list and the plan always show the same objects, after e
 });
 
 test('Place Task 11: the plan panel is hidden until a room is chosen and has no tab stop of its own', async () => {
-  const html = readFileSync(new URL('../docs/index.html', import.meta.url), 'utf8');
+  const html = readFileSync(new URL('../docs/old-flow.html', import.meta.url), 'utf8');
   const panel = html.slice(html.indexOf('<div id="place-plan-panel"'), html.indexOf('<div id="place-list-panel"'));
   assert.doesNotMatch(panel, /<(input|select|button|textarea|a)\b/, 'no control inside the plan panel');
   assert.doesNotMatch(panel, /tabindex="0"|tabindex="[1-9]/);

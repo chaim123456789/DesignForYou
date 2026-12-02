@@ -11,7 +11,7 @@ import { createFakePage, installFakePage, waitFor, readDoc, readStyles, themeVar
 import { PLAN_STYLES, drawPlan } from '../docs/intake/place-plan.js';
 import * as geometry from '../docs/intake/place-geometry.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const css = readStyles();
 const plain = (text) => text.replace(/\/\*[\s\S]*?\*\//g, '');
 // Look-and-feel L1: the stylesheet is no longer cut into labelled sections, so the place styles are the rules about the plan, the placed objects and the button rows.

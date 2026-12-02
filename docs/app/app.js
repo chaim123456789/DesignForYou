@@ -1,9 +1,9 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=B3';
-import { breadcrumbHtml, screenHtml } from './views.js?v=B3';
-import { CONFIG } from './config.js?v=B3';
-import { startMic } from './chat.js?v=B3';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=B3';
+import { parseHash, toHash } from './routes.js?v=B4';
+import { breadcrumbHtml, screenHtml } from './views.js?v=B4';
+import { CONFIG } from './config.js?v=B4';
+import { startMic } from './chat.js?v=B4';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=B4';
 
 const crumbs = document.getElementById('breadcrumb');
 const screen = document.getElementById('app-screen');
@@ -25,7 +25,7 @@ function drawWorkspace() {
 }
 
 function focusAfter(action, id) {
-  const next = { send: '#chat-input', 'mic-text': '#chat-input', 'mic-failed': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]' }[action]
+  const next = { send: '#chat-input', 'mic-text': '#chat-input', 'mic-failed': '#chat-input', 'mic-listening': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]' }[action]
     || `[data-action="${action}"][data-id="${id}"]`;
   const el = document.querySelector(next);
   if (el) el.focus({ preventScroll: true });
@@ -64,7 +64,7 @@ screen.addEventListener('click', (event) => {
   if (!el) return;
   const action = el.dataset.action;
   if (action === 'mic') {
-    startMic(window, { onText: (text) => act({ type: 'mic-text', text }), onFail: () => act({ type: 'mic-failed' }) });
+    startMic(window, { onText: (text) => act({ type: 'mic-text', text }), onFail: (code) => act({ type: 'mic-failed', code }), onListening: () => act({ type: 'mic-listening' }) });
     return;
   }
   if (dispatch(state, { type: action, id: el.dataset.id }, CONFIG)) { drawWorkspace(); focusAfter(action, el.dataset.id); }

@@ -19,7 +19,7 @@ import { makeSummaryHtml } from '../docs/engine/summary/make-summary.js';
 
 installImportHooks();
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const css = readStyles();
 const sample = JSON.parse(readDoc('sample-run.json'));
 const SAMPLE_LAST = sample.versions.length;
@@ -510,7 +510,7 @@ function privacyProblems(files) {
 test('Task 12 privacy: no page file stores anything, sends anything, holds a web address, reads image contents or inserts visitor text as page code, and the only web request is sample-run.json', () => {
   const files = scannedFiles();
   const names = files.map((f) => f.name);
-  for (const expected of ['index.html', 'styles.css', 'viewer.js', 'scene-data.js', 'intake/screens.js', 'intake/state.js', 'intake/inspiration-screen.js', 'intake/result-screen.js',
+  for (const expected of ['old-flow.html', 'styles.css', 'viewer.js', 'scene-data.js', 'intake/screens.js', 'intake/state.js', 'intake/inspiration-screen.js', 'intake/result-screen.js',
     'engine/coordinator.js', 'engine/brain/brain.js', 'engine/summary/make-summary.js']) assert.ok(names.includes(expected), `${expected} is searched`);
   assert.ok(!names.some((n) => n.startsWith('vendor/')), 'the approved Three.js copy is not part of the search');
   assert.ok(files.length >= 30, `${files.length} files searched`);
@@ -541,7 +541,7 @@ test('Task 12 privacy: a planted localStorage call, cookie, web request or web a
     ['intake/items-screen.js', "document.cookie = 'a=b';", 'intake/items-screen.js: cookies'],
     ['intake/report.js', "fetch('/save');", 'intake/report.js: a web request'],
     ['engine/coordinator.js', "navigator.sendBeacon('/x');", 'engine/coordinator.js: other ways to send data'],
-    ['index.html', '<img src="https://example.test/x.png" alt="x">', 'index.html: web addresses'],
+    ['old-flow.html', '<img src="https://example.test/x.png" alt="x">', 'old-flow.html: web addresses'],
     ['intake/result-screen.js', 'node.innerHTML = text;', 'intake/result-screen.js: visitor text as page code'],
     ['intake/inspiration-screen.js', 'new FileReader();', 'intake/inspiration-screen.js: reading what is inside an image file'],
     ['viewer.js', "fetch('other.json');", 'viewer.js: a web request other than sample-run.json'],

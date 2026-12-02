@@ -8,7 +8,7 @@ import { readDoc } from '../test-helpers/fake-page.js';
 import { withLook } from '../test-helpers/look-page.js';
 import { FIXED_SENTENCE } from '../docs/intake/report.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const css = readDoc('styles.css').replace(/\/\*[\s\S]*?\*\//g, '');
 const home = html.slice(html.indexOf('<div id="screen-start"'), html.indexOf('<div id="workspace"'));
 const text = (markup) => markup.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();

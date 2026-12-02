@@ -10,7 +10,7 @@ import { registerHooks } from '../test-helpers/register-hooks.js';
 import { createFakePage, installFakePage, waitFor, readDoc, readStyles } from '../test-helpers/fake-page.js';
 import { LIMITS } from '../docs/intake/limits.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const css = readStyles();
 
 let caseNumber = 0;

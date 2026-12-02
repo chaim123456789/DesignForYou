@@ -14,7 +14,7 @@ import { AGENT_INFO, infoFor, colourVar, colourName, badgeText, makeBadge } from
 import { statusOf, proposalRows, noteRows, logFromTeam, logFromRows } from '../docs/workspace/agent-status.js';
 import { registryData } from '../docs/team/data.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const ORDER = registryData.agents.map((a) => a.name);
 const cards = (page) => page.el('agents-cards').children;
 const inCard = (card, id) => walk(card).find((n) => n.id === id);

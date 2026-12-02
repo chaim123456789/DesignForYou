@@ -9,7 +9,7 @@ import { lengthText, sizeText, regionWords, dateText, applyAppearance } from '..
 import { writeProjectFile, readProjectFile, summaryOfState, PROJECT_FORMAT, FILE_NAME, MAX_FILE_BYTES } from '../docs/workspace/project-file.js';
 import * as stateApi from '../docs/intake/state.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const css = readStyles();
 const theme = readDoc('theme.css');
 const tick = (ms = 10) => new Promise((resolve) => setTimeout(resolve, ms));

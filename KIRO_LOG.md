@@ -501,3 +501,13 @@ One entry per session.
 - **How it was verified:** `git diff --stat` shows only `product.md`, `STATUS.md`, `KIRO_LOG.md`. `npm test` result recorded in the pull request.
 - **Credits used:** ___
 - **Next step:** The owner decides on the flagged lines, then Category C.
+
+## 2026-12-02, Session 45
+- **Kiro app used:** Web
+- **Kiro feature used:** None (plain code and tests).
+- **Result:** Category B fix, branch `cat-b-fix-flow-mic`, cache tag `?v=B4`. (1) The shell is the app: new `docs/index.html` landing page with "Try the sample" (a link to `app.html#/projects`) and "Start my own project" (shows "Roadmap — not in this demo", opens nothing; `docs/app/landing.js`). The "App shell" link is gone. (2) 28 existing test files read the old page, so it was not deleted: `docs/index.html` was renamed to `docs/old-flow.html` with all its scripts and styles kept, and is not linked from the landing page. Those tests now read `old-flow.html` (a file name change only). The old page's own "App shell" link was removed. (3) Mic: heard words go into the text box (editable, not sent); status line shows "Listening...", or a message for each browser error code (not-allowed, no-speech, network, service-not-allowed, audio-capture); anything else, or no speech support, shows "Mic not available, please type". (4) `.kiro/steering/product.md` line 29: the approval-settings sentences now read "Approval styles: to be designed in Category C, not locked." Nothing else in steering changed.
+  - **Existing tests edited:** file-name change `index.html` to `old-flow.html` in 28 test files and `test-helpers/`; cache tag `B3` to `B4` in `shell-b1/b2/b3` tests; `mic_missing_shows_message_and_typing_still_works` now expects the specific message for a network error and for empty speech (the task asked for this); one expected label in `intake-accessibility-privacy.test.js`.
+  - New test file `test/shell-b4.test.js` with the seven named tests.
+- **How it was verified:** `npm test`: 1113 tests, 1113 passed, 0 failed (1106 before). `node --check` on the app scripts. Not checked: the landing page and shell in a real browser, a real microphone, real browser error codes.
+- **Credits used:** ___
+- **Next step:** The owner checks in a browser and merges, then Category C.

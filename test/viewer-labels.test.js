@@ -12,7 +12,7 @@ installImportHooks();
 
 const run = JSON.parse(readDoc('sample-run.json'));
 const LAST = run.versions.length;
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 let caseNumber = 5000;
 
 async function withPage(body) {

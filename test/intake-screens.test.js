@@ -10,7 +10,7 @@ import { createFakePage, installFakePage, waitFor, readDoc, readStyles } from '.
 import { DRAFT_STATEMENT } from '../src/label.js';
 import { FIXED_SENTENCE } from '../docs/intake/report.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const css = readStyles();
 
 // The screens in the order Next moves through them, with the words used in the step text and the title.

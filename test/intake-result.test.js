@@ -30,7 +30,7 @@ registerHooks({
   },
 });
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const css = readStyles();
 const sample = JSON.parse(readDoc('sample-run.json'));
 const SAMPLE_LAST = sample.versions.length;
@@ -203,7 +203,7 @@ test('Task 12: the review lists name, floors and rooms, images, notes, brief, st
     assert.ok(lines.includes('Items: 2'));
     assert.ok(lines.includes('Item: Oak floor, Bedroom, Locked, warm oak'));
     assert.ok(lines.includes('Item: Curtains, Kitchen, Unsure'));
-    assert.match(readDoc('index.html'), /id="review-intro">[^<]*Nothing is sent anywhere when you press it\. Your images stay in this browser and are not uploaded\./);
+    assert.match(readDoc('old-flow.html'), /id="review-intro">[^<]*Nothing is sent anywhere when you press it\. Your images stay in this browser and are not uploaded\./);
     for (const line of lines) assert.doesNotMatch(line, /\b(item|floor|room)-\d+\b|gatekeeper|\bkind\b/, `no internal words: ${line}`);
   });
 });
@@ -412,7 +412,7 @@ test('Task 12: if an agent fails, the screen names it, keeps the inputs and offe
     assert.equal(page.el('run-failure-text').textContent, 'The design team stopped at the Layout agent. Reason: the layout broke');
     assert.equal(page.document.activeElement, page.el('run-failure'), 'focus moves to the message');
     assert.equal(page.el('run-failure').getAttribute('role'), 'alert');
-    assert.match(readDoc('index.html'), /id="run-failure-kept">Everything you entered is still here\. Use Back to change it, then run the design team again\./);
+    assert.match(readDoc('old-flow.html'), /id="run-failure-kept">Everything you entered is still here\. Use Back to change it, then run the design team again\./);
     assert.equal(page.el('run-design-team').disabled, false, 'it can be tried again');
     // Inputs are kept.
     const lines = page.el('review-list').children.map(textOf);

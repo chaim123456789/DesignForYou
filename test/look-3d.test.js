@@ -48,7 +48,7 @@ test('L6: there are six layers: Structure, Openings, Lighting, Furniture, Decor 
 
 test('L6: the lights and the small marks (switches, sockets, rugs) are hidden by default; the other four layers are on; the page boxes say the same', async () => {
   assert.deepEqual(LAYERS.filter((l) => !l.on).map((l) => l.id), ['lighting', 'decor']);
-  const html = readDoc('index.html');
+  const html = readDoc('old-flow.html');
   for (const layer of LAYERS) {
     assert.match(html, new RegExp(`<input type="checkbox" id="layer-${layer.id}"${layer.on ? ' checked' : ''}> ${layer.label}</label>`), `the ${layer.label} box is ${layer.on ? 'ticked' : 'not ticked'} in the page`);
   }
@@ -291,7 +291,7 @@ test('L6: a small legend on the 3D view lists the eight agents with their letter
       assert.equal(badge.getAttribute('aria-hidden'), 'true', 'the name next to it is what a screen reader reads');
       assert.ok(walk(text).some((n) => n.textContent === info.name));
     });
-    const html = readDoc('index.html');
+    const html = readDoc('old-flow.html');
     const stage = html.slice(html.indexOf('<div id="stage"'), html.indexOf('<p id="sample-text-alternative"'));
     assert.ok(stage.indexOf('id="scene-area"') < stage.indexOf('id="agent-legend"'), 'the legend sits inside the stage with the drawing');
     assert.match(readDoc('styles.css'), /\.agent-legend \{ pointer-events: none;/);
@@ -333,12 +333,12 @@ test('L6: the clash outline takes its colour from the theme in both themes', asy
 test('L6: the 3D view and the page use no outside images and no outside fonts, and viewer.js and the plan write no colour of their own', () => {
   const read = (name) => readFileSync(new URL(`../docs/${name}`, import.meta.url), 'utf8');
   const plain = (text) => text.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1');
-  for (const name of ['index.html', 'styles.css', 'theme.css', 'viewer.js', 'scene-data.js', 'workspace/theme-colours.js', 'workspace/shell.js', 'workspace/agents-page.js']) {
+  for (const name of ['old-flow.html', 'styles.css', 'theme.css', 'viewer.js', 'scene-data.js', 'workspace/theme-colours.js', 'workspace/shell.js', 'workspace/agents-page.js']) {
     const text = plain(read(name));
     assert.doesNotMatch(text, /@font-face|@import|url\(|https?:\/\/|\/\/fonts\.|<img\b|<link[^>]*(icon|preload|preconnect)/i, `${name} loads nothing from outside`);
     assert.doesNotMatch(text, /\bnew Image\b|TextureLoader|FontLoader|TTFLoader|\.load\(/, `${name} loads no texture or font`);
   }
-  const csp = /http-equiv="Content-Security-Policy" content="([^"]*)"/.exec(read('index.html'))[1];
+  const csp = /http-equiv="Content-Security-Policy" content="([^"]*)"/.exec(read('old-flow.html'))[1];
   assert.match(csp, /img-src 'self' blob:/);
   assert.doesNotMatch(csp, /https?:|font-src|data:/);
   // No colour written in the viewer or the plan: they come from the theme.

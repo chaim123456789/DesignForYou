@@ -62,3 +62,9 @@ input:focus-visible { outline: var(--focus-width) solid var(--accent); outline-o
   .workspace-wrap[data-expanded="true"] .ws-view[data-expanded="true"] { bottom: 0; right: var(--chat-width); }
   .workspace-wrap[data-expanded="true"] .ws-chat { top: 0; left: auto; width: var(--chat-width); height: auto; }
 }
+
+/* Landing page */
+#landing { max-width: 40rem; margin: 0 auto; padding: 3rem 1rem; }
+.landing-choices { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
+button.app-button { border: 0; font: inherit; font-weight: var(--weight-strong); cursor: pointer; }
+#landing-note { min-height: 1.5rem; color: var(--text); font-weight: var(--weight-strong); }

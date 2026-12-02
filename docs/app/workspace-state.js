@@ -1,7 +1,7 @@
 // B2 workspace state: ribbon shown or hidden, the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
-import { createChat, sendMessage, MIC_MISSING } from './chat.js?v=B3';
-import { loadPrefs, savePrefs } from '../workspace/store.js?v=B3';
+import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=B4';
+import { loadPrefs, savePrefs } from '../workspace/store.js?v=B4';
 
 export function createState(config) {
   return {
@@ -42,8 +42,11 @@ export function dispatch(state, action, config) {
       state.chat.draft = `${state.chat.draft ? `${state.chat.draft} ` : ''}${action.text}`;
       state.chat.micNote = '';
       return true;
+    case 'mic-listening':
+      state.chat.micNote = MIC_LISTENING;
+      return true;
     case 'mic-failed':
-      state.chat.micNote = MIC_MISSING;
+      state.chat.micNote = micMessage(action.code);
       return true;
     default:
       return false;

@@ -15,7 +15,7 @@ import { getEffectiveInspiration } from '../src/brain/inspiration.js';
 import { setUpTasteScreen } from '../docs/intake/taste-screen.js';
 import { setUpBriefScreen } from '../docs/intake/brief-screen.js';
 
-const html = readDoc('index.html');
+const html = readDoc('old-flow.html');
 const { QUESTIONS } = taste;
 
 let caseNumber = 0;
@@ -171,7 +171,7 @@ test('Task 9: the profile text and tags update after each answer, and when an an
     assert.deepEqual(sentences(page).slice(0, 1), ['You like dark rooms.']);
     // the same answers give the same profile as taste.js (the rules, not the page, decide)
     assert.deepEqual(sentences(page), taste.buildProfile({ light: 'dark', temperature: 'cool' }, []).sentences);
-    assert.match(readDoc('index.html'), /id="profile-note"[^>]*>When you run the design team, these tags are added to your overall inspiration\./);
+    assert.match(readDoc('old-flow.html'), /id="profile-note"[^>]*>When you run the design team, these tags are added to your overall inspiration\./);
   });
 });
 
