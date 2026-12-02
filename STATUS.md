@@ -22,8 +22,8 @@ Last updated: 2 Dec 2026 (B2). Checked against the code, `KIRO_LOG.md` (Sessions
 - Browser app in `docs/`: intake screens, place-items screen with a plan, 3D room viewer, project summary page, settings page, project file download and open, dark and light themes.
 - AI gate with a spending cap of zero, so AI is off.
 - Two helper agents and two hooks in `.kiro/`.
-- B1 (open pull request, not merged): app shell at `docs/app.html` with hash routes Home, Projects, Project folder, Workspace, a breadcrumb and six labelled placeholder boxes. The existing start page is unchanged. Tests: 1093 of 1093 pass.
-- B2 (open pull request, not merged, built on the B1 branch): ribbon (tabs from `docs/config/ribbon.json`, Show/Hide kept in the browser), steps bar (from `docs/config/steps.json`, click moves the highlight only), and an in-page Expand with X and Esc. Neutral names only (Tab 1 to 3, Step 1 to 5). Tests: 1100 of 1100 pass.
+- B1 (merged, pull request 41): app shell at `docs/app.html` with hash routes Home, Projects, Project folder, Workspace, a breadcrumb and six labelled placeholder boxes. The existing start page is unchanged. Tests: 1093 of 1093 pass.
+- B2 (open pull request 42, not merged, rebased onto main after B1 merged): ribbon (tabs from `docs/config/ribbon.json`, Show/Hide kept in the browser), steps bar (from `docs/config/steps.json`, click moves the highlight only), and an in-page Expand with X and Esc. Neutral names only (Tab 1 to 3, Step 1 to 5). Tests: 1100 of 1100 pass.
 - The latest merged work is pull request 38 (Session 37: Expand button, ribbon, larger 3D view, clearer shapes, settings, dark theme).
 
 ## Not built or not checked
