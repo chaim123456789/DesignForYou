@@ -57,20 +57,28 @@ test('folder_shows_living_and_bedroom_only', () => {
 });
 
 test('workspace_has_six_placeholders', () => {
+  // B2 rule: still exactly six boxes with the same labels. Only the four unfilled boxes say "Placeholder — built later"; Ribbon and Steps bar hold the real ribbon and steps.
   const html = screenHtml({ name: 'workspace', project: 'apartment', room: 'living' });
   assert.deepEqual([...html.matchAll(/<h2>([^<]*)<\/h2>/g)].map((m) => m[1]), ['Ribbon', 'Steps bar', '2D/3D area', 'Agents', 'Chat', 'Libraries']);
-  assert.equal(count(html, /<p>Placeholder — built later<\/p>/g), 6);
   assert.equal(count(html, /data-box=/g), 6);
-  // Nothing else in the boxes: no tab, step or agent names.
-  assert.equal(html.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(),
-    'Apartment: Living Ribbon Placeholder — built later Steps bar Placeholder — built later 2D/3D area Placeholder — built later Agents Placeholder — built later Chat Placeholder — built later Libraries Placeholder — built later');
+  assert.equal(count(html, /<p>Placeholder — built later<\/p>/g), 4);
+  for (const label of ['2D/3D area', 'Agents', 'Chat', 'Libraries']) {
+    const box = new RegExp(`<section[^>]*aria-label="${label}"[^>]*>[\\s\\S]*?</section>`).exec(html)[0];
+    assert.match(box, /<p>Placeholder — built later<\/p>/, label);
+  }
+  for (const label of ['Ribbon', 'Steps bar']) {
+    const box = new RegExp(`<section[^>]*aria-label="${label}"[^>]*>[\\s\\S]*?</section>`).exec(html)[0];
+    assert.doesNotMatch(box, /Placeholder/, label);
+  }
+  assert.match(html, /data-action="select-tab"/);
+  assert.match(html, /data-action="select-step"/);
 });
 
-test('B1: the page uses the cache tag B1 on every local script and style link, and has no outside link', () => {
+test('B1: the page uses the cache tag B2 on every local script and style link, and has no outside link', () => {
   const html = readDoc('app.html');
   const links = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(links.length, 3);
-  for (const l of links) assert.match(l, /\?v=B1$/, l);
+  for (const l of links) assert.match(l, /\?v=B2$/, l);
   assert.doesNotMatch(html, /https?:\/\//);
   assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)/);
 });
