@@ -1,3 +1,19 @@
+STATUS — Tue 2 Dec. 15h total, freeze Hour 12.
+Done: PR 38 merged. PR 36 closed (ignore).
+Now: Category B — Structure / Layout (B1, B2, B3).
+Demo: browser app, 2 samples (Apartment + Villa), Living + Bedroom only.
+Not started: Categories C, D, E, F, G.
+Open (not locked): ribbon tabs, project steps, agent placement, approvals, skills, brands, Ready Prompts wording.
+
+---
+
+# Previous — kept for history
+# Status
+
+Last updated: 1 Dec 2026. Checked against the code, `KIRO_LOG.md` (Sessions 1 to 37) and a test run (1087 of 1087 pass).
+
+## Deadline
+4 Dec 2026, 10pm UK.
 
 ## Built and merged
 - Project Brain: one shared record with owners, version history and a gatekeeper. Locked items are never overwritten.
