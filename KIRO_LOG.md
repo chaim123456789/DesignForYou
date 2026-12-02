@@ -465,3 +465,12 @@ One entry per session.
 - **How it was verified:** `npm test`: 1093 tests, 1093 passed, 0 failed (1087 before). `node --check docs/app/app.js`. Not checked: the page in a real browser (layout, fade, focus, back links), a phone.
 - **Credits used:** ___
 - **Next step:** The owner opens `docs/app.html` in a browser, then B2.
+
+## 2026-12-02, Session 41
+- **Kiro app used:** Web
+- **Kiro feature used:** None (plain code and tests).
+- **Result:** Category B2, built on the B1 branch (since rebased onto main after B1 merged). The Ribbon box now holds tabs read from `docs/config/ribbon.json` (a list of `{id, label, items}`, shipped as Tab 1 to 3). The Steps bar box holds steps read from `docs/config/steps.json` (Step 1 to 5); a click only moves the highlight. A Hide ribbon / Show ribbon button keeps its state in the browser through the existing `ribbon` preference in `workspace/store.js` (no new storage code); when hidden, the 2D/3D area gets the freed height. The 2D/3D area is `--view-width: 65%` (one CSS variable in `docs/app/app.css`). Expand makes it cover the workspace area inside the page; X and Esc bring it back; no Fullscreen API; the other boxes are `inert` while expanded. The config files are read as JSON module imports, not web requests, so the one-request privacy test is unchanged. New files: `docs/config/*.json`, `docs/app/config.js`, `docs/app/workspace-state.js`, `test/shell-b2.test.js` (the seven named tests). Cache tag is `?v=B2` on every local link and import of the shell page, and on the start page's link to it.
+  - **Existing tests edited (both in `test/shell-b1.test.js`, the B1 file):** (1) `workspace_has_six_placeholders` now checks the approved B2 rule: six boxes with the same labels, only 2D/3D area, Agents, Chat and Libraries say "Placeholder — built later", Ribbon and Steps bar hold the real ribbon and steps. (2) The extra test `B1: the page uses the cache tag ...` now expects `?v=B2` instead of `?v=B1`, because the shell page's links moved to B2. Item (2) was not in the approval list; revert it if you want, and the cache tag test will then fail until the tag is chosen.
+- **How it was verified:** `npm test`: 1100 tests, 1100 passed, 0 failed (1093 before). `node --check docs/app/app.js`. Not checked: the page in a real browser (look, whether the 2D/3D area grows, the 65% width, Expand, X, Esc, focus), JSON module imports in each browser (needs a current browser), a phone.
+- **Credits used:** ___
+- **Next step:** The owner checks the page in a browser, then B3.

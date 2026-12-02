@@ -1,0 +1,5 @@
+[
+  { "id": "tab-1", "label": "Tab 1", "items": [{ "id": "item-1", "label": "Item 1" }, { "id": "item-2", "label": "Item 2" }] },
+  { "id": "tab-2", "label": "Tab 2", "items": [{ "id": "item-3", "label": "Item 3" }, { "id": "item-4", "label": "Item 4" }] },
+  { "id": "tab-3", "label": "Tab 3", "items": [{ "id": "item-5", "label": "Item 5" }, { "id": "item-6", "label": "Item 6" }] }
+]
