@@ -2,11 +2,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import * as store from '../docs/app/project-store.js?v=C4';
-import { LIMITS, validateSize, checkValue } from '../docs/app/room-size.js?v=C4';
-import { CONFIG } from '../docs/app/config.js?v=C4';
-import { createState } from '../docs/app/workspace-state.js?v=C4';
-import { workspaceHtml } from '../docs/app/views.js?v=C4';
+import * as store from '../docs/app/project-store.js?v=C6';
+import { LIMITS, validateSize, checkValue } from '../docs/app/room-size.js?v=C6';
+import { CONFIG } from '../docs/app/config.js?v=C6';
+import { createState } from '../docs/app/workspace-state.js?v=C6';
+import { workspaceHtml } from '../docs/app/views.js?v=C6';
 
 const file = JSON.parse(readFileSync(new URL('../docs/config/room-limits.json', import.meta.url), 'utf8'));
 

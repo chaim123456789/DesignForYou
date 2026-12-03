@@ -1,0 +1,300 @@
+{
+  "apartment": {
+    "living": {
+      "version": 1,
+      "room": "living",
+      "items": [
+        {
+          "id": "rug-1",
+          "type": "rug",
+          "x": 2.5,
+          "y": 2.3,
+          "rotation": 0,
+          "w": 2.0,
+          "d": 1.4,
+          "h": 0.02
+        },
+        {
+          "id": "sofa-1",
+          "type": "sofa",
+          "x": 2.5,
+          "y": 3.4,
+          "rotation": 0,
+          "w": 2.0,
+          "d": 0.9,
+          "h": 0.8
+        },
+        {
+          "id": "coffee-table-1",
+          "type": "coffee-table",
+          "x": 2.5,
+          "y": 2.3,
+          "rotation": 0,
+          "w": 1.1,
+          "d": 0.6,
+          "h": 0.4
+        },
+        {
+          "id": "armchair-1",
+          "type": "armchair",
+          "x": 4.2,
+          "y": 2.2,
+          "rotation": 0,
+          "w": 0.9,
+          "d": 0.9,
+          "h": 0.8
+        },
+        {
+          "id": "tv-unit-1",
+          "type": "tv-unit",
+          "x": 2.5,
+          "y": 0.3,
+          "rotation": 0,
+          "w": 1.6,
+          "d": 0.4,
+          "h": 0.5
+        },
+        {
+          "id": "floor-lamp-1",
+          "type": "floor-lamp",
+          "x": 4.6,
+          "y": 3.6,
+          "rotation": 0,
+          "w": 0.4,
+          "d": 0.4,
+          "h": 1.6
+        },
+        {
+          "id": "bookshelf-1",
+          "type": "bookshelf",
+          "x": 0.6,
+          "y": 0.3,
+          "rotation": 0,
+          "w": 0.9,
+          "d": 0.35,
+          "h": 1.9
+        }
+      ]
+    },
+    "bedroom": {
+      "version": 1,
+      "room": "bedroom",
+      "items": [
+        {
+          "id": "double-bed-1",
+          "type": "double-bed",
+          "x": 2.0,
+          "y": 1.1,
+          "rotation": 0,
+          "w": 1.6,
+          "d": 2.0,
+          "h": 0.5
+        },
+        {
+          "id": "bedside-table-1",
+          "type": "bedside-table",
+          "x": 0.9,
+          "y": 0.3,
+          "rotation": 0,
+          "w": 0.45,
+          "d": 0.4,
+          "h": 0.5
+        },
+        {
+          "id": "bedside-table-2",
+          "type": "bedside-table",
+          "x": 3.1,
+          "y": 0.3,
+          "rotation": 0,
+          "w": 0.45,
+          "d": 0.4,
+          "h": 0.5
+        },
+        {
+          "id": "rug-1",
+          "type": "rug",
+          "x": 2.0,
+          "y": 2.4,
+          "rotation": 0,
+          "w": 2.0,
+          "d": 1.4,
+          "h": 0.02
+        },
+        {
+          "id": "wardrobe-1",
+          "type": "wardrobe",
+          "x": 2.0,
+          "y": 3.2,
+          "rotation": 0,
+          "w": 1.8,
+          "d": 0.6,
+          "h": 2.1
+        },
+        {
+          "id": "dresser-1",
+          "type": "dresser",
+          "x": 3.7,
+          "y": 2.0,
+          "rotation": 90,
+          "w": 1.2,
+          "d": 0.5,
+          "h": 0.85
+        }
+      ]
+    }
+  },
+  "villa": {
+    "living": {
+      "version": 1,
+      "room": "living",
+      "items": [
+        {
+          "id": "rug-1",
+          "type": "rug",
+          "x": 3.8,
+          "y": 3.0,
+          "rotation": 0,
+          "w": 2.0,
+          "d": 1.4,
+          "h": 0.02
+        },
+        {
+          "id": "sofa-1",
+          "type": "sofa",
+          "x": 3.8,
+          "y": 4.7,
+          "rotation": 0,
+          "w": 2.0,
+          "d": 0.9,
+          "h": 0.8
+        },
+        {
+          "id": "coffee-table-1",
+          "type": "coffee-table",
+          "x": 3.8,
+          "y": 3.0,
+          "rotation": 0,
+          "w": 1.1,
+          "d": 0.6,
+          "h": 0.4
+        },
+        {
+          "id": "armchair-1",
+          "type": "armchair",
+          "x": 1.6,
+          "y": 3.0,
+          "rotation": 90,
+          "w": 0.9,
+          "d": 0.9,
+          "h": 0.8
+        },
+        {
+          "id": "armchair-2",
+          "type": "armchair",
+          "x": 5.9,
+          "y": 3.0,
+          "rotation": 270,
+          "w": 0.9,
+          "d": 0.9,
+          "h": 0.8
+        },
+        {
+          "id": "tv-unit-1",
+          "type": "tv-unit",
+          "x": 3.8,
+          "y": 0.3,
+          "rotation": 0,
+          "w": 1.6,
+          "d": 0.4,
+          "h": 0.5
+        },
+        {
+          "id": "bookshelf-1",
+          "type": "bookshelf",
+          "x": 6.9,
+          "y": 0.3,
+          "rotation": 0,
+          "w": 0.9,
+          "d": 0.35,
+          "h": 1.9
+        }
+      ]
+    },
+    "bedroom": {
+      "version": 1,
+      "room": "bedroom",
+      "items": [
+        {
+          "id": "double-bed-1",
+          "type": "double-bed",
+          "x": 2.5,
+          "y": 1.2,
+          "rotation": 0,
+          "w": 1.6,
+          "d": 2.0,
+          "h": 0.5
+        },
+        {
+          "id": "bedside-table-1",
+          "type": "bedside-table",
+          "x": 1.2,
+          "y": 0.3,
+          "rotation": 0,
+          "w": 0.45,
+          "d": 0.4,
+          "h": 0.5
+        },
+        {
+          "id": "bedside-table-2",
+          "type": "bedside-table",
+          "x": 3.8,
+          "y": 0.3,
+          "rotation": 0,
+          "w": 0.45,
+          "d": 0.4,
+          "h": 0.5
+        },
+        {
+          "id": "wardrobe-1",
+          "type": "wardrobe",
+          "x": 1.2,
+          "y": 4.1,
+          "rotation": 0,
+          "w": 1.8,
+          "d": 0.6,
+          "h": 2.1
+        },
+        {
+          "id": "desk-1",
+          "type": "desk",
+          "x": 4.0,
+          "y": 4.1,
+          "rotation": 0,
+          "w": 1.2,
+          "d": 0.6,
+          "h": 0.75
+        },
+        {
+          "id": "dresser-1",
+          "type": "dresser",
+          "x": 4.7,
+          "y": 2.3,
+          "rotation": 90,
+          "w": 1.2,
+          "d": 0.5,
+          "h": 0.85
+        },
+        {
+          "id": "rug-1",
+          "type": "rug",
+          "x": 2.5,
+          "y": 2.9,
+          "rotation": 0,
+          "w": 2.0,
+          "d": 1.4,
+          "h": 0.02
+        }
+      ]
+    }
+  }
+}

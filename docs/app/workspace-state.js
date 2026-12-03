@@ -1,7 +1,8 @@
 // B2 workspace state (M2 adds the two Plan side panels, open or closed, and the room size form draft; neither is remembered): ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
-import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=C4';
-import { loadPrefs, savePrefs } from '../workspace/store.js?v=C4';
+import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=C6';
+import { wrapQuarter } from './iso.js?v=C6';
+import { loadPrefs, savePrefs } from '../workspace/store.js?v=C6';
 
 export function createState(config) {
   return {
@@ -13,6 +14,10 @@ export function createState(config) {
     chat: createChat(),
     panels: { left: true, right: true },
     sizeForm: null,
+    selectedId: null,
+    buildView: '2d',
+    viewTurn: 0,
+    build3dExpanded: false,
   };
 }
 
@@ -37,6 +42,28 @@ export function dispatch(state, action, config) {
     case 'toggle-panel':
       if (action.id !== 'left' && action.id !== 'right') return false;
       state.panels[action.id] = !state.panels[action.id];
+      return true;
+    case 'select-item': {
+      const next = action.id || null;
+      if (state.selectedId === next) return false;
+      state.selectedId = next;
+      return true;
+    }
+    case 'build-view':
+      if ((action.id !== '2d' && action.id !== '3d') || state.buildView === action.id) return false;
+      state.buildView = action.id;
+      return true;
+    case 'back-to-plan':
+      if (state.currentStep === 'plan') return false;
+      state.currentStep = 'plan';
+      state.build3dExpanded = false;
+      return true;
+    case 'rotate-view':
+      if (action.id !== 'left' && action.id !== 'right') return false;
+      state.viewTurn = wrapQuarter(state.viewTurn + (action.id === 'right' ? 1 : -1));
+      return true;
+    case 'toggle-build-expand':
+      state.build3dExpanded = !state.build3dExpanded;
       return true;
     case 'expand':
       if (state.expanded) return false;
@@ -65,5 +92,8 @@ export function dispatch(state, action, config) {
 
 // Esc returns from the expanded view. Returns true when something changed.
 export function handleKey(state, key, config) {
-  return key === 'Escape' ? dispatch(state, { type: 'collapse' }, config) : false;
+  if (key !== 'Escape') return false;
+  // M3: Esc first collapses the larger Build 3D view, then the 2D/3D area.
+  if (state.build3dExpanded) { state.build3dExpanded = false; return true; }
+  return dispatch(state, { type: 'collapse' }, config);
 }

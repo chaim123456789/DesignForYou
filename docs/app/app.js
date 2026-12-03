@@ -1,11 +1,13 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C4';
-import { breadcrumbHtml, screenHtml } from './views.js?v=C4';
-import { CONFIG } from './config.js?v=C4';
-import { startMic } from './chat.js?v=C4';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C4';
-import * as projects from './project-store.js?v=C4';
-import { loadTheme } from '../workspace/store.js?v=C4';
+import { parseHash, toHash } from './routes.js?v=C6';
+import { breadcrumbHtml, screenHtml } from './views.js?v=C6';
+import { CONFIG } from './config.js?v=C6';
+import { startMic } from './chat.js?v=C6';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C6';
+import * as projects from './project-store.js?v=C6';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C6';
+import { wrapQuarter } from './iso.js?v=C6';
+import { loadTheme } from '../workspace/store.js?v=C6';
 
 // The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
 document.documentElement.setAttribute('data-theme', loadTheme());
@@ -31,7 +33,7 @@ function drawWorkspace() {
 }
 
 function focusAfter(action, id) {
-  const next = { send: '#chat-input', 'mic-text': '#chat-input', 'mic-failed': '#chat-input', 'mic-listening': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]', 'toggle-chat': '[data-action="toggle-chat"]' }[action]
+  const next = { send: '#chat-input', 'mic-text': '#chat-input', 'mic-failed': '#chat-input', 'mic-listening': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]', 'toggle-chat': '[data-action="toggle-chat"]', 'back-to-plan': '[data-action="select-step"][data-id="plan"]', 'toggle-build-expand': '[data-action="toggle-build-expand"]' }[action]
     || `[data-action="${action}"][data-id="${id}"]`;
   const el = document.querySelector(next);
   if (el) el.focus({ preventScroll: true });
@@ -96,6 +98,147 @@ function submitSize() {
   if (target) target.focus({ preventScroll: true });
 }
 
+// ---- M3: stickers and items in the Plan step. Every change goes through projects.updateScene (the store checks it and saves it). ----
+const PLAN_K = 40; // drawing units per metre in the plan svg, and the space left of and above the room (same numbers as views.js)
+const PLAN_MARGIN = 10;
+const MOVE_AFTER = 4; // pixels the pointer must travel before a press counts as a drag
+let drag = null;
+let suppressClick = false;
+
+const roomSize = () => projects.getRoomSize(route.project, route.room);
+const planPoint = (event) => {
+  const svg = document.getElementById('plan-svg');
+  if (!svg) return null;
+  const rect = svg.getBoundingClientRect();
+  const point = { x: event.clientX, y: event.clientY };
+  const inside = point.x >= rect.left && point.x <= rect.right && point.y >= rect.top && point.y <= rect.bottom;
+  return { ...clientToMetres(point, rect, svg.getAttribute('viewBox'), PLAN_K, PLAN_MARGIN), inside };
+};
+
+function afterSceneChange(selectId, focusSelector) {
+  state.selectedId = selectId;
+  drawWorkspace();
+  const el = document.querySelector(focusSelector || (selectId ? `[data-item="${selectId}"]` : '[data-sticker]'));
+  if (el) el.focus({ preventScroll: true });
+}
+
+function addSticker(stickerId, x, y) {
+  const size = roomSize();
+  if (!size || state.currentStep !== 'plan') return;
+  const at = x === undefined ? roomCentre(size) : { x, y };
+  const made = projects.updateScene(route.project, route.room, (scene) => addItem(scene, stickerId, at.x, at.y, size));
+  if (made.ok && made.changed) afterSceneChange(made.scene.items[made.scene.items.length - 1].id);
+}
+
+function changeSelected(fn) {
+  const size = roomSize();
+  const id = state.selectedId;
+  if (!size || !id) return false;
+  const made = projects.updateScene(route.project, route.room, (scene) => fn(scene, id, size));
+  if (made.ok && made.changed) { afterSceneChange(made.scene.items.some((i) => i.id === id) ? id : null); return true; }
+  return false;
+}
+
+// Returns true when the click was about stickers or items (so the generic buttons do not see it).
+function sceneClick(event) {
+  const target = event.target;
+  if (!target || !target.closest || route.name !== 'workspace') return false;
+  const sticker = target.closest('[data-sticker]');
+  if (sticker) {
+    if (suppressClick) { suppressClick = false; return true; }
+    addSticker(sticker.dataset.sticker);
+    return true;
+  }
+  const control = target.closest('[data-action="rotate-item"],[data-action="delete-item"]');
+  if (control) { changeSelected(control.dataset.action === 'rotate-item' ? (sc, id, size) => rotateItem(sc, id, size) : (sc, id) => deleteItem(sc, id)); return true; }
+  const item = target.closest('[data-item]');
+  if (item) {
+    if (state.selectedId !== item.dataset.item) afterSceneChange(item.dataset.item);
+    return true;
+  }
+  // A click on empty floor puts the item down (nothing selected).
+  if (target.closest('#plan-svg') && state.selectedId) { afterSceneChange(null); return true; }
+  return false;
+}
+
+function scenePointerDown(event) {
+  if (!state || route.name !== 'workspace' || !event.target || !event.target.closest) return;
+  suppressClick = false;
+  const sticker = event.target.closest('[data-sticker]');
+  const item = event.target.closest('[data-item]');
+  const turn = event.target.closest('#build-3d-svg');
+  const base = { x0: event.clientX, y0: event.clientY, moved: false, pointerId: event.pointerId };
+  if (sticker) drag = { ...base, kind: 'sticker', id: sticker.dataset.sticker, el: sticker };
+  else if (item) {
+    const scene = projects.getScene(route.project, route.room);
+    const found = scene && scene.items.find((i) => i.id === item.dataset.item);
+    const start = planPoint(event);
+    if (!found || !start) return;
+    drag = { ...base, kind: 'item', id: found.id, el: item, item: found, start, size: roomSize() };
+  } else if (turn) drag = { ...base, kind: 'turn', el: turn };
+  else return;
+  if (drag.el.setPointerCapture && event.pointerId !== undefined) { try { drag.el.setPointerCapture(event.pointerId); } catch { /* the pointer is already gone */ } }
+}
+
+function dragTarget(held, event) {
+  const now = planPoint(event);
+  if (!now || !held.size) return null;
+  return clampCentre(held.item, held.size, held.item.x + (now.x - held.start.x), held.item.y + (now.y - held.start.y));
+}
+
+function scenePointerMove(event) {
+  if (!drag) return;
+  if (!drag.moved && Math.hypot(event.clientX - drag.x0, event.clientY - drag.y0) > MOVE_AFTER) drag.moved = true;
+  if (drag.kind === 'item' && drag.moved) {
+    const at = dragTarget(drag, event);
+    if (at) drag.el.setAttribute('transform', `translate(${Math.round((PLAN_MARGIN + at.x * PLAN_K) * 100) / 100} ${Math.round((PLAN_MARGIN + at.y * PLAN_K) * 100) / 100}) rotate(${drag.item.rotation})`);
+  }
+}
+
+function scenePointerUp(event) {
+  if (!drag) return;
+  const done = drag;
+  drag = null;
+  if (!done.moved) return;
+  suppressClick = true; // the click that follows a drag must not also act
+  if (done.kind === 'sticker') {
+    const at = planPoint(event);
+    if (at && at.inside) addSticker(done.id, at.x, at.y);
+  } else if (done.kind === 'item') {
+    const at = dragTarget(done, event);
+    if (at) {
+      projects.updateScene(route.project, route.room, (scene) => moveItem(scene, done.id, at.x, at.y, done.size));
+      afterSceneChange(done.id);
+    }
+  } else if (done.kind === 'turn') {
+    const dx = event.clientX - done.x0;
+    if (Math.abs(dx) >= 30) {
+      state.viewTurn = wrapQuarter(state.viewTurn + Math.sign(dx) * Math.max(1, Math.round(Math.abs(dx) / 60)));
+      drawWorkspace();
+    }
+  }
+}
+
+function scenePointerCancel() {
+  if (drag && drag.kind === 'item' && drag.moved) drawWorkspace();
+  drag = null;
+}
+
+// Keys for the selected item (Plan step): arrows move 0.1 m (Shift: 0.5 m), R rotates, Delete removes. Not while typing in a box.
+function sceneKey(event) {
+  if (!state || route.name !== 'workspace' || state.currentStep !== 'plan' || !state.selectedId) return false;
+  const tag = event.target && event.target.tagName ? String(event.target.tagName).toLowerCase() : '';
+  if (tag === 'input' || tag === 'textarea' || tag === 'select') return false;
+  const step = event.shiftKey ? 0.5 : 0.1;
+  const moves = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] };
+  let did = false;
+  if (moves[event.key]) did = changeSelected((sc, id, size) => nudgeItem(sc, id, moves[event.key][0], moves[event.key][1], size)) || true;
+  else if (event.key === 'r' || event.key === 'R') did = changeSelected((sc, id, size) => rotateItem(sc, id, size)) || true;
+  else if (event.key === 'Delete' || event.key === 'Backspace') did = changeSelected((sc, id) => deleteItem(sc, id)) || true;
+  if (did && event.preventDefault) event.preventDefault();
+  return did;
+}
+
 function act(action) {
   if (state && dispatch(state, action, CONFIG)) { drawWorkspace(); focusAfter(action.type, action.id); }
 }
@@ -117,8 +260,14 @@ screen.addEventListener('submit', (event) => {
   if (state && event.target.id === 'chat-form') act({ type: 'send', text: document.getElementById('chat-input').value });
 });
 
+screen.addEventListener('pointerdown', scenePointerDown);
+screen.addEventListener('pointermove', scenePointerMove);
+screen.addEventListener('pointerup', scenePointerUp);
+screen.addEventListener('pointercancel', scenePointerCancel);
+
 screen.addEventListener('click', (event) => {
   projectsClick(event);
+  if (state && sceneClick(event)) return;
   const el = state && event.target.closest ? event.target.closest('[data-action]') : null;
   if (!el) return;
   const action = el.dataset.action;
@@ -130,7 +279,9 @@ screen.addEventListener('click', (event) => {
 });
 
 document.addEventListener('keydown', (event) => {
-  if (state && handleKey(state, event.key, CONFIG)) { drawWorkspace(); focusAfter('collapse'); }
+  if (sceneKey(event)) return;
+  const wasBuildExpanded = Boolean(state && state.build3dExpanded);
+  if (state && handleKey(state, event.key, CONFIG)) { drawWorkspace(); focusAfter(wasBuildExpanded ? 'toggle-build-expand' : 'collapse'); }
 });
 
 window.addEventListener('hashchange', render);

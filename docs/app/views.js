@@ -1,11 +1,13 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote, isSampleId } from './data.js?v=C4';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C4';
-import { ANSWER_LATER } from './chat.js?v=C4';
-import { CONFIG } from './config.js?v=C4';
-import { createState } from './workspace-state.js?v=C4';
-import { list as storedProjects, getRoomSize } from './project-store.js?v=C4';
-import { FIELDS, sizeLabel } from './room-size.js?v=C4';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote, isSampleId } from './data.js?v=C6';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C6';
+import { ANSWER_LATER } from './chat.js?v=C6';
+import { CONFIG, BUILD_VIEW } from './config.js?v=C6';
+import { createState } from './workspace-state.js?v=C6';
+import { list as storedProjects, getRoomSize, getScene } from './project-store.js?v=C6';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C6';
+import { build3d } from './iso.js?v=C6';
+import { FIELDS, sizeLabel } from './room-size.js?v=C6';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -121,10 +123,64 @@ function chatBody(chat) {
 }
 
 // C1: one empty frame per step, built from the step list. Only the current step's frame is shown; the others carry the hidden attribute.
+
+// M3: the room drawn in metres-times-40 drawing units (room corner at 10, 10), the same drawing in Plan and in the Build 2D view.
+// interactive: items can be picked up (Plan, not a sample). Otherwise they are plain shapes (samples, Build 2D).
+const PLAN_K = 40;
+const PLAN_MARGIN = 10;
+function planSvg(size, scene, { interactive, selectedId }) {
+  const r2 = (n) => Math.round(n * 100) / 100;
+  const W = r2(size.w * PLAN_K); const L = r2(size.l * PLAN_K);
+  const items = (scene ? scene.items : []).map((item) => {
+    const { fw, fd } = footprint(item);
+    const label = (stickerById(item.type) || { label: item.type }).label;
+    const on = interactive && item.id === selectedId;
+    const attrs = interactive ? ` data-item="${esc(item.id)}" tabindex="0" role="button" aria-label="${esc(label)}${on ? ', selected' : ''}"` : '';
+    return `<g class="plan-item" data-type="${esc(item.type)}"${attrs}${on ? ' data-selected="true"' : ''} transform="translate(${r2(PLAN_MARGIN + item.x * PLAN_K)} ${r2(PLAN_MARGIN + item.y * PLAN_K)}) rotate(${item.rotation})">`
+      + `<rect x="${r2(-item.w * PLAN_K / 2)}" y="${r2(-item.d * PLAN_K / 2)}" width="${r2(item.w * PLAN_K)}" height="${r2(item.d * PLAN_K)}" data-fw="${fw}" data-fd="${fd}" fill="none" stroke="currentColor" stroke-width="${on ? 3 : 1.5}"/>`
+      + `<text text-anchor="middle" dominant-baseline="middle" font-size="9" fill="currentColor" transform="rotate(${-item.rotation})">${esc(label)}</text></g>`;
+  }).join('');
+  return `<svg id="plan-svg" viewBox="0 0 ${W + 20} ${L + 50}" width="100%" role="${interactive ? 'group' : 'img'}" aria-label="Room plan ${esc(sizeLabel(size))}">`
+    + `<rect id="plan-rect" x="10" y="10" width="${W}" height="${L}" fill="none" stroke="currentColor" stroke-width="2"/>${items}`
+    + `<text id="plan-label" x="${r2((W + 20) / 2)}" y="${r2(L + 35)}" text-anchor="middle" fill="currentColor">${esc(sizeLabel(size))}</text></svg>`;
+}
+
+// M3 Build step: a header (2D | 3D, Back to Plan), then the read-only plan or the 3D view. A room with no size gets a message and Back to Plan only.
+function buildHtml(state, plan) {
+  const { project, room } = plan;
+  const size = getRoomSize(project.id, room);
+  const back = '<button type="button" data-action="back-to-plan" id="back-to-plan">Back to Plan</button>';
+  if (!size) return `<p id="build-waiting">Set the room size in Plan first</p>${back}`;
+  const scene = getScene(project.id, room);
+  const toggle = ['2d', '3d'].map((id) => `<button type="button" data-action="build-view" data-id="${id}" aria-pressed="${state.buildView === id}">${id.toUpperCase()}</button>`).join('');
+  const header = `<div class="build-header" id="build-header"><div class="view-toggle" role="group" aria-label="View">${toggle}</div>${back}</div>`;
+  if (state.buildView === '2d') return `${header}<div id="build-2d">${planSvg(size, scene, { interactive: false, selectedId: null })}</div>`;
+  const open = state.build3dExpanded;
+  const pct = open ? BUILD_VIEW.expanded : BUILD_VIEW.normal;
+  const model = build3d(scene, size, state.viewTurn);
+  const pts = (list) => list.map((p) => p.join(',')).join(' ');
+  const shapes = model.items.map((i) => {
+    const label = (stickerById(i.type) || { label: i.type }).label;
+    return `<g class="b3-item" data-b3-item="${esc(i.id)}" data-depth="${i.depth}"><polygon points="${pts(i.faces[0])}" fill="currentColor" fill-opacity="0.3" stroke="currentColor"/>`
+      + `<polygon points="${pts(i.faces[1])}" fill="currentColor" fill-opacity="0.18" stroke="currentColor"/><polygon points="${pts(i.top)}" fill="currentColor" fill-opacity="0.08" stroke="currentColor"/>`
+      + `<text x="${i.labelAt[0]}" y="${i.labelAt[1]}" text-anchor="middle" font-size="8" fill="currentColor">${esc(label)}</text></g>`;
+  }).join('');
+  const tools = '<div class="build-3d-tools"><button type="button" data-action="rotate-view" data-id="left">Rotate left</button> <button type="button" data-action="rotate-view" data-id="right">Rotate right</button> '
+    + `<button type="button" data-action="toggle-build-expand" aria-expanded="${open}">${open ? 'Collapse' : 'Expand'}</button></div>`;
+  const svg = `<svg id="build-3d-svg" viewBox="${model.viewBox}" width="${pct}%" data-turn="${state.viewTurn}" role="img" aria-label="3D view of the room, turned ${state.viewTurn * 90} degrees">`
+    + `<polygon id="b3-floor" points="${pts(model.floor)}" fill="none" stroke="currentColor"/>`
+    + model.walls.map((w, n) => `<polygon class="b3-wall" data-wall="${n}" points="${pts(w)}" fill="none" stroke="currentColor"/>`).join('')
+    + `${shapes}</svg>`;
+  return `${header}<div id="build-3d" data-size="${open ? 'expanded' : 'normal'}" data-pct="${pct}">${tools}${svg}</div>`;
+}
+
 // M2: the Plan step holds the three regions when the room is known. Build and Materials stay empty frames.
 function stepFrames(state, config, plan) {
   return config.steps.map((s) => {
-    const inner = s.id === 'plan' && plan ? planHtml(state, plan) : `<p class="step-note">${esc(stepNote(s.label))}</p>`;
+    // The Build content is drawn only while Build is the current step; until then (and for Materials) the frame stays the empty placeholder.
+    let inner = `<p class="step-note">${esc(stepNote(s.label))}</p>`;
+    if (s.id === 'plan' && plan) inner = planHtml(state, plan);
+    else if (s.id === 'build' && plan && state.currentStep === 'build') inner = buildHtml(state, plan);
     return `<div class="step-frame" data-step="${esc(s.id)}"${s.id === state.currentStep ? '' : ' hidden'}><h3>${esc(s.label)}</h3>${inner}</div>`;
   }).join('');
 }
@@ -153,19 +209,20 @@ function planHtml(state, plan) {
   const formError = errors.project ? `<p class="form-error" id="err-form" role="alert">${esc(errors.project)}</p>` : '';
   const sampleText = sample ? '<p id="sample-size-note">Sample sizes are fixed. Make your own copy to edit.</p>' : '';
   const props = `<form id="room-form" novalidate aria-label="Room size">${fields}${formError}<p><button type="submit" id="size-save"${sample ? ' disabled' : ''}>Save size</button></p></form>${sampleText}<p id="size-status" role="status">${esc(status)}</p>`;
-  let area = '<p id="plan-waiting">Waiting for size</p>';
-  if (size) {
-    const k = 40;
-    const r2 = (n) => Math.round(n * 100) / 100;
-    const W = r2(size.w * k); const L = r2(size.l * k);
-    area = `<svg id="plan-svg" viewBox="0 0 ${W + 20} ${L + 50}" width="100%" role="img" aria-label="Room plan ${esc(sizeLabel(size))}">`
-      + `<rect id="plan-rect" x="10" y="10" width="${W}" height="${L}" fill="none" stroke="currentColor" stroke-width="2"/>`
-      + `<text id="plan-label" x="${r2((W + 20) / 2)}" y="${r2(L + 35)}" text-anchor="middle" fill="currentColor">${esc(sizeLabel(size))}</text></svg>`;
-  }
+  const scene = getScene(project.id, room);
+  const selected = !sample && size && state.selectedId && scene ? scene.items.find((i) => i.id === state.selectedId) || null : null;
+  const area = size ? planSvg(size, scene, { interactive: !sample, selectedId: selected ? selected.id : null }) : '<p id="plan-waiting">Waiting for size</p>';
+  const controls = selected
+    ? `<div id="item-controls"><p id="item-selected">Selected: ${esc((stickerById(selected.type) || { label: selected.type }).label)}</p>`
+      + '<button type="button" data-action="rotate-item" id="item-rotate">Rotate 90°</button> <button type="button" data-action="delete-item" id="item-delete">Delete</button></div>'
+    : '';
+  const stickers = sample ? '<p id="stickers-note">Sample project. Make my own copy to edit.</p>'
+    : (!size ? '<p id="stickers-note">Set the room size first</p>'
+      : `<ul id="sticker-list">${stickersFor(room).map((st) => `<li><button type="button" class="sticker" data-sticker="${esc(st.id)}" data-action="add-sticker" data-id="${esc(st.id)}">${esc(st.label)}</button></li>`).join('')}</ul>`);
   return `${roomSwitch}<div class="plan-regions" id="plan-regions">`
-    + panel('left', 'stickers', 'Stickers', '<div id="stickers-empty" data-placeholder="empty"></div>')
+    + panel('left', 'stickers', 'Stickers', `${stickers}<div id="stickers-empty" data-placeholder="empty"></div>`)
     + `<section data-region="plan2d" aria-label="2D plan"><div id="plan2d-body">${area}</div></section>`
-    + panel('right', 'properties', 'Room properties', props)
+    + panel('right', 'properties', 'Room properties', props + controls)
     + '</div>';
 }
 
