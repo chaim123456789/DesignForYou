@@ -1,7 +1,8 @@
 // B2 config. The ribbon tabs and the steps come from two plain JSON files (docs/config/ribbon.json and steps.json), read as JSON modules,
 // not as web requests. Rename or add entries there; no name is written anywhere else (rule 7).
-import ribbonRaw from '../config/ribbon.json?v=C4' with { type: 'json' };
-import stepsRaw from '../config/steps.json?v=C4' with { type: 'json' };
+import ribbonRaw from '../config/ribbon.json?v=C6' with { type: 'json' };
+import buildViewRaw from '../config/build-view.json?v=C6' with { type: 'json' };
+import stepsRaw from '../config/steps.json?v=C6' with { type: 'json' };
 
 const clean = (list) => (Array.isArray(list) ? list : []).filter((e) => e && typeof e.id === 'string' && e.id && typeof e.label === 'string');
 
@@ -16,3 +17,7 @@ export function buildConfig(rawRibbon, rawSteps) {
 }
 
 export const CONFIG = buildConfig(ribbonRaw, stepsRaw);
+
+// M3 Build view: how large the 3D view is, as a percentage (docs/config/build-view.json). Anything that is not a number from 10 to 100 falls back to the first value.
+const pct = (v, fallback) => (typeof v === 'number' && v >= 10 && v <= 100 ? v : fallback);
+export const BUILD_VIEW = { normal: pct(buildViewRaw && buildViewRaw.normal, 40), expanded: pct(buildViewRaw && buildViewRaw.expanded, 65) };

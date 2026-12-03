@@ -1,3 +1,5 @@
+import sampleScenesRaw from '../config/sample-scenes.json?v=C6' with { type: 'json' };
+
 // B1 shell data. Plain lists, so later categories can change them without touching the screens (rule 7).
 // Workspace boxes are region names only. No ribbon tab, step or agent is named here.
 export const PROJECTS = [
@@ -48,3 +50,12 @@ export const WORKSPACE_BOXES = [
   { id: 'chat', label: 'Chat' },
   { id: 'libraries', label: 'Libraries' },
 ];
+
+// M3: the preset scene of each sample room (docs/config/sample-scenes.json). Read-only static data. sample-living uses the Apartment living scene.
+export function sampleScene(id, room) {
+  const key = id === SAMPLE.id ? 'apartment' : id;
+  const scene = sampleScenesRaw[key] && sampleScenesRaw[key][room];
+  const entry = id === SAMPLE.id ? SAMPLE : PROJECTS.find((p) => p.id === id);
+  if (!scene || !entry || !entry.rooms.includes(room)) return null;
+  return { ...scene, items: scene.items.map((i) => ({ ...i })) };
+}

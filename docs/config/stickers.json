@@ -1,0 +1,146 @@
+[
+  {
+    "id": "sofa",
+    "label": "Sofa",
+    "rooms": [
+      "living"
+    ],
+    "w": 2.0,
+    "d": 0.9,
+    "h": 0.8,
+    "shape": "box"
+  },
+  {
+    "id": "armchair",
+    "label": "Armchair",
+    "rooms": [
+      "living"
+    ],
+    "w": 0.9,
+    "d": 0.9,
+    "h": 0.8,
+    "shape": "box"
+  },
+  {
+    "id": "coffee-table",
+    "label": "Coffee table",
+    "rooms": [
+      "living"
+    ],
+    "w": 1.1,
+    "d": 0.6,
+    "h": 0.4,
+    "shape": "box"
+  },
+  {
+    "id": "tv-unit",
+    "label": "TV unit",
+    "rooms": [
+      "living"
+    ],
+    "w": 1.6,
+    "d": 0.4,
+    "h": 0.5,
+    "shape": "box"
+  },
+  {
+    "id": "rug",
+    "label": "Rug",
+    "rooms": [
+      "living",
+      "bedroom"
+    ],
+    "w": 2.0,
+    "d": 1.4,
+    "h": 0.02,
+    "shape": "box"
+  },
+  {
+    "id": "floor-lamp",
+    "label": "Floor lamp",
+    "rooms": [
+      "living"
+    ],
+    "w": 0.4,
+    "d": 0.4,
+    "h": 1.6,
+    "shape": "box"
+  },
+  {
+    "id": "bookshelf",
+    "label": "Bookshelf",
+    "rooms": [
+      "living"
+    ],
+    "w": 0.9,
+    "d": 0.35,
+    "h": 1.9,
+    "shape": "box"
+  },
+  {
+    "id": "double-bed",
+    "label": "Double bed",
+    "rooms": [
+      "bedroom"
+    ],
+    "w": 1.6,
+    "d": 2.0,
+    "h": 0.5,
+    "shape": "box"
+  },
+  {
+    "id": "bedside-table",
+    "label": "Bedside table",
+    "rooms": [
+      "bedroom"
+    ],
+    "w": 0.45,
+    "d": 0.4,
+    "h": 0.5,
+    "shape": "box"
+  },
+  {
+    "id": "wardrobe",
+    "label": "Wardrobe",
+    "rooms": [
+      "bedroom"
+    ],
+    "w": 1.8,
+    "d": 0.6,
+    "h": 2.1,
+    "shape": "box"
+  },
+  {
+    "id": "desk",
+    "label": "Desk",
+    "rooms": [
+      "bedroom"
+    ],
+    "w": 1.2,
+    "d": 0.6,
+    "h": 0.75,
+    "shape": "box"
+  },
+  {
+    "id": "chair",
+    "label": "Chair",
+    "rooms": [
+      "bedroom"
+    ],
+    "w": 0.5,
+    "d": 0.5,
+    "h": 0.9,
+    "shape": "box"
+  },
+  {
+    "id": "dresser",
+    "label": "Dresser",
+    "rooms": [
+      "bedroom"
+    ],
+    "w": 1.2,
+    "d": 0.5,
+    "h": 0.85,
+    "shape": "box"
+  }
+]

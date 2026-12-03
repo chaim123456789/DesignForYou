@@ -1,10 +1,11 @@
 // C2 project store: create, list, get, remove. Projects live in this browser only (localStorage, key dfy.projects.v1).
 // Every storage access is wrapped in try/catch. When storage is missing or refuses, the store keeps the list in memory and nothing crashes.
-// A project is { id, name, rooms, createdAt, scenes, roomSizes }. scenes is an empty object here; a later task owns what goes in it.
+// A project is { id, name, rooms, createdAt, scenes, roomSizes }. scenes is { living: scene, bedroom: scene } (see scene.js); a room with no scene yet has none.
 // roomSizes is { living: { w, l, h }, bedroom: { ... } } in metres, one entry per room once a size is saved. No outside connections.
 export const STORAGE_KEY = 'dfy.projects.v1';
-import { PROJECTS, isSampleId, sampleSize } from './data.js?v=C4';
-import { validateSize, cleanSize } from './room-size.js?v=C4';
+import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C6';
+import { validateSize, cleanSize } from './room-size.js?v=C6';
+import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C6';
 
 export const ROOM_IDS = ['living', 'bedroom'];
 export const NAME_MAX = 60;
@@ -33,14 +34,22 @@ export function validate(input) {
 const wellFormed = (p) => p && typeof p === 'object' && typeof p.id === 'string' && /^[a-z0-9-]{1,40}$/.test(p.id) && !RESERVED_IDS.includes(p.id)
   && typeof p.name === 'string' && p.name.trim() !== '' && Array.isArray(p.rooms) && p.rooms.length > 0 && p.rooms.every((r) => ROOM_IDS.includes(r));
 
-const clean = (p) => ({
-  id: p.id,
-  name: p.name,
-  rooms: ROOM_IDS.filter((r) => p.rooms.includes(r)),
-  createdAt: typeof p.createdAt === 'string' ? p.createdAt : '',
-  scenes: p.scenes && typeof p.scenes === 'object' && !Array.isArray(p.scenes) ? p.scenes : {},
-  roomSizes: cleanSizes(p.roomSizes, p.rooms),
-});
+function clean(p) {
+  const rooms = ROOM_IDS.filter((r) => p.rooms.includes(r));
+  const roomSizes = cleanSizes(p.roomSizes, p.rooms);
+  return { id: p.id, name: p.name, rooms, createdAt: typeof p.createdAt === 'string' ? p.createdAt : '', scenes: cleanScenes(p.scenes, rooms, roomSizes), roomSizes };
+}
+
+// M3: keeps only the scenes that pass validateScene against the room's saved size, for rooms the project has.
+function cleanScenes(scenes, rooms, roomSizes) {
+  const out = {};
+  if (!scenes || typeof scenes !== 'object' || Array.isArray(scenes)) return out;
+  for (const r of SCENE_ROOMS) {
+    const scene = scenes[r];
+    if (rooms.includes(r) && scene && scene.room === r && validateScene(scene, roomSizes[r] || null).ok) out[r] = JSON.parse(JSON.stringify(scene));
+  }
+  return out;
+}
 
 // Keeps only the sizes that pass the room limits and belong to a room the project has.
 function cleanSizes(sizes, rooms) {
@@ -53,7 +62,7 @@ function cleanSizes(sizes, rooms) {
   return out;
 }
 
-const copy = (p) => ({ ...p, rooms: [...p.rooms], scenes: { ...p.scenes }, roomSizes: Object.fromEntries(Object.entries(p.roomSizes || {}).map(([k, v]) => [k, { ...v }])) });
+const copy = (p) => ({ ...p, rooms: [...p.rooms], scenes: JSON.parse(JSON.stringify(p.scenes || {})), roomSizes: Object.fromEntries(Object.entries(p.roomSizes || {}).map(([k, v]) => [k, { ...v }])) });
 
 function browserStorage() {
   try { return globalThis.localStorage || null; } catch { return null; }
@@ -126,16 +135,53 @@ export function createStore(storage = browserStorage(), options = {}) {
       if (!ROOM_IDS.includes(room) || !found.rooms.includes(room)) return { ok: false, errors: { project: 'This project does not have that room.' } };
       const check = validateSize(input);
       if (!check.ok) return { ok: false, errors: check.errors };
-      write(list.map((p) => (p.id === id ? { ...p, roomSizes: { ...p.roomSizes, [room]: check.value } } : p)));
+      // M3: items that fall outside the new size are moved inside. An item bigger than the new room stops the save.
+      const scene = found.scenes && found.scenes[room];
+      const moved = scene ? clampScene(scene, check.value) : null;
+      if (moved && !moved.ok) return { ok: false, errors: { project: 'An item is bigger than this room size. Delete it or choose a bigger size.' } };
+      const scenes = moved ? { ...found.scenes, [room]: moved.scene } : found.scenes;
+      write(list.map((p) => (p.id === id ? { ...p, roomSizes: { ...p.roomSizes, [room]: check.value }, scenes } : p)));
       return { ok: true, size: { ...check.value } };
     },
-    // M2: "Make my own copy" of Apartment or Villa. A new stored project named "Copy of <name>" with the same rooms and sizes, empty scenes.
+    // M3: the scene of one room. A sample gives its preset scene (a copy). A stored project gives its scene, or an empty one. Unknown project or room: null.
+    getScene(id, room) {
+      if (typeof id !== 'string' || !SCENE_ROOMS.includes(room)) return null;
+      if (isSampleId(id)) return sampleScene(id, room);
+      const found = read().find((p) => p.id === id);
+      if (!found || !found.rooms.includes(room)) return null;
+      return found.scenes && found.scenes[room] ? JSON.parse(JSON.stringify(found.scenes[room])) : emptyScene(room);
+    },
+    // M3: the ONE way to change a scene (so a later Undo can hook in: options.onSceneChange gets { projectId, room, before, after } after every saved change).
+    // fn gets a copy of the scene and returns the new scene, or null for "no change". The result must pass validateScene for the saved room size, or nothing is saved.
+    // Returns { ok: true, scene, changed } or { ok: false, errors: { project } }.
+    updateScene(id, room, fn) {
+      if (typeof id === 'string' && isSampleId(id)) return { ok: false, errors: { project: 'Sample sizes are fixed. Make your own copy to edit.' } };
+      const list = read();
+      const found = typeof id === 'string' ? list.find((p) => p.id === id) : null;
+      if (!found) return { ok: false, errors: { project: 'Project not found.' } };
+      if (!SCENE_ROOMS.includes(room) || !found.rooms.includes(room)) return { ok: false, errors: { project: 'This project does not have that room.' } };
+      const size = found.roomSizes && found.roomSizes[room] ? found.roomSizes[room] : null;
+      if (!size) return { ok: false, errors: { project: 'Set the room size first.' } };
+      const before = found.scenes && found.scenes[room] ? JSON.parse(JSON.stringify(found.scenes[room])) : emptyScene(room);
+      let after = typeof fn === 'function' ? fn(JSON.parse(JSON.stringify(before))) : null;
+      if (!after) return { ok: true, scene: before, changed: false };
+      after = JSON.parse(JSON.stringify(after));
+      const check = validateScene(after, size);
+      if (!check.ok || after.room !== room) return { ok: false, errors: { project: `The change was not saved: ${check.errors[0] || 'wrong room'}` } };
+      write(list.map((p) => (p.id === id ? { ...p, scenes: { ...p.scenes, [room]: after } } : p)));
+      if (typeof options.onSceneChange === 'function') { try { options.onSceneChange({ projectId: id, room, before, after: JSON.parse(JSON.stringify(after)) }); } catch { /* a hook must never break saving */ } }
+      return { ok: true, scene: after, changed: true };
+    },
+    // M2: "Make my own copy" of Apartment or Villa. A new stored project named "Copy of <name>" with the same rooms and sizes. M3: and the same scenes.
     copySample(sampleId) {
       const sample = PROJECTS.find((p) => p.id === sampleId);
       if (!sample) return { ok: false, errors: { project: 'Sample not found.' } };
       const made = this.create({ name: `Copy of ${sample.name}`, rooms: sample.rooms });
       if (!made.ok) return made;
-      for (const room of sample.rooms) this.setRoomSize(made.project.id, room, sample.roomSizes[room]);
+      for (const room of sample.rooms) {
+        this.setRoomSize(made.project.id, room, sample.roomSizes[room]);
+        this.updateScene(made.project.id, room, () => sampleScene(sample.id, room));
+      }
       return { ok: true, project: this.get(made.project.id) };
     },
     // Returns true when a stored project was removed. The sample and any unknown id return false.
@@ -157,5 +203,7 @@ export const get = (id) => store.get(id);
 export const remove = (id) => store.remove(id);
 export const getRoomSize = (id, room) => store.getRoomSize(id, room);
 export const setRoomSize = (id, room, input) => store.setRoomSize(id, room, input);
+export const getScene = (id, room) => store.getScene(id, room);
+export const updateScene = (id, room, fn) => store.updateScene(id, room, fn);
 export const copySample = (sampleId) => store.copySample(sampleId);
 export const inMemory = () => store.inMemory;

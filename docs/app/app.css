@@ -121,6 +121,9 @@ html { scroll-behavior: smooth; }
 :root[data-reduce-motion="yes"] *, :root[data-reduce-motion="yes"] *::before, :root[data-reduce-motion="yes"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 :root[data-reduce-motion="yes"] .app-card:hover { transform: none; }
 
+/* M3: pointer drag must reach the page on touch screens, so the draggable parts opt out of scrolling and text selection. Nothing else. */
+.sticker, .plan-item, #build-3d-svg { touch-action: none; user-select: none; }
+
 /* M2: the three Plan regions sit side by side. Layout only; no look. */
 .plan-regions { display: flex; gap: var(--space-3); align-items: flex-start; }
 .plan-regions > [data-region] { flex: 0 1 auto; min-width: 0; }

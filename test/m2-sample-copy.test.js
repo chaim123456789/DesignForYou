@@ -2,16 +2,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import * as store from '../docs/app/project-store.js?v=C4';
-import { PROJECTS } from '../docs/app/data.js?v=C4';
-import { screenHtml } from '../docs/app/views.js?v=C4';
+import * as store from '../docs/app/project-store.js?v=C6';
+import { PROJECTS, sampleScene } from '../docs/app/data.js?v=C6';
+import { screenHtml } from '../docs/app/views.js?v=C6';
 
 test('each_sample_has_a_copy_button', () => {
   const html = screenHtml({ name: 'projects' });
   for (const id of ['apartment', 'villa']) assert.ok(html.includes(`data-act="copy-sample" data-id="${id}"`) && html.includes('>Make my own copy</button>'), id);
 });
 
-test('copy_has_the_new_name_rooms_sizes_and_empty_scenes', () => {
+test('copy_has_the_new_name_rooms_sizes_and_the_sample_scenes', () => {
   for (const sample of PROJECTS) {
     const made = store.copySample(sample.id);
     assert.equal(made.ok, true);
@@ -19,7 +19,9 @@ test('copy_has_the_new_name_rooms_sizes_and_empty_scenes', () => {
     assert.equal(p.name, `Copy of ${sample.name}`);
     assert.deepEqual(p.rooms, sample.rooms);
     assert.deepEqual(p.roomSizes, sample.roomSizes);
-    assert.deepEqual(p.scenes, {});
+    // M3: the copy also gets the sample's scenes (this assertion used to expect empty scenes).
+    assert.deepEqual(Object.keys(p.scenes), sample.rooms);
+    for (const room of sample.rooms) assert.deepEqual(p.scenes[room], sampleScene(sample.id, room));
     assert.ok(!['apartment', 'villa', 'sample-living'].includes(p.id));
     assert.deepEqual(store.get(p.id), p);
     store.remove(p.id);
