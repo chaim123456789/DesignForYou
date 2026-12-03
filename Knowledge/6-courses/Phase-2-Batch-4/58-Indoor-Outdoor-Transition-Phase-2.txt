@@ -1,0 +1,355 @@
+PHASE 2 — BATCH 4 — CATEGORY 58: INDOOR–OUTDOOR TRANSITION
+==============================================================
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section verified: "## 58. Indoor–Outdoor Transition" — exactly 12 skills, 5 subcategories, as counted in the map. Count matches (12/12).
+Research date: 2026-12-03
+Note on File 05: NOT used. No Meta AI used. All resources are official provider / publisher / university / professional-body pages. No pirated downloads, no torrents, no Sci-Hub / LibGen / z-library.
+Link-check note: 4 links returned a fetcher rate-limit (429) when checked and were NOT re-tried; they are marked UNCONFIRMED — blocked to fetcher, NOT dead. No guessed replacement links were used.
+
+THE 12 PHASE 1 SKILLS (exact titles from the map)
+---------------------------------------------------
+Subcategory: Prospect–Refuge
+1. Indoor–outdoor transition — open vs enclosed link
+2. Prospect & refuge in the garden
+Subcategory: Thresholds & Doors
+3. Threshold design — the moment of transition
+4. Sliding, folding & lift-and-slide doors
+5. Pivot doors & statement garden doors
+Subcategory: Level Thresholds & Floors
+6. Level thresholds & step-free transitions
+7. Floor continuity inside–out
+8. Compression & expansion at the threshold
+Subcategory: Sightlines, Daylight & View
+9. Sightlines from inside to outside
+Subcategory: Transitional Spaces
+10. Transitional spaces — porches, verandas, loggias, courtyards
+11. Courtyard design — enclosed outdoor rooms
+12. Daylight & view from the threshold
+
+================================================================
+RESOURCES
+================================================================
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Space and enclosure — ARCH-100 Lesson 6 (HSM University)
+Type: Course
+Platform / Publisher: HSM University (free online architecture design studio course)
+Link: https://www.hsmuniversity.org/us/course/arch-100-design-studio-i-foundations/lesson-6-space-and-enclosure
+Price: Free (lesson page openly readable; no price shown on page)
+Level: Beginner (ARCH-100 is the Foundations design studio course)
+Link check (text fetcher): FOUND — full lesson text read 2026-12-03; covers degrees of enclosure, prospect and refuge, and a worked bench problem
+Covers these Phase 1 skills: Indoor–outdoor transition — open vs enclosed link; Prospect & refuge in the garden
+What it teaches (5 bullets, from the resource's own page/text only):
+- Enclosure is a dial, not on/off: adding walls, then a roof, moves a space from fully open to fully closed, and the most comfortable places are often partly enclosed, with protection behind and a view ahead.
+- Jay Appleton's prospect and refuge (1975): people like places where they can see without being seen — window seats, porches, alcoves, booths and benches with backs to a hedge all offer refuge with prospect, and people choose them first.
+- Where openings sit matters more than their size: a corner opening dissolves the corner, a centred opening frames a view like a picture, a ribbon window gives a panorama, a clerestory brings in light and sky without views out.
+- Width-to-height ratio is a quick guide to how enclosed a space feels: ratio of 1 or less feels strongly enclosed, up to 2 well defined, up to 4 loosely defined, wider feels open.
+- A worked fix for an unused bench: diagnose prospect without refuge (back exposed), then add a low wall or hedge about 1.2 m high behind it in a shallow U, add an overhead plane (tree or canopy), and keep the front fully open toward the view.
+What our agent must learn from it: Enclosure is a spectrum the agent must tune, not a binary open/closed choice, and the prospect–refuge rule (protected back, open view ahead) is the test for whether a seat, porch or garden spot will actually be used. It must place garden seating with shelter behind and above and a clear view in front, and judge enclosure with the width-to-height ratio.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: The Experience of Landscape, by Jay Appleton (1975; revised edition 1996)
+Type: Book
+Platform / Publisher: John Wiley & Sons (book page consulted via the Urban Design Group's Urban Design Library, a professional-body library record)
+Link: https://www.udg.org.uk/publications/udlibrary/experience-landscape
+Price: Price not listed on page (published book — buy from publisher/bookseller; first published Wiley 1975, revised edition 1996)
+Level: Advanced (academic text; described on the page as research-based, applied by built-environment professionals)
+Link check (text fetcher): FOUND — full Urban Design Group library entry read 2026-12-03, summarising the book chapter by chapter
+Covers these Phase 1 skills: Indoor–outdoor transition — open vs enclosed link; Prospect & refuge in the garden
+What it teaches (5 bullets, from the resource's own page/text only):
+- Our evolutionary history has hardwired us to identify and react emotionally to landscapes: we prefer places whose features signal conditions favourable to survival.
+- Habitat theory: pleasurable sensations in a place come from environmental conditions favourable for biological survival, recognised as symbolism passed between generations.
+- Prospect–refuge theory: people favour a position with an opportunity to have a view (prospect) while located in a safe position (refuge); Appleton splits these into direct and indirect prospects, hazards, and various types of natural or artificial refuges.
+- The book sets up levels of symbolism for analysing landscape in prospect–refuge terms, including surfaces, light and darkness, changing scale, varying movement and hazard symbolism.
+- The later chapters apply prospect–refuge theory in practice within landscape design, architecture and urban design, and test it against site-specific case studies of places humans consider beautiful.
+What our agent must learn from it: This is the source theory behind the whole prospect–refuge skill group: the agent must justify every open-vs-enclosed decision and every garden seat placement in terms of prospect (what can be seen) and refuge (where the sitter is protected), including indirect prospects and hazards, rather than by taste alone. It is the academic grounding for skills 1 and 2.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: "Tintern" and Appleton's Prospect-Refuge Theory — notes by David Miall (University of Alberta)
+Type: Paper (university course notes summarising Appleton, The Experience of Landscape, Wiley 1975)
+Platform / Publisher: University of Alberta (sites.ualberta.ca)
+Link: https://sites.ualberta.ca/~dmiall/Tintern07/TinternRev/Prospect.htm
+Price: Free (university notes page, openly readable)
+Level: Level not stated (university course notes)
+Link check (text fetcher): FOUND — full notes page read 2026-12-03, with direct Appleton quotations and page numbers
+Covers these Phase 1 skills: Indoor–outdoor transition — open vs enclosed link; Prospect & refuge in the garden
+What it teaches (5 bullets, from the resource's own page/text only):
+- Prospect–refuge in Appleton's own words (p. 73): "Where he has an unimpeded opportunity to see we can call it a prospect. Where he has an opportunity to hide, a refuge" — seeing and hiding are both important to survival.
+- Types of prospect: the panorama (wide view), the vista (restricted by margins, usually defined by vertical boundaries, and may be horizontal, e.g. under trees or from a cave entrance), and indirect prospects such as secondary panoramas and deflected or offset secondary vistas.
+- Hazards give prospect and refuge their meaning as defence: abolishing hazard altogether deprives prospect and refuge of their roles; hazards include animate, inanimate (weather, water, fire, cliffs), impediments and deficiency.
+- Refuges are classified by function (hides / shelters), origin (natural / artificial), material (earth, vegetation, mist) and accessibility; surfaces matter too — convex surfaces suggest prospect, concave suggest refuge.
+- Locomotion and magnets: the eye fits visible components together into imaginary paths (e.g. a drive dipping out of sight suggests a continuous channel forward), and the eye is attracted to "magnets" — magnetic points, lines or areas.
+What our agent must learn from it: The agent must work with the full vocabulary, not just the slogan: panorama vs vista vs deflected/offset secondary vista, refuge by function/origin/material, and hazard as the ingredient that makes prospect and refuge meaningful. It must also design for movement and eye-magnets, so a garden view unfolds along a path rather than sitting static.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: How to Use Sightlines to Make Your Garden Feel Bigger (Love Your Landscape)
+Type: Course (online guide/article)
+Platform / Publisher: Love Your Landscape (loveyourlandscape.org)
+Link: https://www.loveyourlandscape.org/expert-advice/landscaping-essentials/trending-now/how-to-use-sightlines-to-make-your-garden-feel-bigger/
+Price: Free (article; no price shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher returned a 429 rate-limit on 2026-12-03 and the check was not retried; the page was found in search with matching content, but it is NOT confirmed dead
+Covers these Phase 1 skills: Prospect & refuge in the garden; Sightlines from inside to outside
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Not confirmed from a full page read — treat as an unverified lead only. The search-visible summary indicates it covers lining up garden views with windows and placing focal points on sightlines from inside the house, which would support skills 2 and 9 if verified in a later live-browser pass.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Thresholds and openings — ARCH-101 Lesson 6 (HSM University)
+Type: Course
+Platform / Publisher: HSM University (free online architecture design studio course)
+Link: https://www.hsmuniversity.org/us/course/arch-101-design-studio-ii-space-and-form/lesson-6-thresholds-and-openings
+Price: Free (lesson page openly readable; no price shown on page)
+Level: Level not stated on page (ARCH-101, second design studio course)
+Link check (text fetcher): FOUND — full lesson text read 2026-12-03; covers thresholds, entrance sequences, level thresholds, framing the view and the genkan precedent
+Covers these Phase 1 skills: Threshold design — the moment of transition; Level thresholds & step-free transitions; Sightlines from inside to outside; Transitional spaces — porches, verandas, loggias, courtyards; Daylight & view from the threshold
+What it teaches (5 bullets, from the resource's own page/text only):
+- A threshold is any place of transition between one condition and another — outside to inside, public to private, light to dark, noise to quiet, cold to warm — and can be a single line (a door) or a sequence of spaces (gate, path, porch, door, vestibule, hall).
+- Alexander's entrance transition: a change of light, level, direction, surface or view on the way into a house helps people leave the outside world behind and arrive; houses without it feel abrupt and exposed.
+- Level entries: a zero-step entry has the outside landing, door sill and inside floor at the same level; in cold climates slope the path up to a roofed landing and use a low-profile sill with a drainage channel or grate just outside it.
+- Framing the view: a window chooses what is seen, like composing a photograph — a low window with a high head shows mostly sky, a window with a low head shows mostly ground, a view at the end of a long room or through a deep opening gains intensity, a glimpse through a narrow slot makes you want to see more.
+- The genkan precedent: in Japanese houses the genkan is a small lowered entry paved with stone or tile where shoes are removed before stepping up onto wood or tatami — it marks the dirty-outside / clean-inside boundary clearly and is also a social space.
+What our agent must learn from it: This is the core teaching resource for the whole category: the agent must design the threshold as a sequence of small changes (turn, shade, rise, roof, warmth, view), never as a single door in a wall, and must combine the spatial idea (decompression) with the construction detail (level entry, sill, drainage, porch roof). It must also frame views deliberately from each seat and doorway, saving the full view and giving a first glimpse at the threshold.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Architecture & Thresholds (MIT course 4.s15, Spring 2026, J. Yolande Daniels)
+Type: Course
+Platform / Publisher: MIT Department of Architecture (architecture.mit.edu)
+Link: https://architecture.mit.edu/classes/special-subject-design-architecture-details-thresholds
+Price: Price not listed on page (MIT degree course, not a paid short course)
+Level: Level not stated (MIT architecture studio course)
+Link check (text fetcher): FOUND — full MIT course description read 2026-12-03
+Covers these Phase 1 skills: Threshold design — the moment of transition; Transitional spaces — porches, verandas, loggias, courtyards
+What it teaches (5 bullets, from the resource's own page/text only):
+- The course explores the architectural design potential of entries and exits — liminal and in-between spaces — through architectural detailing and construction mock-ups.
+- Each student selects a building threshold from a project they previously designed and produces 5–10 new threshold variations from it, each a detailed study of select architectural precedents.
+- The threshold is "on the verge of" — both an opening to and a closure of, holding the space between two conditions — illustrated by Marcel Duchamp's door at 11 rue Larrey (1927).
+- Students design and detail openings in response to atmospheres, spaces and inhabitants, approaching each design through a different tectonic lens, without redesigning the whole building — only the threshold.
+- Architectural precedents are drawn from GA Detail, Global Architecture and El Croquis, and where possible detailed vernacular and traditional African, Islamic, Japanese and European examples.
+What our agent must learn from it: The agent must treat the threshold as a design object in its own right, worth many variations rather than one default door, and judge each variation by atmosphere and inhabitant, not just by function. It must also draw on a wide precedent bank (including vernacular and Japanese examples) instead of repeating one door type.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Entrance Transition (Pattern 112) — A Pattern Language, by Christopher Alexander et al. (Oxford University Press, 1977, p. 548)
+Type: Book (pattern text reproduced on the patternlanguage.cc reference site, with full book citation)
+Platform / Publisher: patternlanguage.cc (reference site for the OUP book)
+Link: https://patternlanguage.cc/Patterns/Entrance-Transition-(112)
+Price: Free to read on this page; the book itself is a paid publication (Oxford University Press, 1977) — price not listed on the page
+Level: Level not stated
+Link check (text fetcher): FOUND — full pattern text read 2026-12-03
+Covers these Phase 1 skills: Threshold design — the moment of transition; Daylight & view from the threshold
+What it teaches (5 bullets, from the resource's own page/text only):
+- Problem: buildings, especially houses, with a graceful transition between the street and the inside are more tranquil than those which open directly off the street.
+- Solution: make a transition space between the street and the front door, bring the connecting path through it, and mark it with a change of light, a change of sound, a change of direction, a change of surface, a change of level, perhaps gateways making a change of enclosure, and above all a change of view.
+- Every entrance creates a transition between the "outside" (the public world) and some less public inner world, and the pattern elaborates the transition that entrances and gardens generate.
+- Emphasise the momentary view that marks the transition with a glimpse of a distant place (Zen View, pattern 134); mark the entrance with a gateway or garden gate (Garden Wall, 173).
+- Emphasise the change of light (Tapestry of Light and Dark, 135; Trellised Walk, 174); the transition runs right up to the front door and the entrance room, and marks the beginning of the Intimacy Gradient (127).
+What our agent must learn from it: The agent must build every threshold as a real, physical transition space marked by at least several changes at once — light, sound, direction, surface, level, enclosure and above all view — and must place a "momentary view" (a glimpse of something distant) at the moment of transition, so the change of view does the psychological work of arriving.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Movement and sequence — ARCH-100 Lesson 7 (HSM University)
+Type: Course
+Platform / Publisher: HSM University (free online architecture design studio course)
+Link: https://www.hsmuniversity.org/us/course/arch-100-design-studio-i-foundations/lesson-7-movement-and-sequence
+Price: Free (lesson page openly readable; no price shown on page)
+Level: Beginner (ARCH-100 is the Foundations design studio course)
+Link check (text fetcher): FOUND — full lesson text read 2026-12-03; covers approach, thresholds, compression and release, circulation and the promenade architecturale
+Covers these Phase 1 skills: Compression & expansion at the threshold; Threshold design — the moment of transition; Sightlines from inside to outside
+What it teaches (5 bullets, from the resource's own page/text only):
+- Architecture is experienced in motion: the order in which spaces are encountered, and what happens between them, is as much part of design as the spaces themselves.
+- Compression and release: moving people from a small, low, dark space into a large, tall, bright one makes the second space feel even bigger — Frank Lloyd Wright used low, narrow entries (ceilings sometimes under 2 m) so stepping into the living room felt like release; Gothic cathedrals do the same with a low entry under the organ loft opening into the soaring nave.
+- Thresholds are not just doors but small sequences of their own: a porch, a vestibule, a step down into a sunken living room, a change from stone to wood, or a short dim passage before a bright room all mark the transition and let people adjust.
+- Le Corbusier's promenade architecturale: a planned sequence of views through a building, as at Villa Savoye (1928–1931), where a ramp rises from the entrance hall to the living floor and roof garden, unfolding the house in a carefully composed series of views.
+- Serial vision (after Gordon Cullen): study a sequence with six to ten small perspective sketches in order, like a comic strip, each with a small plan showing where the person stands and which way they look — this shows how views open and close, how light changes, and where compression, release and arrival fall.
+What our agent must learn from it: The agent must design compression deliberately — a low, narrow threshold opening into a wide garden view — and test it as a sequence of views (serial vision), not as a single plan. The threshold's job is to slow people down and make the garden feel bigger, so the agent must control width, height, light and view in order along the route.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: An Architect's Guide To Level Thresholds (Architizer Journal, by Aida Rodriguez-Vega)
+Type: Course (technical guide/article)
+Platform / Publisher: Architizer Journal (architizer.com)
+Link: https://architizer.com/blog/practice/details/architects-guide-to-level-thresholds/
+Price: Free (article; no price shown)
+Level: Level not stated
+Link check (text fetcher): FOUND — full article text read 2026-12-03, including threshold-drain diagrams and key-points checklists
+Covers these Phase 1 skills: Level thresholds & step-free transitions
+What it teaches (5 bullets, from the resource's own page/text only):
+- An accessible threshold is level or, if raised, no more than 15 mm total height, with a minimum number of upstands and slopes, and any upstands higher than 5 mm chamfered.
+- Level thresholds are a legal requirement for new-build housing in the UK (Building Regulations Part M4(1) and M4(2)): all access to the dwelling must be step free, including entrance, garden and terraces; Part M4(3) applies to 10% of units in larger developments.
+- Door: most manufacturers state whether a system is Part M compliant (step-over of max 15 mm, no upstands over 5 mm); most sliding-door makers provide frames with a completely level base frame, but timber front/rear doors may need special aluminium thresholds.
+- Threshold drainage is a Building Regulations requirement: install a drain between sill and external landscaping, flush with the level floor or hidden under finishes, discharging to a drainage system or soakaway; many door makers supply a threshold drain for their system.
+- Waterproofing and falls: damp-proof membranes should be draped up the door/window frame at the threshold; external finishes must slope away from the drain (landing fall 1:40 to 1:60); the damp-proof course to either side should be at least 150 mm above ground level.
+What our agent must learn from it: The agent must specify level thresholds to the numbers, not to a feeling: max 15 mm total, upstands over 5 mm chamfered, landing fall 1:40–1:60, DPC 150 mm above ground, and a threshold drain as a regulatory requirement. It must also check the door manufacturer's Part M compliance rather than assuming a sliding system is level.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Flush (barrier-free) threshold (mfm architects glossary)
+Type: Course (technical glossary guide)
+Platform / Publisher: mfm architects s.r.o., Bratislava (mfm.sk)
+Link: https://www.mfm.sk/en/glossary/flush-threshold
+Price: Free (glossary page; no price shown)
+Level: Level not stated
+Link check (text fetcher): FOUND — full glossary entry read 2026-12-03, including threshold-type and flooring-material tables
+Covers these Phase 1 skills: Level thresholds & step-free transitions; Floor continuity inside–out; Sliding, folding & lift-and-slide doors
+What it teaches (5 bullets, from the resource's own page/text only):
+- A flush threshold eliminates the raised lip or sill at a floor transition, creating a level or nearly level interface; unlike a raised threshold it cannot shed water by geometry, so it relies on integrated slope, waterproofing and drainage.
+- Five coordinated layers at an exterior door: a sliding or lift-and-slide door system with a low threshold (under 20 mm) and good weather seals; interior screed sloped 1–2% toward the exterior; a continuous waterproof membrane underneath connecting to exterior drainage; exterior slope of 1–2% minimum leading to a channel drain; and a recommended rain screen (awning or canopy).
+- Threshold types: full flush (no interior slope, 1–2% exterior slope, channel drain, sliding/lift-and-slide); bevelled transition (1–2% both sides, perimeter drain); recessed threshold (recessed 50–80 mm, perimeter channel in the recess).
+- Flooring material changes the detail: timber demands a dry subfloor and benefits from recessed thresholds; polished concrete and microcement resist moisture; terrazzo and natural stone need sealing that wraps the threshold edge; a floating floor must never have standing water at the threshold.
+- The most frequent failure is insufficient slope or missing drainage — architects detail flush thresholds assuming door seals suffice alone, and they do not; every flush threshold at an exterior opening needs 1–2% slope leading to a drain, and the detail must extend beyond the door frame to the full opening width.
+What our agent must learn from it: The agent must treat a level threshold as a five-layer system (door + screed slope + membrane + exterior slope + canopy), not as a single product, and must match the detail to the floor material — timber needs recess, stone needs sealed edges. It must never rely on door seals alone, and must check the 15–20 mm step-down for rainwater as part of this system.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Smart Door Systems Explained (ARC Glazing)
+Type: Course (technical guide to manufacturer door systems)
+Platform / Publisher: ARC Glazing, London (arcglazing.co.uk) — installer guide to Smart Architectural Aluminium systems
+Link: https://arcglazing.co.uk/smart-door-systems-explained/
+Price: Free to read; product prices by quote only (page states a fixed price is given after enquiry; no prices listed)
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide text read 2026-12-03, including a performance-at-a-glance table
+Covers these Phase 1 skills: Sliding, folding & lift-and-slide doors
+What it teaches (5 bullets, from the resource's own page/text only):
+- All Smart door systems use thermally broken frame construction — an aluminium profile interrupted by a polyamide thermal barrier that significantly reduces heat transfer compared with non-broken aluminium — and accept double or triple glazing depending on frame depth.
+- Bifold (Visofold 1000): panels fold back on a top-hung track and stack to one or both sides, opening the full width of the aperture; suited to openings from about 1.8 m to approximately 6 m, with 2–7 leaves; U-value from 1.4 W/m²K double glazed, lower with triple glazing; low-profile threshold option available, Part M compliant.
+- Sliding (Visoslide inline, and Alitherm Heritage Slider lift-and-slide): sliding panels need no clear floor space in front, unlike bifolds, so on openings over 5–6 m or where folding panels would obstruct a room, sliding is the more practical option; Visoslide U-value from 1.3 W/m²K, panel heights up to approximately 3 m.
+- Inline vs lift-and-slide: inline panels sit in a fixed track and slide horizontally and are lighter to operate; lift-and-slide panels rise fractionally before moving, compressing the perimeter seals, which improves weathertightness at the closed position and makes lift-and-slide better for exposed elevations or where thermal performance is critical (with a cost premium and slightly different threshold heights).
+- Which system for which application: rear extensions and kitchen-to-garden openings take bifold or sliding (bifold if full opening width is the priority, sliding if stacked panels are awkward); spans over 5–6 m take lift-and-slide or Visoslide, because bifold panels become heavier to operate and header loads increase.
+What our agent must learn from it: The agent must choose between bifold, inline sliding and lift-and-slide by opening width, floor space for stacked panels, exposure and thermal target — not by looks — and must quote the real numbers: U-values from 1.3–1.4 W/m²K, triple glazing where needed, panel heights up to ~3 m, and Part M low-profile thresholds. It must also warn that lift-and-slide costs more and changes threshold height.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Pivot Doors: Everything You Need to Know (Homebuilding & Renovating)
+Type: Course (guide/article)
+Platform / Publisher: Homebuilding & Renovating (homebuilding.co.uk)
+Link: https://www.homebuilding.co.uk/advice/pivot-doors
+Price: Free to read; door prices as listed in the article — large timber-frame pivot door around £400–£500 to install, aluminium pivot doors from around £1,200 per m², steel-framed from £3,000+ per m², Urban Front pivot front doors from £3,250 plus VAT and installation
+Level: Level not stated
+Link check (text fetcher): FOUND — full article text read 2026-12-03 (page crawled 2026-02-09)
+Covers these Phase 1 skills: Pivot doors & statement garden doors
+What it teaches (5 bullets, from the resource's own page/text only):
+- How they work: pivot doors rotate around a pivot at the top and bottom of the door leaf, not on side hinges; the pivots are inset from the side, so when open the aperture is divided along its width, and the doors can open both inwards and outwards but need enough space to do so.
+- Size: pivot doors can be made much larger than standard hinged doors — Urban Front supply doors up to 1,500 mm wide and 3,000 mm tall (minimum 1,000 mm wide to work); offsetting the pivots by a third of the leaf width gives an opening of two thirds of the door's width.
+- The dramatic case: a single large glass pivot door gives uninterrupted views through one pane without mullions or bars, better connection with external space and a large aperture welcoming in light; Nimtim Architects' Cork house uses a large painted timber pivot door to frame garden views and give wide access onto the external patio.
+- The level-threshold link: a level threshold between house and garden blurs the boundary between internal and external space for an "inside-outside" feel, but the flush threshold needs careful detailing and drainage (e.g. a slot drain), because the door leaf sits within an outer frame with brush seals and no overlapping lip to act as a weather barrier.
+- Caution: use care on exposed locations subject to driving rain or high wind loads — pivot doors are not best suited to highly exposed locations; also check Part Q (security), Part M minimum clear opening width of 775 mm for main entrances, and whether a fire rating is needed.
+What our agent must learn from it: The agent must use pivot doors as a statement garden door only where the move is justified — a single large glass panel framing the view, with the pivot offset (about one third) and the swing space planned — and must pair it with a properly drained level threshold and an exposure check. It must never specify a pivot door on a wind-driven-rain elevation without flagging the weather-seal weakness.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Indoor Outdoor Patio Design UK: 5 Moves (2026) (Deavita)
+Type: Course (design guide/article)
+Platform / Publisher: Deavita (deavita.net)
+Link: https://deavita.net/gardening-tips/home-garden/outdoor-spaces/indoor-outdoor-patio-design-5-moves-354174/
+Price: Free (article; no price shown; porcelain paving noted as typically priced per square metre plus fitting)
+Level: Level not stated
+Link check (text fetcher): FOUND — full article text read 2026-12-03, including the five-move comparison table and FAQs
+Covers these Phase 1 skills: Floor continuity inside–out; Sightlines from inside to outside; Daylight & view from the threshold; Level thresholds & step-free transitions
+What it teaches (5 bullets, from the resource's own page/text only):
+- Move 1, matched flooring: run the same stone-effect finish from the living room onto the patio and the floor reads as a single continuous plane — manufacturers build coordinating porcelain ranges with a 10 mm tile indoors and a 20 mm paver outdoors in the same colour and finish; the thin indoor tile is NOT rated for outdoor floor use and will fail in a British winter, while the outdoor slab needs a slip rating of at least R11 and porcelain's near-zero porosity (under 0.5%) resists frost, moss and algae.
+- Match grout colour to the stone (or one tone lighter) so the surface reads as one floor rather than a grid, and dry-lay all slabs before fixing to check cuts, joint spacing and batch match.
+- Move 3, sight lines: position the outdoor sofa or dining table on the same axis as the indoor furniture so the eye runs straight through the glass, and frame a focal point visible from inside (multi-stem tree, small water feature, fire pit) at the far end of the patio — never block the doorway sight line with a bulky parasol base or oversized planter.
+- Move 4, doorway styling: wide-opening glazing (bi-fold or sliding doors thrown fully open) merges the zones, but the non-negotiable is the level — a high threshold or change in floor height at the door reinstates the boundary; match floor levels either side, use a slim transition strip or none, and swap heavy curtains for outdoor-friendly blinds.
+- Move 5, light and textiles: match indoor and outdoor light colour temperature so the patio glows like a lit room after dusk, not a dark garden (cool bright security floodlighting breaks the continuity); carry one accent colour and grouped container plants across the threshold.
+What our agent must learn from it: The agent must achieve floor continuity with the correct paired specification (10 mm indoor tile + 20 mm outdoor paver, same colour/finish, R11 slip rating outdoors, matched grout, dry-laid first) and never claim the same tile can be used both sides. It must align furniture axes and sightlines through the glass to a focal point, keep the threshold level, and match light colour temperature across the doorway.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Indoor and Outdoor Flooring in Ceramic and Porcelain Stoneware (Marazzi)
+Type: Course (manufacturer guide)
+Platform / Publisher: Marazzi (marazzitile.co.uk)
+Link: https://www.marazzitile.co.uk/rooms/indoor-and-outdoor-tiles/page/4/
+Price: Price not listed on page (manufacturer guide; product prices not listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher returned a 429 rate-limit on 2026-12-03 and the check was not retried; the page was found in search with matching content, but it is NOT confirmed dead
+Covers these Phase 1 skills: Floor continuity inside–out
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Not confirmed from a full page read — treat as an unverified lead only. The search-visible summary indicates it covers using a single porcelain stoneware collection indoors and outdoors (same effect and format, different thickness/surface for each side, 20 mm for outdoors, slip resistance outdoors, large formats reducing grout lines), which would support skill 7 if verified in a later live-browser pass. The Deavita guide above already covers skill 7 with a FOUND link.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Planning Outdoor Rooms and Transitions (BuildDesignHub)
+Type: Course (planning guide/article)
+Platform / Publisher: BuildDesignHub (builddesignhub.com)
+Link: https://www.builddesignhub.com/architecture/planning-outdoor-rooms-and-transitions
+Price: Free (guide; no price shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher returned a 429 rate-limit on 2026-12-03 and the check was not retried; the page was found in search with matching content, but it is NOT confirmed dead
+Covers these Phase 1 skills: Transitional spaces — porches, verandas, loggias, courtyards; Sightlines from inside to outside; Floor continuity inside–out; Threshold design — the moment of transition
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Not confirmed from a full page read — treat as an unverified lead only. The search-visible summary indicates it covers outdoor rooms as extensions of the floor plan, threshold design (level changes, opening width, sheltered in-between zones), aligning sightlines from inside to outside and carrying materials across the threshold, which would support skills 3, 7, 9 and 10 if verified in a later live-browser pass. Skills 3, 7, 9 and 10 are already covered by FOUND resources above.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: 9 Design Tips to Enhance Views of Your Garden from Indoors (Houzz UK)
+Type: Course (design guide/article)
+Platform / Publisher: Houzz UK (houzz.co.uk)
+Link: https://www.houzz.co.uk/magazine/9-design-tips-to-enhance-views-of-your-garden-from-indoors-stsetivw-vs~147173976
+Price: Free (article; no price shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher returned a 429 rate-limit on 2026-12-03 and the check was not retried; the page was found in search with matching content, but it is NOT confirmed dead
+Covers these Phase 1 skills: Sightlines from inside to outside; Daylight & view from the threshold
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Not confirmed from a full page read — treat as an unverified lead only. The search-visible summary indicates it covers taking stock of existing sightlines from the most-used rooms, treating windows as picture frames, composing foreground and background, and considering viewing angle (including from upstairs), which would support skills 9 and 12 if verified in a later live-browser pass. Skills 9 and 12 are already covered by FOUND resources above.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: 75 Courtyard Ideas for a Private Outdoor Room (ToGaze)
+Type: Course (design guide/article)
+Platform / Publisher: ToGaze (togaze.com)
+Link: https://togaze.com/courtyard-ideas/
+Price: Free (article; no price shown)
+Level: Level not stated
+Link check (text fetcher): FOUND — article text read 2026-12-03 (first 272 of 471 lines, covering layout, walls, paving and planting sections)
+Covers these Phase 1 skills: Courtyard design — enclosed outdoor rooms; Transitional spaces — porches, verandas, loggias, courtyards
+What it teaches (5 bullets, from the resource's own page/text only):
+- A courtyard is an enclosed open-air space, usually paved, surrounded by walls or by the house on several sides, designed as an outdoor room for sitting, eating, planting and quiet — enclosure is what makes it different from a patio, more private, more sheltered and more room-like, and makes its walls and drainage the design's first concerns.
+- Plan it as a room from the walls in: keep a clear central field and furnish the edges (seating, planting and water at the edges where they frame rather than fill); zone it into a living end and a green end; run a paved spine from door to door where doors face each other.
+- Plan the view from inside the house as the first picture: the courtyard is seen most often through glass, from a chair indoors, so compose that framed view — the far wall, the tree, the water — before any other, and face seating toward the best wall, not the middle.
+- Light falls from above in an enclosed plot: a pale rendered or limewashed wall throws the courtyard's limited daylight back into the plot, and pale paving lifts a shaded plot's light, while dark paving grounds a sun-trap courtyard.
+- Drainage is non-negotiable: an enclosed plot is a bowl, so run a drainage channel where paving meets the walls, falling to a proper drain, and lay every surface to fall gently away from the doors; one focal point (a small tree, a wall fountain, a single urn) beats several competing ideas.
+What our agent must learn from it: The agent must design a courtyard as a walled outdoor room planned from its edges inward, with the indoor view composed first (far wall, tree, water seen through glass), a single focal point, planting and water at the edges, and drainage and light-from-above handled as the governing constraints. It must remember the courtyard is watched all year from indoors, so evergreen structure and the winter view matter.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 12 skills have at least one resource. (0 of 12 with no resource.)
+
+================================================================
+COVERAGE LIST — ALL 12 SKILLS
+================================================================
+1. Indoor–outdoor transition — open vs enclosed link — COVERED (HSM ARCH-100 Lesson 6; Appleton, The Experience of Landscape; UAlberta prospect–refuge notes)
+2. Prospect & refuge in the garden — COVERED (HSM ARCH-100 Lesson 6; UAlberta prospect–refuge notes; Appleton, The Experience of Landscape; Love Your Landscape sightlines guide — UNCONFIRMED)
+3. Threshold design — the moment of transition — COVERED (HSM ARCH-101 Lesson 6; MIT Architecture & Thresholds; Pattern Language 112; HSM ARCH-100 Lesson 7; BuildDesignHub — UNCONFIRMED)
+4. Sliding, folding & lift-and-slide doors — COVERED (ARC Glazing Smart Door Systems; mfm flush threshold glossary)
+5. Pivot doors & statement garden doors — COVERED (Homebuilding pivot doors guide)
+6. Level thresholds & step-free transitions — COVERED (Architizer level thresholds guide; mfm flush threshold glossary; HSM ARCH-101 Lesson 6)
+7. Floor continuity inside–out — COVERED (Deavita 5 Moves; mfm flush threshold glossary; Marazzi indoor/outdoor flooring — UNCONFIRMED; BuildDesignHub — UNCONFIRMED)
+8. Compression & expansion at the threshold — COVERED (HSM ARCH-100 Lesson 7)
+9. Sightlines from inside to outside — COVERED (HSM ARCH-101 Lesson 6; Deavita 5 Moves; HSM ARCH-100 Lesson 7; Love Your Landscape — UNCONFIRMED; Houzz — UNCONFIRMED; BuildDesignHub — UNCONFIRMED)
+10. Transitional spaces — porches, verandas, loggias, courtyards — COVERED (HSM ARCH-101 Lesson 6; MIT Architecture & Thresholds; ToGaze courtyard ideas; BuildDesignHub — UNCONFIRMED)
+11. Courtyard design — enclosed outdoor rooms — COVERED (ToGaze courtyard ideas)
+12. Daylight & view from the threshold — COVERED (HSM ARCH-101 Lesson 6; Pattern Language 112; Deavita 5 Moves; Houzz — UNCONFIRMED)
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://www.hsmuniversity.org/us/course/arch-100-design-studio-i-foundations/lesson-6-space-and-enclosure
+https://www.udg.org.uk/publications/udlibrary/experience-landscape
+https://sites.ualberta.ca/~dmiall/Tintern07/TinternRev/Prospect.htm
+https://www.loveyourlandscape.org/expert-advice/landscaping-essentials/trending-now/how-to-use-sightlines-to-make-your-garden-feel-bigger/
+https://www.hsmuniversity.org/us/course/arch-101-design-studio-ii-space-and-form/lesson-6-thresholds-and-openings
+https://architecture.mit.edu/classes/special-subject-design-architecture-details-thresholds
+https://patternlanguage.cc/Patterns/Entrance-Transition-(112)
+https://www.hsmuniversity.org/us/course/arch-100-design-studio-i-foundations/lesson-7-movement-and-sequence
+https://architizer.com/blog/practice/details/architects-guide-to-level-thresholds/
+https://www.mfm.sk/en/glossary/flush-threshold
+https://arcglazing.co.uk/smart-door-systems-explained/
+https://www.homebuilding.co.uk/advice/pivot-doors
+https://deavita.net/gardening-tips/home-garden/outdoor-spaces/indoor-outdoor-patio-design-5-moves-354174/
+https://www.marazzitile.co.uk/rooms/indoor-and-outdoor-tiles/page/4/
+https://www.builddesignhub.com/architecture/planning-outdoor-rooms-and-transitions
+https://www.houzz.co.uk/magazine/9-design-tips-to-enhance-views-of-your-garden-from-indoors-stsetivw-vs~147173976
+https://togaze.com/courtyard-ideas/
+
+================================================================
+TALLY
+================================================================
+Skills in map: 12. Skills covered: 12. Skills with NO RESOURCE FOUND: 0.
+Resources listed: 17. Unique links: 17.
+Link check (text fetcher): FOUND 13 / NOT FOUND 0 / UNCONFIRMED 4.
+UNCONFIRMED (fetcher 429 rate-limit, not retried, NOT dead): Love Your Landscape sightlines; Marazzi indoor/outdoor flooring; BuildDesignHub outdoor rooms; Houzz garden views. All four were found in search with matching content and are listed as unverified leads; every skill they touch is already covered by a FOUND resource. A later live-browser pass could confirm them.
+No resource, link, price or level was invented. Prices/levels marked "not listed on page" or "Level not stated" are stated as such.

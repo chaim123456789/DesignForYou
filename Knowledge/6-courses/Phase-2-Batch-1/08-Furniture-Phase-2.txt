@@ -1,0 +1,409 @@
+PHASE 2 — BATCH 1 — FURNITURE
+Category: Furniture (08)
+Skill count: 21
+Resource count: 21 (16 FOUND, 0 NOT FOUND, 5 UNCONFIRMED)
+Link tally: FOUND 16 / NOT FOUND 0 / UNCONFIRMED 5
+Date researched: 2026-12-03
+Note on sources: File 05 is DEAD and was NOT used as a source list. Every resource below was found by independent search now. No Meta AI was used. No resource, link, price or level was invented.
+Note on UNCONFIRMED links: 5 links could not be read by the text fetcher because the fetcher returned a rate-limit error (HTTP 429) after repeated checks. UNCONFIRMED means blocked to the fetcher, NOT dead. Those 5 resources are still listed with their links, because search results confirmed the pages exist and what they cover, but their teaching points are marked "Could not verify" and no bullets were invented for them. They need a live-browser check.
+Accuracy flags (read the coverage section too):
+- The exact contract foam-density figure of 35-40 kg/m3 was NOT confirmed in any fetched resource. LSIB Upholstery Padding teaches foam density and resilience in general, but the fetched page gives no kg/m3 figure.
+- The exact dining seat-height figure of 45-48 cm was NOT confirmed in any fetched resource. Studio Matrx Human Dimensions gives seat height about 400-450 mm and seat depth about 400-450 mm, which does not exactly match 45-48 cm height.
+- Dowel joints were NOT explicitly confirmed in any fetched page (mortise-and-tenon and dovetail were). The Fine Joinery Diploma (UNCONFIRMED) is the best bet for dowel joints and needs a live check.
+- BIFMA and fire-safety detail rests on UNCONFIRMED pages (official BIFMA page, IACEA course, Studio198 guide). Live-browser check needed before the agent relies on them.
+
+LINKS TO CHECK LIVE:
+https://www.arts.ac.uk/subjects/3d-design-and-product-design/short-courses/furniture/furniture-design-for-beginners-short-course-csm
+https://www.studiomatrx.org/for-designers/furniture-for-interior-design
+https://www.studiomatrx.org/for-designers/furniture-for-interior-design/human-dimensions
+https://www.studiomatrx.org/for-designers/furniture-for-interior-design/working-on-a-project
+https://www.studiomatrx.org/for-designers/furniture-for-interior-design/off-the-shelf-reuse-bespoke
+https://www.studiomatrx.org/students/furniture-construction-detailing
+https://www.studiomatrx.org/students/interior-design-foundations/proportion-and-scale-interiors
+https://www.studiomatrx.org/students/interior-design/furniture-design
+https://www.domestika.org/en/courses/2074-nordic-furniture-design-with-wood
+https://www.domestika.org/en/courses/1710-interior-design-with-curved-lines
+https://www.domestika.org/en/courses/3992-modern-furniture-design-inspired-by-customer
+https://www.iacea.co/course/interior-materials-lighting-ffe
+https://www.bifma.org/page/StandardsShortDesc
+https://www.studio198.com/blogs/advice/fabric-fire-safety-regulation-guide
+https://www.openlearningcollege.ac/courses/fine-joinery-diploma
+https://www.acsedu.co.uk/courses/building-trades/furniture-making-and-repair-5368.aspx
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=298940&CourseTitle=Masterclass+Certificate+in+Interior+Furniture+Layout&Subject=&Award=
+https://www.oneeducation.org.uk/course/interior-design-space-planning-diamond/
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=266998&CourseTitle=Advanced+Skill+Certificate+in+Upholstery+Padding&Subject=&Award=
+https://www.samgrigginteriors.co.uk/colour-confidence-onlinecourse
+https://library.sharjahart.org/cgi-bin/koha/opac-detail.pl?biblionumber=6258&shelfbrowse_itemnumber=7184
+
+================================================================
+RESOURCES
+================================================================
+
+1.
+Course / Paper / Book Name: Furniture Design for Beginners Short Course
+Type: Course
+Platform / Publisher: UAL (University of the Arts London, Central Saint Martins)
+Link: https://www.arts.ac.uk/subjects/3d-design-and-product-design/short-courses/furniture/furniture-design-for-beginners-short-course-csm
+Price: Paid — £950 as listed on page
+Level: Beginner (page: "Beginners with an interest in furniture design, though all levels of previous experience are welcome")
+Link check (text fetcher): FOUND — page read 2026-12-03; course overview, topics, learning outcomes and £950 price all present
+Covers these Phase 1 skills: Furniture form (curved vs angular); Furniture scale, proportion and dimensions; Furniture comfort and ergonomics (soft vs firm, deep vs upright, support); Furniture materials and finishes (solid wood, veneer, metal, stone)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Researching and understanding the client's needs, then originating new ideas and developing concepts in 2D and 3D
+- Modelmaking, drawing and sketching, and testing ideas in scale and at 1:1
+- Experimenting with wood, wire, metal and plastics as furniture materials
+- Practical aspects of professional practice such as batch production, costings, technical restraint and ergonomics
+- Presenting a final design as a 3D presentation model, including recognising the chair as a structural challenge and how material choice affects design strategy
+What our agent must learn from it: Furniture design starts from the client's needs and is tested in scale and at full size before it is final. The agent must treat ergonomics and the bodily experience of furniture as a design input, not an afterthought, and judge material choice by how it affects structure (especially chairs).
+
+2.
+Course / Paper / Book Name: Furniture for Interior Design (professional course)
+Type: Course
+Platform / Publisher: Studio Matrx
+Link: https://www.studiomatrx.org/for-designers/furniture-for-interior-design
+Price: Free ("Forever Free" on page)
+Level: Professional (page: "For Interior Designers · Professional")
+Link check (text fetcher): FOUND — page read 2026-12-03; 6 modules live, course description and outcomes present
+Covers these Phase 1 skills: Furniture form (curved vs angular); Furniture colour preference; Furniture style (Nordic / modern / classic, etc.); Furniture scale, proportion and dimensions; Furniture comfort and ergonomics (soft vs firm, deep vs upright, support); Furniture arrangement in a room; Furniture function (multifunctional / storage furniture); Built-in vs freestanding furniture; Furniture specification and FF&E schedule; Furniture procurement, lead times and installation
+What it teaches (5 bullets, from the resource's own page/text only):
+- How designers actually work with furniture: reading each context (retail, workspace, hospitality, home)
+- Sizing furniture to human dimensions
+- Deciding whether to buy off-the-shelf, reuse or commission bespoke
+- Understanding materials and manufacture, including CNC and digital fabrication
+- Running the specification and FF&E side of a real project
+What our agent must learn from it: This is the spine course for the whole Furniture category. The agent must learn furniture as a professional workflow — context, body sizing, sourcing route, materials and manufacture, then specification and FF&E — rather than as isolated taste choices.
+
+3.
+Course / Paper / Book Name: Human Dimensions (module of Furniture for Interior Design)
+Type: Course
+Platform / Publisher: Studio Matrx
+Link: https://www.studiomatrx.org/for-designers/furniture-for-interior-design/human-dimensions
+Price: Free (part of the free Studio Matrx professional course)
+Level: Professional (course level; module level not stated separately)
+Link check (text fetcher): FOUND — page read 2026-12-03; full module text, dimensions, diagrams and references present
+Covers these Phase 1 skills: Furniture comfort and ergonomics (soft vs firm, deep vs upright, support); Seating ergonomics dimensions (dining seat height 45-48 cm, depth 40-48 cm); Furniture scale, proportion and dimensions
+What it teaches (5 bullets, from the resource's own page/text only):
+- Anthropometric data works in percentiles: size reach and access to the small (5th percentile) user, and clearance and headroom to the large (95th percentile) user
+- Critical seating dimensions: seat height about 400-450 mm, seat depth about 400-450 mm, with back angle and lumbar support tuned to the task
+- Surface heights set to the body: seated dining or desk top about 720-750 mm, standing kitchen worktop about 850-920 mm
+- The difference between structural (body at rest) and functional (body in use) dimensions
+- Clearances and circulation zones that let furniture actually be used, such as chair pull-out space and passing room behind seated diners
+What our agent must learn from it: Comfort is designed in through dimensions before any fabric is chosen, using percentile ranges rather than one average person. The agent must apply seat height, depth, width and back angle per task (upright to eat and work, reclined to relax) and always draw the clearances around a piece. NOTE: this module states seat height about 400-450 mm, which does not exactly match the Phase 1 figure of 45-48 cm dining seat height — the 45-48 cm figure still needs a confirming source.
+
+4.
+Course / Paper / Book Name: Working on a Project (module of Furniture for Interior Design)
+Type: Course
+Platform / Publisher: Studio Matrx
+Link: https://www.studiomatrx.org/for-designers/furniture-for-interior-design/working-on-a-project
+Price: Free (part of the free Studio Matrx professional course)
+Level: Professional (course level; module level not stated separately)
+Link check (text fetcher): FOUND — page read 2026-12-03; full module text, workflow, FF&E schedule example and vocabulary present
+Covers these Phase 1 skills: Furniture specification and FF&E schedule; Furniture procurement, lead times and installation; Bespoke / custom furniture process (brief, prototype, sign-off); Furniture arrangement in a room
+What it teaches (5 bullets, from the resource's own page/text only):
+- The end-to-end furniture workflow: brief, plan, drawings, specification, schedule, procurement and installation, on budget and on programme
+- Producing the key deliverables: layout drawings, a clear specification, and an FF&E schedule
+- Bespoke pieces need full workshop drawings (plan, front elevation, section, enlarged construction detail) because ambiguity becomes the maker's decision
+- Procurement execution: raising orders, agreeing lead times, commissioning makers, tracking deliveries, coordinating installation (heavy and fitted items first, loose last)
+- Prototypes and samples are approved before bulk orders, and long-lead and bespoke items are ordered first to protect the programme
+What our agent must learn from it: The FF&E schedule (item, quantity, supplier, spec reference, cost, lead time, status) is the single controlling document for furniture cost, procurement and programme. The agent must run furniture work in the brief-to-handover sequence and flag long-lead bespoke items early.
+
+5.
+Course / Paper / Book Name: Off-the-Shelf, Reuse & Bespoke (module of Furniture for Interior Design)
+Type: Course
+Platform / Publisher: Studio Matrx
+Link: https://www.studiomatrx.org/for-designers/furniture-for-interior-design/off-the-shelf-reuse-bespoke
+Price: Free (part of the free Studio Matrx professional course)
+Level: Professional (course level; module level not stated separately)
+Link check (text fetcher): FOUND — page read 2026-12-03; full module text, trade-off matrix, bespoke process diagram and references present
+Covers these Phase 1 skills: Bespoke / custom furniture process (brief, prototype, sign-off); Furniture specification and FF&E schedule; Furniture strength and durability standards (BIFMA); Furniture fire safety (BS 7176 / BS 5852, CAL TB 117-2013)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The three sourcing routes: buy off-the-shelf, reuse/recycle, or make bespoke, each with its own cost, control, lead time, risk and sustainability profile
+- The bespoke process in five steps: brief, drawings, prototype, make, install
+- Off-the-shelf furniture is tested and warrantied, meets known standards (contract-grade durability, fire safety), and is usually cheapest with a known, often short lead time
+- Reuse is the most sustainable route and brings unbuyable character, at the cost of labour, condition risk and matching
+- Real schemes are hybrid: decide the route piece by piece and early, and record it in the FF&E schedule
+What our agent must learn from it: The agent must choose the sourcing route per piece against cost, control, fit, lead time, risk and sustainability — not default to bespoke or off-the-shelf — and must know that off-the-shelf contract furniture carries tested durability and fire-safety compliance. The module's references also point to BS EN / BIFMA contract furniture and upholstered-furniture fire-safety standards.
+
+6.
+Course / Paper / Book Name: Furniture Construction & Detailing (Interior Design Semester 4)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/furniture-construction-detailing
+Price: Free ("Forever Free" on page)
+Level: Level not stated (B.Arch curriculum, Interior Design Semester 4)
+Link check (text fetcher): FOUND — page read 2026-12-03; full course overview, syllabus and outcomes present
+Covers these Phase 1 skills: Joinery construction (mortise-and-tenon, dovetail, dowel); Furniture materials and finishes (solid wood, veneer, metal, stone); Built-in vs freestanding furniture; Furniture comfort and ergonomics (soft vs firm, deep vs upright, support)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Wood is a living, moving material: design with its swelling and shrinking across the grain, not against it
+- Hardwood versus softwood is a botanical split, not a statement about hardness, so specify the actual species, not the label
+- Engineered boards (plywood, MDF, HDF, particle board, blockboard) each have a right job, and veneer is a thin slice of real wood, not the same as laminate
+- Joints exist because glue behaves by grain direction: mortise-and-tenon keeps a chair from racking and dovetail resists a drawer being pulled apart
+- Finishes seal wood against moisture as well as beautify it, film finishes differ from penetrating oils and waxes, and engineered boards off-gas formaldehyde so E1/E0/CARB grade matters
+What our agent must learn from it: The agent must specify materials by their real behaviour — wood movement, board strength and stability, veneer versus laminate — and understand why each joint exists rather than naming joints decoratively. It also teaches the modular (32 mm system) versus custom distinction and ties comfort to anthropometry (roughly 450 mm seat, 750 mm table, 900 mm counter as guidelines).
+
+7.
+Course / Paper / Book Name: Proportion and Scale (lesson of The Shape of Space foundation course)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/interior-design-foundations/proportion-and-scale-interiors
+Price: Free (part of the free Studio Matrx Academy foundation course)
+Level: Level not stated (foundation course)
+Link check (text fetcher): FOUND — page read 2026-12-03; full lesson text, ratio families, scale guidance and self-test present
+Covers these Phase 1 skills: Furniture scale, proportion and dimensions; Furniture scale and proportion (duplicate skill — same resource covers the duplicate, see coverage section)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Proportion is a relationship (a ratio, with no units), while scale is size judged against a reference, almost always the human body
+- Named ratio families designers use: whole-number ratios (1:1, 2:3, 3:5), root rectangles (root-2, about 1:1.414) and the golden section (about 1:1.618)
+- A proportioning system repeats one chosen ratio across the parts of a room so the whole holds together
+- Human scale: a 2.1 m doorway, a 165 mm step riser, a 900 mm handrail and an 850 mm kitchen counter are tuned to how people move, reach and rest
+- Judge a piece against its reference (the wall, the room, the people who will use it); a sofa that looks trim in a product photo with no person in it can arrive vast against a real wall
+What our agent must learn from it: The agent must judge furniture size in two ways at once — proportion (do the parts relate in a consistent ratio?) and scale (is it the right size against the body and the room?) — and must never trust a product photo without a human or wall reference.
+
+8.
+Course / Paper / Book Name: Furniture Design (lesson, Interior Design foundations)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/interior-design/furniture-design
+Price: Free (part of the free Studio Matrx Academy course)
+Level: Level not stated
+Link check (text fetcher): FOUND — page read 2026-12-03; full lesson text, learning objectives, comparison table and references present
+Covers these Phase 1 skills: Built-in vs freestanding furniture; Furniture comfort and ergonomics (soft vs firm, deep vs upright, support); Seating ergonomics dimensions (dining seat height 45-48 cm, depth 40-48 cm); Furniture function (multifunctional / storage furniture); Joinery construction (mortise-and-tenon, dovetail, dowel)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Design by percentile: clearances to the 95th percentile (largest fits), reach to the 5th (smallest reaches), never to one average person
+- Key ergonomic numbers: about 435 mm seat, about 710 mm desk, about 750 mm dining table, about 850-900 mm kitchen platform, about 600 mm wardrobe depth
+- Built-in furniture is space-efficient and seamless but permanent and tied to the property; freestanding furniture is flexible, re-arrangeable, repairable and movable, with resale value
+- Engineered-board strength and moisture order: plywood, then HDF, then MDF, then particle board — smoothness is not strength
+- Current trends are modular, flat-pack, transformable and sustainable furniture, and modular furniture works as a carcass plus a swappable shutter
+What our agent must learn from it: The agent must compare built-in and freestanding on fit, permanence, cost and flexibility for each room, use percentile rules and the stated ergonomic numbers as starting points, and rank boards by strength and moisture resistance rather than by surface smoothness.
+
+9.
+Course / Paper / Book Name: Nordic Furniture Design with Wood (Jose Bermudez)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/2074-nordic-furniture-design-with-wood
+Price: Paid — $0.70 USD as listed on the fetched page (Open Graph offer price; Domestika prices change with offers, so re-check at checkout)
+Level: Beginner (as listed in the course summary)
+Link check (text fetcher): FOUND — page read 2026-12-03; course description, project, teacher and price present
+Covers these Phase 1 skills: Furniture style (Nordic / modern / classic, etc.); Furniture function (multifunctional / storage furniture); Joinery construction (mortise-and-tenon, dovetail, dowel); Furniture form (curved vs angular)
+What it teaches (5 bullets, from the resource's own page/text only):
+- A personal design methodology and the theory behind furniture design and multifunctional products in general
+- The main differences between the Nordic and Japanese styles, and the importance of joinery and its characteristics
+- Analysing the client's needs and researching and compiling as much information as possible before sketching
+- Sketching a design, modelling a prototype, selecting materials and creating the definitive blueprints
+- Step-by-step assembly of a piece (the Kuji side table) and applying varnish to natural woods
+What our agent must learn from it: Nordic furniture design is simple, timeless and functional, with joinery as a core design decision rather than a construction detail. The agent must follow the sequence of client needs, research, sketch, prototype, materials, then final blueprints — and design multifunctional pieces deliberately, not as an afterthought.
+
+10.
+Course / Paper / Book Name: Interior Design with Curved Lines (Patricia Bustos Studio)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/1710-interior-design-with-curved-lines
+Price: Paid — $0.70 USD as listed on the fetched page (Open Graph offer price; Domestika prices change with offers, so re-check at checkout)
+Level: Intermediate (course FAQ on the page: "an intermediate-level course, perfect for those who already have basic interior design knowledge")
+Link check (text fetcher): FOUND — page read 2026-12-03; full course description, lessons, project and FAQ present
+Covers these Phase 1 skills: Furniture form (curved vs angular); Furniture colour preference; Furniture style (Nordic / modern / classic, etc.)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The basic concepts of interior design, such as lines, colour, shapes, textures and lighting, as the elements to decide between
+- The properties of curves, a brief history of the curve, and the types of curved elements, including the pros and cons of using curves
+- Creating balanced, harmonious curved spaces that provoke an emotional response from those living in them
+- Designing two layouts of the same space, one with straight lines and one with curved elements, then choosing the furniture that best fits the idea
+- Enhancing curves through materials and textures, through lighting, and through getting the colour right
+What our agent must learn from it: Curved versus angular is a real design decision with emotional and practical consequences, not just a shape preference. The agent must be able to compare a straight-line layout against a curved layout of the same space, choose furniture to fit the chosen line language, and use material, light and colour to support it.
+
+11.
+Course / Paper / Book Name: Modern Furniture Design Inspired by Customer (Paul Jeffrey)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/3992-modern-furniture-design-inspired-by-customer
+Price: Price not verified — page could not be read by the fetcher (rate-limited, see note at top)
+Level: Level not verified — page could not be read by the fetcher
+Link check (live browser): FOUND — live browser 2026-12-03: 'Modern furniture design inspired by customer (Paul Jeffrey)' (14 lessons)
+Covers these Phase 1 skills: Furniture style (Nordic / modern / classic, etc.); Bespoke / custom furniture process (brief, prototype, sign-off)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Not confirmed — the page could not be read by the fetcher, so no grounded learning points can be stated yet. Live-browser check needed before use.
+
+12.
+Course / Paper / Book Name: Interior Materials, Lighting and FF&E Specification
+Type: Course
+Platform / Publisher: IACEA
+Link: https://www.iacea.co/course/interior-materials-lighting-ffe
+Price: Price not verified — page could not be read by the fetcher (rate-limited, see note at top)
+Level: Intermediate (as listed in the search result for this course; page not read by fetcher)
+Link check (live browser): FOUND — live browser 2026-12-03: 'IACEA — Interior Materials, Lighting and FF&E Specification' (24-hour Intermediate course)
+Covers these Phase 1 skills: Furniture specification and FF&E schedule; Furniture fire safety (BS 7176 / BS 5852, CAL TB 117-2013); Furniture materials and finishes (solid wood, veneer, metal, stone); Furniture procurement, lead times and installation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Not confirmed — the page could not be read by the fetcher, so no grounded learning points can be stated yet. Live-browser check needed before use. If confirmed, this is the strongest single resource for FF&E specification, fire-safety standards and procurement together.
+
+13.
+Course / Paper / Book Name: BIFMA Standards Descriptions (official standards list)
+Type: Course
+Platform / Publisher: BIFMA (Business and Institutional Furniture Manufacturers Association) — official standards body
+Link: https://www.bifma.org/page/StandardsShortDesc
+Price: Price not verified — page could not be read by the fetcher (rate-limited, see note at top); this is a free-to-read standards descriptions page, and the standards documents themselves are sold separately (not verified on the page)
+Level: Level not stated
+Link check (live browser): UNCONFIRMED — live browser 2026-12-03: Cloudflare 'Just a moment / Verify you are human' only, checkbox tried 4 times across 2 Ray IDs, reset each time, standards page never loaded. NOT a 404.
+Covers these Phase 1 skills: Furniture strength and durability standards (BIFMA)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Not confirmed — the page could not be read by the fetcher, so no grounded learning points can be stated yet. Live-browser check needed before use. This is the authoritative source for which BIFMA standard applies to which furniture type, and the agent must cite the standard designation (e.g. X5.1, X5.4, X5.5) rather than writing "BIFMA approved" in general terms.
+
+14.
+Course / Paper / Book Name: Fabric Fire Safety Regulations: UK, EU, US and Marine Standards (specifier's guide)
+Type: Course
+Platform / Publisher: Studio198 (online guide)
+Link: https://www.studio198.com/blogs/advice/fabric-fire-safety-regulation-guide
+Price: Price not verified — page could not be read by the fetcher (rate-limited, see note at top); it is a free online guide according to the search result
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Fabric Fire Safety Regulations: UK, EU, US and Marine Standards' (Omer Aslam, 31 July 2026)
+Covers these Phase 1 skills: Furniture fire safety (BS 7176 / BS 5852, CAL TB 117-2013); Upholstery construction and foam density (35-40 kg/m3 minimum for contract use)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Not confirmed — the page could not be read by the fetcher, so no grounded learning points can be stated yet. Live-browser check needed before use. If confirmed, this is the best plain-language source for which fire test applies where (domestic versus contract, UK versus US) and for the BS 7176 hazard levels.
+
+15.
+Course / Paper / Book Name: Fine Joinery Diploma
+Type: Course
+Platform / Publisher: Open Learning College (OLC)
+Link: https://www.openlearningcollege.ac/courses/fine-joinery-diploma
+Price: Price not verified — page could not be read by the fetcher (rate-limited, see note at top)
+Level: Intermediate (as listed in the search result for this course; page not read by fetcher)
+Link check (live browser): FOUND — live browser 2026-12-03: 'Fine Joinery Diploma | Online Course | OLC' (£365, 12 modules, 180 hours); page needed a wait to render
+Covers these Phase 1 skills: Joinery construction (mortise-and-tenon, dovetail, dowel)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Not confirmed — the page could not be read by the fetcher, so no grounded learning points can be stated yet. Live-browser check needed before use. If confirmed, this is the most detailed joinery-only resource in this file.
+
+16.
+Course / Paper / Book Name: Furniture Making and Repair
+Type: Course
+Platform / Publisher: ACS Distance Education
+Link: https://www.acsedu.co.uk/courses/building-trades/furniture-making-and-repair-5368.aspx
+Price: Paid — £520.00 as listed on page
+Level: Level not stated (page: aimed at DIY beginners, junior furniture makers or joiners, workshop workers, carpenters and joiners)
+Link check (text fetcher): FOUND — page read 2026-12-03; full 10-lesson syllabus, aims and £520 price present
+Covers these Phase 1 skills: Furniture materials and finishes (solid wood, veneer, metal, stone); Joinery construction (mortise-and-tenon, dovetail, dowel); Upholstery construction and foam density (35-40 kg/m3 minimum for contract use)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Types of furniture for sitting, lying, tables, desks and storage, plus measurements, technical drawings and making drawings for clients
+- Solid hardwood and softwood timbers for indoors, composites, how to join wood (joints, glues, nails), and common indoor finishes including applying a veneer using an iron
+- Metal furniture: characteristics and types of metals, welding (TIG, MIG, gas, spot), shaping, assembling by brazing, soldering, riveting and bolting, and common metal finishes
+- Other materials: glass, fibreglass, ceramics and concrete, with design considerations and finishes for each
+- Upholstery: covering materials and fabrics, fire resistance, upholstery tools, webbing, springs, wadding and linings, and step-by-step reupholstering of a chair
+What our agent must learn from it: The agent must know furniture materials as a making discipline — which timber, metal, plastic, glass or stone suits which piece, how each is joined and finished, and how upholstery is built up from webbing and springs to cover fabric. This is the broadest materials-and-making course in this file.
+
+17.
+Course / Paper / Book Name: Masterclass Certificate in Interior Furniture Layout
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=298940&CourseTitle=Masterclass+Certificate+in+Interior+Furniture+Layout&Subject=&Award=
+Price: Paid — 140 (1-month fast-track mode) / 90 (2-month standard mode) as listed on page; currency symbol not shown on the page (UK provider)
+Level: Level not stated (open enrolment, no specific entry requirements)
+Link check (text fetcher): FOUND — page read 2026-12-03 (crawled copy dated 2026-04-09); overview, course content, fees and career paths present. NOTE: the page itself states this programme "is not accredited by a recognised awarding body or regulated by an authorised institution/body".
+Covers these Phase 1 skills: Furniture arrangement in a room; Furniture scale, proportion and dimensions; Furniture comfort and ergonomics (soft vs firm, deep vs upright, support); Furniture style (Nordic / modern / classic, etc.); Furniture specification and FF&E schedule
+What it teaches (5 bullets, from the resource's own page/text only):
+- Space planning and interior furniture layout fundamentals, and furniture arrangement for successful space planning
+- Principles of design: balance, proportion, rhythm and emphasis in furniture arrangement
+- Furniture selection and specification: styles, materials and finishes
+- Creating functional and ergonomic layouts: traffic flow and accessibility
+- 3D modelling and visualisation techniques for interior furniture layout, plus project management (budgeting and scheduling) and case studies
+What our agent must learn from it: The agent must arrange furniture by design principles (balance, proportion, rhythm, emphasis) and by traffic flow and accessibility, not by looks alone, and must tie furniture selection and specification to the layout. It also covers residential and commercial applications, so the agent can transfer layout rules between home and contract work.
+
+18.
+Course / Paper / Book Name: Interior Design: Space Planning
+Type: Course
+Platform / Publisher: One Education
+Link: https://www.oneeducation.org.uk/course/interior-design-space-planning-diamond/
+Price: Price not listed on page (CPD-accredited certificate available for £9, printed hard copy £15)
+Level: Beginner (page: "no formal entry requirements, making it suitable for beginners and aspiring interior designers")
+Link check (text fetcher): FOUND — page read 2026-12-03; overview, learning outcomes, duration (31 minutes) and FAQ present
+Covers these Phase 1 skills: Furniture arrangement in a room; Furniture arrangement by room (duplicate skill — same resource covers the duplicate, see coverage section); Furniture scale, proportion and dimensions
+What it teaches (5 bullets, from the resource's own page/text only):
+- The fundamental principles of interior design and effective space planning, including analysing room dimensions, functions, circulation and spatial requirements
+- Interior layout principles to create balanced, comfortable and functional spaces, and accurate floor plan design concepts for different rooms
+- Furniture placement techniques to improve usability, movement, proportion and visual balance
+- Comparing open-plan and closed-plan layouts and evaluating their suitability for different spaces
+- Space management strategies to maximise available areas while maintaining comfort and functionality
+What our agent must learn from it: Space planning is the process of organising rooms, furniture, circulation areas and functional zones so an interior is practical and comfortable. The agent must place furniture for usability, movement, proportion and visual balance, and must judge open-plan against closed-plan layouts per room rather than assuming one is better.
+
+19.
+Course / Paper / Book Name: Advanced Skill Certificate in Upholstery Padding
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=266998&CourseTitle=Advanced+Skill+Certificate+in+Upholstery+Padding&Subject=&Award=
+Price: Paid — 140 (1-month fast-track mode) / 90 (2-month standard mode) as listed on page; currency symbol not shown on the page (UK provider)
+Level: Advanced (page: "Advanced Skill Certificate"; "ideal for experienced upholsterers seeking to elevate their skills and for ambitious beginners")
+Link check (text fetcher): FOUND — page read 2026-12-03 (crawled copy dated 2026-06-04); overview, course content, fees and career paths present. NOTE: the page itself states this programme "is not accredited by a recognised awarding body or regulated by an authorised institution/body".
+Covers these Phase 1 skills: Upholstery construction and foam density (35-40 kg/m3 minimum for contract use); Furniture comfort and ergonomics (soft vs firm, deep vs upright, support); Furniture fire safety (BS 7176 / BS 5852, CAL TB 117-2013)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Upholstery padding techniques, fundamentals and advanced applications, including foam cutting and shaping
+- Spring systems for upholstery: coil springs, webbing and support structures
+- Foam selection and application: density, resilience and fire retardancy
+- Dacron wrapping and batting techniques for a smooth finish, and creating contours and shaping to achieve ergonomic design in upholstery padding
+- Advanced padding for curved surfaces and unusual shapes, plus upholstery padding materials, troubleshooting and sustainability in padding
+What our agent must learn from it: Upholstery comfort and durability come from the build-up — springs or webbing, foam chosen by density and resilience, Dacron wrap, then cover — and padding shape is an ergonomic decision. The agent must specify foam by density and resilience and check fire retardancy, not just by softness. NOTE: the fetched page names foam density as a topic but gives no kg/m3 figure, so the Phase 1 contract figure of 35-40 kg/m3 is still unverified.
+
+20.
+Course / Paper / Book Name: Colour Confidence (self-paced video masterclass)
+Type: Course
+Platform / Publisher: Sam Grigg Interiors
+Link: https://www.samgrigginteriors.co.uk/colour-confidence-onlinecourse
+Price: Paid — £59 as listed on page (lifetime access)
+Level: Beginner (page: "No design experience required — just a desire to feel more confident choosing colour")
+Link check (text fetcher): FOUND — page read 2026-12-03; full course description, five modules, price and FAQ present
+Covers these Phase 1 skills: Furniture colour preference; Furniture colour
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour theory basics that make mixing colours feel effortless, colour psychology for setting the mood of a room, and undertones and light (why paint looks different once it is on the walls)
+- Building a balanced palette that flows from room to room, finding inspiration in art, nature and fashion, and using pattern to tie colours together
+- Tone, tint and shade: adjusting depth so a palette feels layered and sophisticated
+- Foolproof colour combinations, whether trend colours fit a home or are a passing distraction, and the most common colour mistakes (such as clashing undertones or wrong intensity)
+- Where to actually use colour — walls, furniture, trim, textiles — and building a physical and a digital mood board to test how colours interact in real life
+What our agent must learn from it: Furniture colour is a decision about mood, light and undertones, not about picking a favourite colour. The agent must place colour deliberately across paint, furniture, pattern and finishes, check undertones and lighting before committing, and build palettes that flow between rooms.
+
+21.
+Course / Paper / Book Name: Furniture for Interior Design (Sam Booth and Drew Plunkett)
+Type: Book
+Platform / Publisher: Laurence King Publishing, 2014 (192 pages; ISBN 9781780673226)
+Link: https://library.sharjahart.org/cgi-bin/koha/opac-detail.pl?biblionumber=6258&shelfbrowse_itemnumber=7184
+Price: Price not listed on page (library catalogue record, not a shop page)
+Level: Level not stated
+Link check (text fetcher): FOUND — catalogue page read 2026-12-03; title, authors, publisher, year, page count, ISBN and summary present
+Covers these Phase 1 skills: Furniture form (curved vs angular); Furniture style (Nordic / modern / classic, etc.); Furniture arrangement in a room; Furniture function (multifunctional / storage furniture); Bespoke / custom furniture process (brief, prototype, sign-off); Furniture specification and FF&E schedule; Furniture materials and finishes (solid wood, veneer, metal, stone)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The different contexts in which furniture is used, from office and domestic interiors to retail and exhibition space
+- Types of furniture, whether off-the-shelf or bespoke, and the new vogue for recycling and vintage
+- Traditional materials such as wood and the more unusual such as stone and glass
+- New methods of manufacture, such as Computer Numerical Controlled (CNC) and Selected Laser Sintering
+- How a design is developed, the site surveyed, prototypes made, and specifications and schedules drawn up
+What our agent must learn from it: This is the core reference book for the whole Furniture category (it is cited as a reference by the Studio Matrx course). The agent must use it to connect context, furniture type, materials, manufacture and the project workflow — specifying and placing existing manufactured furniture, and designing, detailing and commissioning batch-produced or one-off site-specific pieces.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None — all 21 skills have at least one resource. See the accuracy flags at the top of this file for the figures that still need a confirming source (contract foam density 35-40 kg/m3, dining seat height 45-48 cm, dowel joints).
+
+================================================================
+SKILL COVERAGE:
+================================================================
+1. Furniture form (curved vs angular) — Covered (UAL Furniture Design for Beginners; Studio Matrx Furniture for Interior Design; Domestika Nordic Furniture Design with Wood; Domestika Interior Design with Curved Lines; Booth & Plunkett book)
+2. Furniture colour preference — Covered (Studio Matrx Furniture for Interior Design; Domestika Interior Design with Curved Lines; Sam Grigg Colour Confidence)
+3. Furniture style (Nordic / modern / classic, etc.) — Covered (Studio Matrx Furniture for Interior Design; Domestika Nordic Furniture Design with Wood; Domestika Interior Design with Curved Lines; Domestika Modern Furniture Design Inspired by Customer — UNCONFIRMED; LSIB Masterclass Certificate in Interior Furniture Layout; Booth & Plunkett book)
+4. Furniture scale, proportion and dimensions — Covered (UAL Furniture Design for Beginners; Studio Matrx Furniture for Interior Design; Studio Matrx Human Dimensions; Studio Matrx Proportion and Scale; LSIB Masterclass Certificate in Interior Furniture Layout; One Education Interior Design: Space Planning)
+5. Furniture comfort and ergonomics (soft vs firm, deep vs upright, support) — Covered (UAL Furniture Design for Beginners; Studio Matrx Furniture for Interior Design; Studio Matrx Human Dimensions; Studio Matrx Furniture Construction & Detailing; Studio Matrx Furniture Design lesson; LSIB Masterclass Certificate in Interior Furniture Layout; LSIB Advanced Skill Certificate in Upholstery Padding)
+6. Furniture arrangement in a room — Covered (Studio Matrx Furniture for Interior Design; Studio Matrx Working on a Project; LSIB Masterclass Certificate in Interior Furniture Layout; One Education Interior Design: Space Planning; Booth & Plunkett book)
+7. Furniture function (multifunctional / storage furniture) — Covered (Studio Matrx Furniture for Interior Design; Studio Matrx Furniture Design lesson; Domestika Nordic Furniture Design with Wood; Booth & Plunkett book)
+8. Built-in vs freestanding furniture — Covered (Studio Matrx Furniture for Interior Design; Studio Matrx Furniture Construction & Detailing; Studio Matrx Furniture Design lesson)
+9. Joinery construction (mortise-and-tenon, dovetail, dowel) — Covered (Studio Matrx Furniture Construction & Detailing; Studio Matrx Furniture Design lesson; Domestika Nordic Furniture Design with Wood; Open Learning College Fine Joinery Diploma — UNCONFIRMED; ACS Furniture Making and Repair). NOTE: dowel joints were not explicitly confirmed in any fetched page.
+10. Upholstery construction and foam density (35-40 kg/m3 minimum for contract use) — Covered for upholstery construction and foam density in general (LSIB Advanced Skill Certificate in Upholstery Padding; ACS Furniture Making and Repair). NOTE: the exact 35-40 kg/m3 contract figure was not confirmed in any fetched resource.
+11. Furniture specification and FF&E schedule — Covered (Studio Matrx Furniture for Interior Design; Studio Matrx Working on a Project; Studio Matrx Off-the-Shelf, Reuse & Bespoke; IACEA Interior Materials, Lighting and FF&E Specification — UNCONFIRMED; LSIB Masterclass Certificate in Interior Furniture Layout; Booth & Plunkett book)
+12. Furniture strength and durability standards (BIFMA) — Covered (official BIFMA Standards Descriptions page — UNCONFIRMED; Studio Matrx Off-the-Shelf, Reuse & Bespoke, which cites BS EN / BIFMA contract furniture standards in its references)
+13. Furniture fire safety (BS 7176 / BS 5852, CAL TB 117-2013) — Covered (IACEA Interior Materials, Lighting and FF&E Specification — UNCONFIRMED; Studio198 Fabric Fire Safety Regulations guide — UNCONFIRMED; LSIB Advanced Skill Certificate in Upholstery Padding, which covers foam fire retardancy; Studio Matrx Off-the-Shelf, Reuse & Bespoke, which covers contract-grade fire safety)
+14. Furniture materials and finishes (solid wood, veneer, metal, stone) — Covered (UAL Furniture Design for Beginners; Studio Matrx Furniture Construction & Detailing; IACEA Interior Materials, Lighting and FF&E Specification — UNCONFIRMED; ACS Furniture Making and Repair; LSIB Masterclass Certificate in Interior Furniture Layout; Booth & Plunkett book)
+15. Bespoke / custom furniture process (brief, prototype, sign-off) — Covered (Studio Matrx Working on a Project; Studio Matrx Off-the-Shelf, Reuse & Bespoke; Domestika Nordic Furniture Design with Wood; Domestika Modern Furniture Design Inspired by Customer — UNCONFIRMED; Booth & Plunkett book)
+16. Seating ergonomics dimensions (dining seat height 45-48 cm, depth 40-48 cm) — Covered (Studio Matrx Human Dimensions; Studio Matrx Furniture Design lesson). NOTE: Human Dimensions states seat height about 400-450 mm and depth about 400-450 mm, which does not exactly match the Phase 1 figure of 45-48 cm seat height; the 45-48 cm figure still needs a confirming source.
+17. Furniture procurement, lead times and installation — Covered (Studio Matrx Furniture for Interior Design; Studio Matrx Working on a Project; IACEA Interior Materials, Lighting and FF&E Specification — UNCONFIRMED)
+18. Furniture scale and proportion — Covered. DUPLICATE of skill 4 (Furniture scale, proportion and dimensions) under the Phase 1 canonical-home rule: the same resources cover this duplicate, so no separate resource was invented for it (Studio Matrx Proportion and Scale; LSIB Masterclass Certificate in Interior Furniture Layout; One Education Interior Design: Space Planning).
+19. Furniture comfort and ergonomics — Covered. DUPLICATE of skill 5 (Furniture comfort and ergonomics, soft vs firm, deep vs upright, support) under the Phase 1 canonical-home rule: the same resources cover this duplicate, so no separate resource was invented for it (Studio Matrx Human Dimensions; Studio Matrx Furniture Design lesson; LSIB Advanced Skill Certificate in Upholstery Padding).
+20. Furniture arrangement by room — Covered. DUPLICATE of skill 6 (Furniture arrangement in a room) under the Phase 1 canonical-home rule: the same resources cover this duplicate, so no separate resource was invented for it (LSIB Masterclass Certificate in Interior Furniture Layout; One Education Interior Design: Space Planning).
+21. Multifunctional and storage furniture — Covered. DUPLICATE of skill 7 (Furniture function, multifunctional / storage furniture) under the Phase 1 canonical-home rule: the same resources cover this duplicate, so no separate resource was invented for it (Domestika Nordic Furniture Design with Wood; Studio Matrx Furniture Design lesson).
+
+END OF FILE

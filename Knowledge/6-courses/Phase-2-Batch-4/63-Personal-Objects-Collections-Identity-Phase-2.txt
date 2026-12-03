@@ -1,0 +1,226 @@
+63 Personal Objects, Collections & Identity — Phase 2 (Batch 4)
+Design for You — Prompt 6, PHASE 2 BATCH 4 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section verified: "## 63. Personal Objects, Collections & Identity" — exactly 15 skills, count matches the task.
+File 05 is DEAD and was NOT used as a source list. No Meta AI used.
+Research date: 2026-12-03.
+NOTE ON LINK CHECKS: the text fetcher (browser.open) returned HTTP 429 "Too Many Requests" for every check attempted in this pass, and the browser_search service also rate-limited one later query. Every link below is therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. All links are exact URLs returned verbatim by web search results in this pass; none were guessed or constructed. Teaching bullets below come only from the search-result text of each resource's own page (abstract / course description / publisher page as surfaced by search); where a point could not be verified from that text it is flagged as such. A live-browser re-check of the links is still needed before use in the app.
+
+THE 15 PHASE 1 SKILLS (exact titles from the map):
+1. Objects with a story — travel, gifts, handmade (Personal objects & storytelling)
+2. Heirlooms & family objects (Personal objects & storytelling)
+3. Choosing what to show vs store (Personal objects & storytelling)
+4. Grouping a collection — one place, one story (Collections & display)
+5. Rotating a collection & display cabinets (Collections & display)
+6. Collection vs clutter — editing a collection (Collections & display)
+7. Framed photographs — family & memory (Photographs & memorabilia)
+8. Photo walls & children's art display (Photographs & memorabilia)
+9. Memorabilia — tickets, letters, objects (Photographs & memorabilia)
+10. Books as decor — shelving & display (Books as decor)
+11. Coffee-table & bedside books (Books as decor)
+12. Books + objects on shelves (Books as decor)
+13. Sense of place / identity / attachment [Prompt 4 kept: 17.5] (Sense of place / identity / attachment)
+14. Decor / accessories / personalisation [Prompt 4 kept: 17.4] (Sense of place / identity / attachment)
+15. Home vs showroom — lived-in vs staged (Sense of place / identity / attachment)
+
+================================================================
+RESOURCES
+================================================================
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Space to Place, Housing to Home: A Systematic Review of Sense of Place in Housing Studies (Safarkhani, 2025, Sustainability 17(15), 6842)
+Type: Paper
+Platform / Publisher: MDPI, Sustainability (open access journal)
+Link: https://www.mdpi.com/2071-1050/17/15/6842/
+Price: Free (open access article, CC BY, as stated in the search result)
+Level: Level not stated (academic research paper)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this pass), NOT dead. Evidence it exists: search returned the full abstract, citation (Sustainability 2025, 17, 6842, DOI 10.3390/su17156842), author affiliation (Istanbul Okan University) and publication dates (received 22 June 2025, published 28 July 2025).
+Covers these Phase 1 skills: Sense of place / identity / attachment [Prompt 4 kept: 17.5]; Decor / accessories / personalisation [Prompt 4 kept: 17.4]
+What it teaches (5 bullets, from the resource's own page/text only):
+- Sense of place is analysed through the tripartite model of place identity, place attachment and place dependence.
+- The model is expanded to capture the cognitive, affective and conative components of each indicator, i.e. the dimensions of human–place interaction.
+- Sense of place is both a criterion and a catalyst for housing sustainability.
+- Development of a sense of place is influenced by the interaction of physical, spatial, environmental, social, cultural, economic and institutional housing factors.
+- The review shows how housing becomes home, informing context-dependent strategies that enhance place-based connections.
+What our agent must learn from it: Sense of place is not a vague feeling but three measurable bonds — identity, attachment and dependence — each with thinking, feeling and doing dimensions. The agent must therefore treat personalisation (how much decor, which personal objects) as the mechanism that turns a house into a home, and weigh physical, social and cultural factors together rather than styling alone.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: How to Live with Objects: A Guide to More Meaningful Interiors (Monica Khemsurov and Jill Singer, founders of Sight Unseen, 2022)
+Type: Book
+Platform / Publisher: Clarkson Potter (Penguin Random House)
+Link: https://www.penguinrandomhouse.com/books/677737/how-to-live-with-objects-by-monica-khemsurov-and-jill-singer-founders-of-sight-unseen/
+Price: Paid + $60 (list price per Publishers Weekly review, 320 pages, ISBN 978-0-593-23504-1; price not confirmed on the publisher page itself in this pass)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this pass), NOT dead. Evidence it exists: publisher page surfaced in search with full description, ISBN 9780593235041, published 15 Nov 2022, 320 pages; Publishers Weekly review also surfaced.
+Covers these Phase 1 skills: Objects with a story — travel, gifts, handmade; Heirlooms & family objects; Choosing what to show vs store; Grouping a collection — one place, one story; Collection vs clutter — editing a collection; Memorabilia — tickets, letters, objects; Home vs showroom — lived-in vs staged
+What it teaches (5 bullets, from the resource's own page/text only):
+- It is the objects you surround yourself with that truly give your home its soul — the vintage chair from a flea market, the vase bought from a ceramicist, candlesticks brought back from Mexico.
+- Objects fall into four categories — vintage, contemporary, handmade and sentimental — and the book guides readers through finding and identifying good ones and incorporating them into a space.
+- The approach is to accumulate, not decorate: opposing forces such as vintage and contemporary ought to live in harmony in a home.
+- It gives practical advice on how and what to collect, why objects are important, what makes them valuable and how to acquire them.
+- It covers the subject through 16 house tours and personal object stories from creatives, presenting the home as a forever work in progress rather than something to be completed.
+What our agent must learn from it: The agent's core rule for this category comes from this book — a home is personalised by the household's own meaningful objects (travel, gifts, handmade, sentimental), chosen by the household, not the agent. It must learn to sort objects into vintage / contemporary / handmade / sentimental, to group them into a coherent story, and to edit so the result reads as accumulated and lived-in rather than staged or cluttered. Note: the book does not evidence specific guidance on rotating collections or on display-cabinet sizing/weight/dust, so skill 5 is not covered by it.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Interior Design Basics: Simple Steps to Your Perfect Space (Lauren Cox with Havenly)
+Type: Course
+Platform / Publisher: Skillshare (course listing via MOOC List)
+Link: https://www.mooc-list.com/course/interior-design-basics-simple-steps-your-perfect-space-skillshare
+Price: Price not listed on page (Skillshare classes normally require a subscription — not verified in this pass)
+Level: Beginner (described in the listing as a "beginner-friendly course")
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this pass), NOT dead. Evidence it exists: MOOC List course page surfaced in search with full description of the Havenly/Skillshare class and its project.
+Covers these Phase 1 skills: Books as decor — shelving & display; Books + objects on shelves; Home vs showroom — lived-in vs staged; Decor / accessories / personalisation [Prompt 4 kept: 17.4]
+What it teaches (5 bullets, from the resource's own page/text only):
+- The four principles interior designers use to create beautiful spaces every day.
+- How to identify your personal design style.
+- How to curate a colour palette unique to you.
+- How to create a sense of rhythm and balance.
+- How to choose pieces you will love for a lifetime; the class project is to style a bookshelf that is Instagram-ready, and the class includes a printable styling-tips guide covering bookshelves, gallery walls and vignettes.
+What our agent must learn from it: The agent must learn the practical styling grammar for shelves — personal style first, then palette, rhythm and balance — and that a bookshelf is a styling project in its own right, mixing books and objects rather than filling shelves solid. It also gives the agent the Havenly styling-tips reference (bookshelves, gallery walls, vignettes) as a checklist for display work.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Interior Design: Style Your Home With Wall Art (Ana Marcu)
+Type: Course
+Platform / Publisher: Skillshare
+Link: https://www.skillshare.com/en/classes/interior-design-style-your-home-with-wall-art/554538446?via=user-profile
+Price: Price not listed on page (Skillshare classes normally require a subscription — not verified in this pass)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this pass), NOT dead. Evidence it exists: Skillshare class page surfaced in search with a full lesson transcript.
+Covers these Phase 1 skills: Framed photographs — family & memory; Photo walls & children's art display (gallery-wall part only — see note below)
+What it teaches (5 bullets, from the resource's own page/text only):
+- How selecting art for the home speaks volumes about taste and personality, and how art can support a sense of well-being.
+- Where the best locations for art are — opposite the entryway, focus areas over large furniture, and low-level storage units turned into vignettes.
+- How to align art in relationship with other objects in the room and create a beautiful composition with art.
+- How to use colours and materials to make a beautiful vignette, and how to integrate that vignette into the rest of the room so it looks like it belongs.
+- How vignettes can be built from flowers, books and wall art on surfaces such as entryway side tables, reading-area storage and bedside tables.
+What our agent must learn from it: The agent must learn that framed pictures and photo walls are compositions, not just hangings — placement follows entryways, focal furniture and vignette surfaces, and art must be aligned with the objects around it. Caveat: the class is about wall art generally; it does not evidence specific guidance on children's art display (changing as children grow), so that part of skill 8 remains a gap within an otherwise covered skill.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Home-making of older Antillean migrants in the Netherlands (Meijering et al., Ageing & Society, 2014; PMCID PMC3974462)
+Type: Paper
+Platform / Publisher: PubMed Central (open access; Cambridge University Press, CC BY-NC-SA)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3974462/
+Price: Free (open access on PMC)
+Level: Level not stated (academic research paper)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this pass), NOT dead. Evidence it exists: PMC page surfaced in search with abstract, PMCID PMC3974462, PMID 24707068, DOI 10.1017/S0144686X12001377.
+Covers these Phase 1 skills: Objects with a story — travel, gifts, handmade; Sense of place / identity / attachment [Prompt 4 kept: 17.5]; Home vs showroom — lived-in vs staged
+What it teaches (5 bullets, from the resource's own page/text only):
+- Objects which remind people of their home country play an important role in making a house into a home.
+- Home-making practices are linked to wellbeing: attachment to place increases wellbeing, and it matters to age in a place where one feels at home.
+- Rowles's three elements of being "in place": physical insidedness (behavioural rituals), social insidedness (social meaning through interaction) and autobiographical insidedness (meaning from significant life events).
+- The home is inscribed with the identities of its inhabitants, often recognised through location, exterior, interior design, furniture and decoration.
+- Home is continuously created, adapted and modified — an ongoing process of (re)creating a home place in which people ground personal experiences and embed personal identities.
+What our agent must learn from it: Personal objects are not decoration but identity anchors — especially objects tied to origin, travel and life events — and the agent must treat them as the household's autobiography, never as interchangeable styling props. It also teaches the agent that a lived-in home is continuously remade by its inhabitants, which is the evidence base for "home vs showroom".
+
+----------------------------------------------------------------
+Course / Paper / Book Name: At Home: Place Attachment and Identity in an Italian Refugee Sample (Int. J. Environ. Res. Public Health, 2021; PMCID PMC8391704)
+Type: Paper
+Platform / Publisher: PubMed Central (open access; MDPI, CC BY)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8391704/
+Price: Free (open access on PMC)
+Level: Level not stated (academic research paper)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this pass), NOT dead. Evidence it exists: PMC page surfaced in search with abstract, PMCID PMC8391704, PMID 34444021, DOI 10.3390/ijerph18168273.
+Covers these Phase 1 skills: Sense of place / identity / attachment [Prompt 4 kept: 17.5]
+What it teaches (5 bullets, from the resource's own page/text only):
+- Place attachment theory states that an individual has an inborn predisposition to form strong bonds with places as well as with people.
+- The study explores how, despite loss and adversity, people reconstruct a sense of identity, community and "home".
+- Within place attachment, affiliation and seeking help from others, the most frequent themes were a sense of identity and expectations toward the resettlement country.
+- Other recurring themes were sense of belonging, community integration, trust, opportunity seizing, being a point of reference for others, positive memories and refusal.
+- Place attachment toward both birth and resettlement countries contributes to a restructured identity and a sense of "feeling at home".
+What our agent must learn from it: The agent must learn that feeling at home is rebuilt through identity, belonging and positive memories attached to place — so personalisation is a psychological need, not a styling preference. When a household has moved or lost a home, familiar objects and memories matter even more, and the agent must never strip them away in favour of a neutral "showroom" look.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Masterclass Certificate in Boho Luxe Bookshelves (London School of International Business)
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=198972&CourseTitle=Masterclass+Certificate+in+Boho+Luxe+Bookshelves&Subject=&Award=
+Price: Paid + £90 (2-month standard mode) / £140 (1-month fast-track mode), as listed on the course page
+Level: Level not stated (no specific entry requirements; open enrolment)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this pass), NOT dead. Evidence it exists: LSIB course page surfaced in search with overview, course content, duration and fees.
+Covers these Phase 1 skills: Books as decor — shelving & display; Books + objects on shelves; Coffee-table & bedside books (partial — see note)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Boho Luxe bookshelf styling: mastering the art of layering and texture.
+- Curating a Boho Luxe bookshelf collection: selecting the perfect books and objects.
+- Colour psychology and Boho Luxe bookshelves: creating harmonious and evocative displays.
+- Incorporating plants and greenery, and lighting techniques for showcasing bookshelves.
+- Advanced styling: mastering asymmetrical arrangements, plus sustainable and ethical sourcing of bookshelf decor.
+What our agent must learn from it: The agent must learn the concrete shelf-styling method — layering, texture, colour psychology, lighting and asymmetrical arrangement — and how to curate books plus objects as one collection rather than filling shelves. Caveats: the course is style-specific (Boho Luxe), not general; the page itself states it is not accredited by a recognised awarding body and is not a formal degree/diploma equivalent; and coffee-table/bedside books are not named in its content list, so skill 11 is only weakly covered by it (see also the Orangetree resource below, which names coffee tables explicitly).
+
+----------------------------------------------------------------
+Course / Paper / Book Name: Interior Design Principles: Improve Your Interior Decor and Styling (Skillshare, via Class Central)
+Type: Course
+Platform / Publisher: Skillshare (listing via Class Central)
+Link: https://www.classcentral.com/course/skillshare-interior-design-principles-improve-your-interior-decor-and-styling-82670
+Price: Free as listed on Class Central (listed price 0 USD; Skillshare itself normally requires a subscription — not verified in this pass, so treat the free listing with caution)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this pass), NOT dead. Evidence it exists: Class Central course page surfaced in search with description and listed price.
+Covers these Phase 1 skills: Books as decor — shelving & display; Books + objects on shelves; Coffee-table & bedside books (partial — see note)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The seven principles of interior design: focal point, harmony and contrast, balance, rhythm and repetition, scale and proportion, and details.
+- How to style details in the home like tabletops and bookshelves.
+- What a focal point is and how to create one.
+- Different types of balance, and how to apply rhythm and repetition.
+- Common mistakes in scale and proportions, and how to prevent them.
+What our agent must learn from it: The agent must learn to apply the seven design principles specifically to the small scale — tabletops and bookshelves — so that books plus objects read as one balanced composition with a focal point, correct scale and rhythm, rather than a random row of items. Note: coffee-table books are covered only in so far as "tabletops" are named; bedside books are not named, so skill 11 is only partially covered by this resource too.
+
+----------------------------------------------------------------
+Course / Paper / Book Name: 18 Essential Tips for Styling Perfect Bookshelves & Built-ins (Orangetree Interiors — includes the DIY Interior Design® online course)
+Type: Course (free guide plus a paid self-paced online course it points to)
+Platform / Publisher: Orangetree Interiors
+Link: https://www.orangetreeinteriors.com/blogs/news/18-essential-tips-for-styling-perfect-bookshelves-built-ins-2019
+Price: Free (the guide itself); the linked DIY Interior Design® course price was not listed in the text surfaced in this pass
+Level: Level not stated (the linked course is described as self-paced and online)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this pass), NOT dead. Evidence it exists: Orangetree Interiors blog page surfaced in search with the full tips list.
+Covers these Phase 1 skills: Books as decor — shelving & display; Books + objects on shelves; Coffee-table & bedside books
+What it teaches (5 bullets, from the resource's own page/text only):
+- Know your style first, then choose a colour scheme or go neutral, before placing anything on a shelf.
+- Place books on shelves horizontally and vertically to create interest; if spines do not match the colour scheme, turn the books page-side out for a neutral look.
+- Use books to bridge gaps when there is too much height difference between decorative objects, and stack items on top of books to give them the illusion of more height.
+- Create depth and dimension on shelves, and use the linked DIY Interior Design® course's instructional video on decorating bookshelves.
+- The linked course also includes videos on how to style coffee tables and console tables, with a 140+ page workbook.
+What our agent must learn from it: The agent must learn the hands-on shelf rules — style and palette first, mix horizontal and vertical books, use books as height-bridges and plinths for objects, leave depth and breathing room — and that coffee-table and bedside styling is a named, teachable skill (the linked course has a dedicated coffee-table video), which is the best evidence found for skill 11. Caveat: the coffee-table teaching sits in the linked paid course, whose price and full contents were not verified in this pass.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+- Rotating a collection & display cabinets (Collections & display) — NO RESOURCE FOUND. No dedicated course, paper or book on rotating a collection or on choosing cabinets/shelves to suit size, weight and dust was found in this pass. The Sight Unseen book covers collecting and display generally, but no rotation or cabinet-specification teaching was evidenced in the text surfaced. (One further search on heirloom care / conservation was rate-limited by the search service in this pass, so this gap should be re-checked with one more search before being treated as final.)
+
+PARTIAL-COVERAGE NOTES (skill listed as covered, but with a gap inside it):
+- Photo walls & children's art display — covered for photo/gallery walls by the Skillshare Wall Art class; children's art display (a place that can change as children grow) has NO dedicated resource evidenced in this pass.
+- Coffee-table & bedside books — covered only via the Orangetree linked course (coffee-table video named) and the Skillshare Principles class ("tabletops"); bedside books specifically have NO dedicated resource evidenced in this pass.
+
+================================================================
+COVERAGE LIST — ALL 15 SKILLS:
+1. Objects with a story — travel, gifts, handmade — COVERED (How to Live with Objects; PMC Home-making paper)
+2. Heirlooms & family objects — COVERED (How to Live with Objects — sentimental objects category)
+3. Choosing what to show vs store — COVERED (How to Live with Objects)
+4. Grouping a collection — one place, one story — COVERED (How to Live with Objects)
+5. Rotating a collection & display cabinets — NO RESOURCE FOUND
+6. Collection vs clutter — editing a collection — COVERED (How to Live with Objects)
+7. Framed photographs — family & memory — COVERED (Skillshare: Style Your Home With Wall Art)
+8. Photo walls & children's art display — COVERED (partial — gallery walls only; children's art display not evidenced)
+9. Memorabilia — tickets, letters, objects — COVERED (How to Live with Objects — sentimental objects category)
+10. Books as decor — shelving & display — COVERED (Skillshare Interior Design Basics; LSIB Boho Luxe Bookshelves; Skillshare Interior Design Principles; Orangetree guide)
+11. Coffee-table & bedside books — COVERED (partial — coffee tables via Orangetree linked course and Skillshare Principles "tabletops"; bedside books not evidenced)
+12. Books + objects on shelves — COVERED (Skillshare Interior Design Basics; LSIB Boho Luxe Bookshelves; Skillshare Interior Design Principles; Orangetree guide)
+13. Sense of place / identity / attachment [Prompt 4 kept: 17.5] — COVERED (Safarkhani 2025; PMC Home-making paper; PMC Place Attachment paper)
+14. Decor / accessories / personalisation [Prompt 4 kept: 17.4] — COVERED (Safarkhani 2025; Skillshare Interior Design Basics)
+15. Home vs showroom — lived-in vs staged — COVERED (How to Live with Objects; Skillshare Interior Design Basics; PMC Home-making paper)
+
+================================================================
+ALL LINKS (one per line):
+https://www.mdpi.com/2071-1050/17/15/6842/
+https://www.penguinrandomhouse.com/books/677737/how-to-live-with-objects-by-monica-khemsurov-and-jill-singer-founders-of-sight-unseen/
+https://www.mooc-list.com/course/interior-design-basics-simple-steps-your-perfect-space-skillshare
+https://www.skillshare.com/en/classes/interior-design-style-your-home-with-wall-art/554538446?via=user-profile
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3974462/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8391704/
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=198972&CourseTitle=Masterclass+Certificate+in+Boho+Luxe+Bookshelves&Subject=&Award=
+https://www.classcentral.com/course/skillshare-interior-design-principles-improve-your-interior-decor-and-styling-82670
+https://www.orangetreeinteriors.com/blogs/news/18-essential-tips-for-styling-perfect-bookshelves-built-ins-2019
+
+================================================================
+TALLY:
+- Skills covered: 14 / 15 (1 NO RESOURCE FOUND; 2 further skills only partially covered — see notes above)
+- Resources found: 9 (3 papers, 1 book, 5 courses/guides)
+- Unique links: 9
+- Link check (text fetcher): FOUND 0 / NOT FOUND 0 / UNCONFIRMED 9 — all 9 UNCONFIRMED because the fetcher returned HTTP 429 for every check in this pass; none are dead, all are exact URLs returned by search. Live-browser re-check still needed.

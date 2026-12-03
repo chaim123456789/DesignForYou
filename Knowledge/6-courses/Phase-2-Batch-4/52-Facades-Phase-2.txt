@@ -1,0 +1,500 @@
+52 FACADES — PHASE 2 RESEARCH
+Design for You — Prompt 6, Phase 2, Batch 4 ONLY
+Category: 52 Facades
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Skills extracted: exactly 15 — count verified against "## 52. Facades" rows (lines 1044-1058). No count discrepancy.
+File 05 is DEAD — not used as a source list. No Meta AI used.
+Research date: 2026-12-03
+Research question used for every skill: "Find the best real, legal, official courses / papers / books for [Facades - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+
+METHOD AND HONESTY NOTE ON LINK CHECKS:
+- Every link below was submitted to the text fetcher (browser.open). Only 3 returned full page text (FOUND). The fetcher then hit a provider rate limit (HTTP 429) for the rest, so those are marked UNCONFIRMED — blocked to fetcher, NOT dead. Nothing was called dead and no link was replaced with a guess.
+- For UNCONFIRMED links, the "What it teaches" bullets below come ONLY from the provider's own page text as returned by web search indexing of that exact page (course outline / learning objectives quoted in search results). No bullet was invented. Where search text was thin, fewer than 5 bullets are given and the gap is stated.
+- Prices and levels are given only as listed on the provider page / search-indexed page text. Where not listed, that is stated, never guessed.
+- Summaries only. No full course downloaded.
+
+THE 15 PHASE 1 SKILLS (exact titles from the map):
+1. Building envelope & facade engineering (Facade Systems)
+2. Curtain walling & structural glazing (Facade Systems)
+3. Rainscreen cladding systems (Facade Systems)
+4. Cladding materials — brick, render, timber, metal, stone, fibre cement (Cladding & Render)
+5. Render & plaster finishes (Cladding & Render)
+6. Brickwork & masonry facades (Cladding & Render)
+7. Facade glazing performance — U-value, g-value, solar & acoustic control (Glazing & Shading)
+8. Solar shading & brise-soleil (Glazing & Shading)
+9. Facade fire safety (Facade Fire Safety)
+10. Facade & entrance lighting (Facade Lighting)
+11. Facade condition surveys & planned maintenance (Facade Maintenance & Retrofit)
+12. Retrofit & recladding (Facade Maintenance & Retrofit)
+13. Heritage facade conservation & sensitive upgrade (Heritage Facades)
+14. Facade movement, joints & interfaces (Facade Detailing & Composition)
+15. Facade composition — rhythm, proportion, window grouping (Facade Detailing & Composition)
+
+================================================================
+RESOURCES
+================================================================
+
+--- Resource 1 ---
+
+Course / Paper / Book Name: Facade Design and Engineering: Complexity Made Simple
+Type: Course
+Platform / Publisher: TU Delft (Delft University of Technology), via TU Delft Learning for Life / edX
+Link: https://learningforlife.tudelft.nl/facade-design-and-engineering-complexity-made-simple/
+Price: Free (0 EUR on TU Delft page; verified certificate is paid on edX — price not listed on the TU Delft page)
+Level: Beginner
+Link check (text fetcher): FOUND — TU Delft page opened and read in full; price 0 EUR shown on the page.
+Covers these Phase 1 skills: Building envelope & facade engineering; Curtain walling & structural glazing; Rainscreen cladding systems; Cladding materials — brick, render, timber, metal, stone, fibre cement; Facade composition — rhythm, proportion, window grouping
+What it teaches (5 bullets, from the resource's own page/text only):
+- The fundamental technology behind facade design and construction and the impact of its components on sustainable, energy efficient, aesthetic and modern buildings
+- The facade as the interface between outside conditions and the habitable indoor climate, and how its design and construction affect building performance
+- General principles, construction systems, details and tolerances of facades
+- Facade materials and geometrical complexity
+- Sustainability and construction site processes in facade engineering
+What our agent must learn from it: This is the foundation course for the whole Facades category — the agent must learn to see the facade as one system (inside/outside interface) rather than a decorative skin, and to explain facade decisions in terms of performance, cost, materials and geometry. It gives the agent the vocabulary and first-principles grounding for curtain walling, rainscreen and cladding choices before any specialist course.
+
+--- Resource 2 ---
+
+Course / Paper / Book Name: Performance-based Facade Design
+Type: Course
+Platform / Publisher: TU Delft (Delft University of Technology), with TU Darmstadt and Eurac Research
+Link: https://online-learning.tudelft.nl/courses/performance-based-facade-design/
+Price: Free (0 EUR on TU Delft page; verified certificate is paid on edX — price not listed on the TU Delft page)
+Level: Advanced
+Link check (text fetcher): FOUND — TU Delft page opened and read in full; price 0 EUR shown on the page.
+Covers these Phase 1 skills: Building envelope & facade engineering; Facade glazing performance — U-value, g-value, solar & acoustic control; Solar shading & brise-soleil
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to assess facade performance in structural, energy, thermal, acoustic, comfort and daylight terms for user-centred, energy efficient buildings
+- How facade performance is defined, how different stakeholders evaluate it, and how simulations and experiments go beyond compliance checks
+- Structural design principles specific to facades, including load-bearing behaviour, stiffness and transfer of forces through mullions and glass
+- Heat flow and thermal performance of facades: conduction, convection, radiation, U-values, thermal bridging and air permeability
+- Daylight and solar radiation: assessing t-vis, g-value and glare control, and comparing static and dynamic shading systems
+What our agent must learn from it: The agent must learn performance-based thinking — to quantify and balance competing facade demands (structure, heat, light, sound, comfort, cost) instead of choosing by looks alone. In particular it must learn U-value vs g-value vs daylight trade-offs and when static vs dynamic shading is the right answer.
+
+--- Resource 3 ---
+
+Course / Paper / Book Name: C201 - Introduction to contemporary cladding and facade systems
+Type: Course
+Platform / Publisher: Centre for Window and Cladding Technology (CWCT)
+Link: https://www.cwct.co.uk/products/3379363
+Price: Paid — £440 + VAT non-member / £220 + VAT member
+Level: Beginner
+Link check (text fetcher): FOUND — CWCT page opened and read in full; outline, learning objectives and both prices shown on the page.
+Covers these Phase 1 skills: Curtain walling & structural glazing; Rainscreen cladding systems; Cladding materials — brick, render, timber, metal, stone, fibre cement; Render & plaster finishes
+What it teaches (5 bullets, from the resource's own page/text only):
+- The different kinds of cladding and glazing systems used on modern buildings, including curtain walling and built-up walls (rainscreen and render systems)
+- Key performance criteria for facade systems and how walls are specified
+- How facade performance is verified
+- The fundamental principles of weathertightness
+- Industry structure and the cladding supply chain, plus key British, European and CWCT standards and guides relevant to those systems
+What our agent must learn from it: The agent must learn the UK industry-standard map of modern cladding and glazing systems — which system is which, what performance criteria govern specification, and how performance is verified against British, European and CWCT standards. This is the agent's core reference for choosing between curtain walling, rainscreen and render build-ups.
+
+--- Resource 4 ---
+
+Course / Paper / Book Name: C202 - Glass and glazing
+Type: Course
+Platform / Publisher: Centre for Window and Cladding Technology (CWCT)
+Link: https://www.cwct.co.uk/collections/2026-course-programme/products/3379364
+Price: Paid — £440 + VAT non-member / £220 + VAT member
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; course outline and prices below are from CWCT's own page text as returned by search.
+Covers these Phase 1 skills: Facade glazing performance — U-value, g-value, solar & acoustic control
+What it teaches (5 bullets, from the resource's own page/text only):
+- How different glass types are manufactured and processed
+- The performance of different glass types, including thermal performance and coated glass
+- Requirements for safety glass and glass risk assessment
+- Key factors affecting glass quality
+- Basic structural behaviour of monolithic and laminated glass
+What our agent must learn from it: The agent must learn glass as an engineered material — manufacture, processing, coatings, safety and structural behaviour — so it can specify double/triple glazing, low-E and solar-control glass by performance (U-value, g-value, acoustics) rather than by brand or appearance, and flag safety-glass and quality risks.
+
+--- Resource 5 ---
+
+Course / Paper / Book Name: Materials (C205)
+Type: Course
+Platform / Publisher: Centre for Window and Cladding Technology (CWCT)
+Link: https://www.cpduk.co.uk/courses/centre-for-window-and-cladding-technology-materials-c205
+Price: Paid — £440 + VAT non-member / £220 + VAT member (one-day course price in the CWCT 2026 programme)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from CWCT's own course text as returned by search.
+Covers these Phase 1 skills: Cladding materials — brick, render, timber, metal, stone, fibre cement
+What it teaches (5 bullets, from the resource's own page/text only):
+- An introduction to key materials and components used in contemporary building envelopes
+- Key British, European and CWCT standards and guides relevant to those materials and components
+- (Further teaching points could not be verified — the indexed course text is a short outline only; no further bullets confirmed, and none invented.)
+What our agent must learn from it: The agent must learn the material palette of contemporary envelopes — what each cladding material and component is, and which British, European and CWCT standards govern it — so material recommendations are standards-based, not taste-based. Use alongside C201 and the IntechOpen book for material depth (weathering, maintenance, fire behaviour).
+
+--- Resource 6 ---
+
+Course / Paper / Book Name: Facade Engineering Course: Curtain Wall Design and Testing
+Type: Course
+Platform / Publisher: CoreConcept Training Center
+Link: https://en.coreconcept.sa/course/facade-engineering-course-curtain-wall-design-and-testing
+Price: Paid — 19,500 SAR to 23,500 SAR per participant (about $5,200 to $6,250, depending on city)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; outline and prices below are from the provider's own page text as returned by search.
+Covers these Phase 1 skills: Curtain walling & structural glazing; Facade glazing performance — U-value, g-value, solar & acoustic control; Facade fire safety; Facade movement, joints & interfaces
+What it teaches (5 bullets, from the resource's own page/text only):
+- Selecting stick, unitised and rainscreen cladding systems to suit tower height, programme and fabrication constraints
+- Structural design for wind and movement: wind pressure zoning, mullion/transom deflection limits, interstorey drift, slab-edge deflection and stack joint sizing
+- Structural silicone bite and thickness calculation (ASTM C1401) and embedded anchor channels, brackets and three-way adjustment design
+- Specifying insulating glass, low-e coatings, warm-edge spacers and structural silicone joints for target U-value and solar heat gain coefficient
+- Non-combustible cladding build-ups, cavity barriers and floor-edge fire stopping, plus mock-up performance testing and installation QA
+What our agent must learn from it: The agent must learn the engineering depth behind curtain walling — wind and movement loads, structural silicone sizing, anchorage and brackets, and mock-up testing — so it understands why a facade detail fails or passes, not just what it looks like. This is the advanced complement to the TU Delft and CWCT introductory courses.
+
+--- Resource 7 ---
+
+Course / Paper / Book Name: Rainscreen Cladding Systems: Safety, Compliance and Best Practice (CPD)
+Type: Course
+Platform / Publisher: Sotech Optima
+Link: https://sotech-optima.co.uk/cpd/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from the provider's own page text as returned by search.
+Covers these Phase 1 skills: Rainscreen cladding systems; Facade fire safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- A structured overview of rainscreen cladding systems, focusing on safety, compliance, performance and sustainability
+- How to specify rainscreen systems with greater confidence and clarity
+- How different rainscreen system types perform and where they are best applied
+- Fire safety requirements and compliance frameworks for rainscreen systems
+- Key testing standards, including BS 8414, EN 13501 and CWCT Sequence B
+What our agent must learn from it: The agent must learn rainscreen as a system — ventilated cavity, substructure, insulation, membranes and cavity barriers — and the compliance and testing evidence (BS 8414, EN 13501, CWCT Sequence B) that proves a system is safe. This is the agent's rainscreen compliance reference, including fire safety.
+
+--- Resource 8 ---
+
+Course / Paper / Book Name: Rainscreen Cladding Inspection and Reporting
+Type: Course
+Platform / Publisher: ACQP Training Centre (Association of Construction Quality Professionals), Colchester
+Link: https://www.acqp.co.uk/colchester/course.php?slug=rainscreen-cladding-inspection-and-reporting
+Price: Paid — £499.00
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description and price below are from the provider's own page text as returned by search.
+Covers these Phase 1 skills: Rainscreen cladding systems; Facade condition surveys & planned maintenance
+What it teaches (5 bullets, from the resource's own page/text only):
+- How rainscreen facade systems should be installed, inspected and documented
+- Knowledge, competence and practical skills to confidently inspect, assess and report on rainscreen cladding systems
+- Inspection and reporting in line with current standards, regulations and industry best practice
+- (Course dates and further syllabus detail could not be verified — the indexed page text gives the overview above only; no further bullets confirmed, and none invented.)
+What our agent must learn from it: The agent must learn how a rainscreen facade is actually inspected and reported on — what correct installation looks like, what defects to look for, and how findings are documented against current standards. This grounds the agent's condition-survey knowledge in real inspection practice rather than theory.
+
+--- Resource 9 ---
+
+Course / Paper / Book Name: External Wall Fire Risk Assessment (Fire Safety Accelerator Series CPD)
+Type: Course
+Platform / Publisher: Vraxis Safety Solutions
+Link: https://vraxis.co.uk/external-walls
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from the provider's own page text as returned by search.
+Covers these Phase 1 skills: Facade fire safety; Retrofit & recladding
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fire science of external wall systems: mechanisms of external fire spread, secondary fire development and the performance of construction materials
+- The European reaction-to-fire classification system and relevant testing standards, including BS 8414
+- Practical application of PAS 9980 and Fire Risk Appraisals of External Walls (FRAEWs): when a specialist appraisal is necessary and when one is not required
+- External wall components — cladding panels, fixings, insulation, membranes, cavity barriers, balconies and green walls — and deficiencies from poor workmanship, deterioration, damage and inadequate maintenance
+- How FRAEW findings inform fire risk assessments, remediation decisions and interim fire safety measures, including lessons from significant external wall fire incidents
+What our agent must learn from it: The agent must learn facade fire safety as compliance, not taste — fire spread pathways, combustibility, BS 8414 and PAS 9980/FRAEW, and how appraisal findings drive remediation and recladding decisions. It must never present a combustible facade choice as a style option.
+
+--- Resource 10 ---
+
+Course / Paper / Book Name: An Introduction to Sustainable Facade Refurbishment (guide, published September 2026)
+Type: Book
+Platform / Publisher: Centre for Window and Cladding Technology (CWCT)
+Link: https://www.cwct.co.uk/collections/guides-reports/products/an-introduction-to-sustainable-facade-refurbishment-published-september-2026
+Price: Paid — £100.00 non-members (free for CWCT members)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description and price below are from CWCT's own page text as returned by search.
+Covers these Phase 1 skills: Facade condition surveys & planned maintenance; Retrofit & recladding
+What it teaches (5 bullets, from the resource's own page/text only):
+- A practical framework for sustainable facade refurbishment, starting with the brief and the right team
+- Understanding the existing asset through records, surveys, testing and condition assessment
+- A hierarchy of intervention, from repair and restoration through to retrofit, remodelling and replacement, considering whole-life carbon, circularity and adaptability across the RIBA stages
+- Upgrading performance, including thermal, airtightness, moisture, weathertightness, structural, fire, acoustic and accessibility issues
+- Risk management across uncertainty, procurement, construction, responsibilities, warranties and long-term maintenance, supported by industry case studies
+What our agent must learn from it: The agent must learn the decision logic of facade retrofit — survey first, then repair, restore, retrofit, remodel or replace in that hierarchy — and how to weigh whole-life carbon, performance upgrades and risk at each step. This is the agent's core reference for "when to replace vs upgrade" and for planned maintenance across the building's life.
+
+--- Resource 11 ---
+
+Course / Paper / Book Name: C303 - Facade access (CWCT Spotlight Series)
+Type: Course
+Platform / Publisher: Centre for Window and Cladding Technology (CWCT)
+Link: https://www.cwct.co.uk/collections/cwct-spotlight-series/products/3424382
+Price: Paid — £150 + VAT non-member / £75 + VAT member
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description and prices below are from CWCT's own page text as returned by search.
+Covers these Phase 1 skills: Facade condition surveys & planned maintenance
+What it teaches (5 bullets, from the resource's own page/text only):
+- An introduction to facade access and the key considerations in safely accessing and maintaining building envelopes
+- Relevant legal frameworks and guidance on access for inspection, maintenance and refurbishment/recommissioning
+- The main types of facade access equipment and their typical applications
+- Practical strategies for reducing risk and improving safety in facade access and maintenance
+- Awareness of the risks of working at height and the relevant legal responsibilities
+What our agent must learn from it: The agent must learn that a facade is not maintainable unless it can be safely accessed — access equipment, legal duties and working-at-height risk shape inspection and maintenance planning from the design stage, not as an afterthought. This supports RIBA Stage 7 planned preventative maintenance thinking.
+
+--- Resource 12 ---
+
+Course / Paper / Book Name: Solar Shading: Form and Function and Fire Safety (RIBA CPD)
+Type: Course
+Platform / Publisher: Dales Fabrications Ltd, listed on RIBA CPD
+Link: https://www.ribacpd.com/cpd/detail/solar-shading-form-and-function-and-fire-safety/axUmKMEcUKhC12K37P3WXj
+Price: Free (Dales states its RIBA-accredited CPD seminars are free)
+Level: Beginner (RIBA knowledge level: General Awareness)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from the provider's and RIBA CPD's own page text as returned by search.
+Covers these Phase 1 skills: Solar shading & brise-soleil
+What it teaches (5 bullets, from the resource's own page/text only):
+- What brise-soleil (solar shading) is and its functions in building design, including shading, heat gain reduction, screening and glare reduction
+- Solar shading principles and design considerations to apply at the design stage so shading is integrated into the overall building design
+- The different types of shading available and typical materials used
+- How solar shading relates to Building Regulations Part O (overheating), Part L (conservation of fuel and power) and Part B (fire safety)
+- Solar heat gain calculations and how shading can reduce energy costs and help comply with Building Regulations
+What our agent must learn from it: The agent must learn brise-soleil as a performance device — fixed and movable shading, louvres, fins and overhangs that cut glare and overheating without losing light — and how shading choices interact with Part O, Part L and Part B. It must treat shading as an early design decision, not a bolt-on.
+
+--- Resource 13 ---
+
+Course / Paper / Book Name: Modern Render Systems for Framed Construction and Other MMC Solutions (RIBA-approved CPD)
+Type: Course
+Platform / Publisher: Saint-Gobain Weber (Saint-Gobain UK)
+Link: https://www.saint-gobain.co.uk/training-seminar/render-systems-mmc-construction-solutions
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from the provider's own page text as returned by search.
+Covers these Phase 1 skills: Render & plaster finishes
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to specify the right render and external finish for modern methods of construction (MMC), including framed, panelised and volumetric construction
+- Common MMC types — volumetric, loadbearing and infill panel systems, structural insulated panels (SIPs), steel frame and timber frame — and how they affect render selection
+- How substrate, movement and flexibility, fire safety, performance, aesthetics and sustainability affect the choice of render system
+- The options for achieving the required appearance, texture and finish while meeting wider performance requirements
+- Render carrier boards, reinforced polymer-modified base coats and decorative finishes for framed construction
+What our agent must learn from it: The agent must learn that render is a system tied to its substrate — movement, flexibility, fire safety and finish must be chosen together, especially on framed/MMC buildings — and how texture, colour and finish options are balanced against performance. This is the agent's specification-level render reference.
+
+--- Resource 14 ---
+
+Course / Paper / Book Name: 3 Day External Rendering Course (2-Day Professional External Rendering Masterclass)
+Type: Course
+Platform / Publisher: CS Plastering School
+Link: https://csplasteringschool.co.uk/3-day-external-rendering-course/
+Price: Paid — £595 per person
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description and price below are from the provider's own page text as returned by search.
+Covers these Phase 1 skills: Render & plaster finishes
+What it teaches (5 bullets, from the resource's own page/text only):
+- Traditional sand-and-cement render: mix ratios, scratch coats, floating second coats, line work and patch-repair/cutting techniques
+- Silicone thin-coat system: base-coat application, embedding fibreglass mesh without ridges, priming, and applying/texturing modern silicone topcoats
+- Monocouche through-colour render: two-pass application, managing drying times, and the devil-float scrape to expose a uniform aggregate finish
+- One Coat Render (OCR) and window reveals: bead setting, plumb/level reveal detailing, deep-pass application and defect rescue
+- Hands-on practice across four major rendering systems used in the UK today, in dedicated training bays
+What our agent must learn from it: The agent must learn the practical reality of render — the four main UK systems, their application sequence, drying and scraping, and how texture and colour are actually achieved — so its render recommendations respect buildability, cracking and weathering behaviour rather than describing finishes only from a catalogue.
+
+--- Resource 15 ---
+
+Course / Paper / Book Name: Brick Design & Innovation (CPD)
+Type: Course
+Platform / Publisher: Wienerberger UK
+Link: https://www.wienerberger.co.uk/design-and-technical-services/cpd-courses/brick-design-and-innovation.html
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from the provider's own page text as returned by search.
+Covers these Phase 1 skills: Cladding materials — brick, render, timber, metal, stone, fibre cement; Brickwork & masonry facades
+What it teaches (5 bullets, from the resource's own page/text only):
+- The fundamentals of brick types, colour techniques and manufacturing processes, from facing and engineering bricks to traditional soft mud options
+- Cutting-edge trends such as long format bricks, brick slips and eco-bricks
+- How to integrate special shapes, textures and finishes to achieve distinctive aesthetics while meeting technical and environmental standards
+- Colour application methods such as additives, engobe coatings and glazing, and how they shape visual impact
+- Sustainable brick innovations that reduce embodied carbon and enhance biodiversity, and how to select bricks that deliver performance, durability and design flexibility
+What our agent must learn from it: The agent must learn brick as a designed material — types, manufacture, colour and texture options, special shapes and sustainable innovations — so it can specify brick facades for look, weathering, durability and performance together, and know where long-format bricks, slips and eco-bricks work best.
+
+--- Resource 16 ---
+
+Course / Paper / Book Name: Member CPDs (Brick Development Association CPD listing)
+Type: Course
+Platform / Publisher: Brick Development Association (brick.org.uk)
+Link: https://www.brick.org.uk/continual-professional-development/member-cpds
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; listing below is from the Association's own page text as returned by search.
+Covers these Phase 1 skills: Brickwork & masonry facades; Facade movement, joints & interfaces
+What it teaches (5 bullets, from the resource's own page/text only):
+- "An Introduction To Brickwork" (Ibstock CPD, listed by the Association)
+- "Movement In Masonry" (Forterra CPD, listed by the Association)
+- "Material Specification And Workmanship" (Forterra CPD, listed by the Association)
+- "Movement In Brick" and "Technical Considerations When Designing With Brick" (wienerberger CPDs, listed by the Association)
+- "An Introduction To Corium Brick Cladding" (wienerberger CPD, listed by the Association)
+What our agent must learn from it: The agent must learn brickwork through the industry body's own CPD route — introductory brickwork, movement in masonry and brick, material specification and workmanship, and brick cladding — so it understands brick bond, mortar and pointing, how brick facades age and are repaired, and where movement joints belong. Note: this entry is a listing page pointing to member CPDs; each individual CPD must be booked through the named member.
+
+--- Resource 17 ---
+
+Course / Paper / Book Name: Introduction to Heritage and Conservation (three days)
+Type: Course
+Platform / Publisher: Nottingham Trent University (NTU)
+Link: https://www.ntu.ac.uk/course/short-courses/adbe/Introduction-to-Heritage-and-Conservation
+Price: Price not listed on page
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from the university's own page text as returned by search.
+Covers these Phase 1 skills: Heritage facade conservation & sensitive upgrade; Retrofit & recladding; Brickwork & masonry facades
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to select and use appropriate heritage materials in the repair, care, maintenance and upgrading of heritage buildings and assets
+- The legal framework in the UK for appropriate and proportionate repairs, meeting the requirements of the local authority and Historic England
+- How to identify, record and evaluate different architectural periods and styles within their social, economic and physical contexts
+- Heritage construction techniques and materials, and the sustainable reuse and adaptation of heritage buildings and assets
+- How to apply retrofit technologies to meet climate-change challenges without compromising the heritage aesthetic and character of cities, towns and villages
+What our agent must learn from it: The agent must learn the heritage constraint first — listed-building and conservation-area limits, the UK legal framework, and appropriate materials and repair — and only then how to improve performance through sensitive retrofit. It must never propose a modern facade upgrade that compromises heritage character or needs consent it has not flagged.
+
+--- Resource 18 ---
+
+Course / Paper / Book Name: Professional Development Diploma in Historic Building Conservation and Repair
+Type: Course
+Platform / Publisher: West Dean College (School of Conservation)
+Link: https://www.westdean.ac.uk/degrees-and-diplomas/professional-development-diploma-in-historic-building-conservation-and-repair
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from the college's own page text as returned by search.
+Covers these Phase 1 skills: Heritage facade conservation & sensitive upgrade
+What it teaches (5 bullets, from the resource's own page/text only):
+- Technical and practical skills relevant to the repair and maintenance of historic buildings and structures
+- Hands-on training in the repair and conservation of various building materials, including stone masonry conservation and repair
+- A thorough understanding of structural repairs in historic buildings
+- The Historic England Practical Building Conservation volumes as the core texts underpinning the courses
+- Completion of 10 Building Conservation Masterclasses (seven compulsory, three of choice) plus a final illustrated portfolio of about 3,000 words
+What our agent must learn from it: The agent must learn conservation as a practical discipline — how historic materials (including stone and masonry facades) are actually repaired, what structural repair involves, and the Historic England Practical Building Conservation standard — so its heritage facade advice is grounded in recognised conservation practice, not general design opinion. This diploma is recognised by Historic England and qualifies as a Conservation Training Course for the RIBA Conservation register at CR level.
+
+--- Resource 19 ---
+
+Course / Paper / Book Name: Learn The Art of Lighting Design — Lesson: The facade & entrance (with Sally Storey)
+Type: Course
+Platform / Publisher: Create Academy
+Link: https://www.createacademy.com/online-courses/interior-design/sally-storey/learn-the-art-of-lighting-design/lessons/facade-and-entrance
+Price: Price not listed on page (full workbook, video lessons and more require a Create Academy subscription — subscription price not listed on the lesson page)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from the provider's own page text as returned by search.
+Covers these Phase 1 skills: Facade & entrance lighting
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to light the front of a house to create a welcoming atmosphere, because first impressions count
+- A soft wash from uplighters across the facade makes for a warm welcome, complemented with candles in lanterns on the doorstep
+- In the countryside, facade lighting needs low output sources directed downwards, mindful of dark skies
+- In a more urban setting, architectural features such as steps or planting on the approach can be made more of with light
+- (A fifth teaching point could not be verified — the indexed lesson text gives the points above only; no further bullet confirmed, and none invented.)
+What our agent must learn from it: The agent must learn facade lighting as welcome and reveal — a soft uplight wash that shows texture, entrance marking, and restraint (low output, downward, dark-sky aware) in the countryside versus feature emphasis in the city. This is the residential, entrance-focused complement to the technical exterior-lighting course below.
+
+--- Resource 20 ---
+
+Course / Paper / Book Name: Energy Efficient Lighting and Exterior Lighting Design (course 218744)
+Type: Course
+Platform / Publisher: Massey University (New Zealand)
+Link: https://www.massey.ac.nz/study/courses/energy-efficient-lighting-and-exterior-lighting-design-218744/
+Price: Paid — 1,543.01 NZD
+Level: Advanced (700-level, 15 credits; part of the Graduate Certificate in Science and Technology (Lighting))
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description and price below are from the university's own page text as returned by search.
+Covers these Phase 1 skills: Facade & entrance lighting
+What it teaches (5 bullets, from the resource's own page/text only):
+- The efficiency of lamps and luminaires in producing and distributing luminous flux
+- Lighting controls for energy saving applications
+- Principles of exterior lighting for workplaces, and flood lighting of building facades
+- Design of landscape lighting for commercial and public spaces
+- Statutory requirements and techniques for roadway and pedestrian lighting, and design of lighting for sports grounds
+What our agent must learn from it: The agent must learn exterior and facade lighting technically — luminous flux, luminaire efficiency, controls for energy saving, and facade floodlighting as a designed system — so its facade and entrance lighting is not only atmospheric but efficient, compliant and fit for the space it serves.
+
+--- Resource 21 ---
+
+Course / Paper / Book Name: Specifying Construction and Facade Sealants (RIBA CPD)
+Type: Course
+Platform / Publisher: RIBA CPD (provider: Bostik, via ribacpd.com)
+Link: https://www.ribacpd.com/cpd/detail/specifying-construction-and-facade-sealants/pq5bUNnC4VReHVtTyx42hM
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from RIBA CPD's own page text as returned by search.
+Covers these Phase 1 skills: Facade movement, joints & interfaces
+What it teaches (5 bullets, from the resource's own page/text only):
+- Sealants and why they are used, and how to specify the most robust sustainable building envelope and protect structures from water ingress
+- Facade and pedestrian walkway seals, and the correct application of a sealant
+- The critical importance of movement accommodation, including correct expansion joint dimensions
+- Sealant legislation and standards, and how to choose the right sealant
+- Differing sealant technologies, including silicone, hybrid and polyurethane sealants
+What our agent must learn from it: The agent must learn joints as movement accommodation first — correct expansion joint dimensions, sealant choice by technology (silicone, hybrid, polyurethane), and the legislation and standards behind them — so its facade detailing keeps water out while letting the building move, at the facade, roof, window and balcony interfaces.
+
+--- Resource 22 ---
+
+Course / Paper / Book Name: Facade Engineering — Concepts, Materials, Techniques and Principles of Construction (edited volume, ed. Silvia Brunoro)
+Type: Book
+Platform / Publisher: IntechOpen (open access peer-reviewed edited volume)
+Link: https://www.intechopen.com/books/1004593
+Price: Free (open access online); print hardcover €139 (ex. VAT)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — the fetcher returned an IntechOpen generic page, not the book page, so book details were not shown by the fetcher; title, open access status, publication date (2025-09-03) and print price below are from the publisher's own page text as returned by search. NOT dead.
+Covers these Phase 1 skills: Building envelope & facade engineering; Cladding materials — brick, render, timber, metal, stone, fibre cement; Facade glazing performance — U-value, g-value, solar & acoustic control; Facade fire safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- Facade engineering and design as a multidisciplinary task requiring optimal consideration of many issues and aspects
+- Material analysis for facades
+- Strategies and approaches for energy-efficient facades based on scientific sustainable principles
+- High-performance requirements such as fire risk and heat transfer
+- Environmental design and process methodologies for facades
+What our agent must learn from it: The agent must learn facade engineering from peer-reviewed research — material analysis, energy-efficient facade strategies, fire risk and heat transfer — as its evidence base for the performance claims it makes about materials, glazing and fire safety. The open access chapters are the legal free route to this research.
+
+--- Resource 23 ---
+
+Course / Paper / Book Name: Proportion, Scale and Rhythm in Architecture: Golden Ratio and Modulor
+Type: Course
+Platform / Publisher: Tutorials Center (tutorialscenter.com)
+Link: https://tutorialscenter.com/architecture-basics/proportion-scale-and-rhythm
+Price: Price not listed on page
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at check time, NOT dead; description below is from the provider's own page text as returned by search.
+Covers these Phase 1 skills: Facade composition — rhythm, proportion, window grouping
+What it teaches (5 bullets, from the resource's own page/text only):
+- What proportion is and how simple ratios and the golden section are used
+- What a modular system such as the Modulor or a tatami grid does for a designer
+- The difference between size, scale and human scale
+- Four kinds of rhythm and how an accent creates a focal point
+- How windows relate to each other and to the wall, so the facade feels calm and ordered rather than arbitrary
+What our agent must learn from it: The agent must learn composition as a system, not a feeling — proportion (ratios, golden section), scale (human scale), rhythm (repetition, alternation, accent) and modular grids — so it can arrange window groupings, alignment and repetition to give a facade order, and explain why a grouping works.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 15 skills have at least one resource above)
+
+COVERAGE — ALL 15 SKILLS:
+1. Building envelope & facade engineering — COVERED (Resources 1, 2, 22)
+2. Curtain walling & structural glazing — COVERED (Resources 1, 3, 6)
+3. Rainscreen cladding systems — COVERED (Resources 1, 3, 7, 8)
+4. Cladding materials — brick, render, timber, metal, stone, fibre cement — COVERED (Resources 1, 3, 5, 15, 22)
+5. Render & plaster finishes — COVERED (Resources 3, 13, 14)
+6. Brickwork & masonry facades — COVERED (Resources 15, 16, 17)
+7. Facade glazing performance — U-value, g-value, solar & acoustic control — COVERED (Resources 2, 4, 6, 22)
+8. Solar shading & brise-soleil — COVERED (Resources 2, 12)
+9. Facade fire safety — COVERED (Resources 6, 7, 9, 22)
+10. Facade & entrance lighting — COVERED (Resources 19, 20)
+11. Facade condition surveys & planned maintenance — COVERED (Resources 8, 10, 11)
+12. Retrofit & recladding — COVERED (Resources 9, 10, 17)
+13. Heritage facade conservation & sensitive upgrade — COVERED (Resources 17, 18)
+14. Facade movement, joints & interfaces — COVERED (Resources 6, 16, 21)
+15. Facade composition — rhythm, proportion, window grouping — COVERED (Resources 1, 23)
+
+TALLY:
+- Skills covered: 15 / 15
+- Skills with NO RESOURCE FOUND: 0
+- Resources found: 23
+- Unique links: 23
+- Link check (text fetcher): FOUND 3 / NOT FOUND 0 / UNCONFIRMED 20
+- UNCONFIRMED reason for all 20: text fetcher rate-limited (HTTP 429) at check time, or (Resource 22 only) fetcher returned a generic publisher page instead of the book page. None is dead; a live-browser pass is still needed to confirm those 20 links, as was done for Batch 1.
+
+ALL LINKS (one per line):
+https://learningforlife.tudelft.nl/facade-design-and-engineering-complexity-made-simple/
+https://online-learning.tudelft.nl/courses/performance-based-facade-design/
+https://www.cwct.co.uk/products/3379363
+https://www.cwct.co.uk/collections/2026-course-programme/products/3379364
+https://www.cpduk.co.uk/courses/centre-for-window-and-cladding-technology-materials-c205
+https://en.coreconcept.sa/course/facade-engineering-course-curtain-wall-design-and-testing
+https://sotech-optima.co.uk/cpd/
+https://www.acqp.co.uk/colchester/course.php?slug=rainscreen-cladding-inspection-and-reporting
+https://vraxis.co.uk/external-walls
+https://www.cwct.co.uk/collections/guides-reports/products/an-introduction-to-sustainable-facade-refurbishment-published-september-2026
+https://www.cwct.co.uk/collections/cwct-spotlight-series/products/3424382
+https://www.ribacpd.com/cpd/detail/solar-shading-form-and-function-and-fire-safety/axUmKMEcUKhC12K37P3WXj
+https://www.saint-gobain.co.uk/training-seminar/render-systems-mmc-construction-solutions
+https://csplasteringschool.co.uk/3-day-external-rendering-course/
+https://www.wienerberger.co.uk/design-and-technical-services/cpd-courses/brick-design-and-innovation.html
+https://www.brick.org.uk/continual-professional-development/member-cpds
+https://www.ntu.ac.uk/course/short-courses/adbe/Introduction-to-Heritage-and-Conservation
+https://www.westdean.ac.uk/degrees-and-diplomas/professional-development-diploma-in-historic-building-conservation-and-repair
+https://www.createacademy.com/online-courses/interior-design/sally-storey/learn-the-art-of-lighting-design/lessons/facade-and-entrance
+https://www.massey.ac.nz/study/courses/energy-efficient-lighting-and-exterior-lighting-design-218744/
+https://www.ribacpd.com/cpd/detail/specifying-construction-and-facade-sealants/pq5bUNnC4VReHVtTyx42hM
+https://www.intechopen.com/books/1004593
+https://tutorialscenter.com/architecture-basics/proportion-scale-and-rhythm

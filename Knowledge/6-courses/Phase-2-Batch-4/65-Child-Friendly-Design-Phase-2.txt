@@ -1,0 +1,301 @@
+65. Child-Friendly Design — Phase 2 (Batch 4)
+================================================
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section: "## 65. Child-Friendly Design" — verified 12 skills, 4 subcategories. Count matches the map (12 titles/skills, 4 subcategories).
+File 05 is DEAD — not used as a source list. No Meta AI used.
+
+PHASE 1 SKILLS (12)
+-------------------
+Subcategory: Safety by age
+1. Rounded corners & anti-tip furniture
+2. Gates, cords & sharp objects — integrated safety
+3. Non-toxic finishes & materials
+Subcategory: Durable, washable materials & finishes
+4. Washable paint — satin / semi-gloss in high-traffic areas
+5. Performance fabrics & durable flooring for children
+6. Stain-hiding colour / pattern & repairable furniture
+Subcategory: Storage & zones that grow with the child
+7. Low hooks, cubbies & toy storage at child height
+8. Zones by energy — play, homework, rest
+9. Storage that grows — adaptable as the child grows
+Subcategory: Children's rooms & play space as decor
+10. Child-height art & display for children's work
+11. Play space in the living room — visible & tidy
+12. Bedroom calm for sleep — colour, light & sound
+
+RESEARCH QUESTION USED (once per subcategory/skill group):
+"Find the best real, legal, official courses / papers / books for [Child-Friendly Design - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+LINK-CHECK NOTE (applies to every resource below):
+Every link was submitted to the text fetcher (browser.open) and the fetcher returned a 429 rate-limit error for the whole batch, so no link could be opened and verified that way. Every link below is therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. No link was replaced with a guessed link; all links are copied verbatim from web-search results, and the teaching points below come only from the search-result text of each resource's own page. A live-browser pass is still needed before using any link in the app.
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Designing Children's Rooms
+Type: Course
+Platform / Publisher: Alison (published by One Education)
+Link: https://staging-test.alison.com/course/designing-children-s-room
+Price: Free (study free; Alison Certificate optional and paid)
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms an Alison page of this title, price 0 EUR, 2–3 hours, 3,780 learners, CPD-accredited. NOT dead.
+Covers these Phase 1 skills: Low hooks, cubbies & toy storage at child height; Zones by energy — play, homework, rest; Bedroom calm for sleep — colour, light & sound; Performance fabrics & durable flooring for children
+What it teaches (5 bullets, from the resource's own page/text only):
+- How colours affect emotions, comparing warm and cold colours, and how brightness, shade and warm or cold undertones can calm a child
+- How to pick the most calming colours for different child age groups and personalities
+- How to recognise the different types of flooring that can be used in children's rooms, and how to choose furniture for different age groups
+- How to manage storage space in a child's room so toys, clothes, books and craft materials stay safe and tidy
+- How to apply a specific theme to a child's room, with examples
+What our agent must learn from it: Colour is a calming tool, not just decoration — warm/cold undertones and brightness change how a child feels in the room, and the choice should vary by age. Storage and flooring/furniture choices must be matched to the child's age group so the room stays safe, tidy and usable.
+
+Course / Paper / Book Name: Creating Children's Room
+Type: Course
+Platform / Publisher: NextGen Learning (also listed on Reed.co.uk at £15 inc VAT, 3 hours, self-paced, 10 CPD hours)
+Link: https://nextgenlearning.org.uk/course/creating-childrens-room/
+Price: Paid — listed via NextGen as part of a £6.58/month subscription for 3000+ courses; the same course is listed on Reed.co.uk at £15 inc VAT
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the NextGen course page and the Reed listing. NOT dead.
+Covers these Phase 1 skills: Storage that grows — adaptable as the child grows; Low hooks, cubbies & toy storage at child height; Zones by energy — play, homework, rest; Bedroom calm for sleep — colour, light & sound
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to plan room layouts, choose colours and furniture, maximise storage, and create play and study areas
+- How to design safe environments that support children's growth and creativity, in bedrooms, nurseries and family living spaces
+- Colour psychology, space planning, furniture selection, storage solutions, lighting, decor and safety considerations
+- How to create age-appropriate rooms that combine comfort, functionality and visual appeal, and that grow with a child's changing needs
+- Child safety, sustainable materials, room organisation, decorative accessories, budgeting and design planning
+What our agent must learn from it: A children's room must be planned as a whole system — layout, colour, furniture, storage, lighting and safety together — and it must be age-appropriate and able to grow with the child rather than fixed to one age. Safety and sustainability are part of the design brief, not add-ons.
+
+Course / Paper / Book Name: Interior Design - Kids Rooms
+Type: Course
+Platform / Publisher: International Open Academy (listed via Reed.co.uk)
+Link: https://www.reed.co.uk/courses/interior-design-kids-rooms/345712
+Price: Paid — £99 inc VAT (or £33.00/month for 3 months, as listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the Reed listing, 30 hours, self-paced, CPD Certified / ICOES accredited. NOT dead.
+Covers these Phase 1 skills: Child-height art & display for children's work; Low hooks, cubbies & toy storage at child height; Washable paint — satin / semi-gloss in high-traffic areas
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to choose the right paint colours and make special wall effects, including stencils
+- How to choose the right furniture and lighting, and the best furniture, lighting and flooring to use
+- How to choose smart storage options and the best storage ideas for a child's room
+- How to design a themed room, including creative colour schemes, special patterns and wall effects
+- How to make your own curtains and a ribbon shade, and how to have fun and use imagination in the design
+What our agent must learn from it: Paint, wall effects, furniture, lighting, flooring and storage are the core decisions in a child's room, and they should be chosen together around a coherent theme. Storage must be smart and specific to children's rooms, not generic adult storage scaled down.
+
+Course / Paper / Book Name: Anchor It! — Anchor and Protect! (CPSC AnchorIt.gov)
+Type: Paper / Official guidance (US Consumer Product Safety Commission)
+Platform / Publisher: U.S. Consumer Product Safety Commission (CPSC)
+Link: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov?language=en
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the CPSC Anchor It! page. NOT dead.
+Covers these Phase 1 skills: Rounded corners & anti-tip furniture; Gates, cords & sharp objects — integrated safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- Use sturdy furniture, and place televisions only on furniture designed to hold a television, such as TV stands or media centres
+- Secure TVs that are not wall mounted by anchoring them to the wall, and mount flat-screen TVs to the wall or to furniture
+- Secure top-heavy furniture with inexpensive anti-tip brackets; new dressers are sold with anti-tip devices — install them right away
+- Follow the manufacturer's instructions to secure TVs and furniture properly
+- Remove tempting objects, such as toys and remote controls, from the top of the TV and furniture so children are not tempted to climb
+What our agent must learn from it: Anti-tip fixing is a design requirement, not an optional extra — tall and top-heavy furniture and TVs must be anchored to the wall as part of the room design, and nothing climb-worthy should be placed on top. The agent must specify anchoring in the design, not leave it to the homeowner afterwards.
+
+Course / Paper / Book Name: Your Window Coverings — Are Coverings Safe? (CPSC Safety Alert)
+Type: Paper / Official guidance (US Consumer Product Safety Commission)
+Platform / Publisher: U.S. Consumer Product Safety Commission (CPSC)
+Link: https://www.cpsc.gov/s3fs-public/5009aWindowCoveringsSafetyAlert6_0.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the CPSC safety-alert PDF. NOT dead.
+Covers these Phase 1 skills: Gates, cords & sharp objects — integrated safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- CPSC has identified window coverings with cords as one of the top five hidden hazards in the home, and recommends cordless window coverings in all homes where children live or visit
+- About once a month a child between 7 months and 10 years old dies from window cord strangulation, and another child suffers a near strangulation
+- The four deadly hazards are pull cords, looped bead chains or nylon cords, inner cords of Roman shades, and lifting loops of roll-up blinds
+- Children can wrap cords around their necks or become trapped in loops, including loops formed by loose or inner cords that are not clearly visible
+- Do not place cribs, beds and furniture close to windows, because children can climb on them and gain access to the cords; make loose cords inaccessible
+What our agent must learn from it: Corded blinds are a strangulation hazard that must be designed out — specify cordless window coverings in any room a child uses, and keep beds and climbable furniture away from windows. This is integrated safety: the window treatment choice itself is the safety measure.
+
+Course / Paper / Book Name: Non-Toxic Paints for Your Nursery or Kids' Rooms
+Type: Paper / Guide (article)
+Platform / Publisher: Center for Environmental Health (CEH)
+Link: https://ceh.org/yourhealth/nursery-paint/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the CEH page, dated 11 July 2022. NOT dead.
+Covers these Phase 1 skills: Non-toxic finishes & materials; Washable paint — satin / semi-gloss in high-traffic areas
+What it teaches (5 bullets, from the resource's own page/text only):
+- Look for zero-VOC paints: VOCs are toxic gases released as paint dries, irritating eyes, nose and throat, and with repeated long-term exposure can cause cancer and damage to liver, kidney and central nervous system
+- Look for APE-free paints: alkylphenol ethoxylates are suspected endocrine disruptors and should not be around babies or children
+- Avoid paints advertised as antimicrobial
+- Choose paints with zero-VOC colourants as well, since pigments added to paints can contain VOCs, particularly darker pigments
+- Recommended zero-VOC, APE-free options include AFM Safecoat (flat, pearl, eggshell, semi-gloss), Benjamin Moore Eco Spec, Clare Paint, ECOS / Lullaby paints and Sherwin-Williams Harmony
+What our agent must learn from it: Non-toxic paint is defined by verifiable criteria — zero VOC, zero-VOC colourants, APE-free, no antimicrobial claims — not by marketing words like "eco". The agent must check the label and certification for each paint and finish, and know that finish (flat/eggshell/semi-gloss) is a separate choice from toxicity.
+
+Course / Paper / Book Name: Healthy Materials (Sustainable & Regenerative Architecture module)
+Type: Course (module)
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/sustainable-regenerative-architecture/healthy-materials
+Price: Price not listed on page (as found in search result)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the Studio Matrx module page. NOT dead.
+Covers these Phase 1 skills: Non-toxic finishes & materials
+What it teaches (5 bullets, from the resource's own page/text only):
+- The smell of fresh paint, new carpet and just-assembled furniture is volatile organic compounds off-gassing — solvents, formaldehyde and other chemicals evaporating into the air occupants breathe, sometimes for months or years
+- Healthy-material selection asks two questions of every product: what is it actually made of, and is any of it harmful to the people who will live with it
+- VOCs come from solvent-based paints and varnishes, adhesives and sealants, resins in engineered wood, carpets and backings, vinyl flooring, foams in furniture and many cleaning products
+- Short-term elevated VOCs cause headaches, dizziness, eye, nose and throat irritation and fatigue
+- The most powerful move is to cut the source — specify materials that never contained the harmful chemicals in the first place — rather than relying only on ventilation or filtration
+What our agent must learn from it: Material health is a specification discipline: ask what every product is made of, check for VOCs, formaldehyde and Red List chemicals, and prefer source removal over ventilation. For children, who touch, chew and breathe close to surfaces, this matters more, not less.
+
+Course / Paper / Book Name: How to help a child go to sleep with clever design choices
+Type: Paper / Guide (article)
+Platform / Publisher: Ideal Home (advice from Lisa Artis, sleep expert and deputy CEO of The Sleep Charity, and paediatric sleep practitioner Tabitha Moynagh)
+Link: https://www.idealhome.co.uk/childrens-room/childrens-room-decor/how-to-help-a-child-go-to-sleep
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the Ideal Home article. NOT dead.
+Covers these Phase 1 skills: Bedroom calm for sleep — colour, light & sound
+What it teaches (5 bullets, from the resource's own page/text only):
+- Lower the lights and ban screens: use dimmable lights or lamps with warm bulbs for a gentle transition to night, and keep bedrooms a no-screen zone because blue light slows melatonin production
+- Fit blackout blinds or curtains: light can disrupt sleep, and a darkened room signals to the brain that it is sleep time, not awake time
+- Keep the room cool: 18–20°C is recommended for babies, 16–18°C for other ages
+- Declutter regularly: a 2015 study at St Lawrence University in New York found a cluttered bedroom goes hand in hand with a poor night's sleep
+- Decorate with calm colours: avoid overstimulating bright colours and lots of pictures or posters; use soft, low-saturated colours — soft light blue soothes and calms the mind, soft light green helps the body transition to sleep
+What our agent must learn from it: A child's bedroom must be designed as a sleep environment — dim warm light, blackout, cool temperature, low clutter and soft low-saturation colour — with screens and stimulating decor kept out. Calm is a design outcome produced by light, colour and order together.
+
+Course / Paper / Book Name: The Prepared Environment (Montessori)
+Type: Paper / Guide (article)
+Platform / Publisher: Montessori Guide (montessori-guide.com)
+Link: https://www.montessori-guide.com/prepared-environment/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the Montessori Guide page. NOT dead.
+Covers these Phase 1 skills: Low hooks, cubbies & toy storage at child height; Child-height art & display for children's work; Zones by energy — play, homework, rest
+What it teaches (5 bullets, from the resource's own page/text only):
+- Every piece of furniture in a Montessori classroom is scaled to the children who use it: tables at the right height for a seated child's arms, chairs light enough to move without adult help, shelves at eye level, coat hooks low on the wall, mirrors so children can see their own faces
+- Materials are arranged on open, low shelves in a specific sequence, each material with its own designated place, so children know where to find what they need and where to return it
+- Freedom of movement is architecturally required: furniture is lightweight and moveable, pathways between work areas are clear, and floor space is treated as workspace, not walkway
+- Beauty and care matter: artwork at eye level, natural materials such as wood, cotton and ceramic rather than plastic wherever possible
+- The environment is beautiful, orderly and scaled to the child, so it communicates that the child is capable here, everything is ready for them and they are trusted
+What our agent must learn from it: Child-height is the whole design logic, not a detail — hooks, shelves, tables, mirrors and art all sit at the child's eye level and within reach, each thing has its own place, and the child can complete the whole loop (reach, choose, use, put back) alone. The agent should design the room from the child's eye height, not the adult's.
+
+Course / Paper / Book Name: Designing a Dynamic Kids' Room: Tips for Creating a Flexible and Engaging Space That Grows with Your Child
+Type: Paper / Guide (article)
+Platform / Publisher: Homestyler
+Link: https://www.homestyler.com/article/floorplanner/designing-a-dynamic-kids-room
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the Homestyler article. NOT dead.
+Covers these Phase 1 skills: Zones by energy — play, homework, rest; Storage that grows — adaptable as the child grows; Low hooks, cubbies & toy storage at child height
+What it teaches (5 bullets, from the resource's own page/text only):
+- A well-balanced arrangement of storage solutions, lighting types and distinct zones encourages ownership of the space without introducing chaos
+- An 11-year-old's space thrives with three designated zones: rest, study and play — bed away from direct sightlines of doors and bright lights, study area with desk and adjustable chair, play zone with ample floor space
+- Layered lighting matters for health and concentration: ambient light, task light, and a task lamp at 3000–4000K for homework to minimise eye strain while maintaining focus
+- Storage should use a three-tiered system: bins at child height for easy access to toys and tech, mid-level shelves for books and projects, overhead cabinets for less frequently used items
+- Choose a calming base colour palette (soft navy, dusty teal, sage) with brighter shades only for storage bins, desk accessories and bedding borders that are easy to update as interests change
+What our agent must learn from it: Zones must be named and separated — rest, study and play each get their own place and their own lighting — and storage must be tiered by height and frequency of use, with the child's own things lowest. The base palette stays calm and long-lived while only cheap, replaceable elements carry the child's current interests.
+
+Course / Paper / Book Name: Interior Design for Kids: Play & Learning Spaces
+Type: Paper / Guide (article)
+Platform / Publisher: HomeWorldDesign
+Link: https://homeworlddesign.com/interior-design-for-kids/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the HomeWorldDesign article. NOT dead.
+Covers these Phase 1 skills: Zones by energy — play, homework, rest; Low hooks, cubbies & toy storage at child height; Play space in the living room — visible & tidy; Rounded corners & anti-tip furniture
+What it teaches (5 bullets, from the resource's own page/text only):
+- Good design for kids is less about a themed bedroom and more about spaces that let children play, create, read and learn on their own
+- Preschoolers need open floor space, low furniture, and toys and materials they can reach and put away themselves; elementary students need a comfortable homework place, storage they can organise, and room for hobbies and privacy
+- These spaces do not have to be confined to the bedroom: a reading corner in the living room, a craft table in the kitchen, or a homework spot near the family area often works better than a child's room alone
+- Low tables with child-sized chairs, low shelves and benches let children reach their things without climbing; open bins, baskets and low shelves with picture labels help them find toys and put them back
+- Safety remains the foundation at every age: furniture should be anchored to the wall, window coverings should be cordless, and safety measures should adapt as children become more mobile and curious
+What our agent must learn from it: Children's needs change fast between ages 3 and 11, so the agent must design for the child's current stage — open floor and low reachable storage for preschoolers, structured homework storage and privacy for school-age children — and place play and learning where the family actually lives, not only in the bedroom. Anchoring and cordless coverings are the non-negotiable safety baseline.
+
+Course / Paper / Book Name: How to Design a Kids' Room That Grows With Them
+Type: Paper / Guide (article)
+Platform / Publisher: The Interior Design Guide (theinteriordesignguide.com)
+Link: https://theinteriordesignguide.com/blog/how-to-design-a-kids-room
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the Interior Design Guide article. NOT dead.
+Covers these Phase 1 skills: Washable paint — satin / semi-gloss in high-traffic areas; Performance fabrics & durable flooring for children; Stain-hiding colour / pattern & repairable furniture; Storage that grows — adaptable as the child grows
+What it teaches (5 bullets, from the resource's own page/text only):
+- Use a neutral base — white or off-white on three walls and ceiling, one accent wall in a mid-tone colour the child likes now — repainting one wall costs $200–$400 and takes a Saturday
+- Use durable, washable paint: eggshell or satin finish on all walls, because flat paint shows every handprint and satin wipes clean
+- Put playful, age-specific pattern in bedding, pillows and wall art — all easy and inexpensive to change — and keep furniture and flooring neutral
+- Use durable flooring: luxury vinyl plank, sealed hardwood or tile in activity areas, with a washable mid-toned rug (patterned or heathered) over hard flooring to add comfort while hiding wear
+- Choose performance fabrics (outdoor-grade fabric or treated upholstery) for upholstered pieces, and avoid light-coloured rugs — a patterned or medium-toned rug hides wear and staining significantly better
+What our agent must learn from it: Durability is planned in layers — washable eggshell/satin paint, hard-wearing flooring, performance fabric, and mid-tone patterned rugs that hide marks — while the neutral base stays fixed and only cheap replaceable elements carry the child's current taste. This is how a room survives spills and toys and still adapts as the child grows.
+
+Course / Paper / Book Name: How to Create a Kid-Friendly Living Room Layout: Step-by-Step Guide
+Type: Paper / Guide (article)
+Platform / Publisher: Nordic Design Blog (nordicdesignblog.com)
+Link: https://nordicdesignblog.com/how-to-create-kid-friendly-living-room-layout/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the Nordic Design Blog article. NOT dead.
+Covers these Phase 1 skills: Play space in the living room — visible & tidy; Rounded corners & anti-tip furniture; Gates, cords & sharp objects — integrated safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- Secure high-risk hazards first: anchor tall furniture and TVs into wall studs, switch to cordless window coverings, add non-slip rug pads, and lock away button batteries
+- Choose rounded, heavy-duty seating (30,000+ double rubs) and organise daily toys in low, labelled bins
+- According to the CPSC Anchor It! campaign, unsecured furniture and televisions caused 217 reported tip-over fatalities between 2013 and mid-2023, with 71% of victims aged 1 to 3 years old
+- A balanced family room gives kids clear boundaries for active play, a quiet corner to rest, and intuitive storage systems that make daily cleanup quick
+- Start with the structural hazards at floor and climbing height — top-heavy shelving, unsecured TVs, dangling blind cords, slippery rugs, sharp table corners and tiny objects under sofa cushions — before layering in stain-resistant fabrics, wipeable surfaces and low storage
+What our agent must learn from it: A living-room play space is a defined zone with boundaries, not a takeover — hazards are secured first (anchoring, cordless blinds, non-slip rugs), then low labelled storage and wipeable, high-rub seating make the zone usable and tidy. Safety is integrated into the layout and furniture choice, not added as visible plastic barriers.
+
+Course / Paper / Book Name: Performance Fabric for Sofas: Kids, Pets & Spills
+Type: Paper / Guide (article)
+Platform / Publisher: Textile Blog (textileblog.com)
+Link: https://www.textileblog.com/performance-fabric-kids-pets-spills/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate limit, page not opened; search result confirms the Textile Blog article. NOT dead.
+Covers these Phase 1 skills: Performance fabrics & durable flooring for children
+What it teaches (5 bullets, from the resource's own page/text only):
+- A sofa fabric survives family life when it combines a tightly woven synthetic performance weave (usually solution-dyed polyester or a poly blend) with a removable, machine-washable cover
+- Durability is measured in double rubs: residential upholstery starts around 15,000 double rubs, and heavy-duty family-grade fabrics run 50,000 or more
+- In solution-dyed polyester or olefin, colour is added to the fibre before it is spun, so it resists fading and can handle aggressive cleaning without the colour washing out
+- Performance fabric is not a regulated term — know what is under the label: tight high-abrasion weave, solution-dyed synthetic fibres, and stain-resistant finish or inherent stain resistance
+- A removable, machine-washable cover means a set-in stain is not permanent damage — it is a laundry cycle — and it also lets you deep-clean for allergens and pet dander
+What our agent must learn from it: "Performance fabric" must be checked against numbers, not marketing — double-rub rating, fibre type, solution-dyed colour and a removable washable cover. For children's spaces the agent should specify at least heavy-duty ratings and washable covers, and treat a fabric with no listed double-rub count as a warning sign.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 12 Phase 1 skills have at least one resource above.
+
+CAVEATS (partial coverage — read before using):
+- "Gates, cords & sharp objects — integrated safety": cords, sharp edges/corners and integrated safety are covered (CPSC window-coverings alert, CPSC Anchor It!, Nordic Design Blog, HomeWorldDesign). No resource found that specifically teaches gates as a design element — gates were not verified as a taught topic in any resource above.
+- "Stain-hiding colour / pattern & repairable furniture": stain-hiding colour and pattern are covered (Interior Design Guide — patterned/mid-toned rugs and fabrics hide wear and staining). No resource found that specifically teaches repairable / repairable solid furniture as a topic — that half of the skill was not verified in any resource above.
+
+================================================================
+COVERAGE — ALL 12 SKILLS
+================================================================
+1. Rounded corners & anti-tip furniture — COVERED (CPSC Anchor It!; Nordic Design Blog; HomeWorldDesign)
+2. Gates, cords & sharp objects — integrated safety — COVERED, PARTIAL (cords/sharp objects/integrated safety covered; gates not verified — see caveats)
+3. Non-toxic finishes & materials — COVERED (CEH Non-Toxic Paints; Studio Matrx Healthy Materials)
+4. Washable paint — satin / semi-gloss in high-traffic areas — COVERED (Interior Design Guide; CEH Non-Toxic Paints — finishes listed)
+5. Performance fabrics & durable flooring for children — COVERED (Textile Blog Performance Fabric; Interior Design Guide; Alison Designing Children's Rooms)
+6. Stain-hiding colour / pattern & repairable furniture — COVERED, PARTIAL (stain-hiding covered; repairable furniture not verified — see caveats)
+7. Low hooks, cubbies & toy storage at child height — COVERED (Montessori Guide Prepared Environment; Homestyler Dynamic Kids' Room; HomeWorldDesign; Alison Designing Children's Rooms)
+8. Zones by energy — play, homework, rest — COVERED (Homestyler Dynamic Kids' Room; HomeWorldDesign; Alison Designing Children's Rooms; Montessori Guide)
+9. Storage that grows — adaptable as the child grows — COVERED (Interior Design Guide; Homestyler Dynamic Kids' Room; NextGen Creating Children's Room)
+10. Child-height art & display for children's work — COVERED (Montessori Guide Prepared Environment — artwork at eye level)
+11. Play space in the living room — visible & tidy — COVERED (Nordic Design Blog; HomeWorldDesign)
+12. Bedroom calm for sleep — colour, light & sound — COVERED (Ideal Home sleep design; Alison Designing Children's Rooms)
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://staging-test.alison.com/course/designing-children-s-room
+https://nextgenlearning.org.uk/course/creating-childrens-room/
+https://www.reed.co.uk/courses/interior-design-kids-rooms/345712
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov?language=en
+https://www.cpsc.gov/s3fs-public/5009aWindowCoveringsSafetyAlert6_0.pdf
+https://ceh.org/yourhealth/nursery-paint/
+https://www.studiomatrx.org/students/sustainable-regenerative-architecture/healthy-materials
+https://www.idealhome.co.uk/childrens-room/childrens-room-decor/how-to-help-a-child-go-to-sleep
+https://www.montessori-guide.com/prepared-environment/
+https://www.homestyler.com/article/floorplanner/designing-a-dynamic-kids-room
+https://homeworlddesign.com/interior-design-for-kids/
+https://theinteriordesignguide.com/blog/how-to-design-a-kids-room
+https://nordicdesignblog.com/how-to-create-kid-friendly-living-room-layout/
+https://www.textileblog.com/performance-fabric-kids-pets-spills/

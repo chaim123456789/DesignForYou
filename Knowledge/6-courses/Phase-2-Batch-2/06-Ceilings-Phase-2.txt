@@ -1,0 +1,599 @@
+PHASE 2 — BATCH 2 — 06 CEILINGS
+Design for You — Prompt 6
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 06. Ceilings"
+Skills in map: 13 — COUNT VERIFIED: exactly 13 rows under "## 06. Ceilings" (lines 265-277 of the map). No count difference.
+File 05 NOT used. No Meta AI. Batch 2 only — this file covers Ceilings only.
+
+IMPORTANT — LINK-CHECK LIMITATION (read first):
+Every link in this file was submitted to browser.open for checking on 2026-12-03, as required. The text fetcher refused EVERY check with HTTP 429 ("You have exceeded the maximum number of requests allowed within a given time frame"), including single spaced-out retries after a 45-second wait. The fetcher was rate-limited; this is NOT evidence that any link is dead, and NO link has been called dead or replaced with a guessed link. All 21 links are therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. A live-browser re-check of all 21 links is still needed before these links are used in the app.
+Because the pages could not be read through browser.open, the "What it teaches" bullets below are drawn ONLY from verbatim text of each resource itself as returned by web search excerpts (abstracts, guides and course pages). Nothing has been invented. Where a price or level could not be confirmed from the returned text, it is stated as "not confirmed" rather than guessed.
+Research question used for every skill: "Find the best real, legal, official courses / papers / books for [Ceilings - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+
+THE 13 PHASE 1 SKILLS (exact titles from the map):
+1. Ceiling height preference (high vs low)
+2. Ceiling form (flat vs vaulted / curved / beamed)
+3. Ceiling colour and lightness
+4. Ceiling lighting integration (recessed vs pendant vs cove)
+5. Ceiling, spaciousness and emotion
+6. Suspended ceiling systems (T-grid and tiles)
+7. Acoustic ceilings (NRC absorption, CAC attenuation)
+8. Coffered, tray and beamed ceilings
+9. Plasterboard, plaster and ceiling finishes
+10. Cove, recessed and indirect lighting integration
+11. Fire-rated ceilings and fire stopping
+12. Ceiling access, services coordination and plenum depth
+13. Minimum ceiling heights and building regulations
+
+================================================================
+SKILL 1: Ceiling height preference (high vs low)
+================================================================
+
+Course / Paper / Book Name: The Influence of Ceiling Height: The Effect of Priming on the Type of Processing That People Use — Meyers-Levy & Zhu, 2007, Journal of Consumer Research
+Type: Paper
+Platform / Publisher: Journal of Consumer Research (via ResearchGate publication page)
+Link: https://www.researchgate.net/publication/23547371_The_Influence_of_Ceiling_Height_The_Effect_of_Priming_on_the_Type_of_Processing_That_People_Use
+Price: Free (abstract free on ResearchGate; publisher version paywalled — price not confirmed)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling height preference (high vs low); Ceiling, spaciousness and emotion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Variations in ceiling height can prime concepts that, in turn, affect how consumers process information.
+- A high ceiling primes the concept of freedom, while a low ceiling primes the concept of confinement.
+- In three experiments, participants in rooms with ten-foot ceilings engaged more in relational, abstract processing.
+- Participants in rooms with eight-foot ceilings favoured item-specific, concrete processing.
+- The research sheds light on when and how ceiling height can affect people's responses.
+What our agent must learn from it: High versus low ceilings prime different thinking modes — freedom and abstract thought under high ceilings, confinement and detail focus under low ones. The agent should use ceiling height deliberately per room purpose (creative/gathering rooms higher, focused work rooms lower) rather than treating height as only a look.
+
+Course / Paper / Book Name: Architectural design and the brain: Effects of ceiling height and perceived enclosure on beauty judgments and approach-avoidance decisions — Vartanian et al., 2015, Journal of Environmental Psychology 41, 10-18
+Type: Paper
+Platform / Publisher: Elsevier / Journal of Environmental Psychology (full-text PDF hosted by University of Pennsylvania, Penn Center for Neuroaesthetics)
+Link: https://neuroaesthetics.med.upenn.edu/assets/user-content/documents/publications/vartanian-navarrete-chatterjee-fich-gonzalez-mora-leder-modrono-nadal-rostrup-skov-2015-01.pdf
+Price: Free (open PDF hosted by the university)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling height preference (high vs low); Ceiling, spaciousness and emotion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Rooms with higher ceilings were more likely to be judged as beautiful.
+- High ceilings activated structures involved in visuospatial exploration and attention in the dorsal stream.
+- Open rooms were more likely to be judged as beautiful and activated structures underlying perceived visual motion.
+- Enclosed rooms were more likely to elicit exit decisions and activated the anterior midcingulate cortex (aMCC), a region with direct projections from the amygdala.
+- Preference for ceiling height rose from 6 feet (1.83 m) to a peak at 10 feet (3.04 m) and decreased thereafter, regardless of whether participants examined model rooms or stood under adjustable ceilings.
+What our agent must learn from it: People prefer ceilings around 10 ft / 3 m, judge higher-ceilinged rooms more beautiful, and want to leave enclosed rooms. The agent should treat ceiling height and openness as beauty and approach drivers, and enclosure as an exit trigger, not just a style choice.
+
+================================================================
+SKILL 2: Ceiling form (flat vs vaulted / curved / beamed)
+================================================================
+
+Course / Paper / Book Name: Ceiling Design Guide: Coffered, Tray, Vaulted, and Flush — ArchitectGPT
+Type: Course (guide article)
+Platform / Publisher: ArchitectGPT
+Link: https://www.architectgpt.io/blog/ceiling-design-coffered-tray-vaulted-flush
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling form (flat vs vaulted / curved / beamed); Coffered, tray and beamed ceilings
+What it teaches (5 bullets, from the resource's own page/text only):
+- The four most common approaches — coffered, tray, vaulted, and flush — each solve different problems, and the right choice depends on room proportions, ceiling height, construction constraints, and the overall design language of the home.
+- A coffered ceiling uses a grid of recessed panels, usually framed by beams or moldings, and is most effective in rooms large enough to support visual complexity; as a rule of thumb it works best when room height is at least 9 feet.
+- A tray ceiling features a recessed central section surrounded by a raised perimeter, and can visually lift the centre of the room, especially when the perimeter is painted in a darker tone and the recessed centre is kept lighter.
+- A vaulted ceiling follows the roofline or rises to a central peak, creating volume and drama; high openings and clerestory windows can make the room feel connected to the exterior.
+- A flush ceiling is the most understated option, and is the right choice where simplicity, budget efficiency, and clean detailing matter more than architectural drama.
+What our agent must learn from it: Ceiling form is chosen from room size, height, construction and purpose — coffer for formality and rhythm in large tall rooms, tray for a subtle lift, vault for volume and light, flush for simplicity. The key is restraint: a ceiling feature should feel integrated, not applied as decoration after the fact.
+
+Course / Paper / Book Name: Psychological and neural responses to architectural interiors — Coburn et al., 2020, Cortex
+Type: Paper
+Platform / Publisher: Cortex / Elsevier (full-text PDF copy hosted on are.na — NOT the publisher site; publisher version is paywalled, DOI 10.1016/j.cortex.2020.01.009)
+Link: https://attachments.are.na/25724834/8f20ac4faf4a129186fd54e38e9c6254.pdf
+Price: Free (this hosted copy free to read; publisher version paywalled — price not confirmed)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling form (flat vs vaulted / curved / beamed); Ceiling, spaciousness and emotion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Aesthetic responses to architectural interiors reduce to a few key psychological dimensions: coherence, fascination, and hominess.
+- In Experiment 1, participants (n = 798) rated 200 images of architectural interiors on 16 aesthetic response measures.
+- The degree of fascination covaried with neural activity in the right lingual gyrus.
+- Salient design features of curvature, ceiling height, and enclosure can modulate these key dimensions of architectural experience.
+- The study examined the perception of architectural curvature, finding curved building interiors were perceived differently from angular ones.
+What our agent must learn from it: Ceiling form (including curvature) and ceiling height feed into coherence, fascination and hominess — the three dimensions behind whether a room feels good. The agent should judge a ceiling form by what it does to those three dimensions, not by trend alone.
+
+================================================================
+SKILL 3: Ceiling colour and lightness
+================================================================
+
+Course / Paper / Book Name: Fashion Versus Perception: The Impact of Surface Lightness on the Perceived Dimensions of Interior Space — Oberfeld & Hecht, 2011, Human Factors 53(3), 284-298
+Type: Paper
+Platform / Publisher: Human Factors / SAGE (full-text PDF hosted on the author's Johannes Gutenberg-Universität Mainz staff page)
+Link: https://www.staff.uni-mainz.de/oberfeld/downloads/oberfeld_hecht_2011.pdf
+Price: Free (open PDF on the author's university page)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling colour and lightness
+What it teaches (5 bullets, from the resource's own page/text only):
+- Light ceiling and light walls make a room appear higher, whereas floor colour has a weaker effect.
+- Ceiling and wall lightness have additive effects on perceived height, whereas the lightness contrast between these surfaces is less important.
+- In a survey of architectural experts and nonexperts, both groups erroneously assumed that the lightness contrast between ceiling and walls influences perceived height.
+- Apparent width was unaffected by ceiling lightness, and perceived height was not related to physical width.
+- The question of how to colour walls and ceiling to maximise the apparent size of a room can be answered empirically.
+What our agent must learn from it: It is the lightness of the ceiling (plus the walls, additively) that raises perceived height — not the contrast between ceiling and walls. The agent should recommend light ceilings and light walls together to lift a room, and correct the common myth that the ceiling must be paler than the walls.
+
+Course / Paper / Book Name: Bright paint makes interior-space surfaces appear farther away — von Castell, Hecht & Oberfeld, 2018, PLOS ONE 13(9), e0201976
+Type: Paper
+Platform / Publisher: PLOS ONE via PubMed Central (open access)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6124702/
+Price: Free (open access on PMC)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling colour and lightness
+What it teaches (5 bullets, from the resource's own page/text only):
+- Bright ceilings appeared higher than dark ceilings, irrespective of the other colorimetric properties of the ceiling colour (hue, saturation) and irrespective of the luminance of the remaining room surfaces.
+- Subjects judged brighter ceilings to be higher than darker ceilings; the remaining colour dimensions had a very small (hue) or virtually no effect (saturation) on perceived height.
+- The perceived spatial layout of a room is significantly influenced by the luminance of the direct bounding surfaces (e.g. the ceiling when judging perceived height).
+- In order to maximise the perceived height of an interior space, the authors suggest painting the ceiling in the brightest possible colour.
+- The hue and saturation of the paint are only of minor importance.
+What our agent must learn from it: For perceived ceiling height, brightness is almost everything and hue/saturation barely matter. The agent should specify the brightest possible ceiling colour when height is the goal, and should not expect a hue change alone to lift a room.
+
+================================================================
+SKILL 4: Ceiling lighting integration (recessed vs pendant vs cove)
+================================================================
+
+Course / Paper / Book Name: Pendant Lights vs Recessed Spotlights: Which Suits Your Home? — The Sleek Ridge
+Type: Course (guide article)
+Platform / Publisher: The Sleek Ridge
+Link: https://www.thesleekridge.co.uk/post-pendant-lights-vs-recessed-spotlights-which-suits-your-home.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling lighting integration (recessed vs pendant vs cove); Cove, recessed and indirect lighting integration
+What it teaches (5 bullets, from the resource's own page/text only):
+- Pendant lights earn their place where you want a focal point and personality; hang pendants 75-85 cm above a dining table and 75-90 cm above a kitchen worktop, with at least 2.1 m clearance where people walk beneath.
+- Recessed spotlights are the practical choice where ceiling height is tight or you want the ceiling to disappear, giving even coverage without cluttering the view.
+- Downlight specification: wide beams of 60-90 degrees for general light, narrower beams around 36 degrees for task areas; spacing roughly 1-1.2 m apart, kept around 500 mm from walls to avoid scalloped patches.
+- Fire rating is essential for downlights where there is a habitable room above; IP44 or above for bathroom zones, and IC-rated fittings if pushing them into a loft filled with insulation.
+- Under 2.4 m, pendants risk feeling oppressive; between 2.4 m and 2.7 m either works; above 2.7 m a pendant or cluster becomes almost essential, because downlights alone leave a tall room feeling hollow at the top.
+What our agent must learn from it: Recessed and pendant are opposite tools — recessed for clean even light in low rooms, pendant for focus and character in taller rooms — and most good schemes use both. The agent must apply the hang heights, spacing, fire and IP rules, not just pick a fitting by look.
+
+Course / Paper / Book Name: Cove (indirect) lighting — mfm architects glossary
+Type: Course (guide article)
+Platform / Publisher: mfm architects
+Link: https://www.mfm.sk/en/glossary/cove-lighting
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling lighting integration (recessed vs pendant vs cove); Cove, recessed and indirect lighting integration
+What it teaches (5 bullets, from the resource's own page/text only):
+- Cove lighting, also called indirect or concealed ceiling lighting, hides LED strips or linear fixtures in a shallow recess at the perimeter of the ceiling and bounces light upward off the ceiling surface, turning the ceiling itself into the light source.
+- Unlike recessed spotlights that direct light downward or pendants that hang into the room, cove lighting creates soft, shadowless ambient illumination and a sense of spaciousness, and reduces glare and shadows.
+- Successful cove lighting depends on four interdependent factors: recess depth (150 to 300 mm), setback distance from the wall (100 to 200 mm), ceiling height (2.7 to 3.0 m), and ceiling reflectance and finish (70 to 90 percent).
+- Dark or absorptive ceilings lose 20 to 50 percent of the light; white or very pale ceilings maximise bounce and achieve higher brightness for the same wattage.
+- For cove lighting to look refined, the ceiling skim must typically be Q3 or Q4 grade, because light grazing the ceiling at a shallow angle makes every surface defect visible; a matte or eggshell finish is better than satin or gloss.
+What our agent must learn from it: Cove lighting is a system, not a strip: recess depth, setback, ceiling height, reflectance and skim quality decide whether it reads as an even wash or a defective glare. The agent must plan it from the start with the ceiling finish, and never add it as an afterthought.
+
+================================================================
+SKILL 5: Ceiling, spaciousness and emotion
+================================================================
+
+Course / Paper / Book Name: Architectural design and the brain: Effects of ceiling height and perceived enclosure on beauty judgments and approach-avoidance decisions — Vartanian et al., 2015, Journal of Environmental Psychology 41, 10-18
+Type: Paper
+Platform / Publisher: Elsevier / Journal of Environmental Psychology (full-text PDF hosted by University of Pennsylvania, Penn Center for Neuroaesthetics)
+Link: https://neuroaesthetics.med.upenn.edu/assets/user-content/documents/publications/vartanian-navarrete-chatterjee-fich-gonzalez-mora-leder-modrono-nadal-rostrup-skov-2015-01.pdf
+Price: Free (open PDF hosted by the university)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling height preference (high vs low); Ceiling, spaciousness and emotion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Rooms with higher ceilings were more likely to be judged as beautiful.
+- High ceilings activated structures involved in visuospatial exploration and attention in the dorsal stream.
+- Open rooms were more likely to be judged as beautiful and activated structures underlying perceived visual motion.
+- Enclosed rooms were more likely to elicit exit decisions and activated the anterior midcingulate cortex (aMCC), a region with direct projections from the amygdala.
+- The authors suggest that a reduction in perceived visual and locomotive permeability characteristic of enclosed spaces might elicit an emotional reaction that accompanies exit decisions.
+What our agent must learn from it: Spaciousness is not only a feeling — high ceilings drive beauty judgments through spatial attention, while enclosure drives exit decisions through an emotional (amygdala-linked) reaction. The agent should design ceilings to raise perceived openness when a room should invite staying, and recognise enclosure as a real emotional cost.
+
+Course / Paper / Book Name: Psychological and neural responses to architectural interiors — Coburn et al., 2020, Cortex
+Type: Paper
+Platform / Publisher: Cortex / Elsevier (full-text PDF copy hosted on are.na — NOT the publisher site; publisher version is paywalled, DOI 10.1016/j.cortex.2020.01.009)
+Link: https://attachments.are.na/25724834/8f20ac4faf4a129186fd54e38e9c6254.pdf
+Price: Free (this hosted copy free to read; publisher version paywalled — price not confirmed)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling form (flat vs vaulted / curved / beamed); Ceiling, spaciousness and emotion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Aesthetic responses to architectural interiors reduce to a few key psychological dimensions: coherence, fascination, and hominess.
+- In Experiment 1, participants (n = 798) rated 200 images of architectural interiors on 16 aesthetic response measures.
+- The degree of fascination covaried with neural activity in the right lingual gyrus.
+- Salient design features of curvature, ceiling height, and enclosure can modulate these key dimensions of architectural experience.
+- A broader review in this line of work found that ceiling height affects cognitive, emotional, and behavioral responses to architecture.
+What our agent must learn from it: Ceiling height, form and enclosure together shape coherence, fascination and hominess — the dimensions behind spacious, cosy, fearful or joyful feelings. The agent should use ceiling decisions to tune those three dimensions for the room's intended emotion, and should note this hosted copy is not the publisher's official version.
+
+Course / Paper / Book Name: The Influence of Ceiling Height: The Effect of Priming on the Type of Processing That People Use — Meyers-Levy & Zhu, 2007, Journal of Consumer Research
+Type: Paper
+Platform / Publisher: Journal of Consumer Research (via ResearchGate publication page)
+Link: https://www.researchgate.net/publication/23547371_The_Influence_of_Ceiling_Height_The_Effect_of_Priming_on_the_Type_of_Processing_That_People_Use
+Price: Free (abstract free on ResearchGate; publisher version paywalled — price not confirmed)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling height preference (high vs low); Ceiling, spaciousness and emotion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Variations in ceiling height can prime concepts that, in turn, affect how consumers process information.
+- A high ceiling primes the concept of freedom, while a low ceiling primes the concept of confinement.
+- In three experiments, participants in rooms with ten-foot ceilings engaged more in relational, abstract processing.
+- Participants in rooms with eight-foot ceilings favoured item-specific, concrete processing.
+- The concept of freedom promotes information processing that encourages greater variation in the kinds of thoughts one has, while confinement promotes more detail-oriented processing.
+What our agent must learn from it: The emotion of a ceiling is functional: freedom under high ceilings supports free, abstract thinking, and confinement under low ceilings supports detail focus. The agent should match ceiling height to the thinking and feeling the room is for.
+
+================================================================
+SKILL 6: Suspended ceiling systems (T-grid and tiles)
+================================================================
+
+Course / Paper / Book Name: Suspended ceiling — mfm architects glossary
+Type: Course (guide article)
+Platform / Publisher: mfm architects
+Link: https://www.mfm.sk/en/glossary/suspended-ceiling
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Suspended ceiling systems (T-grid and tiles); Ceiling access, services coordination and plenum depth
+What it teaches (5 bullets, from the resource's own page/text only):
+- A suspended ceiling is a secondary ceiling hung below a structural slab using a lightweight metal framework, and the space above it (the cavity or plenum) accommodates mechanical systems, electrical conduits, ventilation ductwork, and recessed lighting.
+- It consists of four main components: structural hangers, the primary and secondary grid, and the finish tiles or panels.
+- Hangers are threaded rods or spring clips fixed to the structural slab above, and main runners (main tees) are metal channels typically 38 mm deep.
+- Ceiling tiles rest on the grid without being fixed, which allows them to be lifted out for access to services above without damaging the structural slab; common tiles are 600 x 600 mm or 1200 x 600 mm.
+- A basic suspended ceiling with no major services requires a minimum cavity of 100-150 mm; recessed lighting only needs 150-180 mm, flexible ventilation ducts 200-300 mm, and a heat-recovery ventilation unit 400-600 mm.
+What our agent must learn from it: A suspended ceiling trades height for access and concealment: the grid and lift-out tiles give replaceable finish and service access, but every service in the plenum costs cavity depth and therefore finished ceiling height. The agent must set the ceiling level from the deepest service, not from the slab.
+
+Course / Paper / Book Name: Dry Lining — Level 2 Diploma — Hull College
+Type: Course
+Platform / Publisher: Hull College
+Link: https://www.hull-college.ac.uk/courses/detail/dry-lining/
+Price: Paid — price not confirmed (no fee shown in the text returned; full-time college course)
+Level: Level 2
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Suspended ceiling systems (T-grid and tiles); Plasterboard, plaster and ceiling finishes
+What it teaches (5 bullets, from the resource's own page/text only):
+- You will learn to install and finish internal partitions, metal stud walls, suspended ceilings, and plasterboard systems to industry standards.
+- Course units include Fixing Sheet Materials; Forming Straight Partitions, Linings and Enclosures; Installing Suspended Ceiling Systems; and Finishing Dry Lined Walls and Ceilings (Jointing and Finishing).
+- The programme develops measuring, cutting, fixing, and using jointing materials, alongside health and safety, construction principles, and on-site communication.
+- Course breakdown is 80% practical and 20% theory, over one academic year, studied full-time for around three to four days per week.
+- On completion you can progress to a dry lining apprenticeship at Level 2 or Level 3, move directly into employment as a dry liner or interior systems installer, or undertake specialist training in ceiling installation, partition systems, or plastering.
+What our agent must learn from it: Suspended ceilings and plasterboard ceilings are installed to industry standards through a practical sequence — measure, fix, joint, finish — with health and safety throughout. The agent must know the install and finishing sequence and when a job needs a trained installer rather than a design decision alone.
+
+Course / Paper / Book Name: Drop Ceiling Installation Video Lessons (100-400 Level) — Strictly Ceilings
+Type: Course (paid instructional video lessons)
+Platform / Publisher: Strictly Ceilings (Racine, Wisconsin)
+Link: https://www.strictlyceilings.com/C/15/VideoProducts
+Price: Paid — price not confirmed (purchased downloads; no price shown in the text returned)
+Level: Beginner to Advanced (100 Level basics through 400 Level advanced)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Suspended ceiling systems (T-grid and tiles)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Lesson 101, Suspended Ceilings: The Basics, covers what a suspended ceiling is and where to install it, taught by a master ceiling professional who has installed more than 4.5 million square feet.
+- Lesson 202 covers installing drop ceiling wires and fasteners, and Lesson 204 covers drop ceiling grid installation (basic) in 20 minutes, for both residential and commercial projects.
+- Lesson 301 covers laying out a suspended ceiling for a medium to large sized room, irregular shapes, and rooms with no blueprints.
+- Lesson 303 covers the installation differences between the standard 15/16" ceiling grid and the narrow 9/16" grid systems (Armstrong Suprafine XL, Donn Centricitee DXT).
+- Lessons 305 and 403 cover building suspended ceiling drops to cover ductwork, beams, and pipes, basic and advanced.
+What our agent must learn from it: Grid installation is a staged craft — layout, wires and fasteners, grid, tiles, drops around services — and grid width (15/16" vs 9/16") changes the technique. The agent must know the install order and the grid options before specifying a suspended ceiling.
+
+================================================================
+SKILL 7: Acoustic ceilings (NRC absorption, CAC attenuation)
+================================================================
+
+Course / Paper / Book Name: The Ceilings Book: Your Acoustical Guide for Ceilings — Rockfon
+Type: Book (guide)
+Platform / Publisher: Rockfon / ROCKWOOL
+Link: https://www.rockfon.com/siteassets/rockfon-na/forms/acoustics-guide_digital.pdf?f=20261015205643
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Acoustic ceilings (NRC absorption, CAC attenuation)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Rockfon's Ultimate Acoustical Solutions can provide Noise Reduction Coefficient (NRC) ratings as high as 1.10, and at the same time Ceiling Attenuation Class (CAC) ratings as high as 58.
+- Consideration should be given separately to both Sound Absorption (NRC) and Sound Isolation (CAC/STC), for one may be more or less important depending on how long people will spend in the space, how sensitive what they are doing is to noise, and how loud the activities are in adjacent spaces.
+- The guide covers the four roles of acoustical ceilings, including absorbing noise inside the room, decreasing noise from the next room, and decreasing noise from the room above.
+- It helps determine if an Optimal, Enhanced or Basic acoustical solution is required, so the appropriate products and systems can be selected and specified.
+- Continuing education is offered: readers can request an Acoustics CEU in their office.
+What our agent must learn from it: NRC and CAC are separate performances — a tile can absorb well inside a room and still block poorly to the next room — and the right balance depends on the room's use. The agent must specify both values per room, not a single "acoustic" rating.
+
+Course / Paper / Book Name: Acoustic Design of Green Buildings for Communications, Privacy, and Productivity — Armstrong CEU (AIA Course AIACES802 / K1504W)
+Type: Course (continuing education, 1 HSW learning unit)
+Platform / Publisher: Armstrong World Industries (Armstrong Ceilings)
+Link: https://www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/CEU/acoustic-design-of-green-buildings-for-communications-privacy-and-productivit-ceu.pdf
+Price: Free
+Level: Advanced (professional continuing education; AIA/CES and IDCEC approved, course 104730)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Acoustic ceilings (NRC absorption, CAC attenuation)
+What it teaches (5 bullets, from the resource's own page/text only):
+- In this course, you will learn various strategies in office, education and healthcare environments to provide total acoustic design for occupant wellbeing as well as increased productivity.
+- Sections cover Acoustics 101, Acoustical Design and LEED v4 Contributions, Acoustic Quality in Offices, Acoustic Quality in Healthcare, Acoustic Quality in Education, and Ceiling Material Options.
+- Noise Reduction Coefficient (NRC) is a measure for rating the overall sound absorption performance of a material in an enclosed architectural space; NRC below 0.50 is a poor absorber and NRC above 0.70 is a good absorber.
+- Articulation Class (AC) rates the speech privacy performance of a ceiling in an open plan environment; AC below 150 is low performance and AC above 180 is high performance.
+- The course reviews mineral fiber, fiberglass, wood, and metal ceiling options for aesthetics, acoustic and sustainable performance, and lists solutions for both sound blocking and sound absorption in commercial office spaces.
+What our agent must learn from it: Total acoustic design balances absorption (NRC) and blocking, and differs by offices, healthcare and classrooms; NRC above 0.70 marks a good absorber. The agent must pick ceiling materials against both acoustic performance and aesthetics, and know the AC metric for open-plan speech privacy.
+
+Course / Paper / Book Name: Putting People First — Acoustical Performance Measurements for Speech Privacy — CE Center (Armstrong Ceiling and Wall Solutions)
+Type: Course (continuing education article)
+Platform / Publisher: CE Center / BNP Media, sponsored by Armstrong World Industries
+Link: https://continuingeducation.bnpmedia.com/architect/courses/armstrong-ceiling-and-wall-solutions/putting-people-first/3/
+Price: Free
+Level: Advanced (professional continuing education)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Acoustic ceilings (NRC absorption, CAC attenuation)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Noise Reduction Coefficient (NRC) measures how well a surface can absorb sound from all angles, expressed as a decimal between 0.00 (e.g. a concrete floor) and 1.00 (a high-sound-absorbing product), as the average percentage absorbed at 250, 500, 1,000, and 2,000 Hz.
+- Sound Transmission Class (STC) rates sound isolation of a building wall assembly; as a general guide, an STC value of 35 is low performance and 55 or higher is high performance, and the International Building Code requires lab-tested STC 50 for walls, floors, and ceilings.
+- Ceiling Attenuation Class (CAC) rates a ceiling system's performance as a barrier to airborne sound transmission through a common plenum between adjacent closed spaces; a CAC less than 25 is low performance, a CAC of 35 or greater is high performance, and CAC 45+ provides the highest levels of confidentiality.
+- The article also covers Speech Privacy Potential (SPP) and Noise Isolation Class (NIC), a field-measured performance standard (ASTM E336).
+- Note from the provider: this CE Center article is no longer eligible for receiving credits.
+What our agent must learn from it: The three numbers answer different questions — NRC for absorption inside the room, CAC for blocking through the plenum, STC for wall/floor/ceiling assemblies — with clear thresholds (CAC 35+ for high performance, 45+ for confidentiality). The agent must never use one number as a proxy for the others, and should note the course no longer carries CE credits.
+
+================================================================
+SKILL 8: Coffered, tray and beamed ceilings
+================================================================
+
+Course / Paper / Book Name: Ceiling Design Guide: Coffered, Tray, Vaulted, and Flush — ArchitectGPT
+Type: Course (guide article)
+Platform / Publisher: ArchitectGPT
+Link: https://www.architectgpt.io/blog/ceiling-design-coffered-tray-vaulted-flush
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling form (flat vs vaulted / curved / beamed); Coffered, tray and beamed ceilings
+What it teaches (5 bullets, from the resource's own page/text only):
+- A coffered ceiling uses a grid of recessed panels, usually framed by beams or moldings, and is most effective in rooms large enough to support visual complexity.
+- As a rule of thumb, coffered ceilings are easiest to execute well when the room height is at least 9 feet, though lighter versions can work lower if proportions are carefully controlled.
+- A tray ceiling features a recessed central section surrounded by a raised perimeter, and is often used to make a room feel taller or to create a focal point without the weight of a full coffered treatment.
+- A vaulted ceiling follows the roofline or rises to a central peak, creating a sense of height and openness, and is ideal for spaces where volume is the design advantage.
+- The best ceiling design depends on the relationship between room size, ceiling height, style, and function; if a room feels too large and flat, consider a coffered ceiling, and if it needs a subtle lift, a tray ceiling may be enough.
+What our agent must learn from it: Coffers, trays and beams add rhythm and scale only when proportioned to the room — coffers need height (about 9 ft) and room size, trays give a lighter lift. The agent must check height and proportions before proposing any of them, and keep the treatment integrated with the room.
+
+Course / Paper / Book Name: Master Bedroom Ceiling Ideas: Tray, Vaulted, Coffered, and Beam Designs — Build-Construct
+Type: Course (guide article)
+Platform / Publisher: Build-Construct
+Link: https://build-construct.com/building/interior-design/master-bedroom-ceiling-ideas-tray-vaulted-coffered-and-beam-designs/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Coffered, tray and beamed ceilings
+What it teaches (5 bullets, from the resource's own page/text only):
+- Tray, vaulted, coffered, beam, and suspended treatments each alter perceived height, acoustics, and light distribution in different ways, so the right choice depends on the room dimensions and the look you want.
+- A tray ceiling recesses a central panel and raises the perimeter edges; the recess usually measures 4 to 12 inches deep, and the stepped edge can be finished with crown molding, LED strip lighting, or a contrasting paint colour.
+- A coffered grid typically wants 8 inches or more of depth, while a painted tray works with as little as 4 inches.
+- Coffered ceilings divide the ceiling into a grid of recessed panels framed by beams and moldings; the pattern adds a formal, traditional character, and the beams give the eye a rhythm to follow, with panels roughly square and beams 18 to 30 inches on centre.
+- Exposed beams bring structure and texture down to eye level; real timber beams support or appear to support the ceiling, while boxed beams hide steel and ductwork inside a shell.
+What our agent must learn from it: Each decorative form has a depth and proportion budget — coffers about 8 inches or more, trays as little as 4 inches, beams 18-30 inches on centre — and real versus faux/boxed construction changes cost and what can be hidden inside. The agent must match the form to the room's height and to whether structure or services need concealing.
+
+================================================================
+SKILL 9: Plasterboard, plaster and ceiling finishes
+================================================================
+
+Course / Paper / Book Name: GypCeiling MF — Technical Specification GCMF-1L-MR12 — British Gypsum
+Type: Book (technical specification document)
+Platform / Publisher: British Gypsum
+Link: https://www.british-gypsum.com/documents/technical-specification/british-gypsum-ts-gcmf-1l-mr12-0.pdf
+Price: Free
+Level: Advanced (technical specification)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Plasterboard, plaster and ceiling finishes
+What it teaches (5 bullets, from the resource's own page/text only):
+- GypCeiling MF is a suspended ceiling fixed to a structural soffit and lined with one layer of Gyproc Moisture Resistant 12.5 mm board, forming a lining where there is no requirement to satisfy any performance criteria.
+- Framework: Gypframe MF12 soffit cleat; MF8 strap hanger at maximum 1200 mm centres (strap hanger for suspension up to 1000 mm) or FEA1 steel angle (up to 5600 mm); MF11 nut and bolt fixings.
+- Primary framework MF7 at maximum 1200 mm centres; secondary framework MF5 at maximum 450 mm centres; perimeter framing MF6 fixed to the background at 600 mm centres.
+- Fix ceiling boards securely to all supports at maximum 230 mm centres (reduced to 150 mm at board ends and at ceiling perimeters), working from the centre of the board; set screw heads flush with the plasterboard surface and do not break the paper or gypsum core.
+- Finishing is not required to achieve the specified performance, but the system can be finished using Thistle or ThistlePro plasters, or Gyproc jointing products; sealant (Gyproc Sealant) is located at junctions with adjoining structure and other air paths.
+What our agent must learn from it: A plasterboard ceiling is a specified system — frame spacings, hanger limits, screw centres and perimeter sealing all matter — and the finish (skim plaster or taped jointing) is a separate decision from the board. The agent must specify the system, not just "plasterboard", and know that finish quality and sealing affect light reflectance and acoustics.
+
+Course / Paper / Book Name: Dry Lining — Level 2 Diploma — Hull College
+Type: Course
+Platform / Publisher: Hull College
+Link: https://www.hull-college.ac.uk/courses/detail/dry-lining/
+Price: Paid — price not confirmed (no fee shown in the text returned; full-time college course)
+Level: Level 2
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Suspended ceiling systems (T-grid and tiles); Plasterboard, plaster and ceiling finishes
+What it teaches (5 bullets, from the resource's own page/text only):
+- You will learn to install and finish internal partitions, metal stud walls, suspended ceilings, and plasterboard systems to industry standards.
+- Course units include Fixing Sheet Materials and Finishing Dry Lined Walls and Ceilings (Jointing and Finishing).
+- The programme develops measuring, cutting, fixing, and using jointing materials, alongside health and safety, construction principles, and on-site communication.
+- Course breakdown is 80% practical and 20% theory, over one academic year, studied full-time for around three to four days per week.
+- On completion you can progress to a dry lining apprenticeship at Level 2 or Level 3, move directly into employment as a dry liner or interior systems installer, or undertake specialist training in ceiling installation, partition systems, or plastering.
+What our agent must learn from it: Ceiling finish is a trade skill — jointing and finishing plasterboard to a flat, paint-ready surface takes practice and the right materials. The agent must know the difference between a taped-and-jointed finish and a skim plaster finish, and that flaws show most under grazing or cove light.
+
+================================================================
+SKILL 10: Cove, recessed and indirect lighting integration
+================================================================
+
+Course / Paper / Book Name: Cove (indirect) lighting — mfm architects glossary
+Type: Course (guide article)
+Platform / Publisher: mfm architects
+Link: https://www.mfm.sk/en/glossary/cove-lighting
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling lighting integration (recessed vs pendant vs cove); Cove, recessed and indirect lighting integration
+What it teaches (5 bullets, from the resource's own page/text only):
+- Cove lighting, also called indirect or concealed ceiling lighting, hides LED strips or linear fixtures in a shallow recess at the perimeter of the ceiling and bounces light upward off the ceiling surface to create soft, shadowless ambient illumination.
+- The technique is used to create a sense of spaciousness, reduce glare and shadows in living spaces, and achieve a refined aesthetic where no light fixtures are visible to the eye.
+- Successful cove lighting depends on four interdependent factors: the depth of the recess (150 to 300 mm), the setback distance from the wall (100 to 200 mm), the ceiling height (2.7 to 3.0 m), and the reflectance and finish of the ceiling surface (70 to 90 percent).
+- Dark or absorptive ceilings lose 20 to 50 percent of the light; white or very pale ceilings maximise bounce and achieve higher brightness for the same wattage.
+- The ceiling skim must typically be Q3 or Q4 grade, because when light grazes the ceiling surface at a shallow angle every surface defect becomes visible; a matte or eggshell finish is better than satin or gloss.
+What our agent must learn from it: Cove and indirect light wash the ceiling and lift it visually, but only when the cove section, ceiling reflectance and skim grade are designed together. The agent must coordinate cove lighting with the ceiling finish and the lighting plan from the start, and warn that a dark or poorly finished ceiling will waste the light and expose flaws.
+
+Course / Paper / Book Name: Pendant Lights vs Recessed Spotlights: Which Suits Your Home? — The Sleek Ridge
+Type: Course (guide article)
+Platform / Publisher: The Sleek Ridge
+Link: https://www.thesleekridge.co.uk/post-pendant-lights-vs-recessed-spotlights-which-suits-your-home.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling lighting integration (recessed vs pendant vs cove); Cove, recessed and indirect lighting integration
+What it teaches (5 bullets, from the resource's own page/text only):
+- Recessed spotlights sit flush with the ceiling, providing even illumination across a room, and are the practical choice where ceiling height is tight or you want the ceiling to disappear.
+- Pendant lights hang as a visible feature, create focal points, define zones in open-plan spaces, and add personality that recessed lighting cannot.
+- Downlight specification: wide beams of 60-90 degrees for general light, narrower beams around 36 degrees for task areas; spacing roughly 1-1.2 m apart, kept around 500 mm from walls to avoid scalloped patches.
+- Fire rating is essential for downlights where there is a habitable room above, and IP44 or above is needed for bathroom zones.
+- Most rooms need a mix of three types of light — ambient, task, and accent — and pendants and recessed spotlights are simply tools for delivering those jobs; the best rooms use both.
+What our agent must learn from it: Recessed, pendant and cove are layers, not alternatives: recessed for even base light, pendants for focus and zones, cove for soft ambient wash. The agent must layer them by room job and ceiling height, and must respect the fire-rating and void-depth constraints of cutting into a ceiling.
+
+================================================================
+SKILL 11: Fire-rated ceilings and fire stopping
+================================================================
+
+Course / Paper / Book Name: GypCeiling MF — Technical Specification C100038 MR1 (fire-rated) — British Gypsum
+Type: Book (technical specification document)
+Platform / Publisher: British Gypsum
+Link: https://www.british-gypsum.com/download-documents/technical-specification/british-gypsum-ts-c100038-mr1-en.pdf
+Price: Free
+Level: Advanced (technical specification)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Fire-rated ceilings and fire stopping
+What it teaches (5 bullets, from the resource's own page/text only):
+- GypCeiling MF suspended ceiling framework comprising Gypframe MF7 at 600 mm centres and Gypframe MF5 at 400 mm centres, fixed to structure.
+- Lined with three inner layers of Gyproc FireLine 15 mm and an outer layer of Gyproc FireLine MR 15 mm, with 150 mm stone mineral wool roll (22 kg/m3) laid over Gypframe MF5 ceiling sections.
+- Suspension: Gypframe MF12 soffit cleat; MF8 strap hanger (up to 1000 mm) or FEA1 steel angle, the preferred suspension option when a plaster finish is specified (up to 5600 mm); MF11 nut and bolt fixings.
+- If plenum depth is greater than 2900 mm, use two angle sections overlapped by 200 mm and fixed together using three British Gypsum Wafer Head Drywall Screws 13 mm.
+- Boards are fixed at maximum 230 mm centres (reduced to 150 mm at board ends and at ceiling perimeters), with all joints staggered between layers.
+What our agent must learn from it: A fire-rated ceiling is a tested assembly — specific boards, layers, insulation, spacings and fixings together deliver the rating, and changing one layer breaks it. The agent must specify the whole tested system and never treat a single "fire board" as the rating on its own.
+
+Course / Paper / Book Name: Passive Fire Protection & Fire-Stopping Specialist — Open Learning College (OLC)
+Type: Course (Intermediate-level, 12 modules)
+Platform / Publisher: Open Learning College
+Link: https://www.openlearningcollege.ac/courses/passive-fire-protection-fire-stopping-specialist
+Price: Paid — price not confirmed (no fee shown in the text returned)
+Level: Intermediate
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Fire-rated ceilings and fire stopping
+What it teaches (5 bullets, from the resource's own page/text only):
+- The programme delves into the essential principles of passive fire protection, equipping learners to select appropriate fire-stopping materials for diverse building elements.
+- Module 3 covers fire compartmentation and fire resistance elements: how fire-resisting elements like walls, floors, and ceilings are designed and constructed to limit fire spread.
+- Module 4 covers fire stopping systems and products: sealing penetrations and gaps in fire-rated elements to prevent the passage of fire and smoke.
+- Module 5 covers cavity barriers and fire barriers, essential for preventing unseen fire and smoke spread within concealed spaces such as ceiling voids.
+- Learners develop the skills to identify critical fire-stopping locations and potential failure points from architectural plans, master correct installation techniques per manufacturer guidelines, evaluate existing installations against current UK building regulations, and design a foundational fire-stopping strategy.
+What our agent must learn from it: Ceilings are part of fire compartmentation, and every penetration through a fire-rated ceiling (lights, pipes, cables) must be fire-stopped or the compartment fails. The agent must plan fire stopping and cavity barriers into the ceiling design, check penetrations against the regulations, and never assume a ceiling's fire rating survives unsealed holes.
+
+================================================================
+SKILL 12: Ceiling access, services coordination and plenum depth
+================================================================
+
+Course / Paper / Book Name: Ceiling Void Depth for MEP Services: Architect's Guide — AVC Integrations
+Type: Course (guide article)
+Platform / Publisher: AVC Integrations (AVC MEP)
+Link: https://www.avc-mep.co.uk/blog/ceiling-void-depth-mep-services
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Ceiling access, services coordination and plenum depth
+What it teaches (5 bullets, from the resource's own page/text only):
+- For a slim ducted air conditioning unit in a home, plan for about 300 mm of clear ceiling void beneath the lowest structure, and 350 to 400 mm for a mid-size unit.
+- Rooms with only lighting, flat ventilation ducts and sprinklers can work with 100 to 150 mm of void.
+- Offices need more: published rules of thumb put the services zone at 400 to 450 mm, or roughly 500 to 600 mm below the structure once the ceiling and lighting are included.
+- Daikin's published minimum for its slim 200 mm unit is 240 mm, but drains need a fall, ducts need insulation and services have to cross each other, and those are what catch projects out.
+- The guide's figures are starting allowances for concept design, linked to their sources, and are not a substitute for a coordinated services design; the allowance must be confirmed by whoever designs the services.
+What our agent must learn from it: Plenum depth is set by the deepest service plus drains, insulation, crossings and access — not by the ceiling finish. The agent must lock a realistic void allowance early (about 300 mm for a slim ducted unit, 100-150 mm for lighting only), plan access openings, and hand the final depth to the services designer for confirmation.
+
+Course / Paper / Book Name: Suspended ceiling — mfm architects glossary
+Type: Course (guide article)
+Platform / Publisher: mfm architects
+Link: https://www.mfm.sk/en/glossary/suspended-ceiling
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Suspended ceiling systems (T-grid and tiles); Ceiling access, services coordination and plenum depth
+What it teaches (5 bullets, from the resource's own page/text only):
+- A suspended ceiling is a secondary ceiling hung below a structural slab, and the space above it (the cavity or plenum) accommodates mechanical systems, electrical conduits, ventilation ductwork, and recessed lighting.
+- Ceiling tiles rest on the grid without being fixed, which allows them to be lifted out for access to services above without damaging the structural slab.
+- A basic suspended ceiling with no major services requires a minimum cavity of 100-150 mm; recessed lighting only needs 150-180 mm, flexible ventilation ducts 200-300 mm, and a heat-recovery ventilation unit 400-600 mm.
+- In a typical apartment with 2.7 m floor-to-floor height and a 250 mm cavity, the effective ceiling height drops to 2.45 m.
+- Negotiating cavity depth early in the design phase is critical; late changes force expensive rework or poor compromises.
+What our agent must learn from it: Access is the point of a suspended ceiling — lift-out tiles give entry to everything in the plenum — but access and services eat finished height, so the agent must agree the cavity depth with all services early and protect access points in the design.
+
+================================================================
+SKILL 13: Minimum ceiling heights and building regulations
+================================================================
+
+Course / Paper / Book Name: Does the UK Have a Minimum Ceiling Height? — Chippy.tools
+Type: Course (guide article)
+Platform / Publisher: Chippy.tools
+Link: https://www.chippy.tools/building-codes/uk/rooms/minimum-ceiling-heights/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Minimum ceiling heights and building regulations
+What it teaches (5 bullets, from the resource's own page/text only):
+- No — England sets no minimum ceiling height for rooms in a home; the Building Regulations 2010 set no ceiling height for rooms at all, and nor do the Approved Documents.
+- A distinct rule is 2 m of clear headroom over a stair, from Approved Document K (2013 edition, paragraph 1.11 and Diagram 1.3).
+- Stair headroom in a loft conversion (where 2 m cannot be met) is 1.9 m at the centre and 1.8 m at the side (paragraph 1.13 and Diagram 1.4).
+- The 2.3 m figure comes from the Nationally Described Space Standard (2015, republished May 2016), paragraph 10(i): the minimum floor-to-ceiling height is 2.3 m for at least 75% of the Gross Internal Area — a planning standard, not a building rule.
+- Check stair headroom under Approved Document K and accessible-route clearances under the applicable category of Approved Document M.
+What our agent must learn from it: There is no general legal minimum room ceiling height in England — the binding numbers are 2 m stair headroom (Approved Document K) and the 2.3 m planning standard (Nationally Described Space Standard, only where adopted). The agent must not quote 2.3 m or 2.1 m as a building regulation, and must check the jurisdiction, since rules vary by country and by room.
+
+Course / Paper / Book Name: The Building Regulations 2010 (SI 2010/2214), Schedule 1 — legislation.gov.uk
+Type: Book (legislation — official legal text)
+Platform / Publisher: legislation.gov.uk (The National Archives)
+Link: https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/2014-10-01/data.xht?view=snippet&wrap=true
+Price: Free
+Level: Advanced (legal text)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit on 2026-12-03; page not read, link not verified live or dead.
+Covers these Phase 1 skills: Minimum ceiling heights and building regulations
+What it teaches (5 bullets, from the resource's own page/text only):
+- This is the official text of the Building Regulations 2010 (SI 2010/2214), Schedule 1, which sets out the requirements in performance terms.
+- Part K (Protection from falling, collision and impact), Requirement K1: stairs, ladders and ramps shall be so designed, constructed and installed as to be safe for people moving between different levels in or about the building.
+- Part K also covers protection from falling (K2), vehicle barriers and loading bays (K3), protection against impact with glazing and collision with open windows, and protection against impact from and trapping by doors.
+- The regulation text itself sets requirements, not numeric dimensions: the 2 m stair headroom figure lives in Approved Document K guidance (paragraph 1.11, Diagram 1.3), not in this regulation text.
+- The Schedule 1 text is the legal requirement; the Approved Documents are the official guidance on how the requirements can be met.
+What our agent must learn from it: Part K is the legal requirement behind stair headroom and safe movement between levels, while the numbers sit in Approved Document K guidance. The agent must keep law and guidance separate, cite the right document for each figure, and always confirm the current edition with building control.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 13 skills have at least one resource.
+(Caveat: every link is UNCONFIRMED because the text fetcher was rate-limited (HTTP 429) on 2026-12-03 — no link was verified live, and none was found dead. A live-browser re-check of all 21 links is needed before use in the app.)
+
+================================================================
+COVERAGE — ALL 13 SKILLS:
+================================================================
+1. Ceiling height preference (high vs low) — COVERED (Meyers-Levy & Zhu 2007; Vartanian et al. 2015)
+2. Ceiling form (flat vs vaulted / curved / beamed) — COVERED (ArchitectGPT Ceiling Design Guide; Coburn et al. 2020)
+3. Ceiling colour and lightness — COVERED (Oberfeld & Hecht 2011; von Castell et al. 2018, PMC)
+4. Ceiling lighting integration (recessed vs pendant vs cove) — COVERED (The Sleek Ridge pendant vs recessed; mfm architects cove lighting)
+5. Ceiling, spaciousness and emotion — COVERED (Vartanian et al. 2015; Coburn et al. 2020; Meyers-Levy & Zhu 2007)
+6. Suspended ceiling systems (T-grid and tiles) — COVERED (mfm architects suspended ceiling; Hull College Dry Lining; Strictly Ceilings video lessons)
+7. Acoustic ceilings (NRC absorption, CAC attenuation) — COVERED (Rockfon Ceilings Book; Armstrong CEU Acoustic Design of Green Buildings; CE Center Putting People First)
+8. Coffered, tray and beamed ceilings — COVERED (ArchitectGPT Ceiling Design Guide; Build-Construct master bedroom ceiling ideas)
+9. Plasterboard, plaster and ceiling finishes — COVERED (British Gypsum GypCeiling MF GCMF-1L-MR12; Hull College Dry Lining)
+10. Cove, recessed and indirect lighting integration — COVERED (mfm architects cove lighting; The Sleek Ridge pendant vs recessed)
+11. Fire-rated ceilings and fire stopping — COVERED (British Gypsum GypCeiling MF C100038 MR1 fire-rated; OLC Passive Fire Protection & Fire-Stopping Specialist)
+12. Ceiling access, services coordination and plenum depth — COVERED (AVC Ceiling Void Depth guide; mfm architects suspended ceiling)
+13. Minimum ceiling heights and building regulations — COVERED (Chippy.tools minimum ceiling height guide; legislation.gov.uk Building Regulations 2010 Schedule 1)
+
+================================================================
+ALL LINKS (one per line):
+================================================================
+https://www.researchgate.net/publication/23547371_The_Influence_of_Ceiling_Height_The_Effect_of_Priming_on_the_Type_of_Processing_That_People_Use
+https://neuroaesthetics.med.upenn.edu/assets/user-content/documents/publications/vartanian-navarrete-chatterjee-fich-gonzalez-mora-leder-modrono-nadal-rostrup-skov-2015-01.pdf
+https://attachments.are.na/25724834/8f20ac4faf4a129186fd54e38e9c6254.pdf
+https://www.staff.uni-mainz.de/oberfeld/downloads/oberfeld_hecht_2011.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6124702/
+https://www.architectgpt.io/blog/ceiling-design-coffered-tray-vaulted-flush
+https://www.mfm.sk/en/glossary/cove-lighting
+https://www.thesleekridge.co.uk/post-pendant-lights-vs-recessed-spotlights-which-suits-your-home.html
+https://www.rockfon.com/siteassets/rockfon-na/forms/acoustics-guide_digital.pdf?f=20261015205643
+https://www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/CEU/acoustic-design-of-green-buildings-for-communications-privacy-and-productivit-ceu.pdf
+https://continuingeducation.bnpmedia.com/architect/courses/armstrong-ceiling-and-wall-solutions/putting-people-first/3/
+https://www.hull-college.ac.uk/courses/detail/dry-lining/
+https://www.british-gypsum.com/download-documents/technical-specification/british-gypsum-ts-c100038-mr1-en.pdf
+https://www.british-gypsum.com/documents/technical-specification/british-gypsum-ts-gcmf-1l-mr12-0.pdf
+https://www.openlearningcollege.ac/courses/passive-fire-protection-fire-stopping-specialist
+https://www.avc-mep.co.uk/blog/ceiling-void-depth-mep-services
+https://www.mfm.sk/en/glossary/suspended-ceiling
+https://www.chippy.tools/building-codes/uk/rooms/minimum-ceiling-heights/
+https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/2014-10-01/data.xht?view=snippet&wrap=true
+https://www.strictlyceilings.com/C/15/VideoProducts
+https://build-construct.com/building/interior-design/master-bedroom-ceiling-ideas-tray-vaulted-coffered-and-beam-designs/
+
+================================================================
+TALLY:
+================================================================
+Skills covered: 13 / 13
+Resources found: 29 entries across the 13 skills (21 unique resources; 8 resources cover two skills each and are listed under both)
+Unique links: 21
+Link check (text fetcher): FOUND 0 / NOT FOUND 0 / UNCONFIRMED 21
+Skills with no resource: none
+Note on UNCONFIRMED: all 21 checks failed only because the text fetcher returned HTTP 429 (rate-limit) on 2026-12-03, including single spaced-out retries. No link was found dead and none was called dead. Live-browser re-check required before these links are used in the app.

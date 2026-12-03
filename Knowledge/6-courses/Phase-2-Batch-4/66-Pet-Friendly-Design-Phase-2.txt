@@ -1,0 +1,299 @@
+66. PET-FRIENDLY DESIGN — PHASE 2 (BATCH 4)
+================================================
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section: "## 66. Pet-Friendly Design" — VERIFIED: exactly 9 skills, 3 subcategories. Count matches the task (9). No discrepancy.
+File 05 is DEAD — not used as a source list. No Meta AI used.
+
+IMPORTANT — LINK CHECK STATUS FOR THIS WHOLE FILE:
+Every link below is marked UNCONFIRMED. The text fetcher (browser.open) returned HTTP 429
+(rate limit) on every attempt (5 attempts, including after a 75-second wait), so no page
+could be read directly. UNCONFIRMED means blocked to the fetcher, NOT dead: the search
+engine had indexed each page and returned its own text, which is what the teaching
+points below are grounded in. A live-browser pass is still needed to confirm these
+links, as was done for Batch 1. No link, price or level has been guessed.
+
+PHASE 1 SKILLS (9)
+-----------------
+Subcategory A — Durable, cleanable materials & finishes:
+  A1. Scratch-resistant flooring for pets
+  A2. Performance fabrics, leather & washable covers
+  A3. Dark / patterned fabrics to hide hair & paw prints
+Subcategory B — Pet zones, feeding & washing:
+  B1. Feeding station in the kitchen — integrated, not underfoot
+  B2. Dog wash / mudroom & leash hooks by the door
+  B3. Pet bed, crate & litter placement — quiet & accessible
+Subcategory C — Plant, scent & decor safety for pets:
+  C1. Toxic plants & scent safety for pets — check exact species
+  C2. Small objects, cords & chewable decor
+  C3. Pet hair, textiles & cleaning routine
+
+================================================================
+RESOURCE 1
+================================================================
+Course / Paper / Book Name: Global Certificate Course in Pet Interior Design
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=187886&CourseTitle=Global+Certificate+Course+in+Pet+Interior+Design&Subject=&Award=
+Price: Paid — 90 (2-month standard mode) / 140 (1-month fast-track mode); currency not stated in the snippet (UK provider)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit) on every attempt; page not read. Search engine indexed the page and returned its course content list, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Scratch-resistant flooring for pets; Performance fabrics, leather & washable covers; Dark / patterned fabrics to hide hair & paw prints; Feeding station in the kitchen — integrated, not underfoot; Dog wash / mudroom & leash hooks by the door; Pet bed, crate & litter placement — quiet & accessible; Toxic plants & scent safety for pets — check exact species; Small objects, cords & chewable decor; Pet hair, textiles & cleaning routine
+What it teaches (5 bullets, from the resource's own page/text only):
+- Pet-friendly space planning and design, covering how pet needs fit into room layouts
+- Colour psychology and pet behaviour in interior design
+- Safe and durable materials for pet homes
+- Creating functional and stylish pet furniture, and integrating pet needs into home decor
+- Sustainable and eco-friendly pet spaces, with case studies in pet interior design
+What our agent must learn from it: This is the broadest single course found for this category — its syllabus touches materials, planning, furniture, safety and sustainability. The agent should use it as the general framework for pet-friendly design, then check the specialist resources below for the safety-critical details (toxic plants, scent, cords) that a general design course cannot be relied on for.
+
+================================================================
+RESOURCE 2
+================================================================
+Course / Paper / Book Name: Global Certificate Course in Pet Interior Styling
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=189346&CourseTitle=Global+Certificate+Course+in+Pet+Interior+Styling&Subject&Award
+Price: Paid — 90 (2-month standard mode) / 140 (1-month fast-track mode); currency not stated in the snippet (UK provider)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit) on every attempt; page not read. Search engine indexed the page and returned its course content list, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Scratch-resistant flooring for pets; Performance fabrics, leather & washable covers; Dark / patterned fabrics to hide hair & paw prints; Pet bed, crate & litter placement — quiet & accessible; Small objects, cords & chewable decor
+What it teaches (5 bullets, from the resource's own page/text only):
+- Pet-friendly interior design principles and best practices
+- Creating a safe and stimulating environment for pets, including space planning and pet safety
+- Selecting pet-friendly materials and finishes, with durability and cleanability as the criteria
+- Pet interior styling, colour psychology and thematic design
+- Furniture selection and arrangement for pets and owners, including multifunctional furniture, plus pet bedding and accessories styling
+What our agent must learn from it: This is the styling-side companion to Resource 1, stronger on materials/finishes selection and on bedding and furniture arrangement. The agent should use it for how pet zones and pet furniture are styled so they look intentional rather than improvised, and for the materials-and-finishes decisions behind skills A1–A3. Note the provider states the programme is not accredited by a recognised awarding body.
+
+================================================================
+RESOURCE 3
+================================================================
+Course / Paper / Book Name: Pet Friendly (design guide by Rachel Cannon, interior designer)
+Type: Book / Guide (free PDF on the designer's own site)
+Platform / Publisher: Rachel Cannon Limited
+Link: https://www.rachelcannonlimited.com/_files/ugd/72b697_b92204fe23e54605bcc282d752eb8f9c.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); page/PDF not read. Search engine indexed the PDF and returned its text, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Scratch-resistant flooring for pets; Performance fabrics, leather & washable covers; Dark / patterned fabrics to hide hair & paw prints; Pet hair, textiles & cleaning routine
+What it teaches (5 bullets, from the resource's own page/text only):
+- Flooring should be durable, easy to clean, waterproof and long-lasting; tile, wood, engineered hardwood and luxury vinyl all fit, and carpet should carry a stain-resistant seal if used
+- Hard surfaces like wood or tile are usually best, but low-pile stain-treated carpet is the fallback where carpet is wanted
+- Performance fabrics release mud, grime and accidents, are more durable than non-performance fabrics, and save time removing stains; look for a tight weave and dense texture
+- Choose furniture fabric in a tightly-woven fabric in the same colour as the dog or cat, and use washable materials or pieces cheap enough to replace
+- Vacuum once or twice a week, clean high-traffic areas every three to six months, and professionally clean carpet twice a year
+What our agent must learn from it: This is the most directly practical source for skills A1–A3 and C3, written by a practising interior designer rather than a course seller. The agent should take from it the flooring shortlist (tile / engineered hardwood / luxury vinyl), the performance-fabric rule (tight weave, dense texture, washable), the same-colour-as-the-pet trick for hiding hair, and the cleaning routine that goes with them.
+
+================================================================
+RESOURCE 4
+================================================================
+Course / Paper / Book Name: 10 Pet Friendly Interior Design Tips for a Stylish & Functional Home
+Type: Guide (article)
+Platform / Publisher: illustrarch
+Link: https://illustrarch.com/interior-design/36823-10-pet-friendly-interior-design-tips.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); page not read. Search engine indexed the page and returned its text, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Scratch-resistant flooring for pets; Performance fabrics, leather & washable covers; Pet hair, textiles & cleaning routine
+What it teaches (5 bullets, from the resource's own page/text only):
+- Hard surfaces like tile, stone and sealed concrete resist scratches and stains; glazed ceramic tiles repel moisture, simplifying cleaning after accidents
+- Luxury vinyl planks and laminate mimic hardwood while providing water resistance and enhanced durability; softer woods like pine are less suitable
+- Avoid carpet in high-traffic or accident-prone areas, as it is harder to clean and retains pet odours; if carpet is essential, choose low-pile varieties with stain-resistant treatment
+- Performance fabrics such as microfiber and synthetic blends resist stains and scratches better than natural fibres; microfiber repels water and dirt, making spot-cleaning quick
+- Leather should be full-grain or protected rather than unfinished; avoid silk or velvet as they attract pet hair and are prone to damage, and use washable slipcovers
+What our agent must learn from it: This article gives the clearest material-by-material reasoning for A1 and A2 — why each flooring and fabric either survives pets or fails. The agent should use it to justify material choices to a homeowner (e.g. why pine and silk are out, why LVP and microfiber are in) rather than just listing them.
+
+================================================================
+RESOURCE 5
+================================================================
+Course / Paper / Book Name: Built-In Pet Feeding Station: 7 Kitchen Ideas and Tips
+Type: Guide (article)
+Platform / Publisher: HomeProficiency
+Link: https://www.homeproficiency.com/en-us/kitchen/built-in-pet-feeding-station/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); page not read. Search engine indexed the page and returned its text, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Feeding station in the kitchen — integrated, not underfoot
+What it teaches (5 bullets, from the resource's own page/text only):
+- A built-in pet feeding station puts food and water bowls in a dedicated nook in the cabinetry — a toe-kick drawer, an open base cabinet or the end of an island — so bowls stay out of walkways
+- Seven built forms are covered: pull-out bowl drawer, open niche in a base cabinet, island end cap, bowls set into a countertop, pot filler for the water bowl, and mudroom or laundry station
+- Plan the station around the pet's size, a wipeable surface, and easy bowl removal for washing; use wipeable, water-resistant surfaces, since porous wood and irregular cleaning are a problem
+- Pick a calm location and avoid high-traffic spots, especially for anxious or reactive dogs
+- Raised feeders have been linked to a higher bloat risk in large and giant breeds (November 2000 study in the Journal of the American Veterinary Medical Association, via Whole Dog Journal) — talk to a vet before raising bowls for those breeds
+What our agent must learn from it: This is the best single source for skill B1: it names the actual built-in forms (pull-out drawer, niche, island end cap) and the two rules that matter — out of the walkway, and wipeable with removable bowls. The agent must also carry the bloat caution: never recommend raised bowls for large/giant breeds without a vet check.
+
+================================================================
+RESOURCE 6
+================================================================
+Course / Paper / Book Name: Mudroom Dog Wash Ideas for Happy Pups
+Type: Guide (article)
+Platform / Publisher: Togaze
+Link: https://togaze.com/mudroom-dog-wash/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); page not read. Search engine indexed the page and returned its text, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Dog wash / mudroom & leash hooks by the door
+What it teaches (5 bullets, from the resource's own page/text only):
+- A dog wash in a mudroom is usually a low, tiled shower area with a hand-held spray, a drain and finishes that can be rinsed and wiped without fuss
+- Size it by the dog: big enough for the dog to stand and turn, plus room for the owner alongside, and a dry spot for a towel and a treat
+- Place it as close to the entrance as the plumbing allows, ideally on the same wall run as other water in the house, so a muddy dog reaches it without crossing clean floors
+- Waterproofing and drainage matter more than expensive fittings, and the floor finish needs grip even when wet
+- Layouts are alcove (three-sided tiled bay), corner (two walls, tray or tiled base) or full wet wall (floor sloping to a drain); raised trays suit small dogs, floor-level areas suit big or elderly dogs
+What our agent must learn from it: This is the most design-complete source for skill B2: position first (route from the door), then plumbing, then size, then finishes. The agent should treat drainage, waterproofing and a grippy floor as non-negotiable, and size the wash to the actual dog rather than to a photograph.
+
+================================================================
+RESOURCE 7
+================================================================
+Course / Paper / Book Name: 13 Dog Mudroom Designs You'll Adore
+Type: Guide (article)
+Platform / Publisher: LanceDog
+Link: https://lancedog.com/13-dog-mudroom-designs-youll-adore/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); page not read. Search engine indexed the page and returned its text, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Dog wash / mudroom & leash hooks by the door; Pet bed, crate & litter placement — quiet & accessible; Feeding station in the kitchen — integrated, not underfoot
+What it teaches (5 bullets, from the resource's own page/text only):
+- A built-in crate nook turns one wall into a dog headquarters, with a low sleeping nook beneath a bench or counter framed by cabinets and drawers
+- A walk-in shower wash station needs durable, non-slip tile and a drain that can handle fur, plus a hand-held sprayer
+- An elevated food station and a paw wipe station (low cabinet or shelf by the door with wipes, microfiber towel and spray) keep feeding and post-walk clean-up in one zone
+- A wall-mounted leash rack and a washable wall panel (beadboard or glossy tile wainscot) behind the main dog zone keep the entry organised and wipeable
+- Porcelain tile with a textured finish and luxury vinyl plank are the best mudroom flooring choices
+What our agent must learn from it: This is the best source for how the mudroom works as a whole system — crate nook, wash, feeding, leash hooks and wipe-down surfaces in one entry zone — which is exactly what skills B2 and B3 need together. The agent should use it to place the bed/crate as a built-in nook rather than a freestanding crate blocking circulation.
+
+================================================================
+RESOURCE 8
+================================================================
+Course / Paper / Book Name: Do You Know Which Flowers and Plants are Toxic to Pets? Our Experts Explain!
+Type: Guide (article, official veterinary poison-control source)
+Platform / Publisher: ASPCA (American Society for the Prevention of Cruelty to Animals)
+Link: https://www.aspca.org/news/do-you-know-which-flowers-and-plants-are-toxic-pets-our-experts-explain&
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); page not read. Search engine indexed the page and returned its text, so the link is NOT dead. Live-browser pass still needed. Note: the URL as returned by search ends in "&" — verify the exact URL in the live-browser pass.
+Covers these Phase 1 skills: Toxic plants & scent safety for pets — check exact species
+What it teaches (5 bullets, from the resource's own page/text only):
+- Lilies from the Lilium or Hemerocallis species can be lethal to cats, including Easter, Japanese, Oriental, Stargazer, Casa Blanca and tiger lilies and daylilies
+- Sago palms (Cycas revoluta) carry very serious consequences for dogs and cats even in small exposures — severe stomach upset, liver damage, low blood sugar and bleeding issues, with all parts toxic and the seeds most concentrated
+- Tulips and tulip bulbs are toxic to dogs, cats and horses; oleander can cause life-threatening heart problems; autumn crocus is extremely toxic even in small ingestions
+- Any plant can cause mild stomach upset when ingested, but the toxic plants listed are those that can cause significant, potentially life-threatening consequences
+- Non-toxic alternatives named include roses, sunflowers, zinnias, Gerber daisies, snapdragons, orchids, asters, petunias, African violets, Boston ferns, spider plants and zebra haworthia
+What our agent must learn from it: This is the authoritative source for skill C1 and the one the agent must treat as the reference: check the exact species (common names are reused across unrelated plants), never assume a plant is safe, and know the lethal few by name — true lilies for cats, sago palm, oleander, autumn crocus. If a pet may have ingested a toxic plant, the agent must direct the owner to a vet or the ASPCA Poison Control hotline (888) 426-4435, not advise treatment itself.
+
+================================================================
+RESOURCE 9
+================================================================
+Course / Paper / Book Name: The Essentials of Essential Oils Around Pets
+Type: Guide (article, official veterinary poison-control source)
+Platform / Publisher: ASPCA Animal Poison Control Center (APCC)
+Link: https://www.aspca.org/news/essentials-essential-oils-around-pets
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); page not read. Search engine indexed the page and returned its text, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Toxic plants & scent safety for pets — check exact species
+What it teaches (5 bullets, from the resource's own page/text only):
+- In concentrated form (100%), essential oils can absolutely be a danger for pets; symptoms include unsteadiness on the feet, depression, low body temperature in severe cases, and vomiting and diarrhoea if ingested
+- Some oils are more harmful than others, and risk depends on concentration and formulation — concentrated tea tree oil (melaleuca) may cause issues with only seven or eight drops
+- Never apply essential oils directly to a pet, and keep oils up and out of paws' reach to prevent ingestion
+- Using an oil diffuser for a short time in a secured area the dog or cat cannot access is not likely to be an issue, but avoid diffusers altogether if the pet has a history of breathing problems
+- Avoid using an essential oil diffuser if the household has birds, whose respiratory tracts are very sensitive; keep any diffuser where the pet cannot knock it over
+What our agent must learn from it: This is the scent half of skill C1, from the same authority as Resource 8. The agent must know the rule is concentration- and access-based, not "all scent is banned": no direct application, no concentrated oils within reach, diffusers only briefly and in a secured area the pet cannot enter, and never around birds or pets with breathing problems.
+
+================================================================
+RESOURCE 10
+================================================================
+Course / Paper / Book Name: Creating a Pet-Friendly Home
+Type: Guide (article)
+Platform / Publisher: Finchley Dog Walker
+Link: https://www.finchleydogwalker.co.uk/how-to-create-a-pet-friendly-home.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); page not read. Search engine indexed the page and returned its text, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Pet bed, crate & litter placement — quiet & accessible; Toxic plants & scent safety for pets — check exact species; Small objects, cords & chewable decor
+What it teaches (5 bullets, from the resource's own page/text only):
+- Start with the greatest risks: escape routes, electrical cables, medicines, household chemicals, toxic foods, plants and small objects that might be swallowed
+- Inspect the home from the pet's point of view and look for loose electrical cables and chargers, batteries, small electronic devices, medicines, small children's toys, socks, hair bands, string, ribbon, plastic bags, gaps behind appliances and unstable furniture
+- Protect electrical cables by keeping unnecessary cables unplugged and stored away, using protective cable covers, positioning cables behind secure furniture, blocking access behind appliances, replacing damaged leads immediately, and providing appropriate alternatives for animals who chew
+- Provide comfortable, undisturbed resting and toileting areas, adapted to the individual animal — puppies, rescue pets, cats and older animals need different setups
+- Cats often enjoy covered hiding places or elevated resting areas where they can observe their surroundings
+What our agent must learn from it: This is the best single source for skill C2 (cords, small objects, chewables) and it also covers the quiet resting-place half of B3. The agent should use its method — inspect from the pet's eye level, rank risks, then hide or cover cables, remove small swallowable objects, and give the pet an undisturbed resting spot — as the pet-proofing checklist for any room.
+
+================================================================
+RESOURCE 11
+================================================================
+Course / Paper / Book Name: Pretty Pet-Friendly: Easy Ways to Keep Spot's Digs Stylish & Spotless
+Type: Book
+Platform / Publisher: Wiley / Howell Book House (Julia Szabo, 2009, ISBN 978-0-470-37728-4); ebook via Everand
+Link: https://www.everand.com/book/264130205/Pretty-Pet-Friendly-Easy-Ways-to-Keep-Spot-s-Digs-Stylish-Spotless
+Price: Paid — Everand subscription; "Read free for 30 days" (trial) stated on the page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); page not read. Search engine indexed the page and returned its contents, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Scratch-resistant flooring for pets; Performance fabrics, leather & washable covers; Dark / patterned fabrics to hide hair & paw prints; Small objects, cords & chewable decor; Pet hair, textiles & cleaning routine
+What it teaches (5 bullets, from the resource's own page/text only):
+- The book is organised room by room, starting with the floor plan (Chapter 1: Floor Plan) and colour choices (Chapter 2: Off the Wall, Colour Ways)
+- It covers how to keep a pet home stylish and spotless — the "down-and-dirty ins, outs, and how-to's of making a home pet-friendly and keeping it that way"
+- Chapter 9 is "Home Safe Home", covering the hazards of home furnishings, toys and other hidden dangers
+- The author is a pet columnist (Sunday New York Post, Country Living) who also wrote "Animal House Style: Designing a Home to Share with Your Pets"
+- The book includes a resource guide for decorative and pet needs
+What our agent must learn from it: This is the only full-length book found that covers pet-friendly design as a whole — flooring, fabrics, colour, safety and cleaning in one place — so it is the best single-book source for this category. The agent should use it for the cleaning-routine side of C3 and the home-safety side of C2, while relying on Resources 8–10 for the veterinary facts the book cannot replace.
+
+================================================================
+RESOURCE 12
+================================================================
+Course / Paper / Book Name: Undergraduate Certificate in Cat-Friendly Home Design
+Type: Course
+Platform / Publisher: Healthcare Courses (healthcarecourses.org.uk)
+Link: https://www.HealthCareCourses.org.uk/course1.aspx?CourseTitle=Undergraduate+Certificate+in+Cat-Friendly+Home+Design
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); page not read. Search engine indexed the page and returned its course structure, so the link is NOT dead. Live-browser pass still needed.
+Covers these Phase 1 skills: Performance fabrics, leather & washable covers; Pet bed, crate & litter placement — quiet & accessible; Small objects, cords & chewable decor
+What it teaches (5 bullets, from the resource's own page/text only):
+- Unit 1: feline behaviour and body language in home design
+- Unit 2: cat-friendly materials and finishes for furniture and flooring
+- Unit 6: cat litter station design and maintenance
+- Cat-proofing strategies, feline-friendly materials and space planning techniques
+- Unit 4: creating vertical spaces for cats in multi-level homes; Unit 5: soundproofing and noise reduction strategies for cat owners
+What our agent must learn from it: This is the only course found that is specific to one species, and its litter-station unit is the most targeted teaching found for the litter half of skill B3. The agent should use it for cat-specific placement — litter station design and maintenance, vertical space, and cat-proofing — and not treat it as a general pet course: it is cat-only, and no price was listed on the page.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+----------------------------------------------------------------
+None. All 9 skills have at least one resource.
+
+COVERAGE — ALL 9 SKILLS:
+----------------------------------------------------------------
+1. Scratch-resistant flooring for pets — COVERED (Resources 1, 2, 3, 4, 11)
+2. Performance fabrics, leather & washable covers — COVERED (Resources 1, 2, 3, 4, 11, 12)
+3. Dark / patterned fabrics to hide hair & paw prints — COVERED (Resources 1, 2, 3, 11)
+4. Feeding station in the kitchen — integrated, not underfoot — COVERED (Resources 1, 5, 7)
+5. Dog wash / mudroom & leash hooks by the door — COVERED (Resources 1, 6, 7)
+6. Pet bed, crate & litter placement — quiet & accessible — COVERED (Resources 1, 2, 7, 10, 12)
+7. Toxic plants & scent safety for pets — check exact species — COVERED (Resources 1, 8, 9, 10)
+8. Small objects, cords & chewable decor — COVERED (Resources 1, 2, 10, 11, 12)
+9. Pet hair, textiles & cleaning routine — COVERED (Resources 1, 3, 4, 11)
+
+TALLY:
+- Skills covered: 9 / 9
+- Skills with NO RESOURCE FOUND: 0
+- Resources found: 12
+- Unique links: 12
+- Link check (text fetcher): FOUND 0 / NOT FOUND 0 / UNCONFIRMED 12
+  (All 12 UNCONFIRMED because the fetcher returned HTTP 429 rate limit on every
+  attempt, including after a 75-second wait. None is dead: each page was indexed
+  by the search engine, which returned its own text. A live-browser pass is still
+  needed to confirm all 12 links, as was done for Batch 1.)
+
+ALL LINKS (one per line):
+----------------------------------------------------------------
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=187886&CourseTitle=Global+Certificate+Course+in+Pet+Interior+Design&Subject=&Award=
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=189346&CourseTitle=Global+Certificate+Course+in+Pet+Interior+Styling&Subject&Award
+https://www.rachelcannonlimited.com/_files/ugd/72b697_b92204fe23e54605bcc282d752eb8f9c.pdf
+https://illustrarch.com/interior-design/36823-10-pet-friendly-interior-design-tips.html
+https://www.homeproficiency.com/en-us/kitchen/built-in-pet-feeding-station/
+https://togaze.com/mudroom-dog-wash/
+https://lancedog.com/13-dog-mudroom-designs-youll-adore/
+https://www.aspca.org/news/do-you-know-which-flowers-and-plants-are-toxic-pets-our-experts-explain&
+https://www.aspca.org/news/essentials-essential-oils-around-pets
+https://www.finchleydogwalker.co.uk/how-to-create-a-pet-friendly-home.html
+https://www.everand.com/book/264130205/Pretty-Pet-Friendly-Easy-Ways-to-Keep-Spot-s-Digs-Stylish-Spotless
+https://www.HealthCareCourses.org.uk/course1.aspx?CourseTitle=Undergraduate+Certificate+in+Cat-Friendly+Home+Design

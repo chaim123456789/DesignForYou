@@ -1,0 +1,293 @@
+DESIGN FOR YOU — PROMPT 6, PHASE 2, BATCH 3
+CATEGORY 27. PLUMBING ENGINEERING — 13 SKILLS
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Skills verified against the map: exactly 13 (5 Water supply, 4 Drainage and waste, 4 Bathrooms and kitchens services). Count matches the task brief — no discrepancy.
+Research question used for every skill: "Find the best real, legal, official courses / papers / books for [Plumbing Engineering - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+File 05 was NOT used as a source list (File 05 is dead). No Meta AI used.
+LINK-CHECK NOTE: browser.open was attempted for the core links and the fetcher returned HTTP 429 (rate limit) on every attempt, so NO link could be verified by the text fetcher in this run. Every resource below is therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. Do NOT treat any of these as dead links. A live-browser pass is still needed to confirm each link opens. Teaching bullets below are drawn ONLY from search-returned excerpts of each resource's own page text (the search index returned the page content); nothing is invented. Where the excerpt did not show teaching points, the entry says so.
+
+================================================================
+PHASE 1 SKILLS (exact titles from the map)
+================================================================
+Water supply:
+ 1. Cold water supply — mains, pressure, storage
+ 2. Hot water — combi, system, vented, unvented
+ 3. Unvented cylinders — Part G3, competent installer
+ 4. Water efficiency and fittings — Part G
+ 5. Legionella and water hygiene
+Drainage and waste:
+ 6. Foul drainage — soil, waste, stacks, traps
+ 7. Drainage gradients, pipe sizing, venting — Part H
+ 8. Rainwater drainage and gutters
+ 9. Below-ground drainage and sewers
+Bathrooms and kitchens services:
+10. Bathroom services layout — soil stack position
+11. Kitchen services — sink, dishwasher, waste
+12. Hot water safety — scald prevention, TMV
+13. Sanitation — WC, basins, baths — Part G
+
+================================================================
+RESOURCES
+================================================================
+
+--- RESOURCE 1 ---
+Course / Paper / Book Name: Approved Document G: Sanitation, hot water safety and water efficiency (2015 edition incorporating 2016 and 2024 amendments)
+Type: Book (official government guidance document)
+Platform / Publisher: GOV.UK / MHCLG (Department for Levelling Up, Housing and Communities, now MHCLG)
+Link: https://assets.publishing.service.gov.uk/media/66f6c6ce3b919067bb4828cc/ADG_with_2024_amendments.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the full document text (G1 cold water supply, G2 water efficiency, G3 hot water supply and systems, G4 sanitary conveniences, G5 bathrooms, G6 food preparation areas), so the document exists at this address, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Cold water supply — mains, pressure, storage; Hot water — combi, system, vented, unvented; Unvented cylinders — Part G3, competent installer; Water efficiency and fittings — Part G; Hot water safety — scald prevention, TMV; Sanitation — WC, basins, baths — Part G
+What it teaches (5 bullets, from the resource's own page/text only):
+- G1 cold water supply: wholesome water must be supplied to drinking-water points, washbasins, baths, bidets, showers and food-preparation sinks; water of a suitable quality may supply flushing WCs.
+- G2 water efficiency: new dwellings are limited to 125 litres of wholesome water per person per day (110 litres where a planning condition sets the optional requirement), shown by the water efficiency calculator in Appendix A or the fittings approach (Tables 2.1/2.2).
+- G3 hot water supply and systems: heated wholesome water to basins, baths, showers and food-preparation sinks; stored hot water never above 100°C in the vessel; unvented systems over 15 litres must be installed by a competent person.
+- G3 hot water safety: hot water delivered to a fixed bath is limited to a maximum of 48°C, by an in-line blending valve or other temperature control device (paragraph 3.65).
+- G4–G6 sanitation and bathrooms: adequate WCs and hand-washing provision, separation from food preparation areas, bathroom provision and food-preparation area requirements.
+What our agent must learn from it: This is the single authoritative source for almost all of the water-supply and bathroom-services skills: it sets the exact numbers the agent must apply (125/110 l/person/day, 48°C bath limit, 15-litre unvented threshold) and the G1–G6 structure that maps directly onto the Phase 1 skills. The agent must treat it as guidance that creates a presumption of compliance, not as the law itself.
+
+--- RESOURCE 2 ---
+Course / Paper / Book Name: The Water Supply (Water Fittings) Regulations 1999 (SI 1999/1148)
+Type: Book (official legislation — statutory instrument, full text)
+Platform / Publisher: legislation.gov.uk (The National Archives)
+Link: https://www.legislation.gov.uk/uksi/1999/1148
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the full regulation text (Parts I–III, Schedules 1–2), so the page exists, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Cold water supply — mains, pressure, storage; Water efficiency and fittings — Part G
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Regulations apply to any water fitting installed or used in premises supplied by a water undertaker (Regulation 2).
+- No person may install, alter, disconnect or use a water fitting in contravention of Part II (Regulation 3).
+- No water fitting may be installed or used in a way likely to cause waste, misuse, undue consumption or contamination of water, or erroneous measurement (Regulation 3(2)).
+- Every water fitting must be of an appropriate quality and standard and suitable for the circumstances in which it is used (Regulation 4).
+- Schedule 2 sets the detailed requirements: materials in contact with water, watertightness, pressure resistance, water system design and installation, prevention of cross connection to unwholesome water, and backflow prevention (fluid categories in Schedule 1).
+What our agent must learn from it: The agent must know that cold-water supply work is governed by this law, not just by guidance: fittings must not waste or contaminate the public supply, backflow and cross-connection must be prevented, and specified installations must be notified to the water undertaker. This is the legal basis behind the WRAS Water Regulations course (Resource 9).
+
+--- RESOURCE 3 ---
+Course / Paper / Book Name: Approved Document H: Drainage and waste disposal (2015 edition) — via the GOV.UK Approved Documents index
+Type: Book (official government guidance document, reached via the official index page)
+Platform / Publisher: GOV.UK / MHCLG
+Link: https://www.gov.uk/guidance/building-regulations-and-approved-documents-index#approved-documents
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit) before this index page could be opened; the index URL itself is quoted verbatim in the Planning Portal's Part G page footnotes, but the fetcher did not open it. NOT dead.
+Covers these Phase 1 skills: Foul drainage — soil, waste, stacks, traps; Drainage gradients, pipe sizing, venting — Part H; Rainwater drainage and gutters; Below-ground drainage and sewers; Bathroom services layout — soil stack position
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed (fetcher blocked; search excerpts describe the document's scope second-hand only, so no bullets are claimed from its own text).
+What our agent must learn from it: Approved Document H is the authoritative guidance for all four drainage skills (H1 foul water, H2 wastewater treatment, H3 rainwater, H4 building over sewers, H5 separate systems, H6 solid waste). The agent must read the document itself via this index before relying on it; the drainage detail in this file is carried by Resources 4–6 until the live-browser pass confirms the direct AD H PDF link.
+
+--- RESOURCE 4 ---
+Course / Paper / Book Name: Building Regulations Part H: Foul Water Explained (Unda)
+Type: Course (free online guide — not an official government page; used here only as a plain-English guide to the official Approved Document H, which is itself the primary source in Resource 3)
+Platform / Publisher: Unda (unda.co.uk)
+Link: https://www.unda.co.uk/news/building-regulations-part-h-foul-water/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the guide's full text, so the page exists, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Foul drainage — soil, waste, stacks, traps; Drainage gradients, pipe sizing, venting — Part H; Rainwater drainage and gutters; Below-ground drainage and sewers; Bathroom services layout — soil stack position
+What it teaches (5 bullets, from the resource's own page/text only):
+- Part H is divided into six sections: H1 foul water drainage, H2 wastewater treatment systems and cesspools, H3 rainwater drainage, H4 building over sewers, H5 separate systems of drainage, H6 solid waste storage.
+- Requirement H1 requires an adequate drainage system carrying foul water to a public sewer first, then a private sewer, then a septic tank/treatment system, then a cesspool, in that order of priority.
+- Approved Document H is guidance, not the law itself; following it is the route building control expects, and departing from it puts the burden of proof on the designer.
+- The current version is the 2015 edition, in force from 1 October 2015 and still in force in 2026; the Part H requirements in Schedule 1 have not changed since.
+- A foul drainage system is compliant when it carries flow to a suitable outfall without blocking, leaking, letting foul air in, or raising flood risk.
+What our agent must learn from it: The agent must learn the H1–H6 structure and the H1 priority order for foul-water outfalls, and that AD H gives the accepted way to comply — so bathroom and kitchen layouts must be checked against it, especially where a soil stack or drain run constrains where a WC, bath or sink can go.
+
+--- RESOURCE 5 ---
+Course / Paper / Book Name: Rainwater Drainage Design BS EN 12056-3:2000 — Guidance Document GD 03 (Metal Gutter Manufacturers Association)
+Type: Book (official industry guidance document, free PDF)
+Platform / Publisher: MGMA — The Metal Rainwater Goods Authority (mgma.co.uk)
+Link: https://mgma.co.uk/wp-content/uploads/2026/06/MGMA-GD03-Rainwater-drainage-design-1.0.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the document's text, so the PDF exists at this address, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Rainwater drainage and gutters
+What it teaches (5 bullets, from the resource's own page/text only):
+- BS EN 12056-3:2000 is the approved method for calculating the sizing of guttering and downpipes; it replaced BS 6367 in 2000.
+- The primary considerations when specifying rainwater goods are rainfall intensity, catchment area, gutter capacity and outlet/downpipe capacity.
+- Rainfall intensity is now measured in litres per second per square metre (e.g. 150 mm/hour = 0.042 l/(s.m2)); the normal criterion for external eaves gutters is a one-year event, varying from 0.022 l/(s.m2) in London to 0.01 l/(s.m2) in Fort William.
+- Eaves gutters may be allowed to overflow in extreme circumstances, but gutters that discharge inside the building are a much greater risk and are treated differently.
+- Catchment area must be the "effective roof area": the standard assumes rain falls at 65 degrees (two vertical to one horizontal), so half the vertical area of the roof is added to the plan area.
+What our agent must learn from it: The agent must size gutters and downpipes from roof area and design rainfall intensity to BS EN 12056-3, not from habit or catalogue defaults, and must treat internal/valley gutters as a higher-risk design problem than external eaves gutters because overflow goes into the building.
+
+--- RESOURCE 6 ---
+Course / Paper / Book Name: Build Over Agreements & Sewer Diversions (Ground Utilities guide)
+Type: Course (free online guide — not an official government page; used here only as a guide to Requirement H4 / Approved Document H and Water UK guidance, which are the primary sources)
+Platform / Publisher: Ground Utilities (ground-utilities.co.uk)
+Link: https://www.ground-utilities.co.uk/guides/build-over-agreements-and-sewer-diversions
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the guide's text, so the page exists, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Below-ground drainage and sewers; Bathroom services layout — soil stack position
+What it teaches (5 bullets, from the resource's own page/text only):
+- A build over agreement is the water company's formal consent to build over, or within 3 metres of, one of its public sewers.
+- Water UK's homeowner guide says to seek consent before building over, or within three metres of, a water company's sewer.
+- Approved Document H says not to build over or within 3 m of a sewer more than 3 m deep or larger than 225 mm diameter without the owner's permission.
+- Thames Water's 2023 technical specification does not allow new homes to be built over a public sewer, and limits a build over to 6 metres of sewer.
+- If consent cannot be met, the alternative is a sewer diversion under section 185 of the Water Industry Act 1991, which moves the sewer at the applicant's cost.
+What our agent must learn from it: The agent must never assume an extension or a moved bathroom can be built over or near a public sewer: the 3-metre rule, the sewer's depth and diameter, and the sewerage undertaker's consent decide what is possible, and a diversion is a separate, costly legal process — so below-ground drainage must be checked at concept stage, not after the layout is fixed.
+
+--- RESOURCE 7 ---
+Course / Paper / Book Name: CIBSE Guide G: Public health and plumbing engineering (2014, 3rd edition)
+Type: Book
+Platform / Publisher: CIBSE — Chartered Institution of Building Services Engineers (cibse.org), produced with CIPHE
+Link: https://www.cibse.org/knowledge-research/knowledge-portal/guide-g-public-health-and-plumbing-engineering-2014/?id=a0q20000008I7oUAAS
+Price: Price not listed on page (CIBSE members can download most guides as PDFs free from the CIBSE Knowledge Portal; non-members buy them — the Guide G price itself was not stated in the page text returned)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the CIBSE page text and chapter list, so the page exists, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Cold water supply — mains, pressure, storage; Hot water — combi, system, vented, unvented; Legionella and water hygiene; Foul drainage — soil, waste, stacks, traps; Drainage gradients, pipe sizing, venting — Part H; Rainwater drainage and gutters; Below-ground drainage and sewers; Bathroom services layout — soil stack position; Kitchen services — sink, dishwasher, waste
+What it teaches (5 bullets, from the resource's own page/text only):
+- Chapter 2 covers water services and utilities: cold water supply, water treatment, cold water systems, hot water systems, pipework design, underground pipework, Legionnaires' disease, system maintenance and operation.
+- Chapter 3 covers sanitary pipework, accommodation and rainwater drainage: design considerations, assessment of sanitary accommodation, foul water drainage and rainwater drainage.
+- Chapter 4 covers underground drainage and treatment of waste water.
+- The Guide sits alongside the UK's British Standards for water and drainage, specifically BS EN 806 and BS 8558 for water supply, and BS EN 12056 for drainage.
+- The Guide is currently under review (noted on the CIBSE page), so a new edition should be checked for before starting a project.
+What our agent must learn from it: This is the professional design reference that covers the whole category in one book — water services, sanitary pipework, rainwater and underground drainage — so the agent should use it as its design-level backstop behind the Approved Documents, and must check for the new edition under review before treating any figure as current.
+
+--- RESOURCE 8 ---
+Course / Paper / Book Name: Unvented Hot Water Systems & Safety (HWSS) — Unvented Course (G3 Hot Water Systems & Safety)
+Type: Course
+Platform / Publisher: Logic4training (logic4training.co.uk), LCL Awards qualification
+Link: https://www.logic4training.co.uk/courses/plumbing/water-safety-courses/hot-water-systems-and-safety-course-unvented-hot-water-course/
+Price: Price not listed on page
+Level: Advanced (for experienced plumbers and heating engineers)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the course page text, so the page exists, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Hot water — combi, system, vented, unvented; Unvented cylinders — Part G3, competent installer; Hot water safety — scald prevention, TMV
+What it teaches (5 bullets, from the resource's own page/text only):
+- The HWSS qualification is the UK's recognised certificate of competence for installing, commissioning, servicing and maintaining vented and unvented domestic hot water systems in line with G3 of the Building Regulations.
+- The certificate is essential to self-certify work under Approved Document G via a Competent Person Scheme, to install or service unvented hot water cylinders legally, and to join the MCS for renewable installations involving unvented cylinders.
+- The course covers both vented and unvented hot water systems across eight core topics, combining classroom theory with practical demonstration and assessment in the workshop.
+- It covers G3 of the Building Regulations and Approved Document G in detail, the Water Supply (Water Fittings) Regulations 1999, and BS EN 12897, BS 6700 / BS 8558.
+- It covers system design, safety devices, discharge pipework, commissioning and maintenance, including site survey and pre-installation checks (water supply pressure, flow rate, location requirements) and positioning the cylinder, expansion vessel, discharge route and access for servicing.
+What our agent must learn from it: The agent must know exactly what a G3-qualified installer is trained to do — and therefore what the agent itself must NOT design around: unvented cylinder selection, safety devices, discharge routing and commissioning are competent-person work, and the agent's job is to flag the requirement, the space/access needs and the discharge route early, not to specify the cylinder as if it were a free choice.
+
+--- RESOURCE 9 ---
+Course / Paper / Book Name: Water Regulations Course (WRAS)
+Type: Course
+Platform / Publisher: Logic4training (logic4training.co.uk), LCL Awards qualification, recognised by WRAS
+Link: https://www.logic4training.co.uk/courses/plumbing/water-safety-courses/water-regulations-training-course/
+Price: Paid — £230 + VAT
+Level: Advanced (experienced-level qualification; entrants should have at least two years' practical plumbing or heating experience and normally at least an NVQ Level 2)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the course page text including the price, so the page exists, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Cold water supply — mains, pressure, storage; Water efficiency and fittings — Part G
+What it teaches (5 bullets, from the resource's own page/text only):
+- The course gives the knowledge of the Water Supply (Water Fittings) Regulations 1999 and is the UK's recognised qualification demonstrating understanding of those Regulations.
+- It is a 1-day, theory-based course, fully recognised by WRAS as meeting their qualification requirements; successful candidates receive an LCL Awards Water Regulations Certificate of Competence proving they can work on potable (drinking) water systems.
+- It covers the scope and purpose of the Regulations, who enforces them and the key technical terms, before any installation or certification.
+- It covers the Water Supply (Water Fittings) Regulations, backflow prevention and fluid categories (per the course overview).
+- Pre-course reading is provided in advance: the full text of the Water Supply (Water Fittings) Regulations 1999 (PDF) and a pre-course workbook.
+What our agent must learn from it: The agent must learn the Regulations' framework — scope, enforcement, fluid categories and backflow prevention — so that cold-water supply layouts, storage and fittings are specified compliantly from the start; the course content is the standard of knowledge the agent should mirror when it briefs a plumber.
+
+--- RESOURCE 10 ---
+Course / Paper / Book Name: Legionnaires' disease: The control of legionella bacteria in water systems — Approved Code of Practice and guidance on regulations (L8, Fourth edition, 2013)
+Type: Book (official HSE Approved Code of Practice, free PDF)
+Platform / Publisher: HSE — Health and Safety Executive (hse.gov.uk)
+Link: https://www.hse.gov.uk/pubns/priced/l8.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the document's full text (scope, ACOP status items, ISBN 978 0 7176 6615 7), so the PDF exists, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Legionella and water hygiene; Hot water safety — scald prevention, TMV
+What it teaches (5 bullets, from the resource's own page/text only):
+- L8 gives practical advice on the requirements of the Health and Safety at Work etc Act 1974 and the Control of Substances Hazardous to Health Regulations 2002 (COSHH) for the risk from exposure to legionella bacteria.
+- The fourth edition gives Approved Code of Practice status to: risk assessment; the specific role of an appointed competent person known as the "responsible person"; the control scheme; review of control measures; and duties of those involved in the supply of water systems.
+- Part 2, the technical guidance, was removed from L8 and is published separately as HSG274, in three parts (Part 1 evaporative cooling, Part 2 hot and cold water systems, Part 3 other risk systems).
+- Following the guidance is not compulsory unless specifically stated, and duty holders are free to take other action — but a court treats the ACOP as the benchmark for compliance.
+- The book is aimed at duty holders, including employers, those in control of premises and those with health and safety responsibilities for others.
+What our agent must learn from it: The agent must know legionella control is a legal duty built on risk assessment, a named responsible person, a written control scheme and review — and that design choices (storage temperatures, dead legs, little-used outlets, TMV positions) create or remove that risk, so the agent must design storage and pipework to be controllable, not just to fit the room.
+
+--- RESOURCE 11 ---
+Course / Paper / Book Name: Legionella Treatment Course for Operatives (ACoP L8)
+Type: Course
+Platform / Publisher: Logic4training (logic4training.co.uk), LCL Awards qualification
+Link: https://www.logic4training.co.uk/courses/plumbing/legionella-training-courses/legionella-treatment-operatives-course/
+Price: Paid — £230 + VAT
+Level: Advanced (for installers who physically work on water systems; requires a valid WRAS certificate to enrol)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the course page text including the price, so the page exists, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Legionella and water hygiene
+What it teaches (5 bullets, from the resource's own page/text only):
+- The course is a 1-day LCL Awards qualification for those who physically work on water supply systems in residential and small commercial properties.
+- It is primarily aimed at domestic and small commercial water systems and does not cover cooling towers.
+- The Operatives course includes practical disinfection and requires a valid WRAS certificate to enrol; the parallel Managers course focuses on risk assessment, the law and record-keeping, with no practical element.
+- Both courses lead to the LCL Awards Legionella Prevention and Water Treatment certificate, and cover risk assessment, water system disinfection using industry-approved methods, and the record keeping needed to demonstrate compliance under ACoP L8.
+- The fee covers the training, the practical and written assessments, the certification fee and a training manual based on the HSE Approved Code of Practice (ACoP L8).
+What our agent must learn from it: The agent must learn the practical side of legionella control — temperature monitoring, sampling, disinfection and record-keeping under L8 — so it can specify systems that are monitorable and maintainable (accessible outlets, no dead legs, flushing regimes for little-used outlets) rather than systems that look good on plan but cannot be controlled in use.
+
+--- RESOURCE 12 ---
+Course / Paper / Book Name: UR3 TMV Installation and Servicing Training Course
+Type: Course
+Platform / Publisher: uRisk (urisk.co.uk), CPD-approved
+Link: https://www.urisk.co.uk/shop/training-course/tmv-installation-and-servicing-training-course/
+Price: Paid — £330.00 + VAT per person
+Level: Advanced (for individuals with an understanding of hot and cold water systems or plumbing systems prior to starting)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the course page text including the price, so the page exists, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Hot water safety — scald prevention, TMV; Legionella and water hygiene
+What it teaches (5 bullets, from the resource's own page/text only):
+- TMVs (thermostatic mixing valves) are scalding-prevention valves that reduce the risk from hot temperatures by reducing the temperature typically before or on the outlet itself.
+- The course covers both TMV installation and design requirements along with TMV servicing, and is ideal for duty holders, responsible persons, water hygiene engineers and plumbers.
+- Learning objectives include: developing an appreciation of TMVs, what they are and what they do; understanding the types of TMV and where they are used; recognising the standards and guidelines; and identifying correct TMV installation and requirements.
+- Learning objectives also include: recognising the do's and don'ts on TMV installations and servicing; understanding the TMV temperature requirements; and being able to undertake TMV servicing on a range of TMVs.
+- TMVs are fitted with strainers that protect the valve itself but in doing so allow the accumulation of bacteria and debris — a water-hygiene point the course covers.
+What our agent must learn from it: The agent must learn that a TMV is not a fit-and-forget device: type (TMV2 domestic vs TMV3 healthcare), position close to the outlet, temperature setting, commissioning and servicing all decide whether the 48°C bath limit is actually met, and the strainer/bacteria point links scald prevention directly to legionella control.
+
+--- RESOURCE 13 ---
+Course / Paper / Book Name: Level 2 Plumbing — Part Time Evening (City & Guilds Diploma 6035)
+Type: Course
+Platform / Publisher: Nescot College, Surrey (nescot.ac.uk); qualification awarded by City & Guilds
+Link: https://www.nescot.ac.uk/courses/level-2-plumbing-part-time-evening/
+Price: Paid — full cost fees £4,348.80; funded fees £1,359 (2026/27 entry, as listed on the page)
+Level: Beginner (entry-level route into plumbing; Level 2 City & Guilds Diploma 6035)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate limit); search index returned the course page text including units and fees, so the page exists, but the fetcher itself did not open it. NOT dead.
+Covers these Phase 1 skills: Cold water supply — mains, pressure, storage; Hot water — combi, system, vented, unvented; Foul drainage — soil, waste, stacks, traps; Drainage gradients, pipe sizing, venting — Part H; Bathroom services layout — soil stack position; Kitchen services — sink, dishwasher, waste; Sanitation — WC, basins, baths — Part G
+What it teaches (5 bullets, from the resource's own page/text only):
+- Mandatory units include: health and safety in building services engineering; electrical principles and processes; scientific principles for domestic, industrial and commercial plumbing; common plumbing processes.
+- Mandatory units include: cold water systems; domestic hot water systems; sanitation; central heating systems; drainage systems.
+- The course covers installation, repair and maintenance of plumbing systems, above-ground drainage pipework (copper, plastic, low carbon steel) and plumbing science.
+- Duration is 36 weeks (6 hours per week), Monday and Tuesday evenings from 6pm; start date 1 August 2027 (as listed).
+- Entry: GCSE Grade 4 in both maths and English, or Functional Skills Level 2.
+What our agent must learn from it: This is the foundation qualification that teaches the whole domestic plumbing system as one connected subject — cold water, hot water, sanitation and drainage together — so the agent should use its unit structure as its own mental model: a bathroom or kitchen layout is never just fixtures, it is a cold-water, hot-water, waste and venting system that must all work together.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 13 skills have at least one resource.
+
+================================================================
+COVERAGE — ALL 13 SKILLS
+================================================================
+ 1. Cold water supply — mains, pressure, storage — COVERED (Resources 1, 2, 7, 9, 13)
+ 2. Hot water — combi, system, vented, unvented — COVERED (Resources 1, 7, 8, 13)
+ 3. Unvented cylinders — Part G3, competent installer — COVERED (Resources 1, 8)
+ 4. Water efficiency and fittings — Part G — COVERED (Resources 1, 2, 9)
+ 5. Legionella and water hygiene — COVERED (Resources 7, 10, 11, 12)
+ 6. Foul drainage — soil, waste, stacks, traps — COVERED (Resources 3, 4, 7, 13)
+ 7. Drainage gradients, pipe sizing, venting — Part H — COVERED (Resources 3, 4, 7, 13)
+ 8. Rainwater drainage and gutters — COVERED (Resources 3, 4, 5, 7)
+ 9. Below-ground drainage and sewers — COVERED (Resources 3, 4, 6, 7)
+10. Bathroom services layout — soil stack position — COVERED (Resources 3, 4, 6, 7, 13)
+11. Kitchen services — sink, dishwasher, waste — COVERED (Resources 7, 13)
+12. Hot water safety — scald prevention, TMV — COVERED (Resources 1, 8, 10, 12)
+13. Sanitation — WC, basins, baths — Part G — COVERED (Resources 1, 13)
+
+Note on skill 11 (Kitchen services): no kitchen-specific course was found. It is covered only via the two broad resources (CIBSE Guide G, which covers sanitary pipework and kitchen-related services in its water/drainage chapters, and the City & Guilds Level 2 Diploma, whose sanitation/drainage units cover kitchen waste and appliance connections). A kitchen-specific resource would strengthen this skill in a later pass.
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://assets.publishing.service.gov.uk/media/66f6c6ce3b919067bb4828cc/ADG_with_2024_amendments.pdf
+https://www.legislation.gov.uk/uksi/1999/1148
+https://www.gov.uk/guidance/building-regulations-and-approved-documents-index#approved-documents
+https://www.unda.co.uk/news/building-regulations-part-h-foul-water/
+https://mgma.co.uk/wp-content/uploads/2026/06/MGMA-GD03-Rainwater-drainage-design-1.0.pdf
+https://www.ground-utilities.co.uk/guides/build-over-agreements-and-sewer-diversions
+https://www.cibse.org/knowledge-research/knowledge-portal/guide-g-public-health-and-plumbing-engineering-2014/?id=a0q20000008I7oUAAS
+https://www.logic4training.co.uk/courses/plumbing/water-safety-courses/hot-water-systems-and-safety-course-unvented-hot-water-course/
+https://www.logic4training.co.uk/courses/plumbing/water-safety-courses/water-regulations-training-course/
+https://www.hse.gov.uk/pubns/priced/l8.pdf
+https://www.logic4training.co.uk/courses/plumbing/legionella-training-courses/legionella-treatment-operatives-course/
+https://www.urisk.co.uk/shop/training-course/tmv-installation-and-servicing-training-course/
+https://www.nescot.ac.uk/courses/level-2-plumbing-part-time-evening/
+
+================================================================
+END OF FILE — Category 27 Plumbing Engineering, Phase 2 Batch 3
+================================================================

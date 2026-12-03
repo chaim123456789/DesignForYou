@@ -1,0 +1,215 @@
+PHASE 2 — BATCH 2 — 39. DINING ROOM
+Category: 39. Dining Room — 7 skills, 4 subcategories — Sub-Agent 1 Interior
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 39. Dining Room"
+Skills verified against the map: exactly 7 — count matches the map. No discrepancy.
+File 05 was NOT used as a source list. No Meta AI used.
+Research date: 2026-12-03
+Note on link checks: the text fetcher rate-limited (HTTP 429) on 4 of the 8 links. Those are marked UNCONFIRMED — blocked to fetcher, NOT dead. They are NOT replaced with guessed links; the URLs below are the exact URLs returned by web search, and the teaching points for them come only from the search-result text shown for those pages, not from a full page read.
+
+PHASE 1 SKILLS IN THIS CATEGORY (exact titles):
+1. Dining table sizing (Table & Seating)
+2. Dining chair clearance and circulation (Table & Seating)
+3. Pendant lighting over the table (Lighting)
+4. Hosting and serving flow (Hosting & Flow)
+5. Dining acoustics and conversation (Hosting & Flow)
+6. Dining storage (sideboard, crockery, linen) (Storage & Flexibility)
+7. Flexible / multi-use dining (Storage & Flexibility)
+
+================================================================================
+RESOURCE 1
+================================================================================
+Course / Paper / Book Name: Space Planning In Interior Design
+Type: Course
+Platform / Publisher: Udemy (taught by Studio Design)
+Link: https://www.udemy.com/course/space-planning-in-interior-design/
+Price: Price not listed on page — Udemy prices vary by sale; could not verify (fetcher rate-limited)
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate-limited), not a dead page. Search results confirm the course page exists and list its contents, including Lecture 5 "Dining room standard and circulations".
+Covers these Phase 1 skills:
+- Dining table sizing
+- Dining chair clearance and circulation
+- Hosting and serving flow
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Space planning principles, techniques and strategies for functional, well-organised, efficient and ergonomic interior spaces
+- A hands-on residential space-planning exercise: examining the space, determining its purpose and activities, and dividing it into zones by intended use
+- Anthropometric / furnishing standards for specific rooms, including Lecture 5: Dining room standards and circulations
+- How to analyse space requirements, develop floor plans, create functional zones and communicate design ideas
+- A 5-step project approach, from meeting the client through to executing the project
+What our agent must learn from it: This is the only course found with a lecture dedicated to dining-room standards and circulation. The agent must learn its dining-room dimension and circulation rules and its zone-based method for planning a dining area (purpose first, zones second, furniture last), so clearances are designed outward from the table rather than fitted around furniture already chosen.
+
+================================================================================
+RESOURCE 2
+================================================================================
+Course / Paper / Book Name: Human Dimension & Interior Space: A Source Book of Design Reference Standards
+Type: Book
+Platform / Publisher: Watson-Guptill / Whitney Library of Design (Julius Panero and Martin Zelnik, 1979; ISBN 9780823072712)
+Link: https://www.biblio.com/book/human-dimension-interior-space-julius-panero/d/685595779
+Price: Price not listed on page — could not verify current price (fetcher rate-limited)
+Level: Level not stated (professional design reference book)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate-limited), not a dead page. Search results confirm the book and quote its dining-spaces section directly.
+Covers these Phase 1 skills:
+- Dining table sizing
+- Dining chair clearance and circulation
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Anthropometric data and its application to the physical fit between the human body and interior space components
+- Illustrated anthropometric tables of human body size, organised by age and percentile groupings
+- Hundreds of dimensioned drawings showing the proper anthropometrically based relationship between user and space, including residential dining spaces and eating/drinking spaces
+- Dining-space clearances: the clearance between table edge and wall or obstruction must accommodate both the space occupied by the chair and the maximum body breadth of a larger person circulating between chair and wall
+- Comfortable clearance assumes the chair at its farthest distance from the table, since chair position changes several times during a meal
+What our agent must learn from it: This is the classic reference behind the Phase 1 dining numbers (place-setting zones, per-diner width, chair and circulation clearances). The agent must learn its dining-space dimensioned standards and the reasoning behind them — clearances sized for the chair at its farthest pull-out plus a person passing — so it can justify table sizes and room sizes instead of quoting bare numbers.
+
+================================================================================
+RESOURCE 3
+================================================================================
+Course / Paper / Book Name: Time-Saver Standards for Interior Design and Space Planning, 2nd Edition
+Type: Book
+Platform / Publisher: McGraw-Hill (editors Joseph DeChiara, Julius Panero, Martin Zelnik, 2001; ISBN 9780071346160)
+Link: https://books.google.com/books/about/Time_Saver_Standards_for_Interior_Design.html?hl=fr&id=pSjbAgAAQBAJ
+Price: Price not listed on page — could not verify (fetcher rate-limited)
+Level: Level not stated (professional reference, recommended by CIDQ for the NCIDQ exams)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate-limited), not a dead page. Search results confirm the book, its publisher description, and that its contents include a Dining Rooms section.
+Covers these Phase 1 skills:
+- Dining table sizing
+- Dining chair clearance and circulation
+- Hosting and serving flow
+- Dining storage (sideboard, crockery, linen)
+- Flexible / multi-use dining
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Standard furniture dimensions and architectural woodwork details, drawn from actual designs and working drawings
+- Typical layouts for residential spaces, including a dedicated Dining Rooms section, plus restaurants and bars
+- Planning standards, design criteria and technical guidelines for interior architecture and space planning
+- Details for closets and storage areas, furniture dimensions and period furniture relevant to dining storage pieces
+- Coverage of human factors, lighting, and hospitality spaces alongside residential dining
+What our agent must learn from it: This is the encyclopaedic companion to Panero & Zelnik, with a dedicated Dining Rooms chapter plus storage and restaurant sections. The agent must learn its typical dining-room layouts and standard furniture dimensions, so it can plan a complete dining room — table, circulation, serving route and storage — from one verified reference rather than scattered rules.
+
+================================================================================
+RESOURCE 4
+================================================================================
+Course / Paper / Book Name: Dining Room Layout: Table Sizes, Chair Clearances and the Measurements That Make It Work
+Type: Course — no; Guide (free online reference guide, not a paid course)
+Platform / Publisher: HomeMathLab
+Link: https://homemathlab.com/articles/dining-room-layout-guide
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 (rate-limited), not a dead page. Search results show the full guide text, including its exact dining measurements.
+Covers these Phase 1 skills:
+- Dining table sizing
+- Dining chair clearance and circulation
+- Pendant lighting over the table
+- Dining storage (sideboard, crockery, linen)
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Allow 24 in (61 cm) of table width per diner and 15 in of depth per place setting; a 60 x 36 in rectangular table seats 6, a 48 in round table seats 4
+- Allow 36 in (91 cm) of pull-out space behind chairs, and at least 42 in (107 cm) between table edge and wall or serving furniture; 42–48 in between table edge and a sideboard so someone can walk behind a seated diner while another serves
+- Hang the chandelier or pendant 30–36 in above the table surface and size the fixture at one-half to two-thirds of the table's width
+- A dining rug must extend at least 24 in beyond the table on every side so chairs stay on the rug when pulled out
+- Test the layout before buying: tape the table outline on the floor, place real chairs around it, and sit down, pull out, stand up and walk behind a seated person
+What our agent must learn from it: This single free guide states the Phase 1 numbers for table sizing, chair clearance, pendant height/size and sideboard clearance in one place, with the tape-on-the-floor test as a verification method. The agent must learn to apply these four measurements together as one layout check, and to recommend the physical tape test before furniture is bought.
+
+================================================================================
+RESOURCE 5
+================================================================================
+Course / Paper / Book Name: Dining Room Lighting Ideas: Height, Size & Layers
+Type: Guide (free online editorial guide, not a paid course)
+Platform / Publisher: Adorno Design
+Link: https://adorno.design/editorial/dining-room-lighting-ideas/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full text read; it gives the pendant height, sizing and colour-temperature rules in detail.
+Covers these Phase 1 skills:
+- Pendant lighting over the table
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Hang the pendant 30–36 in (75–90 cm) above the tabletop, not above the floor; on ceilings above 8 ft add roughly 3 in per additional foot
+- Size the fixture to one-half to two-thirds of the table width, leaving at least 6 in of clear table on each side; a chandelier must never exceed the table width minus 12 in
+- Centre the fixture on the table, not the room — a pendant aligned to the ceiling box instead of the furniture is the most common installation error
+- Use 2700K colour temperature with CRI 90 or higher so food and skin render properly, and always put the dining light on a dimmer
+- Choose one, two or three pendants by table length (one under 6 ft, two for 6–8 ft, three or one linear fixture beyond that), spaced 24–30 in apart
+What our agent must learn from it: This is the most complete pendant-lighting source found and it matches the Phase 1 rule exactly (75–90 cm, ½–⅔ table width, warm dimmable 2700K). The agent must learn the three-number check (height, size, dimmer) plus the centre-on-the-table rule and the one/two/three-pendant rule by table length, and to treat 2700K + CRI 90+ as non-negotiable for dining.
+
+================================================================================
+RESOURCE 6
+================================================================================
+Course / Paper / Book Name: Sound bites: How to amplify the performance of architectural products in dining environments
+Type: Paper — no; Article (professional journal article, free to read)
+Platform / Publisher: ArchitectureAU (by Sylvia Jones, acoustic consultant at Arup)
+Link: https://ArchitectureAU.com/articles/sound-bites-how-to-amplify-the-performance-of-architectural-products-in-dining-environments/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full text read; it covers reverberance, the Lombard effect, absorptive finishes and a dining-hall case study.
+Covers these Phase 1 skills:
+- Dining acoustics and conversation
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Reverberance (sound persisting after the source stops) depends on room volume and the amount of sound-absorptive material; a lack of soft surfaces raises ambient noise and makes communication difficult
+- The Lombard effect: the noisier the environment, the louder people speak to be heard, which raises the noise further; alcohol amplifies this
+- Buffer high-activation zones from noise-sensitive dining areas with walkways, screens and furniture, and use background music with targeted coverage
+- Table size and proximity affect conversation: smaller groups of four tend to one shared conversation, while longer tables encourage multiple simultaneous conversations that raise noise
+- Install sound-absorptive finishes on ceiling, walls and floor where practicable (a large surface area is needed); soft finishes at head height, upholstered/banquet seating, carpet tiles and perforated linings all help
+What our agent must learn from it: This is the only professional acoustics source found that is written for dining spaces, and it confirms the Phase 1 rule (hard surfaces echo; rug, curtains and soft chairs help conversation). The agent must learn to treat acoustics as a planning decision — zoning, table size/grouping and absorptive surface area — not as decoration added afterwards, and to warn that small absorptive touches alone are not enough.
+
+================================================================================
+RESOURCE 7
+================================================================================
+Course / Paper / Book Name: How to Set Up a Buffet Table for Thanksgiving
+Type: Guide (free online guide, not a paid course)
+Platform / Publisher: AURA Modern Home
+Link: https://auramodernhome.com/blogs/the-modern/how-to-set-up-a-buffet-table
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full text read; it covers serving route, sideboard sizing and storage access in detail.
+Covers these Phase 1 skills:
+- Hosting and serving flow
+- Dining storage (sideboard, crockery, linen)
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Start with the path from the kitchen to the dining table: guests should approach the buffet, serve themselves and leave without crossing the host's route for bringing out food
+- Set the buffet in serving order — plates first, then mains and sides, then sauces and rolls, with cutlery and napkins last — and keep drinks and dessert on separate surfaces outside the main line
+- Pull dining chairs into their occupied positions before judging available space, and walk the route with an empty plate before buying another cabinet
+- Judge a sideboard by usable top surface and storage access, not exterior width: check the largest platter against the top, and repeat the test with drawers open, since stored linens are less useful if opening a drawer obstructs the food line
+- A sideboard against a wall creates one-sided service; a freestanding table may allow access from both sides if people can circulate comfortably
+What our agent must learn from it: This is the best serving-flow source found and it directly teaches the Phase 1 rule (kitchen-to-table route that never crosses seated diners; sideboard within reach, not blocking circulation). The agent must learn the rehearse-first method — trace the guest route and the host route with real dishes and occupied chairs before specifying furniture — and to size a sideboard by usable surface and drawer access, not by its outside dimensions.
+
+================================================================================
+RESOURCE 8
+================================================================================
+Course / Paper / Book Name: Choosing an Extendable Dining Table for a Small Space
+Type: Guide (free online guide, not a paid course)
+Platform / Publisher: Homary
+Link: https://www.homary.com/tips-and-ideas/article/choosing-an-extendable-dining-table-for-a-small-space-651.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full text read; it covers closed vs extended footprints, mechanisms, bases and leaf storage.
+Covers these Phase 1 skills:
+- Flexible / multi-use dining
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Size the table for the meals eaten most often first: a table that handles the everyday routine closed is one you will enjoy daily, and the extension is a bonus for special occasions
+- Compare both footprints — closed length and width against extended length and width — including the operating space needed to open the table and where extra chairs wait between gatherings
+- Choose the extension mechanism by room: fold-down/drop-leaf, butterfly leaf that stores inside the table, or slide-out panels; a self-storing leaf needs no separate storage spot
+- Match the base to the room: pedestal bases open up the tabletop perimeter and legroom, while four-leg tables offer corner seating; check chair width, arm height and clearance under the top
+- Tape out both positions at full size with chairs and a seated person, and measure the delivery route (stairs and turns) before ordering
+What our agent must learn from it: This is the best flexible-dining source found and it directly teaches the Phase 1 rule (extendable, fold-down or banquette tables for daily vs hosting use). The agent must learn to plan every flexible table in two modes — closed everyday footprint and extended hosting footprint, each with its own chairs, walkways and pendant alignment — and to check the mechanism, leaf storage and operating space, not just the extended length.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+None. All 7 skills have at least one resource.
+
+COVERAGE — ALL 7 PHASE 1 SKILLS:
+1. Dining table sizing — COVERED (Resources 1, 2, 3, 4)
+2. Dining chair clearance and circulation — COVERED (Resources 1, 2, 3, 4)
+3. Pendant lighting over the table — COVERED (Resources 4, 5)
+4. Hosting and serving flow — COVERED (Resources 1, 3, 7)
+5. Dining acoustics and conversation — COVERED (Resource 6)
+6. Dining storage (sideboard, crockery, linen) — COVERED (Resources 3, 4, 7)
+7. Flexible / multi-use dining — COVERED (Resources 3, 8)
+
+LINK-CHECK TALLY (text fetcher):
+- FOUND: 4 (Adorno lighting guide; ArchitectureAU acoustics article; AURA buffet guide; Homary extendable-table guide)
+- NOT FOUND: 0
+- UNCONFIRMED: 4 (Udemy Space Planning course; Panero & Zelnik book via Biblio; Time-Saver Standards via Google Books; HomeMathLab dining layout guide) — all four failed only because the fetcher rate-limited (HTTP 429) at the time of checking; none returned a dead-page error, and search results confirm each page/book exists with the content described. No link was replaced or guessed.
+
+ALL LINKS (one per line):
+https://www.udemy.com/course/space-planning-in-interior-design/
+https://www.biblio.com/book/human-dimension-interior-space-julius-panero/d/685595779
+https://books.google.com/books/about/Time_Saver_Standards_for_Interior_Design.html?hl=fr&id=pSjbAgAAQBAJ
+https://homemathlab.com/articles/dining-room-layout-guide
+https://adorno.design/editorial/dining-room-lighting-ideas/
+https://ArchitectureAU.com/articles/sound-bites-how-to-amplify-the-performance-of-architectural-products-in-dining-environments/
+https://auramodernhome.com/blogs/the-modern/how-to-set-up-a-buffet-table
+https://www.homary.com/tips-and-ideas/article/choosing-an-extendable-dining-table-for-a-small-space-651.html

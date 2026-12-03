@@ -1,0 +1,188 @@
+30 Accessibility / Inclusive Design — PHASE 2 BATCH 3
+Design for You — Prompt 6, Phase 2, Batch 3 ONLY
+Date: 2026-12-03
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+(section "## 30. Accessibility / Inclusive Design", read, not edited)
+
+SKILL COUNT CHECK: exactly 8 skills found in the map — matches the task (8). All 8 sit under the single subcategory "Inclusive design principles". No count discrepancy.
+
+THE 8 PHASE 1 SKILLS (exact titles, subcategory: Inclusive design principles):
+1. Inclusive design — BS 8300-1 / -2
+2. Wheelchair access — turning, widths, reach
+3. Level thresholds and entrances — Part M
+4. Accessible bathrooms — level-access shower, WC
+5. Accessible kitchens — worktop, sink, storage heights
+6. Ageing in place and adaptability — M4(1) / (2) / (3)
+7. Visual and hearing access — contrast, alarms, lighting
+8. Ergonomics and accessibility (Prompt 4: 13.8 / 18.6)
+
+METHOD NOTE: No Meta AI used. File 05 is DEAD and was NOT used as a source list. Research by web search (browser.search) and direct page reads (browser.open) only. Only official provider pages, official paper/guidance sources and official books. No Sci-Hub, LibGen, z-library, torrents or pirated PDFs. No resource, link, price or level invented.
+LINK-CHECK NOTE: browser.open hit an upstream 429 rate limit twice during this pass. Two links therefore could not be re-checked with the fetcher and are marked UNCONFIRMED — blocked to fetcher, NOT dead — and no teaching bullets are claimed for them, per the brief. The other six links were read successfully with browser.open and are marked FOUND.
+
+================================================================================
+
+Course / Paper / Book Name: Access to and use of buildings: Approved Document M (Volume 1: dwellings; Volume 2: buildings other than dwellings)
+Type: Paper (official government guidance document)
+Platform / Publisher: GOV.UK (UK Government — Building Regulations guidance)
+Link: https://www.gov.uk/government/publications/access-to-and-use-of-buildings-approved-document-m
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — GOV.UK landing page loaded; lists Volume 1 (2015 edition with 2016 amendments, in effect 1 March 2016) and Volume 2 (2015 edition, with 2020 and 2024 amendments).
+Covers these Phase 1 skills: Wheelchair access — turning, widths, reach; Level thresholds and entrances — Part M; Accessible bathrooms — level-access shower, WC; Accessible kitchens — worktop, sink, storage heights; Ageing in place and adaptability — M4(1) / (2) / (3); Visual and hearing access — contrast, alarms, lighting; Ergonomics and accessibility (Prompt 4: 13.8 / 18.6)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Volume 1 (2015 edition with 2016 amendments, in effect 1 March 2016) covers dwellings and introduces 3 categories of dwelling: category 1 visitable dwellings, category 2 accessible and adaptable dwellings, and category 3 wheelchair user dwellings.
+- Categories 2 and 3 apply only where required by planning permission.
+- Volume 2 (2015 edition, with 2020 and 2024 amendments) covers buildings other than dwellings.
+- The 2020 amendment to Volume 2 mandates Changing Places toilets within appropriately sized, publicly accessible buildings, with clarification on how capacities should be derived.
+- These approved documents give guidance for compliance with the Building Regulations for building work carried out in England (and excepted energy buildings in Wales), and provide a baseline for accessibility in the built environment.
+What our agent must learn from it: This is the statutory baseline the agent must know before anything else in this category — the M4(1) visitable / M4(2) accessible and adaptable / M4(3) wheelchair-user categories, and the fact that M4(2) and M4(3) apply only when planning permission requires them. It is the free, official source for the dimensions and provisions behind the wheelchair, threshold, bathroom, kitchen and ageing skills.
+
+================================================================================
+
+Course / Paper / Book Name: BS 8300-2:2018 — Design of an accessible and inclusive built environment. Buildings. Code of practice
+Type: Book (British Standard / code of practice)
+Platform / Publisher: ANSI Webstore (content provider: British Standards Institution [BSI])
+Link: https://webstore.ansi.org/standards/bsi/bs83002018-1728923
+Price: Paid — $562.00 (PDF)
+Level: Level not stated
+Link check (text fetcher): FOUND — ANSI page loaded; title "Design of an accessible and inclusive built environment. Buildings. Code of practice", content provider British Standards Institution [BSI], PDF price $562.00, listed InStock.
+Covers these Phase 1 skills: Inclusive design — BS 8300-1 / -2; Wheelchair access — turning, widths, reach; Level thresholds and entrances — Part M; Accessible bathrooms — level-access shower, WC; Accessible kitchens — worktop, sink, storage heights; Visual and hearing access — contrast, alarms, lighting; Ergonomics and accessibility (Prompt 4: 13.8 / 18.6)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The document is BS 8300-2:2018, "Design of an accessible and inclusive built environment. Buildings. Code of practice", listed as the most recent edition.
+- The content provider is the British Standards Institution (BSI).
+- It is sold as an electronic Adobe Acrobat PDF, priced at $562.00.
+- The store states there are no amendments or corrections for this standard.
+- It is listed as InStock, and is also available through ANSI Standards Subscriptions (multi-user access).
+What our agent must learn from it: BS 8300-2 is the code of practice the agent must treat as the authoritative design reference for accessible and inclusive buildings — the standard behind the "Inclusive design — BS 8300-1 / -2" skill, going beyond the statutory minimum in Approved Document M. NOTE: this link is Part 2 (Buildings) only; Part 1 (External environment) is a separate companion volume and no separate verified link/price for Part 1 was obtained in this pass — do not treat this entry as covering Part 1's full content.
+
+================================================================================
+
+Course / Paper / Book Name: An Introduction to Access and Inclusive Design — Online
+Type: Course
+Platform / Publisher: Centre for Accessible Environments (CAE)
+Link: https://cae.org.uk/events/an-introduction-to-access-and-inclusive-design-online/
+Price: Price not listed on page
+Level: Beginner (page: "a great starting point for anyone wanting to deepen their understanding of access and inclusive design")
+Link check (text fetcher): FOUND — CAE page loaded; expert-led online course, trainer Marcos Frangos (among the first NRAC-registered access consultants).
+Covers these Phase 1 skills: Inclusive design — BS 8300-1 / -2; Ergonomics and accessibility (Prompt 4: 13.8 / 18.6)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Disability awareness.
+- Inclusive design and access awareness.
+- Overview of the Equality Act 2010.
+- Types of discrimination and reasonable adjustments.
+- Overview of planning policy and Building Regulations relating to access.
+What our agent must learn from it: The agent must learn the starting-point framing of inclusive design — disability awareness, the Equality Act 2010 and reasonable adjustments, and how planning policy and Building Regulations relate to access — before applying any technical dimension. This is the beginner entry point for the principles behind the BS 8300 skill.
+
+================================================================================
+
+Course / Paper / Book Name: Access Auditing and the Equality Act
+Type: Course
+Platform / Publisher: Centre for Accessible Environments (CAE)
+Link: https://cae.org.uk/training/our-training-courses/access-auditing-and-the-equality-act/
+Price: Paid — £700 (live online) / £750 (onsite in London)
+Level: Advanced (page: "for anyone looking to advance their auditing skills"; aimed at those considering NRAC accreditation)
+Link check (text fetcher): FOUND — CAE page loaded; highly interactive 2-day course, developed and updated for over 30 years; online dates 20–21 April 2027, onsite 30 November & 1 December 2026.
+Covers these Phase 1 skills: Inclusive design — BS 8300-1 / -2; Wheelchair access — turning, widths, reach; Level thresholds and entrances — Part M; Ergonomics and accessibility (Prompt 4: 13.8 / 18.6)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Accessibility awareness and models of disability.
+- The Equality Act 2010, other relevant legislation and technical design standards.
+- Key principles of inclusive design in the built environment, design guidance and access strategies.
+- Appraisal and auditing methodologies.
+- Audit reports and making recommendations.
+What our agent must learn from it: The agent must learn how inclusive design is checked in practice — auditing a building against the legislation and technical design standards (BS 8300, Part M) that carry the wheelchair-access and threshold provisions, and turning findings into recommendations. This is the advanced, professional-level source for judging whether a design actually delivers access, not just intends it.
+
+================================================================================
+
+Course / Paper / Book Name: Inclusive Urban Design: Wayfinding and Navigation Principles (CAE — Access and Wayfinding in the External Environment)
+Type: Course
+Platform / Publisher: Centre for Accessible Environments (CAE)
+Link: https://cae.org.uk/training/our-training-courses/inclusive-urban-design/
+Price: Paid — £375
+Level: Level not stated
+Link check (text fetcher): FOUND — CAE page loaded; course fee £375, dates TBC; trainer Caroline Lewis, NRAC-accredited access consultant who sits on the committee that prepares BS 8300.
+Covers these Phase 1 skills: Inclusive design — BS 8300-1 / -2; Visual and hearing access — contrast, alarms, lighting
+What it teaches (5 bullets, from the resource's own page/text only):
+- How different experiences shape the way people navigate and interact with the world around them.
+- Design guidance, standards, and best practices that ensure urban environments can be safely used by all pedestrians.
+- How clear communication and easy wayfinding help users feel confident and independent in unfamiliar environments.
+- Proper use of visual contrast and lighting to transform spaces, making them easier and safer for everyone to use.
+- Effective signage — designs that grab attention, guide people easily, and reduce confusion.
+What our agent must learn from it: The agent must learn that visual access is wayfinding, not decoration — contrast, lighting, signage and tactile paving must work together so people can navigate confidently and independently, and that good design is judged against guidance and standards with real-world examples of what works and what does not. NOTE: this course is about the external/urban environment (BS 8300-1 territory); its contrast/lighting/signage teaching is the transferable part for the visual-access skill indoors.
+
+================================================================================
+
+Course / Paper / Book Name: Universal Design 101
+Type: Paper (online guide)
+Platform / Publisher: Southwest ADA Center
+Link: https://www.southwestada.org/html/publications/design/ud101.html
+Price: Free (page offers a free quick-reference download of the Principles of Universal Design)
+Level: Beginner ("101" introductory guide)
+Link check (text fetcher): UNCONFIRMED — browser.open failed with upstream 429 (rate limit), blocked to fetcher, NOT dead. Search-indexed text confirms the page exists and covers the 7 Principles of Universal Design (NC State, 1997) and Universal Design in Housing, but the fetcher could not read the page, so no teaching points are claimed below.
+Covers these Phase 1 skills: Inclusive design — BS 8300-1 / -2; Ergonomics and accessibility (Prompt 4: 13.8 / 18.6)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify from a fetcher-read page — no teaching points confirmed. (Topic, per search-indexed text of the resource's own page: the 7 Principles of Universal Design — equitable use, flexibility in use, simple and intuitive use, perceptible information, tolerance for error, low physical effort, size and space for approach and use — which are the principles behind the inclusive-design and ergonomics skills. Re-check the link with the fetcher before using this resource for teaching content.)
+
+================================================================================
+
+Course / Paper / Book Name: Adapting your home: The Kitchen (DLF factsheet)
+Type: Paper (factsheet)
+Platform / Publisher: Living Made Easy (Disabled Living Foundation)
+Link: https://livingmadeeasy.org.uk/dlf-factsheets/adapting-your-home-the-kitchen/download
+Price: Free (full factsheet text freely readable via the download link; no price stated)
+Level: Level not stated
+Link check (text fetcher): FOUND — full factsheet text loaded via the download link (896 lines read); advice-only disclaimer, not a substitute for professional/medical advice.
+Covers these Phase 1 skills: Accessible kitchens — worktop, sink, storage heights; Wheelchair access — turning, widths, reach; Visual and hearing access — contrast, alarms, lighting; Ergonomics and accessibility (Prompt 4: 13.8 / 18.6); Ageing in place and adaptability — M4(1) / (2) / (3)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Kitchens should have a minimum clear width of 1200 mm between kitchen unit and appliance fronts and any fixed obstruction opposite; wheelchair users require an uninterrupted floor space for a wheelchair turning circle of 1500 mm.
+- Height-adjustable sink units with flexible plumbing give more options for people of different heights; a sink with a shallow insulated bowl that provides knee space underneath lets wheelchair users reach it more easily.
+- The depth of the work surface should be a minimum of 600 mm for comfortable reach, and the work surface should be continuous at the same height so items can be pushed or pulled along the counter instead of lifted and carried.
+- Pull-down baskets in wall cupboards and pull-out shelving, drawers or carousels bring kitchen items within a more comfortable reach and limit bending; large D handles on cupboards and drawers are easy to grip.
+- Good visual contrasts between work surfaces, appliances and electrical sockets help those with visual and memory problems, and slip-resistant flooring is recommended to minimise falls.
+What our agent must learn from it: The agent must learn the accessible kitchen as a whole system, not a single lowered worktop — clear widths and a 1500 mm turning circle, knee space under sink and worktops, reachable storage brought to the cook (pull-downs, pull-outs, drawers), lever taps and easy-grip handles, visual contrast, task lighting and slip-resistant flooring — and the principle of designing for the user's worst possible day to future-proof the room as needs change.
+
+================================================================================
+
+Course / Paper / Book Name: Lifetime Homes Design Guide (Chris Goodman, Habinteg Housing Association)
+Type: Book (design guide)
+Platform / Publisher: BRE Press, for Habinteg Housing Association (PDF hosted by BRE Group)
+Link: https://bregroup.com/documents/311572/1990118/326824.pdf/9606f14f-2eff-7210-48ba-3d8d51cc0cea?version=1.0&t=1732260667441
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open failed with upstream 429 (rate limit), blocked to fetcher, NOT dead. Search-indexed text confirms the document exists (66 pp, ISBN 978-1-84806-188-0, BRE Press 2011) and its topic, but the fetcher could not read the page, so no teaching points are claimed below.
+Covers these Phase 1 skills: Ageing in place and adaptability — M4(1) / (2) / (3); Level thresholds and entrances — Part M; Wheelchair access — turning, widths, reach
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify from a fetcher-read page — no teaching points confirmed. (Topic, per search-indexed text of the resource's own page: the Lifetime Homes Standard and its 16 design criteria for homes that meet the differing and changing needs of households, covering inclusivity, accessibility, adaptability, sustainability and good value, and enabling simple and cost-effective adaptations — the predecessor framework to the M4(2)/M4(3) approach. Re-check the link with the fetcher before using this resource for teaching content.)
+
+================================================================================
+
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 8 skills have at least one resource)
+
+COVERAGE — ALL 8 SKILLS:
+1. Inclusive design — BS 8300-1 / -2 — COVERED (BS 8300-2:2018; CAE Introduction to Access and Inclusive Design; CAE Access Auditing and the Equality Act; CAE Inclusive Urban Design; Universal Design 101). Caveat: no separate verified link/price for BS 8300-1 (External environment) was obtained in this pass; the ANSI link is Part 2 only.
+2. Wheelchair access — turning, widths, reach — COVERED (Approved Document M; BS 8300-2:2018; CAE Access Auditing and the Equality Act; Adapting your home: The Kitchen; Lifetime Homes Design Guide).
+3. Level thresholds and entrances — Part M — COVERED (Approved Document M; BS 8300-2:2018; CAE Access Auditing and the Equality Act; Lifetime Homes Design Guide).
+4. Accessible bathrooms — level-access shower, WC — COVERED (Approved Document M; BS 8300-2:2018).
+5. Accessible kitchens — worktop, sink, storage heights — COVERED (Adapting your home: The Kitchen; Approved Document M; BS 8300-2:2018).
+6. Ageing in place and adaptability — M4(1) / (2) / (3) — COVERED (Approved Document M; Adapting your home: The Kitchen; Lifetime Homes Design Guide).
+7. Visual and hearing access — contrast, alarms, lighting — COVERED (CAE Inclusive Urban Design; Approved Document M; BS 8300-2:2018; Adapting your home: The Kitchen).
+8. Ergonomics and accessibility (Prompt 4: 13.8 / 18.6) — COVERED (Approved Document M; BS 8300-2:2018; CAE Introduction to Access and Inclusive Design; CAE Access Auditing and the Equality Act; Universal Design 101; Adapting your home: The Kitchen).
+
+TALLY:
+- Skills covered: 8 / 8
+- Resources found: 8
+- Unique links: 8
+- Link check (text fetcher): FOUND 6 / NOT FOUND 0 / UNCONFIRMED 2
+- UNCONFIRMED links (blocked to fetcher by upstream 429 rate limit, NOT dead — re-check before use): Universal Design 101 (Southwest ADA); Lifetime Homes Design Guide (BRE/Habinteg PDF)
+
+ALL LINKS (one per line):
+https://www.gov.uk/government/publications/access-to-and-use-of-buildings-approved-document-m
+https://webstore.ansi.org/standards/bsi/bs83002018-1728923
+https://cae.org.uk/events/an-introduction-to-access-and-inclusive-design-online/
+https://cae.org.uk/training/our-training-courses/access-auditing-and-the-equality-act/
+https://cae.org.uk/training/our-training-courses/inclusive-urban-design/
+https://www.southwestada.org/html/publications/design/ud101.html
+https://livingmadeeasy.org.uk/dlf-factsheets/adapting-your-home-the-kitchen/download
+https://bregroup.com/documents/311572/1990118/326824.pdf/9606f14f-2eff-7210-48ba-3d8d51cc0cea?version=1.0&t=1732260667441

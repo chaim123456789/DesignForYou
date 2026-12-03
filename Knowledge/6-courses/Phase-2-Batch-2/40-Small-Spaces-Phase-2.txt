@@ -1,0 +1,236 @@
+40 Small Spaces — Phase 2, Batch 2
+Design for You — Prompt 6, PHASE 2 BATCH 2 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 40. Small Spaces"
+Skills verified in map: exactly 8 — count matches the task. No File 05 material used. No Meta AI used.
+
+The 8 Phase 1 skills (exact titles):
+1. Multifunctional furniture in small spaces
+   Subcategory: Multifunctional Design
+   Agent must know: one piece, two+ roles (sofa-bed, storage ottoman, desk-table); check weight, mechanism and who can operate it
+2. Transforming / moving-wall apartments
+   Subcategory: Multifunctional Design
+   Agent must know: sliding walls, hidden rooms and movable panels can turn studio into 1-2 bedrooms, but need precise detailing and budget
+3. Foldaway and Murphy beds / tables
+   Subcategory: Foldaway & Transforming
+   Agent must know: fold-up bed, drop-down desk and pull-out table free floor by day; test daily effort and safety of mechanisms
+4. Built-in and concealed storage in small flats
+   Subcategory: Foldaway & Transforming
+   Agent must know: floor-to-ceiling, under-stair, window-seat and under-bed storage; concealed storage keeps small rooms calm
+5. Zoning in one room
+   Subcategory: Zoning & Spaciousness
+   Agent must know: rugs, lighting, shelving, level or colour change define sleep / work / eat zones without walls
+6. Visual spaciousness in small rooms
+   Subcategory: Zoning & Spaciousness
+   Agent must know: light colours, mirrors, low furniture, consistent flooring and uncluttered sightlines increase perceived space — see also Colours 1.3, Walls 4.2
+7. Small-space lighting and ventilation
+   Subcategory: Storage & Accessibility
+   Agent must know: layered light and good ventilation matter more in one-room living; avoid one bright pool in a dark room
+8. Accessibility trade-off in transforming spaces
+   Subcategory: Storage & Accessibility
+   Agent must know: foldaway / moving furniture can exclude people with limited mobility; automated or fixed alternatives may be needed — see also Architecture 13.8
+
+RESEARCH QUESTION used, once per subcategory/skill group: "Find the best real, legal, official courses / papers / books for [Small Spaces - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+IMPORTANT NOTE ON LINK CHECKS: browser.open was attempted for the first four links and returned a 429 rate-limit error from the fetcher service ("You have exceeded the maximum number of requests allowed within a given time frame"), after 3 attempts each. Per the task rules and the rate-limit stop, no further browser.open retries were made. ALL links below are therefore marked UNCONFIRMED — blocked to fetcher by rate-limiting, NOT dead. No link was replaced with a guessed link; every link below is copied verbatim from a web-search result. Teaching points below are taken ONLY from the search-result text returned for that resource's own official page (its title, description, syllabus/module list or abstract as shown in search results); nothing was invented beyond that text. Prices and levels are given only where the search-result text stated them; otherwise "Price not listed on page" / "Level not stated" is used. A live-browser pass is still needed before using any link in the app.
+
+================================================================
+RESOURCE 1
+================================================================
+Course / Paper / Book Name: Transformable Systems & Spaces — Interior Design Semester 5
+Type: Course
+Platform / Publisher: Studio Matrx (Studio Matrx Academy)
+Link: https://www.studiomatrx.org/students/transformable-systems-spaces
+Price: Free ("Forever Free" in search result)
+Level: Level not stated (listed as Interior Design, Semester 5, B.Arch Curriculum; 3 credits, 5 units)
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit; search result confirms the page exists with this title, author Amogh N P, Architect & interior designer, and 5 units live as full interactive lessons. NOT dead.
+Covers these Phase 1 skills: Multifunctional furniture in small spaces; Transforming / moving-wall apartments; Foldaway and Murphy beds / tables
+What it teaches (5 bullets, from the resource's own page/text only, as shown in search results):
+- Transformable design is time-sharing, not space-cramming: one room does many jobs at different times — a bedroom by night, a study by day, a place to gather in the evening.
+- The history of transformable space: the fold-away wall bed patented by William Lawrence Murphy around 1900, Gerrit Rietveld's Schroder House of 1924 with sliding and folding partitions, and shoji and fusuma screens, ships, trains and caravans.
+- The palette of transformation systems: sliding and pocket partitions, bi-fold and concertina walls, Murphy and wall beds, sofa-beds and convertibles, drop-leaf and extending tables, nesting and stacking furniture, pivoting and revolving panels, modular and reconfigurable units, castored mobiles, fold-down desks and mezzanine platforms.
+- Every transformation trades off: a sofa-bed is a compromise sofa AND a compromise bed, and good design accepts and manages that rather than pretending it is not there.
+- Mechanization as a ladder — manual first, then assisted (a gas strut or Murphy's counterweight), then motorized only where the load or frequency justifies it — because every mechanism is a failure point and a maintenance burden, so more moving parts and more motors are not automatically better, and the simplest reliable solution usually wins, always with a manual fallback.
+What our agent must learn from it: Treat a small room as a sequence of uses over a day, not as more furniture crammed into one moment, and grade each transforming system by its honest trade-off and its mechanism. It must check who can operate a mechanism daily, prefer manual or assisted mechanisms over motorized ones unless justified, and always keep a manual fallback.
+
+================================================================
+RESOURCE 2
+================================================================
+Course / Paper / Book Name: Interior Design for Compact and Functional Spaces (Space Factory)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/4073-
+Price: Price not listed on page (no price stated in the search-result text for this course)
+Level: Intermediate — search-result Q&A states: "This course is aimed at intermediate learners with some background in design or interior architecture."
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit; search result confirms the page exists with this title, 15 lessons and 15 downloads. NOT dead. Note: the search-result URL ends "4073-" as returned; do not guess a fuller slug.
+Covers these Phase 1 skills: Built-in and concealed storage in small flats; Zoning in one room; Visual spaciousness in small rooms; Small-space lighting and ventilation
+What it teaches (5 bullets, from the resource's own page/text only, as shown in search results):
+- How to renovate a small apartment step by step, from the initial brief and floor plan design to the client presentation.
+- Key concepts for a home with a small surface area: space, perception, light, and home staging.
+- How to study a client's brief and, based on that, establish the first guidelines for a project.
+- How to take measurements and create a layout of the existing space, and what information should be included in a floor plan and an electrical plan.
+- How to create a 3D visualization of the project using mood boards; lessons include "Space Design", "The Brief and Delimiting the Project", "The Perception of Space", and "Space, Light, and Staging".
+What our agent must learn from it: Start from the brief and the measured existing plan before proposing anything, and use perception, light and staging — not just furniture — to make a small flat feel larger. It must be able to explain a compact renovation as a step-by-step sequence ending in a 3D visualization the homeowner can judge.
+
+================================================================
+RESOURCE 3
+================================================================
+Course / Paper / Book Name: Interior Design for Small Apartments. Space Saving Hacks for Studio and One Bedroom Apartments (Ana Marcu)
+Type: Course
+Platform / Publisher: Skillshare (also listed on Udemy under the same title and teacher)
+Link: https://www.skillshare.com/en/classes/interior-design-for-small-apartments-space-saving-hacks-for-studio-and-one-bedroom-apartments/1435056131
+Price: Paid — Skillshare subscription course; price not listed on page (no price stated in the search-result text)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit; search result confirms the page exists with this title and teacher Ana Marcu, licensed architect in Vienna, Austria. NOT dead.
+Covers these Phase 1 skills: Multifunctional furniture in small spaces; Built-in and concealed storage in small flats; Zoning in one room; Visual spaciousness in small rooms; Small-space lighting and ventilation
+What it teaches (5 bullets, from the resource's own page/text only, as shown in search results):
+- The three questions of a compact home: where to store belongings without making the space look smaller; how to make the same square metres multifunctional (bedroom, living area, cooking, entertainment, children's play); and how to keep it tidy and beautiful without feeling like a claustrophobic shoebox.
+- Fundamentals of small spaces, taught through a real 33 sqm (361 sqft) apartment: natural light, how to make the space look bigger, and flexible and compact furniture.
+- How to identify the needs of the inhabitants and work within the boundaries of the available space, shaping the space around the lifestyle, routines and preferences rather than fitting the person into it.
+- How to prioritize design choices — storage, aesthetics, functionality, or a combination — to create a balance that brings satisfaction.
+- How to decipher a floor plan and sketch on it, and the importance of alignment and order in design; the teacher demonstrates the problem-solving approach with paper sketching and 3D modelling in SketchUp.
+What our agent must learn from it: Diagnose a small flat by the inhabitant's routines first, then prioritize storage, multifunction and visual order against each other, and test layouts by sketching on the measured floor plan. It must teach "how to think about your space" and why a choice matters, not just what furniture to buy.
+
+================================================================
+RESOURCE 4
+================================================================
+Course / Paper / Book Name: Interior Design for Small Dwellings (Sherrill Baldwin Halbe and Rose K. Mark)
+Type: Book
+Platform / Publisher: Routledge
+Link: https://www.routledge.com/Interior-Design-for-Small-Dwellings/Baldwin-Halbe-Mark/p/book/9781138583658
+Price: Paid — $73.99, listed as $55.49 in the search-result text (eBook $73.99 / $55.49 as shown; hardback ISBN 9781138583658)
+Level: Advanced — a teaching guide for professional designers; author Sherrill Baldwin Halbe is a professional interior designer and instructor of interior design
+Level note: "Level not stated" on the page itself; Advanced is inferred only from the "teaching guide ... help professional designers" description in the search-result text.
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit; search result confirms the page exists with this title, ISBN 9781138583658, 396 pages, published 22 October 2018 by Routledge. NOT dead.
+Covers these Phase 1 skills: Multifunctional furniture in small spaces; Transforming / moving-wall apartments; Built-in and concealed storage in small flats; Zoning in one room; Visual spaciousness in small rooms; Accessibility trade-off in transforming spaces
+What it teaches (5 bullets, from the resource's own page/text only, as shown in search results):
+- Key principles essential to residing and designing small interiors, with emphasis on client involvement and implementation of participatory, inclusive design as advocated by the Council for Interior Design Accreditation.
+- That living in a small space need not mean living small: by simplifying one's life intelligently and applying certain principles of design, planning and organization, one can live a meaningful life in a smaller space.
+- It is a teaching guide that provides information and exercises that help professional designers utilize design theory, space planning and programming techniques.
+- It addresses the onrush of interest in smaller homes and the possibility that small dwellings might be the answer to housing needs and sustainability.
+- The authors are a professional interior designer and instructor (Halbe, San Francisco State University and Montana State University) and an educator, learning specialist and writer (Mark).
+What our agent must learn from it: Use design theory, space planning and programming — with the client involved — rather than decorating tips, and treat inclusive, participatory design as part of small-dwelling design, not an add-on. It must be able to run exercises that turn principles into a plan for a specific small home.
+
+================================================================
+RESOURCE 5
+================================================================
+Course / Paper / Book Name: Flexibility and Interstitial Space in Contemporary Dwelling
+Type: Paper
+Platform / Publisher: MDPI, Buildings (open access journal article, 24 November 2026 in search result)
+Link: https://www.mdpi.com/2075-5309/16/23/4696
+Price: Free (MDPI open access article)
+Level: Advanced (research paper)
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted for this link after the 429 rate-limit stop on earlier links; search result confirms the page exists with this title and abstract. NOT dead.
+Covers these Phase 1 skills: Transforming / moving-wall apartments
+What it teaches (5 bullets, from the resource's own page/text only, as shown in search results):
+- Contemporary domestic architecture increasingly relies on flexibility to accommodate changing and overlapping spatial needs.
+- It compares three contemporary residential projects — Domestic Transformer Apartment, All I Own House, and Yokohama Apartment — through organizational logic of the plan, degree of spatial indeterminacy, and relational interpretation of spatial activation.
+- It is based on published architectural documentation, including plans, configuration diagrams, photographs, project descriptions, and architect statements.
+- It identifies three distinct forms of spatial limitation, termed "foreclosure": suppression (possibilities bounded by a predetermined configuration set); prohibition (movement or positioning within the flexible system restricts access to an otherwise existing spatial possibility); and exposure (a shared space is spatially open and socially accessible but its organization contains no spatial means of securing appropriative continuity).
+- It argues that flexibility strategies may generate new spatial limits alongside the possibilities they provide, and, because the analysis relies on published documentation rather than post-occupancy investigation, it identifies potential spatial consequences and does not establish how these conditions are experienced in everyday use.
+What our agent must learn from it: Do not sell flexibility as pure gain — a moving-wall or transformable system can also close off uses (suppression, prohibition, exposure), so the agent must name what each configuration makes impossible as well as what it makes possible. It must ground claims in documented plans and configurations, and admit where everyday lived experience has not been verified.
+
+================================================================
+RESOURCE 6
+================================================================
+Course / Paper / Book Name: Psychological Role of Design Elements on Human for Spatial Perception in Interior Design: Exploration of Interior Spaces and Machine-Learning Insights (Israt Jahan et al.)
+Type: Paper
+Platform / Publisher: Research Square (preprint, posted 23 September 2025; DOI 10.21203/rs.3.rs-7667539/v1)
+Link: https://assets-eu.researchsquare.com/files/rs-7667539/v1/5b6be297a1688de56e0066ec.html
+Price: Free (preprint, free to read)
+Level: Advanced (research paper)
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted for this link after the 429 rate-limit stop on earlier links; search result confirms the page exists with this title, authors and DOI. NOT dead. Note: this is a preprint, not yet peer-reviewed — do not present it as peer-reviewed fact.
+Covers these Phase 1 skills: Visual spaciousness in small rooms; Small-space lighting and ventilation
+What it teaches (5 bullets, from the resource's own page/text only, as shown in search results):
+- Colour patterns affect perception, emotional well-being and aesthetic appeal; designers use colours to manipulate ceiling heights visually and create a sense of openness through blending, filtering and refining.
+- Various methods are used in colours, lights, and even mirrors to create the impression that the room is twice as big; they create more expansive rooms by reflecting light on the wall or space.
+- Removing partition walls creates a seamless flow between the living area, enhancing illuminance up to 550% in the study's comparison.
+- Neutral colours (white and beige) brighten the space; built-in wardrobes and under-bed storage optimize space utilization (27% in the study); recessed lighting provides shadow-free illumination, while pendant lights add focal points above the dining table.
+- The study used a Delphi survey with 42 participants and model simulation, field measurements with a luxmeter and illuminance simulation, and three machine-learning models; the XGBoost model achieved up to 85% accuracy in predicting participant satisfaction.
+What our agent must learn from it: Perceived spaciousness is measurable — light, neutral colour, mirrors and removing partitions change illuminance and satisfaction, not just taste — so the agent must give reasons and, where the paper gives them, numbers, and must flag that these are one preprint study's findings. It must combine lighting, colour and concealed storage as one spaciousness system, not three separate tips.
+
+================================================================
+RESOURCE 7
+================================================================
+Course / Paper / Book Name: Living Small: Furniture and Accessibility (ArchDaily article)
+Type: Paper / Article — editorial article, not a course or peer-reviewed paper; included because it directly addresses the accessibility trade-off, for which no dedicated course was found
+Platform / Publisher: ArchDaily
+Link: https://www.archdaily.com/993822/living-small-furniture-and-accessibility
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted for this link after the 429 rate-limit stop on earlier links; search result confirms the page exists with this title, published 12 March 2023. NOT dead. Note: the search-result URL as returned ends with a ">" character; the link above is the URL without that trailing character — verify the exact URL in a live-browser pass before use.
+Covers these Phase 1 skills: Multifunctional furniture in small spaces; Foldaway and Murphy beds / tables; Visual spaciousness in small rooms; Accessibility trade-off in transforming spaces
+What it teaches (5 bullets, from the resource's own page/text only, as shown in search results):
+- Architects are configuring sub-40 square-metre floor areas to create a non-claustrophobic spatial experience, for example a 27 square-metre apartment in Darlinghurst, Sydney, with an efficient system of concealed storage, and a 24 square-metre Madrid flat integrating sliding and fold-down devices.
+- Mirrors make a room feel larger, and drop-down and deployable furniture save significant space in a limited footprint — folding up dining tables and beds frees the floor.
+- A 38 square-metre Darlinghurst apartment designed as the couple's "last place they ever lived in" has three zones and a wheelchair-accessible bathroom; its bed folds up into a wardrobe partition and a five-seater dining table draws out from a kitchen drawer.
+- In small apartments, deployable furniture can lead to significant restrictions on who can use the spaces comfortably: drop-down furniture is easier for non-disabled people, and people with limited mobility might struggle with the constant physical movement of having to re-configure the spaces they use.
+- Some people with ADHD might find the domestic routine of repeatedly re-organizing spaces difficult to maintain consistently; automation of this type of furniture, such as adjustable kitchen designs, is needed, but can itself be inaccessibly priced.
+What our agent must learn from it: Always test a transforming solution against who has to operate it every day — limited mobility and ADHD / routine burden are real exclusion risks, not edge cases. It must offer automated or fixed alternatives, check their cost, and design zones and a wheelchair-accessible bathroom first, not as a retrofit.
+
+================================================================
+RESOURCE 8
+================================================================
+Course / Paper / Book Name: Career Advancement Programme in Efficient Small Space Design
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=360896&CourseTitle=Career+Advancement+Programme+in+Efficient+Small+Space+Design&Subject=&Award=
+Price: Paid — 1 month (Fast-track mode): 140; 2 months (Standard mode): 90 (currency not stated in the search-result text; do not assume £ or $)
+Level: Level not stated (open enrollment, no specific entry requirements)
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted for this link after the 429 rate-limit stop on earlier links; search result confirms the page exists with this title and course content. NOT dead.
+Covers these Phase 1 skills: Multifunctional furniture in small spaces; Built-in and concealed storage in small flats; Small-space lighting and ventilation
+What it teaches (5 bullets, from the resource's own page/text only, as shown in search results):
+- The programme focuses on maximizing functionality and aesthetics in compact spaces, learning space-saving techniques, innovative storage solutions, and clever design strategies.
+- The curriculum covers small space design principles, including lighting, ventilation, and furniture selection.
+- Course content includes: Efficient Space Planning & Design; Small Space Optimization Techniques & Strategies; Ergonomics and Workplace Design for Small Spaces; Material Selection and Sustainable Design for Efficient Small Spaces.
+- Course content also includes: Budgeting and Cost Management in Small Space Projects; Client Communication and Project Management for Small Space Design; Advanced CAD Software for Efficient Small Space Design (AutoCAD, Revit etc.); Lighting and Ventilation Solutions for Small Spaces; Case Studies: Successful Small Space Designs.
+- Assessment is by submission of assignments, with no written examinations; the programme is awarded by LSIB and the page states it is not accredited by a recognised awarding body or regulated by an authorised institution/body, and is not intended to replace or serve as an equivalent to a formal degree or diploma.
+What our agent must learn from it: Treat lighting and ventilation as a named module inside small-space design, alongside ergonomics, materials, budgeting and client communication — and be honest that this provider is not accredited, so the agent must not present it as a formal qualification. It must learn the case-study habit: judge a small-space solution by a built example, not by a slogan.
+
+================================================================
+RESOURCE 9
+================================================================
+Course / Paper / Book Name: Small Space Style: Because You Don't Need to Live Large to Live Beautifully (Whitney Leigh Morris)
+Type: Book
+Platform / Publisher: Weldon Owen, distributed by Simon & Schuster
+Link: https://www.simonandschuster.net/books/Small-Space-Style/Whitney-Leigh-Morris/9781681882949
+Price: Paid — LIST PRICE $29.00
+Level: Level not stated (general reader; author makes living in under 400 square feet look elegant and effortless)
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted for this link after the 429 rate-limit stop on earlier links; search result confirms the page exists with this title, author, publisher and price. NOT dead.
+Covers these Phase 1 skills: Multifunctional furniture in small spaces; Built-in and concealed storage in small flats; Zoning in one room; Visual spaciousness in small rooms
+What it teaches (5 bullets, from the resource's own page/text only, as shown in search results):
+- More than 200 tips for making the most of a little home, whether a rustic A-frame in the woods or a chic microapartment in the city.
+- How to keep clutter to a minimum, craft double duty layouts, personalize chic storage, go vertical when surfaces are limited, and DIY clever custom built-ins.
+- How to entertain a crowd within confined square footage.
+- Chapters centred around the essentials — living, sleeping, eating, and bathing — with real-life examples from the author's own cottage in Venice Beach, California, as well as home tours of tiny houses, micro apartments, and beautiful, efficient small spaces.
+- Published 13 November 2018; hardcover ISBN 9781681882949.
+What our agent must learn from it: Organize a small home by activity (living, sleeping, eating, bathing) and by double-duty layout and vertical, personalized storage, using real lived examples. It must keep the advice practical and homeowner-facing, and not present 200 tips as a system on their own — they need the zoning and planning structure from the courses above.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+None. All 8 skills have at least one resource above. Honest caveats, not no-resource findings:
+- Accessibility trade-off in transforming spaces: NO dedicated course found — covered only by Resource 4 (inclusive design, general) and Resource 7 (ArchDaily article, direct but editorial, not a course). A dedicated accessibility-in-transforming-spaces course was not found.
+- Transforming / moving-wall apartments: covered by a free course (Resource 1), a book (Resource 4) and a research paper (Resource 5); no separate paid course dedicated only to moving walls was found.
+- Small-space lighting and ventilation: no course dedicated only to lighting/ventilation in small spaces was found; it is covered as a module/lesson inside Resources 2, 3, 6 and 8.
+
+================================================================
+COVERAGE — ALL 8 SKILLS:
+1. Multifunctional furniture in small spaces — COVERED (Resources 1, 3, 4, 7, 8, 9)
+2. Transforming / moving-wall apartments — COVERED (Resources 1, 4, 5)
+3. Foldaway and Murphy beds / tables — COVERED (Resources 1, 7)
+4. Built-in and concealed storage in small flats — COVERED (Resources 2, 3, 4, 8, 9)
+5. Zoning in one room — COVERED (Resources 2, 3, 4, 9)
+6. Visual spaciousness in small rooms — COVERED (Resources 2, 3, 4, 6, 7, 9)
+7. Small-space lighting and ventilation — COVERED (Resources 2, 3, 6, 8)
+8. Accessibility trade-off in transforming spaces — COVERED (Resources 4, 7) — see caveat above: no dedicated course, only general book + editorial article
+
+================================================================
+ALL LINKS (one per line):
+https://www.studiomatrx.org/students/transformable-systems-spaces
+https://www.domestika.org/en/courses/4073-
+https://www.skillshare.com/en/classes/interior-design-for-small-apartments-space-saving-hacks-for-studio-and-one-bedroom-apartments/1435056131
+https://www.routledge.com/Interior-Design-for-Small-Dwellings/Baldwin-Halbe-Mark/p/book/9781138583658
+https://www.mdpi.com/2075-5309/16/23/4696
+https://assets-eu.researchsquare.com/files/rs-7667539/v1/5b6be297a1688de56e0066ec.html
+https://www.archdaily.com/993822/living-small-furniture-and-accessibility
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=360896&CourseTitle=Career+Advancement+Programme+in+Efficient+Small+Space+Design&Subject=&Award=
+https://www.simonandschuster.net/books/Small-Space-Style/Whitney-Leigh-Morris/9781681882949

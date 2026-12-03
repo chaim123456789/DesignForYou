@@ -1,0 +1,333 @@
+Prompt 5 — Visual Image Library — Summary
+===========================================
+Date: 2026-12-03. Research Agent, READ ONLY.
+Folder: ~/workspace/05-Prompt-5-Visual-Image-Library/ (separate from Prompts 1-4)
+Brief: README-JOB-BRIEF.md. Taxonomy mapping: Prompt 4 TAXONOMY.md.
+
+FOUND / NOT FOUND — per category (sets out of 50, images verified)
+-------------------------------------------------------------------
+1. Colours    (Prompt 4 Cat 1)  — FOUND 50 / 50 sets, 148 images verified
+2. Lighting   (Prompt 4 Cat 3)  — FOUND 50 / 50 sets, 142 images verified
+3. Layout    (Prompt 4 Cat 2)  — FOUND 50 / 50 sets, 100 images verified
+4. Walls     (Prompt 4 Cat 4)  — FOUND 50 / 50 sets, 100 images verified
+5. Furniture (Prompt 4 Cat 8)  — FOUND 50 / 50 sets, 100 images verified
+6. Decor     (Prompt 4 Cat 17) — FOUND 50 / 50 sets, 100 images verified
+7. Mood      (Prompt 4 Cat 11) — FOUND 50 / 50 sets, 150 images verified
+
+TOTAL: FOUND 350 / 350 sets, 840 image entries verified.
+No category fell short of 50 sets. No image was counted as Found without a
+verified source page, licence and photographer/author. Nothing was invented.
+
+Per-subcategory set counts (all targets met)
+--------------------------------------------
+Colours:   1.1 warm vs cool 7, 1.2 hue family 8, 1.3 light vs dark 7,
+           1.4 muted vs vivid 7, 1.5 accent vs full 7, 1.6 harmony 7,
+           1.7 colour & emotion 7.
+Lighting:  3.1 daylight 7, 3.2 warm vs cool white 6, 3.3 ambient 6,
+           3.4 wall 6, 3.5 task 6, 3.6 high ceiling 7, 3.7 low ceiling 6,
+           3.8 mood/circadian 6.
+Layout:    2.1 open vs closed 7, 2.2 zoning 7, 2.3 circulation 7,
+           2.4 privacy vs openness 7, 2.6 proportions/shape 7,
+           2.7 furniture arrangement 7, 2.8 small-space 8.
+           (2.5 adaptability skipped — question-only in Prompt 4, no picture set.)
+Walls:     4.1 wall colour 9, 4.2 texture/finish 9, 4.3 wallpaper scale 8,
+           4.4 panelling 8, 4.5 feature wall 8, 4.6 wall use 8.
+Furniture: 8.1 curved vs angular 7, 8.2 colour 7, 8.3 style 7, 8.4 scale 7,
+           8.5 comfort 7, 8.6 arrangement 7, 8.7 multifunctional 8.
+Decor:     17.1 art type 9, 17.2 nature art 9, 17.3 plants 8,
+           17.4 decor/accessories 8, 17.5 sense of place 8, 17.6 pattern/motif 8.
+Mood:      11.1 pleasure 6, 11.2 calm vs energising 7, 11.3 dominance/control 6,
+           11.4 coherence 6, 11.5 fascination 6, 11.6 hominess 6,
+           11.7 cosy vs spacious 7, 11.8 luxurious vs simple 6.
+
+Images per set: Colours mostly 3 (C-25, C-41 have 2), Lighting 2-3 (142 total),
+Layout 2, Walls 2, Furniture 2, Decor 2, Mood 3.
+
+Sources used (images, by route)
+--------------------------------
+Pexels: 445 (Colours 110, Lighting 98, Layout 100, Walls 100, Furniture 2, Decor 35, Mood 0)
+Openverse API (CC, mostly Flickr-hosted): 327 (Lighting 37, Furniture 98, Decor 42, Mood 150)
+Wikimedia Commons direct (API): 68 (Colours 38, Lighting 7, Decor 23)
+Total: 840. No Pinterest, Instagram, Google Images or unlicensed re-uploads.
+No image binaries were downloaded — links + metadata only.
+
+Method
+------
+- 7 sub-agents, one per category, each working only on its own category file.
+- Openverse API (response states title, licence, creator, source page, direct URL);
+  Wikimedia Commons API (imageinfo/extmetadata: licence + artist);
+  Pexels via browser search of the actual pexels.com photo page (photographer +
+  "License, Free" + description), with a few pages opened live as spot-checks.
+- Verification rule applied throughout: licence or photographer not verifiable
+  = NOT VERIFIED, not counted. Excluded examples are noted in the per-category
+  files (e.g. Pexels results with no named photographer; CC BY-ND images in Mood).
+- Counts re-checked by the coordinator by script on 2026-12-03: 50 unique set
+  IDs in each per-category file; "Source page:" lines per file match the claimed
+  image counts exactly (148 / 142 / 100 / 100 / 100 / 100 / 150 = 840).
+
+Files delivered (in this folder)
+--------------------------------
+- 05-Prompt-5-Visual-Image-Library-Summary.txt (this file)
+- 00-MASTER-LINKS-LIST.md — all 350 sets / 840 images, generated from the
+  per-category files by script (no link retyped by hand)
+- 01-Colours-50-sets.md
+- 02-Lighting-50-sets.md
+- 03-Layout-50-sets.md
+- 04-Walls-50-sets.md
+- 05-Furniture-50-sets.md
+- 06-Decor-50-sets.md
+- 07-Mood-50-sets.md
+- README-JOB-BRIEF.md (the brief)
+
+NOT FOUND / GAPS — honest list
+------------------------------
+1. Unsplash: NOT FOUND in every category — 0 images verified anywhere.
+   Unsplash search API returned 403 and unsplash.com photo pages are blocked
+   in this environment's text fetcher, so no Unsplash photo could be verified
+   per image. Follow-up needed: a live-browser pass on unsplash.com.
+   Nothing unverified was invented to fill this gap.
+2. Pexels direct image URLs: NOT listed for most Pexels images (Colours,
+   Lighting, Layout, Decor). The search results give the source page, not a
+   direct file URL, and direct URLs were not guessed. Use Download on the
+   source page. Exception: Walls — all 100 direct URLs HEAD-checked, 100/100
+   HTTP 200 image/jpeg; Layout — 1 direct URL (LA-02 A); Colours — 1 spot-check.
+3. Cross-category reuse: NOT unique across the whole library. No image repeats
+   within any one category, but 23 source URLs appear in 2-3 categories:
+   840 entries = 813 unique source URLs (4 URLs in 3 categories, 19 in 2).
+   Most-reused are popular Pexels interiors, e.g. photo 12441656 (Colours,
+   Layout, Walls), photo 6207819 (Colours, Lighting, Walls), photo 6758357
+   (Colours, Layout, Decor), and Flickr photo 465852851 (Lighting, Furniture,
+   Mood). If quizzes must never repeat an image across categories, swap those
+   23 — spare verified images are listed in the per-category files.
+4. Licence caution — NOT all images are free for commercial use:
+   - Mood: 51 of 150 are CC BY-NC / BY-NC-SA (38 BY-NC-SA + 13 BY-NC).
+   - Lighting / Decor / Furniture: several Openverse images are CC BY-NC or
+     BY-NC-ND — fine for a private quiz, not for commercial publishing or
+     adaptation. Mood deliberately excluded all ND licences (83 found, none used).
+   - If Design for You becomes a paid/published product, re-check every
+     BY-NC / BY-NC-SA image or replace it with a BY / BY-SA / CC0 equivalent.
+   - Pexels Licence images (445) are free for commercial and non-commercial use.
+5. Contrast was judged from source titles / descriptions / search queries,
+   NOT by visually inspecting every image one by one. The per-category files
+   all say: open each source page and eyeball the labelled contrast before
+   quiz use. Flagged examples: Lighting L-25 S4 (wall lamp in a jail-cell
+   interior); Mood 11.5 uses train-station halls (non-domestic); Walls W-32 /
+   W-34 wainscoting identification comes from a secondary credit list, not
+   Pexels' own captions; Colours has 4 Wikimedia images flagged "check visually".
+6. Thin subcategories (target met, but weakest — see per-category files):
+   - Colours: C-25 and C-41 have 2 images, not 3.
+   - Lighting: 3.7 low ceiling (attic bedrooms as proxy; ceiling height cannot
+     be measured from a photo); 3.2 cool-white side thinner (no Kelvin-labelled
+     comparisons); 3.8 circadian — NO explicitly circadian-labelled image found;
+     covered with candlelight/mood proxies, not scientific evidence.
+   - Layout: photographer concentration — most Pexels interiors returned are by
+     Max Vakhtbovych (each a different room/photo, credited exactly).
+   - Walls: true wainscoting scarce; NO verified shiplap photo; NO photo
+     captioned as limewash; wallpaper scale judged from room shots, not flat
+     samples. Max Vakhtbovych shot 38 of the 100.
+   - Furniture: 8.7 multifunctional weakest (built from synonyms: sofa bed,
+     daybed, futon, nesting tables, fold-away desk — direct queries returned 0);
+     8.4 scale uses the Papa Sun 1-/2-/3-seater range.
+   - Decor: gallery-wall photos (Openverse returned only the Berlin Wall);
+     single-plant minimal room, wooden decor (spam results), gold accessories,
+     farmhouse (one creator only), plain rug / plain wall — affected sets use
+     the nearest honest contrast and say so in the entries.
+   - Mood: 11.1 dark pole thin (only 4 usable dark rooms); 11.3 small-bedroom
+     pole partly one photographer's series; 11.8 "simple" images have generic
+     titles; Flickr source pages were not individually opened (HTTP 403), so
+     verification rests on Openverse API records — re-check links before publishing.
+7. Manufacturer catalogues: none used. No catalogue with explicitly stated
+   permission was needed — Pexels / Openverse / Wikimedia supplied all 840.
+
+Prompt 3 rule (applies to this library)
+----------------------------------------
+50 sets per category is a POOL. Default quiz session is 10-15 sets, not 50 in
+one sitting. Do not present 50 sets as one sitting.
+
+Nothing was posted, messaged or uploaded. Research Agent, READ ONLY.
+
+
+================================================================
+FIX PASS — 2026-12-03 (after Meta AI handover review)
+================================================================
+Nothing was deleted. All 7 per-category files kept. The original master list
+is backed up as 00-MASTER-LINKS-LIST-ORIGINAL.md. Per-category fix reports:
+_FIX-Colours-report.md, _FIX-Lighting-report.md, _FIX-Layout-report.md,
+_FIX-Walls-report.md, _FIX-Furniture-report.md, _FIX-Decor-report.md,
+_FIX-Mood-report.md. Full old -> new tables are in those reports.
+
+1. MASTER LIST FIX — FIXED
+   Old master had 841 lines matching the source-page pattern vs 840 in the
+   per-category files. The extra line was the literal phrase in backticks in
+   the old intro (line 7), not a real image. Rebuilt by script ONLY from the
+   7 per-category files (no link retyped by hand). Verified by script:
+   350 sets (50 unique Set IDs per category, counted by Set ID only, never
+   by headings), 840 images, 840 source-page lines in the new master.
+
+2. DEDUPE — FIXED
+   The 23 URLs that appeared in 2-3 categories (840 entries = 813 unique
+   URLs) were replaced 1-for-1. Keep-first order: Colours, Lighting, Layout,
+   Walls, Furniture, Decor, Mood. Replacements by category: Colours 0 (kept
+   all), Lighting 3 (L-06, L-16, L-46), Layout 6 (LA-02, LA-08, LA-09,
+   LA-22, LA-43, LA-48), Walls 8 (W-01, W-02, W-06, W-18, W-20, W-27,
+   W-35, W-42), Furniture 1 (F-11), Decor 5 (D-29, D-35, D-41, D-47,
+   D-50), Mood 4 (M-08, M-13, M-32, M-33). Total dedupe replacements: 27
+   entries. Verified by script after the fix: 840 entries = 840 unique
+   source URLs, 0 duplicates within or across categories.
+
+3. DIRECT URLS + DOWNLOAD — FIXED
+   Every one of the 840 images now has a HEAD-verified direct image URL
+   (0 missing) and a downloaded binary under images/<category>/<set-id>/.
+   Downloaded / Replaced / Failed per category:
+   - Colours: Downloaded 148, Replaced 2 (C-17.2, C-41.1 — see §5), Failed 0
+   - Lighting: Downloaded 142, Replaced 0 during download, Failed 0
+   - Layout: Downloaded 100, Replaced 0, Failed 0
+   - Walls: Downloaded 100, Replaced 0, Failed 0
+   - Furniture: Downloaded 100, Replaced 1 dead link (F-13, HEAD 404), Failed 0
+   - Decor: Downloaded 100, Replaced 0 (2 direct URLs corrected, same photos), Failed 0
+   - Mood: Downloaded 150, Replaced 0, Failed 0
+   TOTAL: Downloaded 840, Failed 0. All 840 files verified as image data
+   with `file`. Total size ~461 MB (Colours 19 MB, Lighting 76 MB, Layout
+   9.2 MB, Walls 8.9 MB, Furniture 22 MB, Decor 224 MB, Mood 102 MB).
+   Note: Decor's files are large (median 1024px, ~224 MB) — consider
+   downscaling copies for the app; the originals are kept here.
+
+4. LICENCE SPLIT — FIXED
+   Every entry now carries a "Licence tag:" line (840/840). Two lists made:
+   - 10A-COMMERCIAL-SAFE-List-A.md: 755 images — Pexels 444, CC BY 162,
+     CC BY-SA 99, CC0 22, Public domain / Public Domain Mark / No known
+     copyright restrictions 28. Quizzes for judges use List A first.
+   - 10B-PRIVATE-DEMO-ONLY-List-B.md: 85 images — CC BY-NC 21,
+     CC BY-NC-SA 50, CC BY-NC-ND 14. Private demo only, never publish.
+   - Unclassified: 0. Note: Pexels is now 444 (was 445) because Furniture
+     F-44 changed Pexels -> CC BY 2.0 when its proxy was replaced (§5).
+     Licence changes on replacement are logged in the per-category reports.
+
+5. BAD / WEAK SETS — FIXED except where marked NOT FOUND below
+   - Lighting L-25 S4 jail-cell wall lamp: REPLACED with a domestic bedroom
+     wall lamp (cottonbro studio, Pexels).
+   - Mood 11.5 train-station halls: REPLACED — all 4 station/platform
+     images (M-27.1, M-27.2, M-28.1, M-31.3) replaced with domestic living
+     rooms. One caveat: M-31.3 is a museum salon, not a lived-in home room.
+   - Walls W-32 / W-34: RE-VERIFIED visually and KEPT — W-32 shows white
+     flat-panel wainscoting with chair rail; W-34 shows chair rail plus
+     applied frame moulding. No replacement needed.
+   - Colours C-25, C-41: marked as 2-image sets in the file (no 3rd image
+     added, so the 840 total is kept).
+   - Colours 4 Wikimedia "check visually": 2 KEPT after viewing (C-28.3,
+     C-47.3), 2 REPLACED (C-17.2 was bright/white not dark; C-41.1 had no
+     blue at all). C-41.1 licence changed CC BY-SA 2.0 -> CC BY 2.0.
+   - Furniture 8.7 multifunctional: 7 of 8 sets verified real by visual
+     inspection; 3 proxies replaced (F-44 sofa bed, F-47 futon parts photo,
+     F-48 train interior "foldable chairs"). See NOT FOUND below for F-50.
+   - Lighting 3.7 low ceiling: 2 improved (L-43 attic with skylights,
+     L-44 attic bedroom); L-43 #1 and L-44 #1 still show no visible low
+     ceiling — no better verified image found (see NOT FOUND below).
+
+6. UNSPLASH FOLLOW-UP — PARTLY FOUND (spares only, 0 in the core sets)
+   - Walls: 10 spares found via the undocumented napi search endpoint,
+     HEAD-verified, photographers named.
+   - Lighting: 10 spares found the same way, HEAD-verified, photographers
+     named, photo pages not visually inspected.
+   - Mood: 10 candidates listed, NOT photo-page-verified, NOT downloaded.
+     2 are Unsplash+ premium, 1 is a Getty Images 3D render — check first.
+   - Colours, Layout, Furniture, Decor: 0 — still blocked (307/401/403,
+     Anubis bot-check). Documented API returns 401 without a key.
+   - TOTAL: 30 supplementary spares in 10-Unsplash-Supplementary-Spares.md,
+     0 inserted into the sets, 0 downloaded. The 840 core sets still
+     contain 0 Unsplash images. A live-browser pass is still needed to
+     verify any spare on its photo page before quiz use.
+
+7. MANUFACTURER CATALOGUES — CHECKED, 0 images added
+   File 08-Manufacturer-Notes.md. IKEA: no blanket permission (reproduction
+   prohibited except personal use; permission must be obtained first — but
+   IKEA UK says it grants permission for educational/training purposes on
+   application). Vitra: no use without express consent. Herman Miller:
+   product images need Media Relations permission. HAY: no terms page
+   found, not checked. No catalogue image was added.
+
+8. QUIZ-READY OUTPUT — DONE
+   File 09-Quiz-Packs.md. Lazy Quiz: 1 pack, 14 sets (2 per category),
+   all commercial-safe (List A) so it can be shown to judges — Colours
+   C-01/C-02, Lighting L-01/L-02, Layout LA-01/LA-02, Walls W-01/W-02,
+   Furniture F-01/F-02, Decor D-04/D-05, Mood M-07/M-10. Deep Quizzes: per
+   category, Session 1 = sets 01-12, Session 2 = 13-24, Session 3 = 25-36,
+   Session 4 = 37-50 (12 sets per session, 14 in Session 4). No image is
+   reused inside a session. Prompt 3 rules recorded: 50 sets is a pool,
+   Finish for now + resume, progress "X / 50".
+
+FIXED / REPLACED / STILL NOT FOUND — per category
+-------------------------------------------------
+- Colours: Fixed 2 (C-17.2, C-41.1 replaced). Replaced 2. Still NOT FOUND: 0.
+  C-25/C-41 are 2-image sets by design (marked, not a failure).
+- Lighting: Fixed 7 (3 dedupe + L-25 + L-43#2 + L-44#2 + L-49#2). Replaced 7.
+  Still NOT FOUND: 3.8 circadian as a labelled category (no interior
+  circadian photo exists in search results — L-45–L-48 are mood only, only
+  L-49/L-50 are genuine daylight-timing pairs); 3.7 low ceiling partly —
+  L-43 #1 and L-44 #1 still show no visible low ceiling.
+- Layout: Fixed 6 (dedupe). Replaced 6. Still NOT FOUND: 0.
+- Walls: Fixed 8 (dedupe). Replaced 8. Still NOT FOUND: shiplap (no
+  caption-verified photo found) and limewash (no caption-verified photo
+  found). W-32/W-34 verified, not replacements.
+- Furniture: Fixed 6 (F-11 dedupe, F-13 dead link, F-44/F-47/F-48 proxies,
+  F-50-2 unverified). Replaced 6. Still NOT FOUND: F-50 combined
+  desk+bookshelf side — marked PARTIALLY VERIFIED, not fully FOUND.
+- Decor: Fixed 5 (dedupe). Replaced 5. Still NOT FOUND: 0.
+- Mood: Fixed 8 (4 dedupe + 4 train-station). Replaced 8. Still NOT FOUND: 0.
+  (M-31.3 museum salon caveat noted above.)
+TOTAL replacements in the FIX pass: 42 (27 dedupe + 15 weak/dead-link).
+TOTAL Downloaded: 840. Failed: 0.
+
+Incidents disclosed by workers (also in their reports)
+-------------------------------------------------------
+- Colours: a faulty rewrite script briefly swallowed 49 of 50 set headings;
+  caught in the count check, restored from the original text, verified by a
+  field-by-field diff with zero differences in the 146 untouched entries.
+- Decor: the first D-35A download saved the OLD photo (rewrite kept its old
+  direct URL); caught by grep verification, fixed and re-downloaded.
+- Furniture: a first replacement candidate ("Big Red Chair") was downloaded
+  then rejected on visual check (snow-covered giant chair sculpture, not a
+  real armchair); its file was deleted.
+- Walls W-02 replacement has a small watermark top-right, noted in its entry.
+- Mood: Flickr HEAD checks rate-limited (429) in a parallel burst; a single
+  retry after ~20 s worked — the 429s were rate-limiting, not dead links.
+
+Remaining limits (unchanged from before the FIX)
+-------------------------------------------------
+- Contrast for most images was still judged from titles/descriptions, not
+  by visually inspecting every image — eyeball pairs before quiz use.
+  Exceptions: the images listed as visually checked in the FIX reports
+  (Walls 8 replacements, Furniture 8.7 set, Colours 4 Wikimedia, Lighting
+  L-25/L-43/L-44/L-49, Mood dedupe replacements).
+- Pexels direct URLs use the images.pexels.com pattern and were HEAD-verified
+  200 + image/jpeg; they were not all opened as photo pages.
+- Unsplash spares need a live-browser photo-page check before use.
+- No image was posted, messaged or uploaded. Research Agent, READ ONLY.
+
+ADDENDUM 2026-12-03 — Shiplap + Limewash verified search (see 11-Shiplap-Limewash-Verified-Search.md)
+- SHIPLAP: FOUND (interior). "Shiplap and gas cooktop!" by LakeMartinVoice, Flickr, CC BY 2.0, https://www.flickr.com/photos/23994900@N02/32306499807 — interior kitchen, white horizontal shiplap with shadow gaps, visually inspected. Saved as supplementary images/walls/shiplap-verified-01.jpg (600 px Openverse thumbnail; full-size direct URL returned HTTP 200 once, re-download before publishing — Flickr CDN rate-limited the full download here). A second caption-verified shiplap, "Shiplap house wall" (Wikimedia, CC BY-SA 2.0), is EXTERIOR only — supplementary reference, not an interior quiz image.
+- LIMEWASH: still NOT FOUND (interior). Broad search (Openverse 240, Wikimedia intitle 1, Pexels search page opened, Unsplash napi 24) found caption-verified limewash only as exterior buildings, plus one "cob wall lime wash" rejected on visual inspection (peeling damaged wall). Best honest alternative, labelled NOT limewash: W-16 A textured orange plaster vs W-12 B smooth white wall.
+- Core library unchanged: 350 sets / 840 images. Walls: 50 sets / 100 images, unchanged. Nothing deleted.
+- Limitations: Flickr source pages could not be opened by the text fetcher (HTTP 403) — confirm S2 on the live Flickr page before publishing. Flickr CDN rate-limits (429) in this environment.
+
+DECISION ADDENDUM 2026-12-03 — Shiplap + Limewash (Micog decision)
+- SHIPLAP S2: FOUND — PUBLISH-READY. Full-size 1024x683 downloaded (images/walls/shiplap-verified-01.jpg, 158K, HTTP 200); thumbnail preserved (600x400). Live Flickr check 3 Dec 2026, 15:24-15:25 GMT: page LIVE, title "Shiplap and gas cooktop!" matches exactly, author LakeMartinVoice (John Coley), licence CC BY 2.0. Quiz set in 12-Supplementary-Decision-Sets.md Set A, paired vs W-27 B plain wall. S1 exterior kept as EXTERIOR REFERENCE ONLY.
+- LIMEWASH (interior): still NOT FOUND. Unsplash live check 3 Dec 2026: search returned exactly 1 photo (mk. s, "Ceramic pitcher and books in niche", Unsplash+); tags never mention limewash, does NOT qualify. Alternative set in 12-Supplementary-Decision-Sets.md Set B, exact label "ALTERNATIVE — matte textured mineral plaster (NOT limewash). Teaches mottled, matte, hand-finished texture vs flat smooth paint." — W-16 A textured orange plaster vs W-12 B smooth white wall. The word limewash appears in file 12 ONLY in that one label line (grep count 1, verified).
+- Core library unchanged: 350 sets / 840 images, plus 2 supplementary images. Nothing deleted.
+
+
+================================================================
+LOCKED — ACCEPTED — 2026-12-03 (Prompt 5 CLOSED)
+================================================================
+Micog accepted both supplementary sets. No more changes. No new searches. Nothing deleted.
+- Set A Shiplap vs plain — PUBLISH-READY CONFIRMED — ACCEPTED — LOCKED.
+  images/walls/shiplap-verified-01.jpg (1024x683) + thumbnail 600x400 kept.
+  Attribution: LakeMartinVoice, CC BY 2.0. Source + direct URL as in 12-Supplementary-Decision-Sets.md.
+  Exterior shiplap kept as EXTERIOR REFERENCE ONLY.
+- Set B Textured plaster alternative — ACCEPTED-ALTERNATIVE — LOCKED.
+  Label exactly: "ALTERNATIVE — matte textured mineral plaster (NOT limewash). Teaches mottled, matte, hand-finished texture vs flat smooth paint."
+  Image A Textured Orange Wall (Edgard Motta) + Image B Ceramic Jars / smooth white wall (HIEU NGUYEN). No other name for Image A.
+  Interior finish for Set B remains NOT FOUND.
+- Manifest: 00-MANIFEST-LOCKED.md — full file list, Set A PUBLISH-READY, Set B ACCEPTED-ALTERNATIVE.
+- Core library stays 350 sets / 840 images + 2 supplementary sets.
+Prompt 5 is CLOSED after this.

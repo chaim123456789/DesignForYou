@@ -1,0 +1,437 @@
+================================================================================
+PROMPT 6 — PHASE 2 — BATCH 4
+CATEGORY 69: VISION / DESIGN CONCEPT — 12 SKILLS
+================================================================================
+
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section read: "## 69. Vision / Design Concept" (lines 1696-1709 of the map).
+Skills verified in the map: EXACTLY 12 — count matches the task. No discrepancy.
+
+The 12 Phase 1 skills (verbatim titles from the map):
+ 1. Writing a prioritised design brief [Design Brief]
+ 2. Brief priorities and non-negotiables [Design Brief]
+ 3. Concept board vs material board [Concept Board]
+ 4. Building a concept board — hero image, palette, materials [Concept Board]
+ 5. Design narrative — the story of the space [Storytelling]
+ 6. Concept statement in 1–2 sentences [Storytelling]
+ 7. Eliciting the client's vision — three words for feel [Client Vision]
+ 8. Agreeing the vision in writing before design starts [Client Vision]
+ 9. Translating mood into concept — mood first, objects follow [Mood-to-Concept]
+10. Testing a concept against mood, function and budget [Mood-to-Concept]
+11. Concept into bubble diagram, zoning and space plan [Concept-to-Plan]
+12. Concept sign-off — RIBA Stage 2 Architectural Concept [Concept-to-Plan]
+
+Research question used (once per subcategory/skill group): "Find the best real,
+legal, official courses / papers / books for [Vision / Design Concept -
+SUBCATEGORY - TITLE] in interior design / architecture. Only official provider
+pages. No pirated downloads, no torrents."
+File 05 was NOT used as a source list (File 05 is dead). No Meta AI used.
+No Sci-Hub, LibGen, z-library, torrents or pirated PDFs used or listed.
+
+IMPORTANT — LINK-CHECK STATUS (read before using this file):
+browser.open was attempted for 4 links and failed every time with a 429
+rate-limit error from the fetch service ("You have exceeded the maximum
+number of requests allowed within a given time frame"), NOT because the
+pages are dead. Further fetches were not attempted after repeated 429s.
+Therefore EVERY link below is marked UNCONFIRMED — blocked to fetcher,
+NOT dead. All links below are copied verbatim from web-search results
+that returned the resources' own page text.
+The "What it teaches" bullets below are drawn ONLY from those
+search-indexed excerpts of each resource's own page (its own "What you
+will learn", lesson list, syllabus or description as returned by search).
+No bullet was invented. A live-browser re-check of every link is still
+needed before these resources are used in the app.
+
+================================================================================
+RESOURCES
+================================================================================
+
+--------------------------------------------------------------------------------
+1.
+Course / Paper / Book Name: The Brief (Craft & Build — "Design Key" programme, Course 01)
+Type: Course
+Platform / Publisher: Craft & Build (craftnbuild.com)
+Link: https://craftnbuild.com/fr/courses/the-brief
+Price: Paid — $62.30 on sale (list $89; shown as "Black Week −30%"). Sale price may change; list price $89.
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open failed with 429 rate-limit error; page not dead, fetcher blocked. Search returned the course's own page text (description, "What you will learn", course structure).
+Covers these Phase 1 skills:
+- Writing a prioritised design brief
+- Brief priorities and non-negotiables
+- Eliciting the client's vision — three words for feel (partially: structured first meeting, reading beneath the client's words)
+- Testing a concept against mood, function and budget (partially: budget, site and time constraints identified before design begins)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Turn a first client conversation into a written brief the whole project answers to, with real needs, firm constraints and clear priorities
+- Run a structured first meeting and read what sits beneath a client's words
+- Separate fixed requirements from preferences, and rank them
+- Identify budget, site and time constraints before design begins
+- Use the brief to settle decisions and prevent costly revisions
+What our agent must learn from it: The brief is the project's single source of truth, not a checklist: use comes before appearance, fixed requirements are separated from preferences and ranked, and constraints are named while they are still cheap to deal with, so the written brief can govern every later decision and settle trade-offs.
+
+--------------------------------------------------------------------------------
+2.
+Course / Paper / Book Name: The Mood Board (Craft & Build — "Design Key" programme, Course 02)
+Type: Course
+Platform / Publisher: Craft & Build (craftnbuild.com)
+Link: https://craftnbuild.com/courses/the-mood-board
+Price: Paid — $67.64 on sale (list $89; shown as "Christmas −24%"). Sale price may change; list price $89.
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open failed with 429 rate-limit error; page not dead, fetcher blocked. Search returned the course's own page text (description, "What you will learn", course structure).
+Covers these Phase 1 skills:
+- Concept board vs material board (partially: the board as a decision tool, distinct from later specification)
+- Building a concept board — hero image, palette, materials
+- Translating mood into concept — mood first, objects follow
+- Testing a concept against mood, function and budget (partially: using the board to test later choices for consistency)
+- Agreeing the vision in writing before design starts (partially: the board as a visual contract the project can be held to)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Build a mood board that works as a decision tool: choose with intent, resolve a direction early and keep every later choice consistent
+- Select images and samples against the brief, not personal taste
+- Resolve one clear design direction before furnishing begins
+- Present a board that explains and defends a scheme
+- Use the board to test later choices for consistency
+What our agent must learn from it: A professional mood board is a decision-making tool and a visual contract, not a wall of liked images: it resolves one direction early, is built from the brief rather than taste, and is then used to test every later choice for consistency — which is exactly the mood-to-concept translation layer and the test-against-mood step in Phase 1.
+
+--------------------------------------------------------------------------------
+3.
+Course / Paper / Book Name: Interior Design: Create a Concept Statement (Andrés Gutiérrez)
+Type: Course
+Platform / Publisher: Domestika (domestika.org)
+Link: https://www.domestika.org/en/courses/2818-interior-design-create-a-concept-statement
+Price: Price not listed on page (no price shown in the search excerpt of the course page; Domestika prices vary — check the course page)
+Level: Level not stated (course is for "design and architecture professionals or anyone interested in developing interior design projects from scratch")
+Link check (text fetcher): UNCONFIRMED — browser.open failed with 429 rate-limit error; page not dead, fetcher blocked. Search returned the course's own page text (lesson list, course description, final project).
+Covers these Phase 1 skills:
+- Design narrative — the story of the space
+- Concept statement in 1–2 sentences
+- Eliciting the client's vision — three words for feel (partially: "Interview with the Client" lesson — listening to the client before creating the story)
+- Agreeing the vision in writing before design starts (partially: presenting the project to the client and delivering a compelling pitch)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Weave unique narratives and styles into the design of spaces by developing a comprehensive proposal complete with a professional pitch
+- Connect different sources of inspiration, consciously observe, and analyse emotional reactions to them
+- Listen carefully to the client to make sure you have all the information you need to create a powerful story
+- Choose materials, colour scheme, furniture and other decorative elements from the narrative
+- Put together a concept statement, then present the project to the client
+What our agent must learn from it: The narrative comes before the images: interview the client first, observe and document what the space should feel like, then condense that into a concept statement and a pitch the client can respond to — the story is the compass every later choice returns to, exactly as Phase 1 requires.
+
+--------------------------------------------------------------------------------
+4.
+Course / Paper / Book Name: Spatial Design: Create Interior Spaces That Tell A Story (Office S&M — Catrina Stewart and Hugh McEwen)
+Type: Course
+Platform / Publisher: Domestika (domestika.org)
+Link: https://www.domestika.org/en/courses/2771-spatial-design-create-interior-spaces-that-tell-a-story?media_type=video
+Price: Price not listed on page (no price shown in the search excerpt of the course page; Domestika prices vary — check the course page)
+Level: Beginner (course page states "No previous knowledge is required to take this course")
+Link check (text fetcher): UNCONFIRMED — browser.open failed with 429 rate-limit error; page not dead, fetcher blocked. Search returned the course's own page text (lesson list, course description, final project).
+Covers these Phase 1 skills:
+- Writing a prioritised design brief (partially: "How to Write a Brief?" and "The Spatial Brief" lessons)
+- Design narrative — the story of the space
+- Concept statement in 1–2 sentences (partially: deciding on the creative story of the space before designing)
+- Concept into bubble diagram, zoning and space plan (partially: turning a written brief into a visual map / "spatial brief" by drawing out the plan)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Understand spatial design and decide on the creative story of a space, using a narrative to make choices and design a space suited to how the occupants want to live
+- Write a brief for a design project using a real Office S&M project as a guide
+- Turn a written brief into a visual map, or "spatial brief", by drawing out the plan
+- Learn what a spatial narrative is and how moving through and living in a space can impact the occupant
+- Take the written and spatial brief into designing floor plan proposals, with the spatial narrative in mind
+What our agent must learn from it: This is the clearest bridge from story to plan in this set: write the brief, decide the narrative, draw the brief as a spatial map (the plan before the plan), and only then develop floor-plan proposals — which directly teaches Phase 1's concept-into-plan step, with the narrative kept in charge of the layout.
+
+--------------------------------------------------------------------------------
+5.
+Course / Paper / Book Name: Creative Concepts for Interior Design (WANNA)
+Type: Course
+Platform / Publisher: Domestika (domestika.org)
+Link: https://www.domestika.org/en/courses/2964-creative-concepts-for-interior-design?exp_set=1
+Price: Price not listed on page (no price shown in the search excerpt of the course page; Domestika prices vary — check the course page)
+Level: Level not stated (course is for interior designers, decorators, architects, and any creative wanting to design interiors that communicate powerful concepts)
+Link check (text fetcher): UNCONFIRMED — browser.open failed with 429 rate-limit error; page not dead, fetcher blocked. Search returned the course's own page text (lesson list, course description, final project).
+Covers these Phase 1 skills:
+- Writing a prioritised design brief (partially: "Brief: what it is and how to do it" and "The debrief and its conclusions" lessons)
+- Design narrative — the story of the space
+- Concept statement in 1–2 sentences (partially: "What is a creative concept?", "What is the creative concept for?", "How to create your creative concept?")
+- Translating mood into concept — mood first, objects follow (partially: the concept applied to colour, materials, lighting, furniture and decoration, and to storytelling and the senses)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Learn what a brief is and how to do it, interpret it, and draw conclusions from a debrief
+- Explore what a creative concept is, what it is for, and how to create one, from theory to execution
+- Learn the difference between spaces that result from creative conceptualisation and those that have not followed this design approach
+- Turn an interior into a full sensory experience through storytelling, graphics, signage, music, aromas and textures
+- Design a unique and powerful creative concept for an interior space of your choice
+What our agent must learn from it: A concept is a named, testable direction, not a style label: it is built from the brief, defined in words first, and only then carried into colour, materials, lighting, furniture and the senses — so the agent must be able to state the concept and show how every later choice serves it.
+
+--------------------------------------------------------------------------------
+6.
+Course / Paper / Book Name: Practical Guide to Interior Design
+Type: Course
+Platform / Publisher: Alison (alison.com), published by Training Facility UK
+Link: https://alison.com/course/practical-guide-to-interior-design
+Price: Free (0 EUR to study; optional CPD certificate is paid, price shown inside an Alison account, not on the public page)
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted (fetcher rate-limited at 429 before this link was reached); page not dead, fetcher blocked. Search returned the course's own page text (learning outcomes, description, syllabus) and a verified course listing.
+Covers these Phase 1 skills:
+- Writing a prioritised design brief (partially: "Explain how to develop a project brief and write a design proposal")
+- Design narrative — the story of the space (partially: "Discuss the procedure of interior design concept development")
+- Concept into bubble diagram, zoning and space plan (partially: "Outline how to turn the interior design concept into a realistic design")
+- Agreeing the vision in writing before design starts (partially: "Discuss how to present your design to clients effectively")
+What it teaches (5 bullets, from the resource's own page/text only):
+- Define the basic principles of interior design and the function of an interior designer
+- Discuss the procedure of interior design concept development
+- Outline how to turn the interior design concept into a realistic design
+- Explain how to develop a project brief and write a design proposal
+- Discuss how to present your design to clients effectively (including technical drawing for customer presentations and surveying a space)
+What our agent must learn from it: This free, beginner-level course gives the whole working method in miniature — concept development, then a written brief and design proposal, then turning the concept into a realistic, buildable design and presenting it to the client — which is the skeleton of the Phase 1 Vision workflow, useful as the agent's free baseline before the deeper paid courses.
+
+--------------------------------------------------------------------------------
+7.
+Course / Paper / Book Name: RIBA Plan of Work 2020 — Overview (official RIBA guidance document)
+Type: Book / Document (official guidance publication; free online overview)
+Platform / Publisher: Royal Institute of British Architects (RIBA) — architecture.com
+Link: https://www.architecture.com/knowledge-and-resources/resources-landing-page/riba-plan-of-work
+Price: Free (online overview; confirmed as "(online, free)" in the Architects Registration Board resources reference list, updated 28 January 2026)
+Level: Advanced (professional practice guidance for architects and project teams)
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted (fetcher rate-limited at 429 before this link was reached); page not dead, fetcher blocked. Search returned the official RIBA page reference plus the ARB reference list citing this exact URL as the free online source, and the Overview's own contents (Stage 2: Concept Design, Chapter Six).
+Covers these Phase 1 skills:
+- Concept sign-off — RIBA Stage 2 Architectural Concept
+- Writing a prioritised design brief (partially: Stage 1 Preparation and Briefing — the Project Brief, which Stage 2 must align to)
+- Agreeing the vision in writing before design starts (partially: Stage 1 outcome — Project Brief approved by the client)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The RIBA Plan of Work organises briefing, designing, constructing and operating projects into 8 stages, 0–7
+- Stage 1 (Preparation and Briefing): prepare the client brief including project outcomes, sustainability outcomes and spatial requirements, and undertake feasibility studies
+- Stage 2 (Concept Design): prepare the architectural concept design aligned to the cost plan and project strategies, and undertake design reviews with the client and stakeholders
+- Stage 2 outcome: Architectural Concept approved by the client and aligned to the Project Brief; the concept is concluded and signed off at Stage 2, along with the Project Brief
+- Information exchanged at the end of Stage 2: signed-off Stage Report, Project Brief derogations, Project Strategies, Outline Specification and Cost Plan
+What our agent must learn from it: This is the authoritative source for skill 12: at RIBA Stage 2 the Architectural Concept must be approved by the client and aligned to the Project Brief, with a signed-off Stage Report, outline specification and cost plan — and no detailed coordination happens until that sign-off, which is the exact gate Phase 1 describes.
+
+--------------------------------------------------------------------------------
+8.
+Course / Paper / Book Name: RIBA Stage 2: Concept Design and What to Sign Off (guide article)
+Type: Course — no; guide article (free explanatory guide, not a course)
+Platform / Publisher: Craftex (craftex.co.uk)
+Link: https://craftex.co.uk/blog/riba-stage-2-concept-design
+Price: Free (guide article; no price listed)
+Level: Level not stated (written for clients/owners and project teams)
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted (fetcher rate-limited at 429 before this link was reached); page not dead, fetcher blocked. Search returned the guide's own text (Stage 2 outcome, core tasks, sign-off table).
+Covers these Phase 1 skills:
+- Concept sign-off — RIBA Stage 2 Architectural Concept
+- Testing a concept against mood, function and budget (partially: the concept is tested against the brief, and the first formal cost plan must show it fits the budget)
+What it teaches (5 bullets, from the resource's own page/text only):
+- RIBA Stage 2 is Concept Design; its outcome is an architectural concept approved by the client and aligned to the project brief
+- The concept is the vision for the project; it may start as several options, each tested against the brief until one is agreed
+- Four core tasks: prepare the concept (including first engineering needs), agree changes to the brief, hold design reviews, and plan the design work
+- At the end of Stage 2 the client receives and signs off a stage report, an outline specification, a cost plan and project strategies, plus agreed project brief derogations
+- The first formal cost plan must show that the concept and the outline specification are aligned to the project budget
+What our agent must learn from it: In plain language, Stage 2 sign-off means: one concept option agreed after testing each option against the brief, a signed stage report recording the option chosen and why, and a cost plan proving the concept fits the budget — the practical checklist the agent needs before letting a concept pass to detailed design.
+
+--------------------------------------------------------------------------------
+9.
+Course / Paper / Book Name: Space Planning Fundamentals (Interior Design Studio II lesson)
+Type: Course (free open lesson material from a taught interior design studio course)
+Platform / Publisher: Studio Matrx (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/interior-design-studio-2/space-planning-fundamentals
+Price: Free (openly readable lesson pages; no price listed)
+Level: Level not stated (taught studio-course material for interior design students)
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted (fetcher rate-limited at 429 before this link was reached); page not dead, fetcher blocked. Search returned the lesson's own text (learning objectives, zoning / bubble diagram / circulation sections).
+Covers these Phase 1 skills:
+- Concept into bubble diagram, zoning and space plan
+What it teaches (5 bullets, from the resource's own page/text only):
+- Zone a program's activities into functional zones before drawing walls (public/private, wet/dry, active/quiet, day/night)
+- Draw a bubble diagram and adjacency matrix of spatial relationships — which spaces must be near which
+- Route circulation efficiently, along edges rather than through the middle of a seating group
+- Apply anthropometric clearances and universal-design basics to layout (footprint plus activity zone around every piece of furniture)
+- Group activities into zones by shared character before drawing any walls — zoning turns a list into a spatial organisation
+What our agent must learn from it: This is the exact method for skill 11: activities are grouped into zones first, relationships are mapped as a bubble diagram and adjacency matrix, and only then are walls drawn — the concept is tested in diagram form before it becomes a plan, with circulation and clearances built in from the start.
+
+--------------------------------------------------------------------------------
+10.
+Course / Paper / Book Name: Developing the Layout (Interior Design Studio II lesson)
+Type: Course (free open lesson material from a taught interior design studio course)
+Platform / Publisher: Studio Matrx (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/interior-design-studio-2/developing-the-layout
+Price: Free (openly readable lesson pages; no price listed)
+Level: Level not stated (taught studio-course material for interior design students)
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted (fetcher rate-limited at 429 before this link was reached); page not dead, fetcher blocked. Search returned the lesson's own text (learning objectives, bubble-to-block-to-furniture-plan sequence).
+Covers these Phase 1 skills:
+- Concept into bubble diagram, zoning and space plan
+- Testing a concept against mood, function and budget (partially: comparing two or three alternatives against the design goals before committing)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Translate a bubble diagram into a block plan and then a furniture-layout plan
+- Arrange furniture by focal point, conversation and circulation
+- Space-plan living, bedroom, kitchen, bath and storage with correct dimensions (including the kitchen work triangle)
+- Plan small and multifunctional spaces using grids and ordering principles
+- Produce two or three alternative block plans and evaluate them against the design goals before committing — the first fit is rarely the best
+What our agent must learn from it: The concept-to-plan sequence is bubble diagram, then block plan fitted to the real shell, then furniture plan with clearances — and the agent must generate and compare two or three alternatives against the brief's goals instead of accepting the first fit, which is also the practical form of testing a concept before committing.
+
+--------------------------------------------------------------------------------
+11.
+Course / Paper / Book Name: Create a Mood & Sample board like a Pro Interior Designer
+Type: Course
+Platform / Publisher: Sendowl (sendowl.com) — course by a Udemy instructor, sold via Sendowl
+Link: https://www.sendowl.com/s/interior-design/create-a-mood-sample-board-like-a-pro-interior-designer-by-udemy/
+Price: Paid — $89.99
+Level: Beginner / Advanced (as listed: "for everyone — from complete newbies with a basic background of design — to fully fledged working designers")
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted (fetcher rate-limited at 429 before this link was reached); page not dead, fetcher blocked. Search returned the course's own text (description, section list, who it is for).
+Covers these Phase 1 skills:
+- Concept board vs material board
+- Building a concept board — hero image, palette, materials (partially: mood board as the conceptual phase that gives the design its direction)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Mood Board is an initial step in the interior design "design & concept" phase — a road map used for the rest of the design; it is NOT a furniture board, it is a conceptual phase that helps concept development
+- Once the mood board is made, you have a direction in your design, which allows you to start developing it into the Sample Board phase
+- The Sample Board phase involves working with REAL materials on a physical board, so you can touch and feel your samples
+- How to make professional-looking boards, from dealing with samples through composition and how to avoid mistakes — including a digital sample board using PowerPoint
+- Mood board vs sample board, what each is, dos and don'ts of mood boards, mood board case studies, when to make a sample board, and sourcing materials
+What our agent must learn from it: This is the clearest statement of the skill-3 distinction in this set: the mood (concept) board is the conceptual road map that fixes the direction, and the sample (material) board comes later with real materials for approval — the agent must never present one as the other, and must not move to materials until the direction is set.
+
+--------------------------------------------------------------------------------
+12.
+Course / Paper / Book Name: How to make a mood board for interior design (step by step) — free guide
+Type: Course — no; free guide article (not a course)
+Platform / Publisher: Riser Pro (theriserpro.com)
+Link: https://www.theriserpro.com/guides/how-to-make-a-mood-board
+Price: Free (guide article; no price listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted (fetcher rate-limited at 429 before this link was reached); page not dead, fetcher blocked. Search returned the guide's own text (step-by-step method, worked example).
+Covers these Phase 1 skills:
+- Concept board vs material board
+- Building a concept board — hero image, palette, materials
+- Eliciting the client's vision — three words for feel
+- Agreeing the vision in writing before design starts (partially: present the board, agree the direction, then turn it into specific selections)
+- Translating mood into concept — mood first, objects follow (partially: the board is built from the agreed feeling, then specific selections follow)
+What it teaches (5 bullets, from the resource's own page/text only):
+- There are two kinds of board: a concept board sells the feeling at the start of a project; a material board shows the actual products and finishes for approval later on
+- Agree three words for the feel: ask the client to describe how the room should feel in three words
+- Choose one hero image, build a palette of five or six colours, add materials and textures, place key products, lay everything out with space to breathe, and write a short note on the idea
+- Present the board, agree the direction, then turn it into specific selections
+- Show the concept board before any detailed design: ask what the client loves, what they don't, and what is missing
+What our agent must learn from it: This short free guide matches the Phase 1 wording almost exactly — three words for feel, one hero image, five or six colours, materials and key pieces, space to breathe, then present and agree the direction before detailed design — so it is the best quick reference for skills 3, 4 and 7, and the presentation step for skill 8.
+
+--------------------------------------------------------------------------------
+13.
+Course / Paper / Book Name: How to make an interior design mood board — free guide (Rayon Templates)
+Type: Course — no; free guide article (not a course)
+Platform / Publisher: Rayon Templates (template.rayon.design)
+Link: https://template.rayon.design/guides/how-to-create-an-interior-design-mood-board
+Price: Free (guide article; no price listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted (fetcher rate-limited at 429 before this link was reached); page not dead, fetcher blocked. Search returned the guide's own text (short answer, step-by-step method, material-board step).
+Covers these Phase 1 skills:
+- Concept board vs material board
+- Building a concept board — hero image, palette, materials
+- Concept statement in 1–2 sentences (partially: "write the direction in one sentence" / concept written before collecting images)
+- Translating mood into concept — mood first, objects follow
+- Agreeing the vision in writing before design starts (partially: the board as a decision tool to get the client to agree on a direction before layouts and specifications)
+What it teaches (5 bullets, from the resource's own page/text only):
+- A mood board communicates how a space will feel before anything is drawn in detail: start from a short written concept and three to five keywords, collect references widely, then edit hard
+- Write the concept first: two or three sentences covering who uses the space, how it should feel, and one idea that ties it together — every image must earn its place against those words
+- Build the board around one dominant image, a palette of four to six tones with clear proportions, three to six key materials and a few signature pieces, usually 6 to 12 images in total
+- Compose with clear hierarchy and white space, label sparingly, and present one or two distinct directions
+- Once a direction is approved, translate it into a coded material selection board (each finish as a swatch or photo with its code, supplier and where it is used)
+What our agent must learn from it: The concept must be written before a single image is collected — two or three sentences plus three to five keywords — and the board is a decision tool that gets the client to agree the direction before any layout or specification work, after which it is translated into a coded material board; that is the full Phase 1 concept-board workflow in one short guide.
+
+--------------------------------------------------------------------------------
+14.
+Course / Paper / Book Name: How to Create Interior Design Moodboards Step by Step — free guide (Craft & Build blog)
+Type: Course — no; free guide article (not a course)
+Platform / Publisher: Craft & Build (craftnbuild.com)
+Link: https://craftnbuild.com/blog/how-to-create-interior-design-moodboards
+Price: Free (guide article; no price listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open was not attempted (fetcher rate-limited at 429 before this link was reached); page not dead, fetcher blocked. Search returned the guide's own text (method summary, board zones, brief-first rule).
+Covers these Phase 1 skills:
+- Writing a prioritised design brief (partially: write a short brief covering function, users, budget and fixed features before collecting images)
+- Building a concept board — hero image, palette, materials
+- Concept statement in 1–2 sentences (partially: "Summarize the direction in one sentence to keep the board focused")
+- Translating mood into concept — mood first, objects follow (partially: gather 30–50 images, find the common thread, that shared quality becomes the room's direction)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Creating interior design moodboards starts with a written brief covering the room's function, users, budget, and fixed features
+- Gather 30 to 50 inspiration images, find the common thread, and write the room's direction in one sentence
+- Build the board around three to five colors, key materials, two to four furniture pieces, and decor
+- Organise the board into colour, materials, furniture, and decor zones, with the dominant colour largest and in the centre
+- Test swatches in the room's real natural light at different times of day before committing
+What our agent must learn from it: The brief comes before the images, the direction is written in one sentence, and the board is organised in zones (colour, materials, furniture, decor) around that sentence — a compact, free version of the concept-board method that pairs with the paid Craft & Build Mood Board course (resource 2).
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================================
+NONE. All 12 skills have at least one covering resource.
+
+Notes on partial coverage (honest limits — no skill is left uncovered, but
+two skills are covered only in part, by resources that teach the
+neighbouring step rather than the exact step):
+- Skill 8 "Agreeing the vision in writing before design starts": no resource
+  found teaches a dedicated "agree the vision in writing" lesson. It is
+  covered in part by: Craft & Build The Brief (written brief governs
+  decisions), Riser Pro guide (present the board, agree the direction, then
+  turn it into specific selections), Domestika Concept Statement (present the
+  project to the client and pitch it), RIBA Plan of Work 2020 (Stage 1
+  outcome: Project Brief approved by the client) and Alison Practical Guide
+  (presenting the design to clients). The "in writing / signed off" element
+  comes from the brief-approval and Stage 2 sign-off material, not from a
+  standalone lesson on written vision agreement.
+- Skill 10 "Testing a concept against mood, function and budget": no
+  resource found teaches a dedicated three-way test lesson. It is covered in
+  part by: Craft & Build The Mood Board (use the board to test later choices
+  for consistency), Craft & Build The Brief (budget, site and time
+  constraints identified before design), Studio Matrx Developing the Layout
+  (compare 2–3 alternatives against the design goals before committing) and
+  Craftex RIBA Stage 2 guide (each concept option tested against the brief;
+  first formal cost plan must show the concept fits the budget). The agent
+  must combine these four pieces to perform the full mood / function /
+  budget test.
+
+================================================================================
+COVERAGE — ALL 12 SKILLS
+================================================================================
+ 1. Writing a prioritised design brief — COVERED (resources 1, 4, 5, 6, 14)
+ 2. Brief priorities and non-negotiables — COVERED (resource 1)
+ 3. Concept board vs material board — COVERED (resources 2, 11, 12, 13)
+ 4. Building a concept board — hero image, palette, materials — COVERED (resources 2, 11, 12, 13, 14)
+ 5. Design narrative — the story of the space — COVERED (resources 3, 4, 5, 6)
+ 6. Concept statement in 1–2 sentences — COVERED (resources 3, 4, 5, 13, 14)
+ 7. Eliciting the client's vision — three words for feel — COVERED (resources 1 partial, 3 partial, 12)
+ 8. Agreeing the vision in writing before design starts — COVERED (partial — see note above; resources 1, 2 partial, 3 partial, 6 partial, 7 partial, 12 partial)
+ 9. Translating mood into concept — mood first, objects follow — COVERED (resources 2, 5 partial, 12 partial, 13, 14 partial)
+10. Testing a concept against mood, function and budget — COVERED (partial — see note above; resources 1 partial, 2 partial, 8, 10 partial)
+11. Concept into bubble diagram, zoning and space plan — COVERED (resources 4 partial, 9, 10)
+12. Concept sign-off — RIBA Stage 2 Architectural Concept — COVERED (resources 7, 8)
+
+Coverage: 12 / 12 skills covered; 0 with NO RESOURCE FOUND.
+
+================================================================================
+TALLY
+================================================================================
+Resources found: 14 (8 courses, 1 official guidance book/document, 5 free guide articles)
+  - Courses: 1, 2, 3, 4, 5, 6, 9, 10, 11 (9 entries; 9 and 10 are free open lessons)
+  - Book / official document: 7 (RIBA Plan of Work 2020 Overview)
+  - Free guide articles: 8, 12, 13, 14 (8 is a guide; 12, 13, 14 are guides)
+  (Count check: 9 courses + 1 book/document + 4 guides = 14 resources.)
+Unique links: 14 (no link is used twice)
+Link-check tally (text fetcher, browser.open):
+  FOUND: 0
+  NOT FOUND: 0
+  UNCONFIRMED: 14
+  Reason for all 14: the text fetcher returned HTTP 429 rate-limit errors
+  on every attempt (4 attempts made, all 429); the remaining 10 links were
+  not attempted after the fetcher kept refusing. UNCONFIRMED means blocked
+  to the fetcher, NOT dead — no link was found dead and none was replaced.
+  A live-browser re-check of all 14 links is still needed before use.
+Free resources: 8 of 14 (Alison, RIBA overview, Craftex guide, both Studio
+  Matrx lessons, Riser Pro guide, Rayon guide, Craft & Build blog guide)
+Paid resources: 6 of 14 (Craft & Build Brief $62.30 sale / $89 list;
+  Craft & Build Mood Board $67.64 sale / $89 list; Sendowl $89.99;
+  3 Domestika courses, price not shown in search excerpts)
+
+================================================================================
+ALL LINKS (one per line)
+================================================================================
+https://craftnbuild.com/fr/courses/the-brief
+https://craftnbuild.com/courses/the-mood-board
+https://www.domestika.org/en/courses/2818-interior-design-create-a-concept-statement
+https://www.domestika.org/en/courses/2771-spatial-design-create-interior-spaces-that-tell-a-story?media_type=video
+https://www.domestika.org/en/courses/2964-creative-concepts-for-interior-design?exp_set=1
+https://alison.com/course/practical-guide-to-interior-design
+https://www.architecture.com/knowledge-and-resources/resources-landing-page/riba-plan-of-work
+https://craftex.co.uk/blog/riba-stage-2-concept-design
+https://www.studiomatrx.org/students/interior-design-studio-2/space-planning-fundamentals
+https://www.studiomatrx.org/students/interior-design-studio-2/developing-the-layout
+https://www.sendowl.com/s/interior-design/create-a-mood-sample-board-like-a-pro-interior-designer-by-udemy/
+https://www.theriserpro.com/guides/how-to-make-a-mood-board
+https://template.rayon.design/guides/how-to-create-an-interior-design-mood-board
+https://craftnbuild.com/blog/how-to-create-interior-design-moodboards

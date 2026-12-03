@@ -1,0 +1,411 @@
+PHASE 2 — BATCH 2 — TEXTILES (09)
+Category: 09 Textiles
+Skill count: 25 (verified against PHASE-1-FULL-MAP.txt — exactly 25 rows under "## 09. Textiles", count confirmed by grep)
+Resource count: 20
+Unique links: 20
+Link tally: FOUND 2 / NOT FOUND 0 / UNCONFIRMED 18
+Note on link checks: browser.open was rate-limited (HTTP 429) at check time. The 2 Studio Matrx lessons were read in full via browser.open before the limit hit and are FOUND. The other 18 links are UNCONFIRMED — blocked to fetcher, NOT dead. Each was returned by web search with a recent crawl and page text matching the resource name and content (see evidence note per resource; all teaching bullets below are taken only from that search-extract page text, nothing invented). All 18 need a live-browser re-check before use in the app.
+Note on File 05: File 05 is DEAD and was not used as a source list. No resource below is listed because it was in File 05; every resource was found by independent search now.
+Note on scope: Textiles (09) only. No other Batch 2 category, no Batch 1, no Batch 3/4, no Phase 3, no Meta AI.
+Note on practice conventions: where the Phase 1 map flags a skill as a practice convention only (curtains hung high, rug size), the resources below are presented the same way — do not present them as verified rules.
+
+LINKS TO CHECK LIVE:
+https://www.studiomatrx.org/students/interior-design-foundations/textiles-upholstery-interiors
+https://www.studiomatrx.org/students/advanced-workshop/introduction-to-fabric
+https://www.studiomatrx.org/students/advanced-workshop/the-fabric-project
+https://www.domestika.org/en/courses/2503-textile-design-for-interiors/course?exp_set=1&spec=false
+https://www.udemy.com/course/textiles-and-fabrics-for-interiors
+https://www.sunburydesign.com/technical/
+https://nhdyspace.com/fire-rated-contract-upholstery-hotel-seating/
+https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100
+https://level7.lsib.co.uk/2022/course-details.aspx?id=350114&CourseTitle=Certified+Specialist+Programme+in+Low-Impact+Textile+Materials&Subject=&Award=
+https://www.idealtextiles.co.uk/blogs/guides/the-complete-rug-size-and-placement-guide-for-every-room-in-your-home
+https://www.idealtextiles.co.uk/blogs/guides/how-to-mix-and-match-patterns-and-textures-in-soft-furnishings
+https://motioncollection.ie/help-guides/
+https://www.fabricakraft.com/en-gb/blogs/uk-journal/how-to-measure-for-curtains-uk
+https://www.beliani.co.uk/content/furniture-care-guide/
+https://richardatelier.com/en/journal/curtains-rugs-textiles-room-acoustics/
+https://www.freshdesignblog.com/2026/10/how-to-layer-cushions-and-throws-on-a-sofa-like-a-pro/
+https://www.laredoute.co.uk/content/how-to-mix-and-match-cushions-on-a-sofa/
+https://www.fitbizhouse.com/2026/09/how-to-choose-perfect-rug-size-style.html
+https://shop.elsevier.com/books/interior-textiles/rowe/978-1-84569-351-0
+https://play.google.com/store/books/details/MaryPaul_Yates_Textiles_for_Residential_and_Commer?id=KlCfEQAAQBAJ
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Textiles and Upholstery (Studio Matrx Academy, Interior Design Foundations)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/interior-design-foundations/textiles-upholstery-interiors
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — browser.open 2026-12-03, page text read in full: "Textiles and Upholstery | The Shape of Space — Interior Design Course — Studio Matrx Academy"
+Covers these Phase 1 skills: Fabric and upholstery preference (leather vs cloth, wool vs synthetic); Texture and tactility (smooth vs coarse, soft vs rough); Curtain and drape preference; Cushion and soft furnishing preference; Rug and carpet preference; Textiles, acoustics and thermal comfort; Fibre types (natural: wool, cotton, linen, silk; synthetic: polyester, nylon, modacrylic); Weave and construction (plain, twill, satin, jacquard, velvet, bouclé); Durability testing (Martindale / Wyzenbeek rub counts); Window treatment types, headings, fullness and lining/blackout; Curtain colour, fabric & fullness as decor; Curtains as room softening & height; Cushion mix — size, shape & pattern; Throws & blankets as layering; Rug as zone anchor & scale; Textile texture — smooth vs coarse as decor
+What it teaches (5 bullets, from the resource's own page/text only):
+- Every fabric starts as a fibre in two families: natural (cotton, linen, silk, wool, jute) that breathe, versus synthetics (polyester, acrylic, nylon) that are tough, cheap and colour-fast but can feel hot — and blends marry the two.
+- Weave and weight matter as much as fibre: a loose, open weave snags and stretches, while a tight, dense weave wears for years.
+- Upholstery is chosen by rub count (Martindale): about 15,000 rubs for light occasional use, 25,000 for family seating, 40,000+ for a daily family sofa — paired with a tight weave and, ideally, washable loose covers.
+- Curtains need 2x to 2.5x the window width in fabric for fullness; hang the rod high and wide so the window reads taller, and layer sheers under heavier drapes for daytime softness and night blackout, warmth and quiet.
+- Comfort is built in layers: a rug anchors the seating, warms a hard floor and drinks up echo; upholstery sets the largest block of colour and texture; cushions add accent colour and pattern (mix sizes and a couple of prints against a plain sofa); a throw invites a nap; curtains bring height, drape and sound absorption.
+What our agent must learn from it: This is the backbone lesson for the whole Textiles category — it ties fibre, weave, rub count, fullness and layering into one decision chain. The agent should use its numbers (Martindale bands, 2–2.5x fullness) as its default specifications, and treat "hang high and wide" and rug sizing as practice conventions, not verified rules.
+
+Course / Paper / Book Name: Introduction to Fabric (Studio Matrx Academy, Advanced Workshop)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/advanced-workshop/introduction-to-fabric
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — browser.open 2026-12-03, page text read in full: "Introduction to Fabric", Studio Matrx Advanced Workshop
+Covers these Phase 1 skills: Texture and tactility (smooth vs coarse, soft vs rough); Textile colour and pattern; Textiles, acoustics and thermal comfort; Fibre types (natural: wool, cotton, linen, silk; synthetic: polyester, nylon, modacrylic); Weave and construction (plain, twill, satin, jacquard, velvet, bouclé); Flame retardancy (BS 7176, BS 5867 for curtains, inherent vs treated); Durability testing (Martindale / Wyzenbeek rub counts); Lightfastness, pilling and colour fastness; Rug as zone anchor & scale; Textile texture — smooth vs coarse as decor
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fabric is a working material, not a finishing touch: curtains control light and privacy, upholstery gives comfort, rugs warm and define zones, wall hangings and panels absorb sound.
+- A cloth is defined by its fibre (natural, synthetic, regenerated — viscose/rayon) and its weave (warp and weft: plain, twill, satin), and read by measurable properties: weight (GSM), drape, hand, colourfastness and durability.
+- Flammability and durability are professional duties: fabric in public interiors must meet flame-retardant standards (tests such as NFPA 701 and BS 5852) and busy seating needs a high Martindale rub count.
+- Motif and repeat are engineered, not copied: a repeat unit is laid out in full-drop, half-drop, brick or toss so the join is invisible, and one design lives in many colourways, each suiting a different room.
+- The chain is fibre → yarn (spinning) → fabric (weaving/knitting) → finishing and dyeing/printing → design; understanding it lets a designer specify honestly where a fabric comes from, how it was made and finished, its cost and its impact.
+What our agent must learn from it: This lesson supplies the technical vocabulary (GSM, drape, hand, colourfastness, rub resistance, motif/repeat/colourway) the agent needs to read a fabric specification instead of judging by looks or price. The agent must judge every fabric by its properties against its use, and treat fire and durability performance as duties, not options.
+
+Course / Paper / Book Name: The Fabric Project (Studio Matrx Academy, Advanced Workshop)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/advanced-workshop/the-fabric-project
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time), NOT dead — web search returned the page with a recent crawl (3 days ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Textile colour and pattern; Pattern scale & mixing in textiles; Soft furnishings specification (cushions, throws, bedding)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The capstone runs concept → motif → repeat → chosen print method → sample → full-scale piece, made in workshop with an external craftsperson.
+- A motif that reads well small can fail across a room, so test at scale: the small sample is not the final look.
+- Print method is chosen for the work: block printing for hand-mark character, screen printing for flat coverage and detail.
+- The fabric is coordinated with wood, metal and stone into a multi-material composition.
+- The finished cloth must be beautiful and fit-for-purpose: flame-retardant where required and durable for its traffic.
+What our agent must learn from it: The agent must never approve a textile pattern from a swatch alone — it must test the motif and repeat at room scale, and specify the finished piece against its fire and durability use. This is the practical check on the "judge against the room, not the swatch" skill.
+
+Course / Paper / Book Name: Textile Design for Interiors (Chío León)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/2503-textile-design-for-interiors/course?exp_set=1&spec=false
+Price: Paid $27.99 (15% off $32.99 list price as shown on page)
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — browser.open attempted, blocked to fetcher (HTTP 429 rate limit at check time), NOT dead — web search returned the page with a recent crawl (5 days ago) and text matching the resource name, lessons and price; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Fabric and upholstery preference (leather vs cloth, wool vs synthetic); Texture and tactility (smooth vs coarse, soft vs rough); Textile colour and pattern; Fibre types (natural: wool, cotton, linen, silk; synthetic: polyester, nylon, modacrylic); Weave and construction (plain, twill, satin, jacquard, velvet, bouclé); Soft furnishings specification (cushions, throws, bedding); Rug and carpet preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Origin and types of textile fibres, and how to distinguish jacquard fabrics from printed ones.
+- Main weaves and textile qualities, and what rapport (repeat) is.
+- Finishes and weights for decoration and upholstery, in two lessons, and how to read the technical specifications attached to textile samples.
+- Appropriate textiles for each room (living room, hallway, bedroom) and for outdoor use, plus types of rugs and how to customise them for a project.
+- The final project is a textile mood board for a chosen space, including the types of fabrics, textures and colours.
+What our agent must learn from it: This is the most directly practical paid course for the category — fibre, weave, finish, weight and room-by-room selection in one place. The agent should use its "read the technical specification on the sample" habit as the model for soft-furnishings specification, and its rug-types lesson for rug selection.
+
+Course / Paper / Book Name: Textiles and Fabrics for Interiors (Melanie Ewing, Chapters Academy)
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/textiles-and-fabrics-for-interiors
+Price: Paid $12.99 (68% off $39.99 as shown on page)
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — browser.open attempted, blocked to fetcher (HTTP 429 rate limit at check time), NOT dead — web search returned the page with a recent crawl (43 days ago) and text matching the resource name, content and price; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Fabric and upholstery preference (leather vs cloth, wool vs synthetic); Textile colour and pattern; Fibre types (natural: wool, cotton, linen, silk; synthetic: polyester, nylon, modacrylic); Weave and construction (plain, twill, satin, jacquard, velvet, bouclé); Pattern scale & mixing in textiles
+What it teaches (5 bullets, from the resource's own page/text only):
+- The role and use of yarns, textiles and fabrics in interior decorating and design.
+- The history of textiles, their role, use and application in interior spaces.
+- Working with repeating patterns for visual interest and cohesion.
+- Working with railroaded fabrics to create dynamic, visually appealing designs.
+- Finding and working with textile suppliers.
+What our agent must learn from it: The agent should use this course for the supplier-facing side of textiles — how yarns and fabrics are actually sourced — and for repeating patterns and railroaded fabrics, which the free Studio Matrx lessons cover less directly. It is a beginner, vocational overview, not a technical specification course.
+
+Course / Paper / Book Name: Technical Information (Sunbury Design)
+Type: Course
+Platform / Publisher: Sunbury Design
+Link: https://www.sunburydesign.com/technical/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open attempted, blocked to fetcher (HTTP 429 rate limit at check time), NOT dead — web search returned the page with a recent crawl (20 days ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Flame retardancy (BS 7176, BS 5867 for curtains, inherent vs treated); Durability testing (Martindale / Wyzenbeek rub counts); Soft furnishings specification (cushions, throws, bedding)
+What it teaches (5 bullets, from the resource's own page/text only):
+- All fabric for a contract environment must comply with the relevant flame-retardancy regulation for its location and end use; in the UK British Standards are required.
+- BS 7176 Medium Hazard for contract upholstery (non-domestic seating): a foam-and-fabric rig is subjected to different burning sources and rated Fail, Low, Medium or High Hazard; BS 7176 Medium Hazard requires EN 1021 parts 1 & 2 plus BS 5852 Crib 5.
+- BS 5867 Part 2 Type B for contract drapery (hotels, theatres, public buildings, schools, offices): a vertical flame test where the fabric must not spread flame, reach the edge of the sample, or produce flaming debris.
+- BS 7175 for contract bedding and bed bases, and BS 7177 for mattresses, with three hazard levels.
+- Durability is measured by the Martindale abrasion test (BS EN ISO 12947-2:2019), which simulates natural wear by rubbing a fabric sample against a standard abrasive surface; Sunbury's contract fabrics are supplied meeting FR and durability standards with no need for additional treatments, though a back-coat lamination is normally required on 100% polyester fabrics to pass BS 7176 Medium Hazard.
+What our agent must learn from it: This is the authoritative reference for contract fire standards — the agent must name the standard in full (e.g. BS 7176 Medium Hazard, BS 5867 Part 2 Type B), never just "fire-rated", and must know that a back-coat treatment changes the hand of a fabric compared with an inherently FR fibre.
+
+Course / Paper / Book Name: Fire-Rated Contract Upholstery for Hotel Seating: BS 7176, EN 1021, TB 117
+Type: Course
+Platform / Publisher: NHDY Space
+Link: https://nhdyspace.com/fire-rated-contract-upholstery-hotel-seating/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (1 hour ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Flame retardancy (BS 7176, BS 5867 for curtains, inherent vs treated); Durability testing (Martindale / Wyzenbeek rub counts); Lightfastness, pilling and colour fastness
+What it teaches (5 bullets, from the resource's own page/text only):
+- BS 5852 / BS 7176, EN 1021 and CAL TB 117-2013 / NFPA 260 are three different standards answering different questions, and the test assemblies — not just fabrics — are what get certified.
+- BS 7176 assigns hazard categories by environment: a hotel guest room is normally medium hazard, corridors, lobbies and restaurants high hazard; the test is BS 5852 with a defined ignition source (cigarette for low, match for medium, Crib 5 for high and above).
+- Martindale figures by use: 20,000 cycles is domestic light use, 30,000 a reasonable hotel guest room, 40,000–50,000 for lobby and restaurant seating; below 25,000 in a public area, the arms will bald within two years.
+- Inherent versus treated FR: modacrylic and wool-rich blends are inherently flame retardant and keep their hand; back-coated polyester is cheaper and stiffer, so specify inherent where a soft drape matters.
+- Colour fastness to light should be at least 5 on the blue wool scale for anything facing glazing, and pilling 4 or better; chenille and loop bouclé snag on watch straps and belong in low-traffic areas only.
+What our agent must learn from it: The agent must specify fire, durability, lightfastness and pilling as separate numbers with the standard named, and must require the certificate to name the fabric, foam and interliner as a tested assembly — no substitution of interliner without retesting.
+
+Course / Paper / Book Name: OEKO-TEX® STANDARD 100
+Type: Course
+Platform / Publisher: OEKO-TEX® (official site)
+Link: https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open attempted, blocked to fetcher (HTTP 429 rate limit at check time), NOT dead — web search returned the page with a recent crawl (1 day ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Textile sustainability and certification (OEKO-TEX, recycled fibres)
+What it teaches (5 bullets, from the resource's own page/text only):
+- STANDARD 100 is a label for textiles tested for harmful substances; it sets the benchmark for textile safety, from yarn to finished product.
+- Every item bearing the label is certified as having passed safety tests for harmful substances, and every thread, button and accessory is tested.
+- The more intensive the skin contact, the stricter the human-ecology requirements and laboratory tests; limit values are reviewed at least once a year.
+- Product classes run from Class 1 (babies and children up to 3 years, strictest) through Class 2 (direct skin contact, e.g. bed linen) and Class 3 (no direct skin contact, e.g. jackets) to Class 4 (home textiles and decoration materials, e.g. curtains).
+- Validity can be checked by scanning the QR code on the label or entering the certificate number in the OEKO-TEX® Label Check; optional certification of recycled materials is offered.
+What our agent must learn from it: The agent must check a certification claim rather than assume it — verify the label via the Label Check, note the product class (Class 4 covers home textiles such as curtains), and remember STANDARD 100 is about harmful-substance safety, not a guarantee of recycled content or organic fibre; recycled-material certification is a separate, optional route.
+
+Course / Paper / Book Name: Certified Specialist Programme in Low-Impact Textile Materials
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://level7.lsib.co.uk/2022/course-details.aspx?id=350114&CourseTitle=Certified+Specialist+Programme+in+Low-Impact+Textile+Materials&Subject=&Award=
+Price: Paid — page shows 140 (1-month fast-track) / 90 (2-month standard); currency not stated in the extract, verify on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (183 days ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Textile sustainability and certification (OEKO-TEX, recycled fibres)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Sustainable fibre production: organic cotton, hemp and recycled materials.
+- Textile chemistry for sustainability: eco-friendly dyes and finishes.
+- Lifecycle assessment (LCA) of textiles: measuring environmental impact.
+- Water management and waste management and recycling in the textile industry.
+- Eco-textile certification and standards: GOTS, OEKO-TEX and others, plus fair labour practices and ethical sourcing, and design for sustainability.
+What our agent must learn from it: This is the course that actually names GOTS and OEKO-TEX together with recycled fibres and LCA, which the OEKO-TEX page alone does not teach. Caveat, stated on the page itself: the programme is awarded by LSIB, is not accredited by a recognised awarding body and is not a formal degree or diploma equivalent — the agent must not present its certificate as an accredited qualification.
+
+Course / Paper / Book Name: The Complete Rug Size & Placement Guide
+Type: Course
+Platform / Publisher: Ideal Textiles
+Link: https://www.idealtextiles.co.uk/blogs/guides/the-complete-rug-size-and-placement-guide-for-every-room-in-your-home
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open attempted, blocked to fetcher (HTTP 429 rate limit at check time), NOT dead — web search returned the page with a recent crawl (6 days ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Rug and carpet preference; Rug as zone anchor & scale
+What it teaches (5 bullets, from the resource's own page/text only):
+- A rug is the foundational anchor of a space: it defines zones, absorbs acoustics and introduces texture and warmth — it is not merely a floor covering.
+- The golden rule of sizing is to err on the side of sizing up; a rug that is too small makes furniture look disconnected, while a generous rug visually expands the room.
+- Leave a border of bare floor of approximately 30–45 cm between the edge of the rug and the skirting boards, as a visual frame.
+- Three living-room formations: All Legs On (the grand classic, rug large enough for every piece of furniture, typically 240 cm x 340 cm or larger, with 15–20 cm of rug beyond the back legs); Front Legs Only (the British standard for standard UK homes); and a third formation for smaller rooms.
+- Rugs define zones and soften sound, and the guide is written as a masterclass-level manual for specifying and positioning rugs with professional confidence.
+What our agent must learn from it: The agent must anchor every seating or dining group with a rug that is big enough for the furniture on it, and leave a 30–45 cm bare-floor border. Rug size here is a practice convention (the guide's own "golden rule"), not a verified academic rule — the agent must present it that way.
+
+Course / Paper / Book Name: How to Mix & Match Patterns & Textures in Soft Furnishings
+Type: Course
+Platform / Publisher: Ideal Textiles
+Link: https://www.idealtextiles.co.uk/blogs/guides/how-to-mix-and-match-patterns-and-textures-in-soft-furnishings
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (1 day ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Textile colour and pattern; Cushion mix — size, shape & pattern; Pattern scale & mixing in textiles; Textile texture — smooth vs coarse as decor
+What it teaches (5 bullets, from the resource's own page/text only):
+- Mixing patterns and textures is a learned skill rooted in geometry, scale and colour theory, not a dark art reserved for professional decorators.
+- The Rule of Three for scale: one large, one medium and one small pattern — never three prints of the same size, or they fight for dominance and clash.
+- The dominant pattern should be the largest scale (a bold botanical, damask or large-scale abstract, usually on the main drapery or a feature rug); the secondary pattern must be half the scale of the dominant print and a distinctly different design; the accent pattern must be very small, reading almost as a solid textured colour at a distance.
+- The unifying colour thread: disparate patterns must share at least one, ideally two, identical colours, which signals to the brain that the pairing is intentional.
+- The human eye craves a hierarchy — it needs to know where to look first, second and third — and patterns are anchored by structural design principles, not by taste alone.
+What our agent must learn from it: The agent must mix patterns by the large/medium/small scale rule with a shared colour thread, never by matching everything or by mixing equal scales. This is the direct teaching source for the pattern-scale skill and for cushion mixes that look intentional rather than random.
+
+Course / Paper / Book Name: How to Measure Curtains & Roman Blinds (Guides, Motion Collection)
+Type: Course
+Platform / Publisher: Motion Collection
+Link: https://motioncollection.ie/help-guides/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (13 hours ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Curtain and drape preference; Window treatment types, headings, fullness and lining/blackout; Curtain and blind measuring, drop and stack-back
+What it teaches (5 bullets, from the resource's own page/text only):
+- Measure the width of the track, not the window: for a hand-drawn track, add about 10% of the window width on each side so open curtains have somewhere to sit — this is the stack-back.
+- Measure the drop from where the track will sit down to where the curtain should finish; finishes are sill length, floor-skimming (1–2 cm off the floor) or puddled.
+- Curtain heading styles change the whole look, from relaxed and modern to tailored and classic: wave (modern, soft even folds, 6 cm or 8 cm wave), pencil pleat and pinch pleat.
+- Fullness: every heading needs more fabric than the track width — about 2 to 2.2 times the track width for wave, and up to 2.5 times for pleated headings.
+- Linings: unlined, dimout or blackout; for Roman blinds, decide inside versus outside the recess (inside is neat and built-in, outside covers the whole window and blocks more light) and whether the room needs blackout lining.
+What our agent must learn from it: The agent must measure from the track, not the window, allow stack-back so open curtains clear the glass, and match fullness to the heading (about 2–2.2x for wave, up to 2.5x for pleats). This is the most precise measuring source in the set, with the 10%-per-side stack-back figure.
+
+Course / Paper / Book Name: How to Measure for Curtains in cm (Fabrica Kraft UK)
+Type: Course
+Platform / Publisher: Fabrica Kraft UK
+Link: https://www.fabricakraft.com/en-gb/blogs/uk-journal/how-to-measure-for-curtains-uk
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (1 hour ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Curtain and drape preference; Window treatment types, headings, fullness and lining/blackout; Curtain and blind measuring, drop and stack-back; Curtain colour, fabric & fullness as decor; Curtains as room softening & height
+What it teaches (5 bullets, from the resource's own page/text only):
+- Measure the pole or track itself, between the finials, not the window; for a full, gathered look, order total fabric of about 2x the pole width, and about 1.5x for a flatter look.
+- Measure the drop from the top of the pole or track to where the curtain should finish, then adjust for the heading: rod pocket add about 2.5 cm, floor length take off about 1.3 cm, puddled add 5–10 cm.
+- Heading styles: tab top and back tab are relaxed and easy to slide; rod pocket is gathered and simple; pinch pleat is tailored triple pleats for the most formal finish.
+- Lining: unlined curtains let in soft daylight; add a 100% blackout lining for bedrooms and media rooms; voiles and sheers are always unlined, because lining them defeats the purpose.
+- Fit the pole or track 10–15 cm above the window frame to make the window look taller, and extend it 15–20 cm beyond each side of the frame so open curtains stack clear of the glass; measure the drop at both ends for floor-length curtains, as floors are rarely level.
+What our agent must learn from it: The agent must use the pole/track as the measuring datum, apply the heading-specific drop adjustments, and hang high and wide (10–15 cm above, 15–20 cm beyond each side) — while remembering that the height effect is a practice convention, not a verified rule. Never specify blackout lining on a voile.
+
+Course / Paper / Book Name: Furniture Care Guide: Cleaning Codes, Wash Symbols and Maintenance Tips (Beliani)
+Type: Course
+Platform / Publisher: Beliani
+Link: https://www.beliani.co.uk/content/furniture-care-guide/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (13 hours ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Care, cleaning and stain resistance; Rug care, cleaning & pet/child use
+What it teaches (5 bullets, from the resource's own page/text only):
+- Upholstery cleaning codes: W means water-based cleaning (water-based upholstery cleaner or a slightly damp cloth); S means solvent cleaning only (water-free solvent cleaner, no water or steam); WS means water or solvent (the most flexible option); X means vacuum only (gentle vacuuming or brushing, leave stain removal to a professional).
+- A stricter D code is occasionally seen on delicate fabrics that require specialist treatment; W and WS are usually the easiest codes for everyday living rooms, while X and D require the most caution.
+- Using the wrong product can cause stains, fading, shrinkage or permanent damage, and the code is found on a label hidden under cushions or attached to the frame.
+- Liquid spills: blot immediately with a clean, dry cloth — do not rub, as rubbing pushes the liquid deeper into the fibres; food stains: remove solids first, then clean according to the upholstery code; grease marks: use a suitable solvent cleaner only if the fabric's cleaning code allows it.
+- Pet hair and dust: vacuum regularly with a soft upholstery attachment to stop dirt building up; always check the care label before cleaning and test any product on a hidden area first.
+What our agent must learn from it: The agent must read the cleaning code before specifying any fabric for a household with children or pets, and must never recommend a liquid cleaner on an S- or X-coded fabric. The code is a limit on what the finished piece tolerates, and the agent must check it before the fabric is chosen, not after a spill.
+
+Course / Paper / Book Name: Textiles in Interiors: How Curtains and Rugs Turn a Loud Room into a Calm One (Richard Atelier)
+Type: Course
+Platform / Publisher: Richard Atelier
+Link: https://richardatelier.com/en/journal/curtains-rugs-textiles-room-acoustics/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (3 hours ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Textiles, acoustics and thermal comfort
+What it teaches (5 bullets, from the resource's own page/text only):
+- Textiles are the most effective and most underrated tool for good room acoustics: heavy curtains hung with generous folds, a large rug with an underlay and upholstered furniture take the echo out of a room.
+- Textiles work because they are porous: sound penetrates the fibres, is converted into tiny movements and thus into heat, and returns weakened; the thicker and more open the material, the more energy stays in the fabric.
+- Curtains are the largest movable acoustic surface: what decides their effect is the weight of the fabric (heavy linen, wool, velvet or dense blends absorb markedly more than a light voile), the fullness (2 to 2.5 times the window width), and the distance from the wall or glass (an air cushion of a few centimetres improves the effect).
+- Rugs work above all against sound at floor level (footsteps, scraped chairs, children playing, a dropped toy) and dampen the floor-to-ceiling reflection; a good underlay almost doubles the benefit.
+- Practical layering: combine a light translucent layer that filters daylight and protects privacy with a heavy layer that provides calm, warmth and acoustics in the evening; wool fabric and felt rate high acoustically, voile and light linen low.
+What our agent must learn from it: The agent must treat textiles as the first acoustic fix, not an afterthought: specify heavy, full curtains (2–2.5x, hung off the glass), a large rug with underlay, and wool or velvet where quiet matters most. Thermal comfort follows the same logic — heavy lined curtains and wool rugs warm a room — so the agent should specify weight and fullness for sound and warmth together.
+
+Course / Paper / Book Name: How To Layer Cushions and Throws On A Sofa Like A Pro (Fresh Design Blog)
+Type: Course
+Platform / Publisher: Fresh Design Blog
+Link: https://www.freshdesignblog.com/2026/10/how-to-layer-cushions-and-throws-on-a-sofa-like-a-pro/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (4 hours ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Cushion and soft furnishing preference; Cushion mix — size, shape & pattern; Throws & blankets as layering
+What it teaches (5 bullets, from the resource's own page/text only):
+- Choose two or three colours that work with the sofa and the room, place larger cushions towards the back, then add smaller squares or a rectangular cushion in front, and finish with a throw that repeats one of the colours or introduces a complementary shade.
+- For a three-seater sofa, three to five cushions are a useful starting point, but the right number depends on seat depth, cushion size and how the sofa is used.
+- Start with one leading pattern: choose a floral, abstract or geometric cushion, then pull colours from it for the remaining pieces; a botanical print in olive, dusty pink and ivory could sit beside a plain olive cushion and a fine pink stripe.
+- Varying the scale makes the combination easier to read: a large floral motif and a narrow stripe create a different rhythm, while two equally bold, similarly sized prints may compete.
+- Layer textures for depth and comfort: linen and cotton give a relaxed feel, plush velvets introduce a smoother surface with a subtle sheen, and wool and chunky knits bring softness and warmth; smooth leather contrasts well with woven textiles and wool.
+What our agent must learn from it: The agent must build a cushion-and-throw arrangement as a system — limited palette, large cushions at the back, smaller in front, one leading pattern with colours pulled from it, varied texture — and must keep the throw within reach and in a colour from the same palette, not as a random extra.
+
+Course / Paper / Book Name: Cushion Arrangement Made Easy: How to Style Your Sofa Like a Pro (La Redoute)
+Type: Course
+Platform / Publisher: La Redoute
+Link: https://www.laredoute.co.uk/content/how-to-mix-and-match-cushions-on-a-sofa/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (7 days ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Cushion and soft furnishing preference; Cushion mix — size, shape & pattern; Throws & blankets as layering
+What it teaches (5 bullets, from the resource's own page/text only):
+- Always layer: instead of three pillows of the same size, add five or six pillows of different sizes and shapes, placing one on top of another to create visual interest.
+- Odd numbers work best for sofa cushions, such as five rather than four; style symmetrically or asymmetrically according to the room.
+- Remember functionality: choose cushions you want to sit on, with proper back support, and style for the season — warmer throws in winter, lighter, brighter cushions in summer.
+- Use throws for more visual interest: add two or three of them and they can transform a sofa, and can also distract from imperfections or a stain.
+- Mix patterns and texture: combine sizes and shapes with different designs, patterns and textures — a sequin pillow, a burlap pillow or a velvet pillow — for more visual interest.
+What our agent must learn from it: The agent must vary cushion size, shape, pattern and texture together, in odd numbers, and must never trade comfort for looks — cushions must support the back and throws must suit the season. This is the styling complement to the Studio Matrx fill-and-firmness teaching.
+
+Course / Paper / Book Name: How to Choose the Perfect Rug: Size, Style & Placement Guide (FitBizHouse)
+Type: Course
+Platform / Publisher: FitBizHouse
+Link: https://www.fitbizhouse.com/2026/09/how-to-choose-perfect-rug-size-style.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (4 hours ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Rug and carpet preference; Rug as zone anchor & scale; Rug care, cleaning & pet/child use
+What it teaches (5 bullets, from the resource's own page/text only):
+- A rug does at least four jobs at once: it anchors the furniture, defines zones (which matters enormously in open floor plans), adds warmth and sound absorption, and carries colour and pattern.
+- A rug that is too small cannot anchor anything: the furniture sits outside it, the eye reads the floor as one big empty plane, and the room feels smaller and more awkward; when in doubt, go one size up.
+- Living room: the ideal rug has the front legs of every major seating piece on it — sofa, armchairs, loveseat — which means most living rooms need an 8x10 at minimum, and a 9x12 is common in larger rooms; leave 10 to 20 inches of bare floor between the rug's edge and the wall.
+- Dining room: the rug must be big enough that chairs stay on it when pushed back — all four chair legs still on the rug; measure the table, then add at least 24 inches on every side (a standard 6-person table of roughly 3x6 feet needs an 8x10 rug).
+- The guide covers which materials actually make sense for real life with pets and kids and spilled coffee, and the placement tricks designers use.
+What our agent must learn from it: The agent must size rugs by the furniture on them — front legs on in the living room, all four chair legs on when pushed back in the dining room — and must choose rug material for pets, children and spills, not for looks alone. Rug sizing is a practice convention, not a verified rule.
+
+Course / Paper / Book Name: Interior Textiles (Trevor Rowe, ed.)
+Type: Book
+Platform / Publisher: Elsevier / Woodhead Publishing
+Link: https://shop.elsevier.com/books/interior-textiles/rowe/978-1-84569-351-0
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (37 days ago) and text matching the resource name and content; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Fibre types (natural: wool, cotton, linen, silk; synthetic: polyester, nylon, modacrylic); Weave and construction (plain, twill, satin, jacquard, velvet, bouclé); Flame retardancy (BS 7176, BS 5867 for curtains, inherent vs treated); Textile sustainability and certification (OEKO-TEX, recycled fibres)
+What it teaches (5 bullets, from the resource's own page/text only):
+- An overview of the types of textiles used within the interior textile sector and key technological developments and safety issues affecting the industry.
+- Natural fibres for interior textiles, and synthetic fibres for interior textiles, reviewed as the first group of chapters.
+- The use of knitted, woven and nonwoven fabrics in interior textiles, and surface design of fabrics.
+- The use of textiles in carpets and floor coverings.
+- Developments in the field: advances in joining fabrics for the furniture industry, environmental issues in interior textiles, the role of textiles in indoor environmental pollution, developments in flame retardants for interior materials and textiles, fire testing of upholstered furniture (current and future methods), and innovative textiles for seating.
+What our agent must learn from it: This is the technical reference book for the category — fibre, construction, flame retardants, fire testing and environmental issues in one volume. The agent should use it as the authority behind its fibre, weave and fire-performance answers, while noting it was published in 2009, so standards and certification details must be cross-checked against current sources such as Sunbury, NHDY and OEKO-TEX.
+
+Course / Paper / Book Name: Textiles for Residential and Commercial Interiors, 6th edition (MaryPaul Yates and Adrienne Concra)
+Type: Book
+Platform / Publisher: Bloomsbury Publishing (via Google Play Books)
+Link: https://play.google.com/store/books/details/MaryPaul_Yates_Textiles_for_Residential_and_Commer?id=KlCfEQAAQBAJ
+Price: Paid $121.50
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at check time; browser.open not attempted after the limit hit), NOT dead — web search returned the page with a recent crawl (114 days ago) and text matching the resource name, authors and price; needs a live-browser re-check before use in the app. Bullets below are from that search-extract page text only.
+Covers these Phase 1 skills: Fibre types (natural: wool, cotton, linen, silk; synthetic: polyester, nylon, modacrylic); Care, cleaning and stain resistance; Soft furnishings specification (cushions, throws, bedding)
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to choose the right type of textile for a residential and commercial interior design.
+- Important information about fibre and fabrics for household and institutional textiles, and for commercial and residential textiles.
+- In-depth coverage of household and institutional textiles, in addition to commercial and residential textiles for upholstered furniture, windows, walls and floor coverings.
+- Updated to include the newest codes and guidelines for fabric performance and evaluation.
+- The authors are instructors at the University of Georgia and the New York School of Interior Design, and the book is used as a course text (Aalto University lists the 5th edition as course literature for Textiles for Interiors and Architecture).
+What our agent must learn from it: This is the standard interior-design textbook for textiles — the agent should treat its fibre, performance-code and evaluation coverage as the structured backbone for specification decisions, and use it to check the free guides against a taught curriculum. Price is high ($121.50), so it is a reference for the agent's training, not a purchase to recommend lightly.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 25 skills have at least one resource above)
+
+================================================================
+COVERAGE — ALL 25 PHASE 1 SKILLS
+1. Fabric and upholstery preference (leather vs cloth, wool vs synthetic) — COVERED (Textiles and Upholstery; Textile Design for Interiors; Textiles and Fabrics for Interiors)
+2. Texture and tactility (smooth vs coarse, soft vs rough) — COVERED (Textiles and Upholstery; Introduction to Fabric; Textile Design for Interiors)
+3. Curtain and drape preference — COVERED (Textiles and Upholstery; How to Measure Curtains & Roman Blinds; How to Measure for Curtains in cm)
+4. Cushion and soft furnishing preference — COVERED (Textiles and Upholstery; How To Layer Cushions and Throws; Cushion Arrangement Made Easy)
+5. Rug and carpet preference — COVERED (Textiles and Upholstery; Textile Design for Interiors; The Complete Rug Size & Placement Guide; How to Choose the Perfect Rug)
+6. Textile colour and pattern — COVERED (Introduction to Fabric; The Fabric Project; Textile Design for Interiors; How to Mix & Match Patterns & Textures)
+7. Textiles, acoustics and thermal comfort — COVERED (Textiles and Upholstery; Introduction to Fabric; Textiles in Interiors: How Curtains and Rugs Turn a Loud Room into a Calm One)
+8. Fibre types (natural: wool, cotton, linen, silk; synthetic: polyester, nylon, modacrylic) — COVERED (Textiles and Upholstery; Introduction to Fabric; Textile Design for Interiors; Textiles and Fabrics for Interiors; Interior Textiles; Textiles for Residential and Commercial Interiors)
+9. Weave and construction (plain, twill, satin, jacquard, velvet, bouclé) — COVERED (Textiles and Upholstery; Introduction to Fabric; Textile Design for Interiors; Textiles and Fabrics for Interiors; Interior Textiles)
+10. Flame retardancy (BS 7176, BS 5867 for curtains, inherent vs treated) — COVERED (Introduction to Fabric; Technical Information — Sunbury Design; Fire-Rated Contract Upholstery for Hotel Seating; Interior Textiles)
+11. Durability testing (Martindale / Wyzenbeek rub counts) — COVERED (Textiles and Upholstery; Introduction to Fabric; Technical Information — Sunbury Design; Fire-Rated Contract Upholstery for Hotel Seating)
+12. Lightfastness, pilling and colour fastness — COVERED (Introduction to Fabric; Fire-Rated Contract Upholstery for Hotel Seating)
+13. Care, cleaning and stain resistance — COVERED (Furniture Care Guide — Beliani; Textiles for Residential and Commercial Interiors)
+14. Window treatment types, headings, fullness and lining/blackout — COVERED (Textiles and Upholstery; How to Measure Curtains & Roman Blinds; How to Measure for Curtains in cm)
+15. Soft furnishings specification (cushions, throws, bedding) — COVERED (The Fabric Project; Textile Design for Interiors; Technical Information — Sunbury Design; Textiles for Residential and Commercial Interiors)
+16. Textile sustainability and certification (OEKO-TEX, recycled fibres) — COVERED (OEKO-TEX® STANDARD 100; Certified Specialist Programme in Low-Impact Textile Materials; Interior Textiles)
+17. Curtain and blind measuring, drop and stack-back — COVERED (How to Measure Curtains & Roman Blinds; How to Measure for Curtains in cm)
+18. Curtain colour, fabric & fullness as decor — COVERED (Textiles and Upholstery; How to Measure for Curtains in cm)
+19. Curtains as room softening & height — COVERED (Textiles and Upholstery; How to Measure for Curtains in cm)
+20. Cushion mix — size, shape & pattern — COVERED (Textiles and Upholstery; How To Layer Cushions and Throws; Cushion Arrangement Made Easy; How to Mix & Match Patterns & Textures)
+21. Throws & blankets as layering — COVERED (Textiles and Upholstery; How To Layer Cushions and Throws; Cushion Arrangement Made Easy)
+22. Rug as zone anchor & scale — COVERED (Introduction to Fabric; The Complete Rug Size & Placement Guide; How to Choose the Perfect Rug)
+23. Rug care, cleaning & pet/child use — COVERED (How to Choose the Perfect Rug; Furniture Care Guide — Beliani)
+24. Pattern scale & mixing in textiles — COVERED (The Fabric Project; Textiles and Fabrics for Interiors; How to Mix & Match Patterns & Textures)
+25. Textile texture — smooth vs coarse as decor — COVERED (Textiles and Upholstery; Introduction to Fabric; How to Mix & Match Patterns & Textures)
+
+================================================================
+ALL LINKS (one per line)
+https://www.studiomatrx.org/students/interior-design-foundations/textiles-upholstery-interiors
+https://www.studiomatrx.org/students/advanced-workshop/introduction-to-fabric
+https://www.studiomatrx.org/students/advanced-workshop/the-fabric-project
+https://www.domestika.org/en/courses/2503-textile-design-for-interiors/course?exp_set=1&spec=false
+https://www.udemy.com/course/textiles-and-fabrics-for-interiors
+https://www.sunburydesign.com/technical/
+https://nhdyspace.com/fire-rated-contract-upholstery-hotel-seating/
+https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100
+https://level7.lsib.co.uk/2022/course-details.aspx?id=350114&CourseTitle=Certified+Specialist+Programme+in+Low-Impact+Textile+Materials&Subject=&Award=
+https://www.idealtextiles.co.uk/blogs/guides/the-complete-rug-size-and-placement-guide-for-every-room-in-your-home
+https://www.idealtextiles.co.uk/blogs/guides/how-to-mix-and-match-patterns-and-textures-in-soft-furnishings
+https://motioncollection.ie/help-guides/
+https://www.fabricakraft.com/en-gb/blogs/uk-journal/how-to-measure-for-curtains-uk
+https://www.beliani.co.uk/content/furniture-care-guide/
+https://richardatelier.com/en/journal/curtains-rugs-textiles-room-acoustics/
+https://www.freshdesignblog.com/2026/10/how-to-layer-cushions-and-throws-on-a-sofa-like-a-pro/
+https://www.laredoute.co.uk/content/how-to-mix-and-match-cushions-on-a-sofa/
+https://www.fitbizhouse.com/2026/09/how-to-choose-perfect-rug-size-style.html
+https://shop.elsevier.com/books/interior-textiles/rowe/978-1-84569-351-0
+https://play.google.com/store/books/details/MaryPaul_Yates_Textiles_for_Residential_and_Commer?id=KlCfEQAAQBAJ

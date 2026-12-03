@@ -1,0 +1,222 @@
+PHASE 2 — BATCH 2 — 35. LIVING ROOM
+Category: 35. Living Room
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 35. Living Room"
+Skill count verified: 8 — matches the task (8 skills). No discrepancy.
+Resource count: 10
+Link tally: FOUND 10 / NOT FOUND 0 / UNCONFIRMED 0
+Date researched: 2026-12-03
+Sources: official course providers and official publisher/guide pages only. No File 05, no Meta AI, no pirated sources. No resource, link, price or level was invented; prices and levels are as listed on the page or marked as not listed.
+Note on scope: Living Room only. No other Batch 2 category, no Batch 1, no Batch 3/4, no Phase 3.
+Note on EngiDock: the two EngiDock modules are free-to-read course PDFs hosted on EngiDock storage; no price is listed on the document pages, so Price is given as "Free to read — price not listed on page".
+
+PHASE 1 SKILLS IN THIS CATEGORY (8):
+1. Living Room → Layout & Seating → Seating layout and conversation distance
+2. Living Room → Layout & Seating → Focal point selection
+3. Living Room → Media & Focal Point → TV / media placement and viewing distance
+4. Living Room → Media & Focal Point → Media storage and cable management
+5. Living Room → Lighting & Acoustics → Living-room lighting layers
+6. Living Room → Lighting & Acoustics → Living-room acoustics and sound softening
+7. Living Room → Storage & Mood → Living-room storage (display vs hidden)
+8. Living Room → Storage & Mood → Living-room mood and spaciousness
+
+LINKS TO CHECK LIVE:
+https://engidockstorage.blob.core.windows.net/documents/20251231_021142_11_Living_Spaces__Bedroom_Design_.pdf
+https://learnspaceplanning.com/08-living-and-dining
+https://www.calmdecoration.com/guides/how-to-arrange-living-room-furniture
+https://www.homify.co.uk/ideabooks/7079512/the-easy-way-to-perfectly-position-your-television
+https://www.calmdecoration.com/course/layer-the-lighting
+https://engidockstorage.blob.core.windows.net/documents/20251231_020949_05_Lighting_Design_.pdf
+https://richardatelier.com/en/journal/curtains-rugs-textiles-room-acoustics/
+https://oakcastlefurniture.co.uk/tv-unit-cable-management/
+https://livablecorners.com/open-or-closed-storage-small-living-room/
+https://todehome.com/blogs/home-styler/how-to-make-a-small-room-feel-bigger-small-living-space-ideas
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Interior Design Professional Course — Module 11: Living Spaces & Bedroom Design
+Type: Course
+Platform / Publisher: EngiDock (Interior Design Professional Course)
+Link: https://engidockstorage.blob.core.windows.net/documents/20251231_021142_11_Living_Spaces__Bedroom_Design_.pdf
+Price: Free to read — price not listed on page
+Level: Intermediate to Advanced (as listed on the document)
+Link check (text fetcher): FOUND — page text returned in full: "Module 11: Living Spaces & Bedroom Design", "Master Space Planning and Furniture Arrangement for Comfort and Flow", read time 150 min, with conversation-zone and clearance tables.
+Covers these Phase 1 skills: Seating layout and conversation distance; Focal point selection; TV / media placement and viewing distance; Living-room storage (display vs hidden)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Living room layout principles and furniture arrangement strategies, including focal points, conversation zones and traffic flow patterns.
+- The conversation circle: about 2.4–3 m (8–10 ft) in diameter, with ideal conversation distance between seating of 1.8–3 m; closer than 1.5 m feels too intimate, farther than 3 m makes conversation difficult.
+- Establishing one focal point — fireplace, television, large window/view or significant artwork — with primary seating facing it, and choosing the most-used one as primary when fireplace and TV compete.
+- Standard clearances: main walkways 90–105 cm (75 cm minimum), sofa to coffee table 45–50 cm (40 cm minimum), TV viewing distance 1.5–2× screen diagonal (for a 55" TV about 2.1–3.2 m).
+- Five layout patterns — floating symmetrical, L-shaped sectional, parallel sofas, open zoned plan, multiple seating clusters — plus scale and proportion rules and planning storage solutions integrated with living spaces.
+What our agent must learn from it: This is the backbone module for the Living Room category — it gives the agent the exact conversation distances, clearances and focal-point rule the Phase 1 skills state, with layout patterns to match room shape and use. The agent should use its figures as practice conventions, not building regulations, and always pick one lead focal point before placing seating.
+
+Course / Paper / Book Name: Living Room and Dining Room Layouts: Seating, TV, Tables
+Type: Course
+Platform / Publisher: Learn Space Planning (learnspaceplanning.com)
+Link: https://learnspaceplanning.com/08-living-and-dining
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text returned in full: "Living Room and Dining Room Layouts: Seating, TV, Tables", with sections on the conversation group, coffee tables, the screen, smaller rooms and open plans.
+Covers these Phase 1 skills: Seating layout and conversation distance; TV / media placement and viewing distance
+What it teaches (5 bullets, from the resource's own page/text only):
+- A conversation group is a sofa and one or two chairs facing each other or at right angles, usually around a low table, with seats within about 8 ft of each other; over 8 ft people raise their voices or lean forward.
+- The main path must run around the group, not through it, at a 36 in default width, with fixes such as turning the group, moving it off the route, or closing the gap.
+- Six living room layouts (U, H, L, floating, against the walls, two groups) with what each suits, needs and must pass, including the 8 ft seat-to-seat test for each.
+- Screen distance from viewing angle: about 1.6× the diagonal at a 30-degree field of view and 1.2× at 40 degrees, as reported from RTINGS/SMPTE, with the top of the screen at or below seated eye height.
+- Coffee table distance set by use: 12–18 in from the seat edge for reaching a cup, at least 30 in between coffee table and TV console, and side tables at the arm so every seat has somewhere to put a cup.
+What our agent must learn from it: The agent must test every living room layout by measuring across the conversation group and checking the path goes around it, not through it, and must size TV distance from viewing angle rather than from a single fixed multiple. It also teaches the honest provenance of the 8 ft figure — a practice convention from extension bulletins, with Hall's proxemics as the research nearby — so the agent does not present it as a tested study result.
+
+Course / Paper / Book Name: How to arrange living room furniture: layouts and spacing
+Type: Course
+Platform / Publisher: Calm Decoration
+Link: https://www.calmdecoration.com/guides/how-to-arrange-living-room-furniture
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text returned in full: "How to arrange living room furniture", with focal point, layout, spacing table, fireplace-and-TV, long/narrow, small and open-plan sections.
+Covers these Phase 1 skills: Seating layout and conversation distance; Focal point selection; TV / media placement and viewing distance; Living-room mood and spaciousness
+What it teaches (5 bullets, from the resource's own page/text only):
+- Start on paper at 1:50 scale: measure the room, mark fixed features (doors and swings, windows, radiators, sockets, TV aerial point, fireplace), draw the routes people take, then choose the focal point.
+- Every living room needs one thing the seating looks towards — fireplace, view, large art, bookcase wall or television — with the main sofa facing it or at right angles to it; if two compete, put the TV beside the fireplace or use an L-shaped layout.
+- Seats should be within about 2.5 to 3 m (8 to 10 ft) of each other to talk without raising voices; in a large room, two smaller groups work better than one sprawling circle.
+- Spacing table: sofa to coffee table 40 to 45 cm, main walkway about 90 cm, any gap someone walks through at least 60 cm, centre of the TV screen about 100 to 110 cm from the floor at seated eye level.
+- For a 4K television, sit about 1 to 1.5 times the screen diagonal away (roughly 1.4 to 2.1 m for a 55-inch screen); never place the TV opposite a window, where daylight would reflect on it.
+What our agent must learn from it: The agent must plan a living room on paper before moving furniture, choose one focal point first, and keep the conversation group tight — within about 2.5–3 m — with the TV at seated eye level and never opposite a window. It also gives the agent the small-room and open-plan moves (fewer well-sized pieces, furniture on legs, rug marking the zone) that make a room feel more spacious.
+
+Course / Paper / Book Name: The easy way to perfectly position your television
+Type: Course
+Platform / Publisher: homify
+Link: https://www.homify.co.uk/ideabooks/7079512/the-easy-way-to-perfectly-position-your-television
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text returned in full: "The easy way to perfectly position your television", with sections on power source, height, ideal distance, focal point, hiding and integrating the TV.
+Covers these Phase 1 skills: TV / media placement and viewing distance; Focal point selection
+What it teaches (5 bullets, from the resource's own page/text only):
+- Locate a power source first, to avoid a lengthy cord lying on the living room floor, and take the room's windows and glare on the screen into account.
+- The centre of the television screen should be close to the viewer's eye level; 106 cm above the floor is just about perfect for viewers seated on a normal couch.
+- Ideal distance by the page's calculation (TV size divided by 0.55): a 42" television about 193 cm away, a 55" television about 254 cm away.
+- Position the television in the centre of the seating area if it is the room's only focal point; if there is another attention-grabbing feature such as a mantel or stunning window, move the TV to the adjacent wall so it can still be viewed comfortably.
+- Hide the TV in a cabinet or armoire with closable doors when entertaining, or integrate it by placing it on a bookcase surrounded by books, pictures and accessories, or within a wall gallery of photographs in black frames.
+What our agent must learn from it: The agent must place the TV centre at seated eye level (about 100–110 cm, per this page 106 cm), work out distance from screen size, and decide the TV's role against the room's other focal point before fixing its wall. It also gives the agent two honest options for a TV that dominates a room: hide it behind doors, or integrate it into shelving and art so it reads as part of the wall.
+
+Course / Paper / Book Name: Day 6: plan your room's lighting (free 7-day course)
+Type: Course
+Platform / Publisher: Calm Decoration
+Link: https://www.calmdecoration.com/course/layer-the-lighting
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text returned in full: "Day 6: plan your room's lighting (free 7-day course)", Lesson 6 of 7, "Redesign a room in 7 days", with the three layers, bulb choice and lamp placement.
+Covers these Phase 1 skills: Living-room lighting layers; Living-room mood and spaciousness
+What it teaches (5 bullets, from the resource's own page/text only):
+- Light a room in three layers: ambient light for the whole room, task light where you read, cook or work, and accent light on art, shelves or plants.
+- Use at least three light sources at different heights, forming a rough triangle around the room, so there is no dark corner; one floor lamp, one table lamp and one low accent light feels far better than three lamps all at the same level.
+- For living rooms and bedrooms, choose warm white bulbs of 2,700 to 3,000 K; an LED of about 800 lumens gives the light of an old 60 W bulb, and a CRI of 90 or more makes wood, fabric, paint and skin look as they should.
+- In a living room that might mean wall lights or a floor lamp for ambient light, a reading lamp beside the sofa for task light, and a small lamp on a bookcase or a picture light for accent.
+- Place reading lamps beside or just behind the seat with light falling over the shoulder, table lamp shades at about seated eye level so light spreads without glare, and a floor lamp or uplight in dark corners — lighting a corner makes the whole room look larger.
+What our agent must learn from it: The agent must plan living-room light in three layers at different heights, with dimmable warm light (2,700–3,000 K) for evenings and a reading light by the seats, and must use lit corners — not one central ceiling light — to make the room feel larger and cosier. It also teaches the agent to check sockets on the plan and never run a cable across a walkway.
+
+Course / Paper / Book Name: Interior Design Professional Course — Module 5: Lighting Design
+Type: Course
+Platform / Publisher: EngiDock (Interior Design Professional Course)
+Link: https://engidockstorage.blob.core.windows.net/documents/20251231_020949_05_Lighting_Design_.pdf
+Price: Free to read — price not listed on page
+Level: Intermediate to Advanced (as listed on the document)
+Link check (text fetcher): FOUND — page text returned in full: "Module 5: Lighting Design", "Illuminate Spaces with Purpose, Beauty, and Efficiency", read time 115 min, with the three layers and a worked living-room example.
+Covers these Phase 1 skills: Living-room lighting layers
+What it teaches (5 bullets, from the resource's own page/text only):
+- The three layers of lighting: ambient (general) lighting as the uniform, usually dimmable base for safe movement; task lighting, brighter and directional for a specific activity; accent lighting, typically 3× brighter than ambient on the featured object, to create focal points and drama.
+- A worked living-room example: 6 dimmable recessed ceiling lights for ambient, a floor lamp by the reading chair plus table lamps flanking the sofa for task, and track lighting on the artwork, LED strip under floating shelves and uplights on tall plants for accent.
+- Colour temperature: warm white 2700K–3000K is best for living rooms and family rooms, giving a cosy, intimate, relaxing mood; cool/daylight white 5000K–6500K should be avoided in primary living spaces as too harsh.
+- Lighting calculation: a living room needs 10–20 foot-candles (15–25 lumens per sq ft), worked out as square footage × foot-candles × 10.764 = total lumens, then divided among the fixtures.
+- Task requirements and glare control: reading 40–50 foot-candles positioned to avoid glare on the page, computer work 30–50 foot-candles indirect to reduce screen glare, and consistent colour temperature within a room.
+What our agent must learn from it: This is the technical companion to the Calm Decoration lighting lesson — it gives the agent the numbers behind the layers (3× accent contrast, 2700–3000 K warm white, 10–20 foot-candles for a living room) and a complete worked living-room scheme to copy. The agent must use it to size and dim a layered scheme, and to keep glare off screens by placing task light carefully.
+
+Course / Paper / Book Name: Textiles in Interiors: How Curtains and Rugs Turn a Loud Room into a Calm One
+Type: Course
+Platform / Publisher: Richard Atelier
+Link: https://richardatelier.com/en/journal/curtains-rugs-textiles-room-acoustics/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text returned in full: "Textiles in Interiors: How Curtains and Rugs Turn a Loud Room into a Calm One", with sections on why modern rooms echo, curtains, rugs, upholstery, fabrics and a step-by-step sequence.
+Covers these Phase 1 skills: Living-room acoustics and sound softening; Living-room mood and spaciousness
+What it teaches (5 bullets, from the resource's own page/text only):
+- Hard surfaces (glass, concrete, stone, smooth plaster, large-format ceramic) reflect sound almost completely, causing reverberation that blurs speech; porous textiles absorb sound by converting it into tiny movements and heat.
+- Curtains are the largest movable acoustic surface: heavy linen, wool, velvet or dense blended fabrics absorb markedly more than light voile, gathered to 2–2.5× the window width, with an air cushion of a few centimetres behind the fabric.
+- Rugs work against sound at floor level and the floor–ceiling reflection: a large rug under which the front legs of the sofa and armchairs sit takes out the echo, and a good underlay almost doubles the benefit; a small rug in front of the sofa has hardly any effect.
+- Upholstery matters: a deep upholstered fabric sofa behaves acoustically quite differently from a slim leather one, and cushions, throws and fabric-covered benches add up as distributed absorption.
+- A step-by-step sequence for a finished echoing room: cover the windows first, lay a large rug, add soft furniture, check the walls (bookshelves and fabric-covered panels), and only then consider an acoustic ceiling solution.
+What our agent must learn from it: The agent must treat rugs, curtains, upholstery and bookshelves as the first acoustic tools in a hard-floored living room, in that order — windows, then floor, then soft furniture, then walls — and must plan textiles in from the start (ceiling tracks, stack width, rug zones) rather than as decoration added afterwards. It also teaches that a quieter room feels warmer and more homely even at the same temperature, linking acoustics directly to mood.
+
+Course / Paper / Book Name: TV Unit Cable Management: 5 Fixes, Starting With Oak Furniture
+Type: Course
+Platform / Publisher: Oak Castle Furniture
+Link: https://oakcastlefurniture.co.uk/tv-unit-cable-management/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text returned in full: "TV Unit Cable Management: 5 Fixes, Starting With Oak Furniture", with raceways, routing through the cabinet, mains safety, accessories and measuring/planning sections.
+Covers these Phase 1 skills: Media storage and cable management
+What it teaches (5 bullets, from the resource's own page/text only):
+- Five reliable fixes: a paintable adhesive raceway for rented or brick walls, routed channels and rear cut-outs inside the TV cabinet, or a professional recessed power kit for a fully invisible finish, plus cable boxes/trays and screw-fixed trunking.
+- Inside the cabinet, feed cables through rear cut-outs or grommets sized for the largest plug head, leave a 10–15 cm service loop so a console can be pulled forward without straining a connector, and keep power strips on a ventilated shelf or inside a vented cable box.
+- Keep power strips and consoles on ventilated shelves, separate network cables from power leads where possible, leave a finger's width of clearance around any console or box, and leave room for future additions.
+- Safety: never run standard mains cable inside a wall cavity without a qualified electrician (Part P of the Building Regulations, BS 7671), and use one surge-protected power strip instead of daisy-chaining extension leads, a recognised fire hazard.
+- Plan the route when choosing the unit, not after it arrives: measure socket to cut-out, add 15–20 cm for service loops, count power and signal leads separately, and sketch the route or photograph the back of the unit before fitting anything.
+What our agent must learn from it: The agent must design cable management into the media unit from the start — cut-outs sized for the largest plug, a service loop, ventilated shelves for hot consoles, power and signal kept apart — and must never present in-wall mains work as DIY. It also teaches that a unit at least 20 cm wider than the screen each side (per the Phase 1 skill) only works if its ventilation and cable routes are planned with it.
+
+Course / Paper / Book Name: Choose Open or Closed Storage for a Small Living Room
+Type: Course
+Platform / Publisher: Livable Corners (livablecorners.com)
+Link: https://livablecorners.com/open-or-closed-storage-small-living-room/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text returned in full: "Choose Open or Closed Storage for a Small Living Room", with sections on sorting contents, open shelves, opaque doors, glass fronts, mixed storage and checking fit.
+Covers these Phase 1 skills: Living-room storage (display vs hidden)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Choose open storage for things you want to see and retrieve directly, opaque closed storage for things you want contained out of view, and a mix when the living room needs both — starting from the actual contents and how they are used, not from a fashionable percentage of open shelves.
+- Open shelves suit a working book collection, a modest display and a small task kit whose contents can remain visible; you can see what is there and take it without opening a door.
+- Opaque doors keep mixed-looking supplies, occasional games or a household work kit out of the room's main view; closing a door conceals the contents but does not sort them or make capacity unlimited.
+- Glass doors are visible storage, not hidden storage: they suit a collection you want to see while reducing direct contact, but they do not turn a mixed pile of papers into hidden storage.
+- Mixed storage can be one unit with open upper shelves and closed lower sections, or two pieces dividing the jobs; check the front in use — hinged doors sweep into the room, sliding fronts leave only part of the opening available, drawers need extension room — and keep equipment ventilation and cable routes in mind behind any front.
+What our agent must learn from it: The agent must balance open display with closed storage by sorting the living room's real contents first (see it and reach it often = open; contained out of view = closed), and must check every front in use — door swing, drawer extension, retrieval space — rather than judging storage by its closed appearance. It also warns the agent that a device needing ventilation or a cable route must still have those conditions behind a closed front.
+
+Course / Paper / Book Name: How to Make a Small Room Feel Bigger: Small Living Space Ideas
+Type: Course
+Platform / Publisher: Tode Home
+Link: https://todehome.com/blogs/home-styler/how-to-make-a-small-room-feel-bigger-small-living-space-ideas
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text returned in full: "How to Make a Small Room Feel Bigger", with 8 design principles and small living room, bedroom and common-mistakes sections.
+Covers these Phase 1 skills: Living-room mood and spaciousness; Living-room storage (display vs hidden)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The secret is rarely square metres: it is how the eye moves through the space — light, colour, scale and layout together decide whether a room feels open, calm and quietly luxurious.
+- Choose a light, tonal colour palette: soft whites, warm neutrals and pale tones reflect light and make walls feel further away, with walls, ceiling and trim in the same tone so the room reads as one calm volume, and depth added through texture rather than contrast.
+- Layer the lighting: a single ceiling light leaves corners in shadow and shadows shrink a room, so combine ambient, task and accent light — a floor lamp beside the sofa, wall lights to free up surfaces, a table lamp for a warm glow.
+- Pick furniture with visible legs and lighter lines and fewer, better-scaled pieces: overfilling is the quickest way to make a small room feel smaller, so let one statement piece lead instead of many small items competing.
+- Draw the eye upwards (curtains close to the ceiling falling to the floor, tall bookcases, wall-mounted shelving), edit surfaces (a few meaningful pieces, store the rest), and anchor the room with one generous rug large enough for the front legs of the furniture to sit on.
+What our agent must learn from it: The agent must create a cosy or spacious feel from ceiling height, light, colour and furniture density together — light tonal palette, layered light reaching every corner, leggy well-scaled furniture, vertical lines and edited surfaces — rather than from any single trick. It also teaches the storage side of mood: hide what you can and show what you love, keeping surfaces calm so the room reads as larger.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 8 skills have at least one resource)
+
+COVERAGE — ALL 8 PHASE 1 SKILLS:
+1. Seating layout and conversation distance — COVERED (EngiDock Module 11; Learn Space Planning; Calm Decoration — How to arrange living room furniture)
+2. Focal point selection — COVERED (EngiDock Module 11; Calm Decoration — How to arrange living room furniture; homify — TV positioning)
+3. TV / media placement and viewing distance — COVERED (EngiDock Module 11; Learn Space Planning; Calm Decoration — How to arrange living room furniture; homify — TV positioning)
+4. Media storage and cable management — COVERED (Oak Castle Furniture — TV Unit Cable Management)
+5. Living-room lighting layers — COVERED (Calm Decoration — Day 6 lighting; EngiDock Module 5 Lighting Design)
+6. Living-room acoustics and sound softening — COVERED (Richard Atelier — Textiles in Interiors)
+7. Living-room storage (display vs hidden) — COVERED (EngiDock Module 11; Livable Corners — Open or Closed Storage; Tode Home — Small Room Feel Bigger)
+8. Living-room mood and spaciousness — COVERED (Calm Decoration — How to arrange living room furniture; Calm Decoration — Day 6 lighting; Richard Atelier — Textiles in Interiors; Tode Home — Small Room Feel Bigger)
+
+ALL LINKS (one per line):
+https://engidockstorage.blob.core.windows.net/documents/20251231_021142_11_Living_Spaces__Bedroom_Design_.pdf
+https://learnspaceplanning.com/08-living-and-dining
+https://www.calmdecoration.com/guides/how-to-arrange-living-room-furniture
+https://www.homify.co.uk/ideabooks/7079512/the-easy-way-to-perfectly-position-your-television
+https://www.calmdecoration.com/course/layer-the-lighting
+https://engidockstorage.blob.core.windows.net/documents/20251231_020949_05_Lighting_Design_.pdf
+https://richardatelier.com/en/journal/curtains-rugs-textiles-room-acoustics/
+https://oakcastlefurniture.co.uk/tv-unit-cable-management/
+https://livablecorners.com/open-or-closed-storage-small-living-room/
+https://todehome.com/blogs/home-styler/how-to-make-a-small-room-feel-bigger-small-living-space-ideas

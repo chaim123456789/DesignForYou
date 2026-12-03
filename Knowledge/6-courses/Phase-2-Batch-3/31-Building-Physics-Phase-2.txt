@@ -1,0 +1,294 @@
+31. BUILDING PHYSICS — PHASE 2 (BATCH 3)
+Design for You — Prompt 6, Phase 2 Batch 3 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 31. Building Physics"
+Skills in map: EXACTLY 9 — count verified against the map (no difference).
+Subcategories: Heat and moisture (5 skills); Daylight, solar and acoustics (4 skills).
+File 05 is DEAD — not used as a source list. No Meta AI used.
+Date of research: 2026-12-03.
+
+IMPORTANT — LINK-CHECK NOTE: browser.open was attempted for link verification and returned HTTP 429 (rate limit, "You have exceeded the maximum number of requests allowed within a given time frame") after 3 attempts, for every link tried. Per instruction, the failed fetcher calls were NOT repeated. Every link below is therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. No link was replaced with a guessed link; all links are verbatim from web-search results. Teaching points below come only from the search-index text of each resource's own page returned by those searches (with crawl dates in the search results); where even that text was too thin to support bullets, this is stated honestly as "Could not verify" and no bullets were invented. A live-browser re-check of the 13 links is still needed before relying on them in the app.
+
+THE 9 PHASE 1 SKILLS
+1. U-values and thermal transmittance (Heat and moisture)
+2. Thermal bridging — psi-values, junctions (Heat and moisture)
+3. Condensation and moisture — interstitial and surface (Heat and moisture)
+4. Airtightness and infiltration (Heat and moisture)
+5. Insulation — continuity and placement (Heat and moisture)
+6. Daylight — window size and orientation (Daylight, solar and acoustics)
+7. Solar gain and overheating — g-value and shading (Daylight, solar and acoustics)
+8. Acoustics in buildings — sound insulation Part E, reverberation (Daylight, solar and acoustics)
+9. Thermal mass and comfort (Daylight, solar and acoustics)
+
+SKILL → RESOURCE INDEX (resource numbers below)
+1. U-values and thermal transmittance: R1, R3, R5, R6, R7
+2. Thermal bridging — psi-values, junctions: R3, R5, R6, R7
+3. Condensation and moisture — interstitial and surface: R3, R4, R6, R10
+4. Airtightness and infiltration: R3, R4, R5, R6, R7
+5. Insulation — continuity and placement: R3, R5, R7
+6. Daylight — window size and orientation: R1, R2
+7. Solar gain and overheating — g-value and shading: R1, R2, R8
+8. Acoustics in buildings — sound insulation Part E, reverberation: R1, R9, R11, R13
+9. Thermal mass and comfort: R1, R12
+
+================================================================
+R1
+Course / Paper / Book Name: Environmental Technologies in Buildings (MIT OpenCourseWare, 4.401, Fall 2018)
+Type: Course
+Platform / Publisher: MIT OpenCourseWare (Massachusetts Institute of Technology)
+Link: https://ocw.mit.edu/courses/4-401-environmental-technologies-in-buildings-fall-2018/pages/syllabus/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the MIT syllabus page live (crawled 13 days before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: U-values and thermal transmittance; Daylight — window size and orientation; Solar gain and overheating — g-value and shading; Acoustics in buildings — sound insulation Part E, reverberation; Thermal mass and comfort
+What it teaches (5 bullets, from the resource's own page/text only):
+- The thermal, luminous and acoustical behaviour of buildings, and the basic scientific principles underlying these phenomena
+- How to analyse a site's climate and local energy mix before designing
+- Lighting buildings: rules of thumb and computer-based methods for analysing daylight within and around buildings
+- Heat storage and heat flow into and out of buildings, with basic manual and computer-based methods to predict the energy use of buildings
+- Building acoustics and sound attenuation, as the final part of the course
+What our agent must learn from it: The shared physics behind heat, light and sound in one structured course — heat flow and heat storage for U-values, thermal mass and solar gain; daylight analysis for window sizing and orientation; and acoustics/sound attenuation for reverberation and sound insulation. This is the single best backbone resource for this category.
+
+================================================================
+R2
+Course / Paper / Book Name: Daylighting (MIT OpenCourseWare, 4.430, Spring 2012)
+Type: Course
+Platform / Publisher: MIT OpenCourseWare (Massachusetts Institute of Technology), Prof. Christoph Reinhart
+Link: https://ocw.mit.edu/courses/4-430-daylighting-spring-2012/pages/syllabus/
+Price: Free
+Level: Graduate (as listed: "4.430 | Spring 2012 | Graduate")
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the MIT syllabus and lecture-notes pages live (crawled 13-24 days before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: Daylight — window size and orientation; Solar gain and overheating — g-value and shading
+What it teaches (5 bullets, from the resource's own page/text only):
+- Natural and electric lighting in an architectural context, integrating occupant comfort, energy efficiency and daylight availability throughout the design process
+- Design techniques from rules of thumb and simulations to high dynamic range photography and physical model building
+- Measuring, simulating and evaluating daylighting in a real space, then building a massing model and testing it in a heliodon
+- How to size and locate windows to provide adequate natural light (the Building Technology Laboratory companion work sizes windows by model testing and simulation)
+- Sun position and designing with the sun, glare analysis, circadian effects of light, daylight availability and envelope design (lecture list)
+What our agent must learn from it: How window size, orientation and glazing actually deliver daylight, how sun position through the day and year drives solar gain and glare, and how to judge a room's daylight before building — the practical core of the daylight and solar-gain skills.
+
+================================================================
+R3
+Course / Paper / Book Name: Building envelope science: heat, air and moisture (CON-111, Lesson 6)
+Type: Course
+Platform / Publisher: HSM University (HSMUniversity.org)
+Link: https://www.hsmuniversity.org/us/course/con-111-construction-materials-and-methods-ii/lesson-6-building-envelope-science-heat-air-and-moisture
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the lesson page live (crawled 1 day before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: U-values and thermal transmittance; Thermal bridging — psi-values, junctions; Condensation and moisture — interstitial and surface; Airtightness and infiltration; Insulation — continuity and placement
+What it teaches (5 bullets, from the resource's own page/text only):
+- The four control layers — water, air, vapour and thermal — and the continuity test: each layer must be traceable around the entire building, through every transition, without gaps
+- Thermal resistance and U-factors with worked calculations in RSI and R-value; the U-factor (thermal transmittance) is the reciprocal of total resistance, and heat flow equals U times area
+- Air leakage and airtightness testing, and why most envelope failures (leaks, mould, rot, condensation, cold rooms, high energy bills) come from misunderstanding heat, air and moisture movement
+- Water vapour and dew point, and condensation risk in walls; the vapour control layer is placed where it prevents vapour reaching cold surfaces where it could condense
+- Rain control strategies and the energy codes that set envelope requirements
+What our agent must learn from it: The whole heat-and-moisture group in one lesson — U-value calculation, why insulation must be continuous and thermal bridges minimised, how airtightness and vapour control prevent condensation, and that continuity at junctions is the test that matters.
+
+================================================================
+R4
+Course / Paper / Book Name: Passivhaus Primer: Airtightness Guide
+Type: Paper (guide)
+Platform / Publisher: BRE / Passivhaus Trust (BRE is registered with the Passivhaus Institut as an official Certifier for Passivhaus Buildings)
+Link: https://www.passivhaustrust.org.uk/UserFiles/File/Technical Papers/BRE_Passivhaus_Airtightness_Guide.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the PDF live (crawled 9 days before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: Condensation and moisture — interstitial and surface; Airtightness and infiltration
+What it teaches (5 bullets, from the resource's own page/text only):
+- The key principles involved in achieving the airtightness performance required to meet the Passivhaus standard
+- How to ensure the building is correctly air pressure tested for compliance with Passivhaus certification (n50) pressure test requirements
+- Unwanted air leakage significantly increases the space heating demand of a building and causes occupant discomfort from cold draughts
+- Air leakage can lead to long-term problems in the building fabric where it is repeatedly damaged by the transmittance of water vapour, which results in interstitial condensation
+- Achieving the Passivhaus standard of airtightness, in conjunction with appropriately designed ventilation systems, helps eliminate these problems
+What our agent must learn from it: That airtightness is not just an energy number — leaking warm moist air cools and condenses inside the fabric, so airtightness must always be paired with controlled ventilation; and how airtightness is proven by pressure testing.
+
+================================================================
+R5
+Course / Paper / Book Name: Certified Passivhaus Designer Course
+Type: Course
+Platform / Publisher: Mosart (learn.mosartgroup.com) — PHI-accredited training, tutor Tomas O'Leary, Globally Accredited Passivhaus Certifier and Trainer
+Link: https://learn.mosartgroup.com/course/cphd-course
+Price: Paid — €1,795 (listed as reduced from €1,995), PHPP licence + exam fees included
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the course page live (crawled 9 days before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: U-values and thermal transmittance; Thermal bridging — psi-values, junctions; Airtightness and infiltration; Insulation — continuity and placement
+What it teaches (5 bullets, from the resource's own page/text only):
+- 13 expert modules covering insulation, thermal bridging, airtightness, ventilation, windows, renewables, certification and economics
+- Module 1: Passive House principles and quantifying heat loss; Module 2: optimising the opaque building envelope
+- Module 3: thermal bridge mitigation for health and efficiency; Module 4: delivering unsurpassed airtightness
+- The physics of how buildings actually perform, drawn from almost 30 years of first-hand Passive House design and certification, including real-world on-site demos
+- 32 hours of video content, 45 hours of total study including quizzes and exam preparation; monthly live webinars
+What our agent must learn from it: The professional, certified route to the heat-and-moisture skills — how U-values, thermal-bridge mitigation and airtightness are designed, modelled (PHPP) and delivered on real projects, not just in theory. Paid, so use as the advanced paid option, not the first stop.
+
+================================================================
+R6
+Course / Paper / Book Name: Course "Certified Passive House Designer / Consultant" (course description)
+Type: Course
+Platform / Publisher: Passive House Institute (passivehouse.com)
+Link: https://passivehouse.com/media/training/Kursbeschreibung_Planerkurs-EN.pdf
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the PDF live (crawled 17 days before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: U-values and thermal transmittance; Thermal bridging — psi-values, junctions; Condensation and moisture — interstitial and surface; Airtightness and infiltration
+What it teaches (5 bullets, from the resource's own page/text only):
+- E-learning giving an overview of the Passive House Standard, plus building physics topics such as heat and moisture
+- The basics of the opaque and transparent elements of the building envelope, thermal bridges and air tightness
+- Module 1: physical basics such as thermal conduction, moisture protection and thermal comfort in different climate zones, plus calculations of U-values, psi-values and fRsi-values
+- Thermal bridges and their effects, and products, materials, constructions and connection details suitable for passive houses, explained with numerous examples
+- Air tightness: the effects of a lack of airtightness, planning principles and example details for airtight constructions, plus a practical exercise on airtightness measurement and thermography
+What our agent must learn from it: The official Passive House Institute syllabus itself — U-value and psi-value calculation, moisture protection, thermal comfort, and airtightness detailing and measurement. Use it as the authoritative reference for what a certified designer is expected to know.
+
+================================================================
+R7
+Course / Paper / Book Name: Approved Document L: Conservation of fuel and power (Volume 1: Dwellings; Volume 2: Buildings other than dwellings, 2021 edition)
+Type: Book (official guidance document)
+Platform / Publisher: UK Government — Ministry of Housing, Communities and Local Government (gov.uk, Approved Documents collection)
+Link: https://www.gov.uk/government/collections/approved-documents
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the gov.uk Approved Documents collection page live (crawled 4 hours before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: U-values and thermal transmittance; Thermal bridging — psi-values, junctions; Airtightness and infiltration; Insulation — continuity and placement
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed (the fetcher was rate-limited and the search-index copy of the collection page lists the documents but does not reproduce Approved Document L's text; no bullets invented).
+What our agent must learn from it: Approved Document L is the official guidance for conservation of fuel and power in England — the document that sets the limiting U-values, the thermal-bridging (junction) requirements, the insulation-continuity expectations and the air-permeability limits the agent's advice must respect. Read the full document from the gov.uk collection link before using its numbers.
+
+================================================================
+R8
+Course / Paper / Book Name: Approved Document O: Overheating (2021 edition for England)
+Type: Book (official guidance document)
+Platform / Publisher: UK Government — assets.publishing.service.gov.uk (gov.uk)
+Link: https://assets.publishing.service.gov.uk/media/6218c5aad3bf7f4f0b29b624/ADO.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the PDF live (crawled 13 days before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: Solar gain and overheating — g-value and shading
+What it teaches (5 bullets, from the resource's own page/text only):
+- This approved document supports Part O of Schedule 1 to the Building Regulations 2010; Requirement O1 is overheating mitigation
+- It takes effect on 15 June 2022 for use in England, with transitional arrangements in Circular Letter 01/2021
+- Approved documents are approved by the Secretary of State and give practical guidance on common building situations about how to meet the requirements of the Building Regulations 2010
+- Appendix C maps overheating risk at postcode area level (high risk / moderate risk), including the high-risk part of London
+- Appendix D covers calculating equivalent area; the free areas in Section 1 of the document are geometric open areas
+What our agent must learn from it: The official Part O rules the agent must apply — which dwellings are covered, how overheating risk is categorised by location, and the simplified-method route (limiting solar gains and providing free area to remove excess heat). Read the document's sections on limiting solar gains for the g-value and shading requirements.
+
+================================================================
+R9
+Course / Paper / Book Name: Approved Document E: Resistance to the passage of sound
+Type: Book (official guidance document)
+Platform / Publisher: UK Government — assets.publishing.service.gov.uk (gov.uk)
+Link: https://assets.publishing.service.gov.uk/media/5a809c4fe5274a2e87dbacb9/ADE_LOCKED.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy lists this exact PDF as the current Approved Document E (published 16 Oct 2015). NOT dead.
+Covers these Phase 1 skills: Acoustics in buildings — sound insulation Part E, reverberation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed (the fetcher was rate-limited and the search-index copy lists the document but does not reproduce Approved Document E's text; no bullets invented).
+What our agent must learn from it: Approved Document E is the official guidance for resistance to the passage of sound (Part E) in England — the document that sets the sound-insulation performance requirements between dwellings and the reverberation guidance the agent's advice must respect. Read the full document from the link before using its numbers.
+
+================================================================
+R10
+Course / Paper / Book Name: Building standards technical handbooks: domestic buildings — Section 3.15 Condensation
+Type: Paper (official guidance)
+Platform / Publisher: Scottish Government (gov.scot)
+Link: https://www.gov.scot/publications/building-standards-2017-domestic/3-environment/315-condensation/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the gov.scot guidance page live (crawled 9 days before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: Condensation and moisture — interstitial and surface
+What it teaches (5 bullets, from the resource's own page/text only):
+- Standard 3.15: every building must be designed and constructed in such a way that there will not be a threat to the building or the health of the occupants as a result of moisture caused by surface or interstitial condensation
+- Condensation occurs when water vapour condenses on exposed building surfaces (surface condensation, where it supports mould growth) or within building elements (interstitial condensation)
+- Condensation is governed by complex interrelationships between heating, ventilation, moisture production, building layout and properties of materials
+- Condensation can affect thermal insulation materials, as the measured thermal performance reduces with increased moisture content
+- The guidance in BS 5250 (Code of Practice for the control of condensation in buildings) helps prevent both interstitial and surface condensation; cold, level-deck roofs should be avoided because interstitial condensation is likely and its effect on the structure and insulation can be severe
+What our agent must learn from it: The two kinds of condensation, what drives them (heating, ventilation, moisture production, layout, materials), that wet insulation loses performance, and that the fix is a balance of thermal and vapour properties, heat input and ventilation — plus BS 5250 as the reference standard.
+
+================================================================
+R11
+Course / Paper / Book Name: Architectural Acoustics (NPTEL / SWAYAM, Indian Institute of Technology Kharagpur)
+Type: Course
+Platform / Publisher: NPTEL / SWAYAM, via Class Central (Indian Institute of Technology, Kharagpur)
+Link: https://www.classcentral.com/course/swayam-architectural-acoustics-13902
+Price: Free (listed as 0 USD)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the Class Central course page live (crawled 10 days before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: Acoustics in buildings — sound insulation Part E, reverberation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Week 1: introduction to architectural acoustics and building physics — characteristic and measurement of sound, frequency, intensity, loudness
+- Week 2: room acoustics and reverberation — behaviour of sound in an enclosed space, concept of reverberation and reverberation time
+- Week 3: sound absorption — acoustical materials (tiles, fibreboard, resonator absorption units, carpets, acoustical plaster), their use and selection criteria
+- Week 7: air- and structure-borne sound propagation — sound transmission through walls and partitions, and impact noise
+- Week 8: environmental acoustics — types and measurement of noise, and reduction of noise by town and regional planning considerations
+What our agent must learn from it: The physics of sound in rooms — reverberation and reverberation time, absorption and which materials provide it, and airborne vs structure-borne transmission through walls and floors — the knowledge behind Part E sound-insulation and reverberation advice.
+
+================================================================
+R12
+Course / Paper / Book Name: High-Thermal-Mass Construction (Building America Solution Center resource guide)
+Type: Paper (resource guide)
+Platform / Publisher: U.S. Department of Energy — Building America Solution Center / Pacific Northwest National Laboratory (basc.pnnl.gov)
+Link: https://basc.pnnl.gov/resource-guides/high-thermal-mass-construction
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the guide page live (crawled 2 days before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: Thermal mass and comfort
+What it teaches (5 bullets, from the resource's own page/text only):
+- Thermal mass, also known as heat capacity, is the ability of a material to store heat — the higher the thermal mass, the higher its ability to store heat; masonry materials tend to have high thermal mass
+- Thermal mass construction can stabilise internal temperatures by creating a heat sink that provides a time-lag in the transfer of heat between inside and outside and a damping effect on indoor temperature swings
+- For thermal mass to be effective in dampening interior temperatures it should be distributed over a large area throughout the house, and the large area of mass must be exposed to the indoor air
+- A concrete wall that is insulated on the inside will not aid a passive solar heating or a night-flush cooling strategy
+- Combined with passive heating and cooling strategies like building orientation, insulation, appropriate glazing, shading and reflective surface materials, high-mass construction can help regulate indoor temperatures during extreme heat, extreme cold and power outages
+What our agent must learn from it: That thermal mass stores and slowly releases heat, smoothing temperature swings — but only if it is widespread, exposed to indoor air (not insulated on the inside), and combined with ventilation, shading and orientation. Mass is not a substitute for insulation.
+
+================================================================
+R13
+Course / Paper / Book Name: Principles of Building Acoustics (Saint-Gobain Design Academy webinar)
+Type: Course
+Platform / Publisher: Saint-Gobain UK Ltd / British Gypsum (britishgypsum.arlo.co)
+Link: https://britishgypsum.arlo.co/w/courses/290-principles-of-building-acoustics
+Price: Free
+Level: Beginner (introductory webinar, as listed)
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit during verification; search-index copy shows the webinar page live (crawled 7 days before 2026-12-03). NOT dead.
+Covers these Phase 1 skills: Acoustics in buildings — sound insulation Part E, reverberation
+What it teaches (5 bullets, from the resource's own page/text only):
+- A free one-hour introductory webinar for construction professionals, with a CPD certificate on attendance and completion
+- An overview of the fundamentals of building acoustics, helping professionals understand how sound behaves within buildings and the impact of good and poor acoustic design on occupant comfort
+- Common noise sources, methods of controlling sound transmission, and the principles of sound absorption and insulation
+- How airborne sound travels through building elements and how drylining systems can be used to achieve acoustic performance requirements
+- The key differences between laboratory test results and real-world on-site performance
+What our agent must learn from it: The beginner-friendly, UK-practice version of building acoustics — sound behaviour, absorption vs insulation, airborne transmission, and why lab results differ from site results — a good first step before the deeper NPTEL course (R11) and Approved Document E (R9).
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 9 skills have at least one resource)
+
+COVERAGE — ALL 9 SKILLS:
+1. U-values and thermal transmittance — COVERED (R1, R3, R5, R6, R7)
+2. Thermal bridging — psi-values, junctions — COVERED (R3, R5, R6, R7)
+3. Condensation and moisture — interstitial and surface — COVERED (R3, R4, R6, R10)
+4. Airtightness and infiltration — COVERED (R3, R4, R5, R6, R7)
+5. Insulation — continuity and placement — COVERED (R3, R5, R7)
+6. Daylight — window size and orientation — COVERED (R1, R2)
+7. Solar gain and overheating — g-value and shading — COVERED (R1, R2, R8)
+8. Acoustics in buildings — sound insulation Part E, reverberation — COVERED (R1, R9, R11, R13)
+9. Thermal mass and comfort — COVERED (R1, R12)
+
+TALLY:
+- Skills covered: 9 / 9
+- Resources found: 13
+- Unique links: 13
+- Link check (text fetcher): FOUND 0 / NOT FOUND 0 / UNCONFIRMED 13 (all 13 blocked by the fetcher's 429 rate limit at verification time; none were found dead, and search-index copies showed all 13 pages live within the last 24 days)
+- Skills with no resource: none
+
+ALL LINKS (one per line):
+https://ocw.mit.edu/courses/4-401-environmental-technologies-in-buildings-fall-2018/pages/syllabus/
+https://ocw.mit.edu/courses/4-430-daylighting-spring-2012/pages/syllabus/
+https://www.hsmuniversity.org/us/course/con-111-construction-materials-and-methods-ii/lesson-6-building-envelope-science-heat-air-and-moisture
+https://www.passivhaustrust.org.uk/UserFiles/File/Technical Papers/BRE_Passivhaus_Airtightness_Guide.pdf
+https://learn.mosartgroup.com/course/cphd-course
+https://passivehouse.com/media/training/Kursbeschreibung_Planerkurs-EN.pdf
+https://www.gov.uk/government/collections/approved-documents
+https://assets.publishing.service.gov.uk/media/6218c5aad3bf7f4f0b29b624/ADO.pdf
+https://assets.publishing.service.gov.uk/media/5a809c4fe5274a2e87dbacb9/ADE_LOCKED.pdf
+https://www.gov.scot/publications/building-standards-2017-domestic/3-environment/315-condensation/
+https://www.classcentral.com/course/swayam-architectural-acoustics-13902
+https://basc.pnnl.gov/resource-guides/high-thermal-mass-construction
+https://britishgypsum.arlo.co/w/courses/290-principles-of-building-acoustics

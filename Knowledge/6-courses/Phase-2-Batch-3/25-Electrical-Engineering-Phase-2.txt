@@ -1,0 +1,341 @@
+25. ELECTRICAL ENGINEERING — PHASE 2, BATCH 3
+Design for You — Prompt 6
+Research date: 2026-12-03
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 25. Electrical Engineering"
+Skill count check: EXACTLY 15 skills found in the map, as expected. No discrepancy.
+File 05 is DEAD — not used as a source list. No Meta AI used.
+Research question used, once per skill group: "Find the best real, legal, official courses / papers / books for [Electrical Engineering - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+
+METHOD AND LIMITS (read first)
+- The IET publications page and the IET Shop category page were opened and read successfully with the text fetcher on 2026-12-03. All nine IET books below link to that one verified IET publications page, which lists each title with a buy link to the IET Shop. Prices were NOT shown on the fetched IET pages, so every IET book is recorded as "Price not listed on page" — no price was guessed.
+- Browser rate limiting (HTTP 429) hit during this pass: the three City & Guilds 2382 course pages could NOT be re-opened, so they are marked UNCONFIRMED — blocked to fetcher, NOT dead. Their prices and details below come from the providers' own pages as returned by search results.
+- Because of the same rate limit, the gov.uk Approved Document P / R / S landing pages could NOT be verified in this pass, so no gov.uk link is listed. Part P, Part R and Part S are therefore covered only through the IET books that cover the Building Regulations (see below), and a live-browser follow-up is recommended to add the official gov.uk Approved Document links. The dedicated IET Code of Practice for Electric Vehicle Charging Equipment Installation was likewise not verified in this pass and is NOT listed.
+- All "What it teaches" bullets come only from the resource's own page text as fetched or returned by search. Where the listing page text was thin, bullets state only what the page itself confirms.
+
+THE 15 PHASE 1 SKILLS
+Supply and distribution:
+1. Supply and earthing arrangements — TN-C-S / TN-S / TT
+2. Consumer units — non-combustible, RCD / RCBO
+3. Circuits — ring / radial, lighting circuits
+4. Load calculation and diversity
+5. Cable sizing, routing and protection
+Sockets, lighting and data:
+6. Sockets and outlets — placement by room and use
+7. Lighting circuits and controls
+8. Data, telecoms and broadband — Part R
+9. Smart home electrics
+Safety and compliance:
+10. BS 7671 Wiring Regulations (18th Edition, as amended)
+11. Part P — notifiable work and competent person
+12. Earthing and bonding, RCD protection
+13. Bathroom and special locations — zones
+14. EV charging — Part S
+15. Surge and fire protection — AFDD / SPD
+
+================================================================
+RESOURCE 1
+================================================================
+Course / Paper / Book Name: BS 7671:2018+A4:2026, IET Wiring Regulations 18th Edition, Requirements for Electrical Installations (the Orange Book)
+Type: Book
+Platform / Publisher: IET / BSI (Institution of Engineering and Technology, co-published with the British Standards Institution)
+Link: https://electrical.theiet.org/guidance-and-codes-of-practice/publications-by-category/amendment-42026-to-bs-76712018-iet-wiring-regulations/bs-7671-and-guidance/
+Price: Price not listed on page
+Level: Level not stated — professional standard / Advanced
+Link check (text fetcher): FOUND — IET publications page opened and read 2026-12-03; it lists this title as available and describes it as the national standard.
+Covers these Phase 1 skills:
+- BS 7671 Wiring Regulations (18th Edition, as amended)
+- Supply and earthing arrangements — TN-C-S / TN-S / TT
+- Consumer units — non-combustible, RCD / RCBO
+- Circuits — ring / radial, lighting circuits
+- Cable sizing, routing and protection
+- Earthing and bonding, RCD protection
+- Bathroom and special locations — zones
+- EV charging — Part S
+- Surge and fire protection — AFDD / SPD
+What it teaches (5 bullets, from the resource's own page/text only):
+- The national standard for electrical installations in the UK, for domestic, commercial and industrial settings.
+- The essential standard for all those concerned with the design, installation, certification and maintenance of electrical installations.
+- Amendment 4:2026 is a major update to BS 7671:2018, the IET Wiring Regulations, Eighteenth Edition.
+- The IET co-publishes BS 7671 with the British Standards Institution (BSI) and is the authority on electrical installation.
+- The transition period for BS 7671:2018+A2:2022 ended on 15 October 2026, so Amendment 2 is obsolete and BS 7671:2018+A4:2026 is the current edition to use.
+What our agent must learn from it: This is the single authoritative source for almost every skill in this category — the agent must treat BS 7671:2018+A4:2026 as the current rulebook for supply and earthing types, consumer units, circuits, cable sizing, RCD protection, special locations, EV charging and surge/fire protection, and must always check the current amendment before relying on an older edition.
+
+================================================================
+RESOURCE 2
+================================================================
+Course / Paper / Book Name: On-Site Guide (BS 7671:2018+A4:2026), 9th Edition
+Type: Book
+Platform / Publisher: IET (Institution of Engineering and Technology)
+Link: https://electrical.theiet.org/guidance-and-codes-of-practice/publications-by-category/amendment-42026-to-bs-76712018-iet-wiring-regulations/bs-7671-and-guidance/
+Price: Price not listed on page
+Level: Level not stated — aimed at the competent installer
+Link check (text fetcher): FOUND — IET publications page opened and read 2026-12-03; it lists this title, and the IET Shop category page shows it in stock.
+Covers these Phase 1 skills:
+- Consumer units — non-combustible, RCD / RCBO
+- Circuits — ring / radial, lighting circuits
+- Sockets and outlets — placement by room and use
+- Lighting circuits and controls
+- Cable sizing, routing and protection
+What it teaches (5 bullets, from the resource's own page/text only):
+- An essential guide to BS 7671, updated to include all four amendments to the 18th Edition and aligned with BS 7671:2018+A4:2026.
+- Enables the competent installer to deal with installations (up to 100 A, 3-phase).
+- Provides essential information in a convenient, easy-to-use format.
+- Incorporates the extensive changes to BS 7671, making it a vital guide for keeping up to date.
+- Listed as in stock on the IET Shop electrical regulations category page.
+What our agent must learn from it: This is the practical, on-site companion to BS 7671 — the agent must use it for the day-to-day installation-level answers on consumer units, ring/radial and lighting circuits, socket and lighting layout, and cable sizing, rather than quoting the full regulation text for every practical question.
+
+================================================================
+RESOURCE 3
+================================================================
+Course / Paper / Book Name: Electrical Installation Design Guide, 6th Edition — Calculations for Electricians and Designers
+Type: Book
+Platform / Publisher: IET (Institution of Engineering and Technology)
+Link: https://electrical.theiet.org/guidance-and-codes-of-practice/publications-by-category/amendment-42026-to-bs-76712018-iet-wiring-regulations/bs-7671-and-guidance/
+Price: Price not listed on page
+Level: Level not stated — for designers, apprentices and trainees carrying out calculations
+Link check (text fetcher): FOUND — IET publications page opened and read 2026-12-03; it lists this title with its description.
+Covers these Phase 1 skills:
+- Load calculation and diversity
+- Cable sizing, routing and protection
+What it teaches (5 bullets, from the resource's own page/text only):
+- Provides step-by-step guidance on the design of electrical installations.
+- Covers calculations for electricians and designers.
+- Useful to all persons designing electrical installations.
+- Also useful for apprentices and trainees carrying out the calculations necessary for a basic installation.
+- Fully updated to BS 7671:2018+A4:2026.
+What our agent must learn from it: This is the calculation source for the two design skills — the agent must learn load calculation with diversity (not adding every appliance at full power) and cable sizing by load, length and installation method from its step-by-step method, and must verify results before use as the Phase 1 map requires.
+
+================================================================
+RESOURCE 4
+================================================================
+Course / Paper / Book Name: Guidance Note 8: Earthing & Bonding, 6th Edition
+Type: Book
+Platform / Publisher: IET (Institution of Engineering and Technology)
+Link: https://electrical.theiet.org/guidance-and-codes-of-practice/publications-by-category/amendment-42026-to-bs-76712018-iet-wiring-regulations/bs-7671-and-guidance/
+Price: Price not listed on page
+Level: Level not stated — for specifiers, designers, installers and verifiers
+Link check (text fetcher): FOUND — IET publications page opened and read 2026-12-03; it lists this title with its description, and the IET Shop page shows it in stock.
+Covers these Phase 1 skills:
+- Supply and earthing arrangements — TN-C-S / TN-S / TT
+- Earthing and bonding, RCD protection
+What it teaches (5 bullets, from the resource's own page/text only):
+- Provides guidance for all generally applied methods of protection against electric shock in BS 7671.
+- Includes key information from BS 7430 Code of Practice for Earthing.
+- Covers key guidance for all involved with specifying, designing, installing or verifying electrical installations.
+- Fully updated to BS 7671:2018+A4:2026.
+- Listed as in stock on the IET Shop electrical regulations category page.
+What our agent must learn from it: This is the specialist source for earthing — the agent must learn the TN-C-S (PME), TN-S and TT arrangements, when each applies, and how earthing and bonding provide the core shock protection, because the earthing type changes the whole protection design.
+
+================================================================
+RESOURCE 5
+================================================================
+Course / Paper / Book Name: Guidance Note 5: Protection Against Electric Shock, 10th Edition
+Type: Book
+Platform / Publisher: IET (Institution of Engineering and Technology)
+Link: https://electrical.theiet.org/guidance-and-codes-of-practice/publications-by-category/amendment-42026-to-bs-76712018-iet-wiring-regulations/bs-7671-and-guidance/
+Price: Price not listed on page
+Level: Level not stated — for specifiers, designers, contractors and inspectors
+Link check (text fetcher): FOUND — IET publications page opened and read 2026-12-03; it lists this title with its description.
+Covers these Phase 1 skills:
+- Earthing and bonding, RCD protection
+What it teaches (5 bullets, from the resource's own page/text only):
+- Provides a core element of safety for specifiers, designers, contractors and inspectors.
+- Includes clear guidance on how to apply the safety requirements of BS 7671 concerning electric shock.
+- Fully updated to BS 7671:2018+A4:2026.
+- Part of the IET Guidance Notes series supporting BS 7671.
+- Listed on the IET's BS 7671 and guidance publications page.
+What our agent must learn from it: This is the shock-protection companion to Guidance Note 8 — the agent must learn how earthing, bonding and 30 mA RCD protection work together as the core shock protections and why most domestic circuits now need RCD cover.
+
+================================================================
+RESOURCE 6
+================================================================
+Course / Paper / Book Name: Guidance Note 7: Special Locations, 8th Edition
+Type: Book
+Platform / Publisher: IET (Institution of Engineering and Technology)
+Link: https://electrical.theiet.org/guidance-and-codes-of-practice/publications-by-category/amendment-42026-to-bs-76712018-iet-wiring-regulations/bs-7671-and-guidance/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — IET publications page opened and read 2026-12-03; it lists this title with its description.
+Covers these Phase 1 skills:
+- Bathroom and special locations — zones
+What it teaches (5 bullets, from the resource's own page/text only):
+- Provides a comprehensive guide to the various special locations and installations.
+- Covers the additional measures required to comply with BS 7671 in special locations.
+- Fully updated to BS 7671:2018+A4:2026.
+- Part of the IET Guidance Notes series supporting BS 7671.
+- Listed on the IET's BS 7671 and guidance publications page.
+What our agent must learn from it: This is the specialist source for bathroom zones — the agent must learn which equipment and sockets are allowed in each bathroom zone and that bathrooms are special locations with extra requirements, not ordinary rooms.
+
+================================================================
+RESOURCE 7
+================================================================
+Course / Paper / Book Name: Guidance Note 4: Protection Against Fire, 10th Edition
+Type: Book
+Platform / Publisher: IET (Institution of Engineering and Technology)
+Link: https://electrical.theiet.org/guidance-and-codes-of-practice/publications-by-category/amendment-42026-to-bs-76712018-iet-wiring-regulations/bs-7671-and-guidance/
+Price: Price not listed on page
+Level: Level not stated — for everyone involved with fire safety in electrical installations
+Link check (text fetcher): FOUND — IET publications page opened and read 2026-12-03; it lists this title with its description, and the IET Shop page shows it in stock.
+Covers these Phase 1 skills:
+- Surge and fire protection — AFDD / SPD
+What it teaches (5 bullets, from the resource's own page/text only):
+- A vital guide to an important safety aspect of working with electricity.
+- Aimed at everyone involved with fire safety in electrical installations, including consulting engineers, electrical installers, inspectors, maintenance electricians and technicians.
+- Fully updated to BS 7671:2018+A4:2026.
+- Part of the IET Guidance Notes series supporting BS 7671.
+- Listed as in stock on the IET Shop electrical regulations category page.
+What our agent must learn from it: This is the fire-protection companion to BS 7671 — the agent must learn how electrical installations contribute to fire risk and how surge protection and arc-fault detection fit into protection design, and must verify the current BS 7671 amendment position on AFDD/SPD before use, as the Phase 1 map requires.
+
+================================================================
+RESOURCE 8
+================================================================
+Course / Paper / Book Name: Guidance Note 1: Selection & Erection, 10th Edition
+Type: Book
+Platform / Publisher: IET (Institution of Engineering and Technology)
+Link: https://electrical.theiet.org/guidance-and-codes-of-practice/publications-by-category/amendment-42026-to-bs-76712018-iet-wiring-regulations/bs-7671-and-guidance/
+Price: Price not listed on page
+Level: Level not stated — for specifiers, installers and those inspecting and testing installations
+Link check (text fetcher): FOUND — IET publications page opened and read 2026-12-03; it lists this title with its description, and the IET Shop page shows it in stock.
+Covers these Phase 1 skills:
+- Cable sizing, routing and protection
+- Circuits — ring / radial, lighting circuits
+What it teaches (5 bullets, from the resource's own page/text only):
+- A fundamental guide for specifiers, installers and those inspecting and testing installations.
+- Contains clear guidance on how to apply the relevant sections of BS 7671.
+- Fully updated to BS 7671:2018+A4:2026.
+- Part of the IET Guidance Notes series supporting BS 7671.
+- Listed as in stock on the IET Shop electrical regulations category page.
+What our agent must learn from it: This is the selection-and-erection companion to BS 7671 — the agent must learn how cable size, route and protection are chosen for each circuit type, and that cables buried in walls need RCD protection, following BS 7671 selection rules rather than rules of thumb.
+
+================================================================
+RESOURCE 9
+================================================================
+Course / Paper / Book Name: Electrician's Guide to the Building Regulations, 7th Edition
+Type: Book
+Platform / Publisher: IET (Institution of Engineering and Technology)
+Link: https://electrical.theiet.org/guidance-and-codes-of-practice/publications-by-category/amendment-42026-to-bs-76712018-iet-wiring-regulations/bs-7671-and-guidance/
+Price: Price not listed on page
+Level: Level not stated — for electricians working to the Building Regulations
+Link check (text fetcher): FOUND — IET publications page opened and read 2026-12-03; it lists this title with its description.
+Covers these Phase 1 skills:
+- Part P — notifiable work and competent person
+- Consumer units — non-combustible, RCD / RCBO
+- EV charging — Part S
+- Bathroom and special locations — zones
+What it teaches (5 bullets, from the resource's own page/text only):
+- Includes the latest guidance relating to competent person schemes and third-party certification.
+- Covers relevant parts of the Building Regulations, including Fire Safety, Ventilation and Conservation of Energy.
+- Fully updated to BS 7671:2018+A4:2026, including updates to Legislation.
+- Includes updates on protected escape routes and wiring systems where particular risks of fire exist.
+- Includes updates on SPDs for the DC side of Solar PV installations.
+What our agent must learn from it: This is the Building Regulations bridge for electricians — the agent must learn which electrical work is notifiable under Part P, how competent-person self-certification works, and how the Building Regulations (including EV charging infrastructure and fire/escape provisions) constrain electrical design in homes. NOTE: the gov.uk Approved Document P / S pages themselves were not verified in this pass (browser rate limit) — add them by live-browser follow-up.
+
+================================================================
+RESOURCE 10
+================================================================
+Course / Paper / Book Name: 18th Edition Wiring Regulations Course — City & Guilds 2382-26 (BS 7671:2018+A4:2026)
+Type: Course
+Platform / Publisher: MJ Electrical Training (City & Guilds Approved Centre, Exeter)
+Link: https://mjelectricaltraining.co.uk/18th-edition-course-exeter/
+Price: Paid — £288.00 inc VAT, course and exam fee included (as listed on the provider's page in search results; page itself could not be re-opened — see link check)
+Level: Advanced — aimed at practising electricians and allied professionals; no fixed start dates, self-paced
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit when opening the page); NOT dead. Details below are from the provider's own page as returned by search.
+Covers these Phase 1 skills:
+- BS 7671 Wiring Regulations (18th Edition, as amended)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The City & Guilds 2382-26 qualification proves knowledge of BS 7671:2018+A4:2026.
+- Delivered 100% online, self-paced, with an estimated 30–40 hours of study.
+- The exam is open-book, 2 hours, multiple-choice, with home-based (webcam-invigilated) or centre-based options.
+- Weekly exams are run at centres in Exeter, Plymouth, Taunton and Bristol.
+- The £288.00 inc VAT price covers course materials and exam fee combined, with no additional charges stated.
+What our agent must learn from it: This is the assessed route to BS 7671 competence — the agent must learn the full structure of the current Wiring Regulations (Amendment 4, April 2026) well enough to navigate and apply them, and must know that older certificates (e.g. 2382-22) do not cover Amendment 4.
+
+================================================================
+RESOURCE 11
+================================================================
+Course / Paper / Book Name: 18th Edition Wiring Regulations — City & Guilds (C&G 2382:22) — Nescot (North East Surrey College of Technology)
+Type: Course
+Platform / Publisher: Nescot — North East Surrey College of Technology (further education college)
+Link: https://www.nescot.ac.uk/courses/electrical-iet-wiring-regulations-18th-edition-city-guilds-full-course-part-time-day/
+Price: Paid — £445 full cost fees for 2026/27 entry (as listed on the college's page in search results; page itself could not be re-opened — see link check). Overseas fees also £445.
+Level: Advanced — primarily aimed at practising electricians and allied professionals (surveyors, consultants, other trades); approved for candidates aged 16+
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit when opening the page); NOT dead. Details below are from the college's own page as returned by search.
+Covers these Phase 1 skills:
+- BS 7671 Wiring Regulations (18th Edition, as amended)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Ensures the learner is up to date with the latest industry regulation on wiring and the safe installation of electrical equipment and systems.
+- Covers the 18th Edition of the IET Wiring Regulations, including the April 2026 Amendment 4 (2026) to BS 7671:2018.
+- Assessment is a 60-question multiple-choice online exam, duration 2 hours, pass mark 60%; online exam re-sit fee £60 if required.
+- Duration 3 days (8.30am to 5.30pm), with multiple start dates from September 2026; course code P9169.
+- The IET Wiring Regulations 18th Edition BS 7671:2018 book is essential for the course and exam; courses from April 2026 onwards require the new book BS 7671:2018+A4:2026.
+What our agent must learn from it: This is a classroom alternative to the online 2382 route — the agent must learn the same current BS 7671 content, and must note that the BS 7671 book itself is essential and is not included in the course fee.
+
+================================================================
+RESOURCE 12
+================================================================
+Course / Paper / Book Name: City & Guilds 2382-22 — 18th Edition (PSS Training)
+Type: Course
+Platform / Publisher: PSS Training
+Link: https://psstraining.co.uk/courses/city-guilds-2382-22-18th-edition
+Price: Paid — from £425 + VAT, open classroom courses UK wide (as listed on the provider's page in search results; page itself could not be re-opened — see link check). Price includes certification and examination fees, but NOT the BS 7671:2018 book.
+Level: Advanced — suitable for anyone involved in electrical installation and design (domestic, industrial or commercial); prior knowledge of electrical theory expected
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit when opening the page); NOT dead. Details below are from the provider's own page as returned by search.
+Covers these Phase 1 skills:
+- BS 7671 Wiring Regulations (18th Edition, as amended)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Run over 3 days, the course teaches how to design and install to the latest regulations.
+- Level 3 Award in the Requirements for Electrical Installations, BS 7671 (2018) incorporating Amendment 1:2020 and Amendment 2:2022.
+- Covers scope, object and fundamental principles of BS 7671; general characteristics of installations; protection for safety; selection and erection of equipment and wiring systems; and special installations.
+- Assessed by a 60-question multiple-choice open-book exam taken online via City & Guilds' exam portal; the BS 7671 book may be taken into the exam if not annotated.
+- City & Guilds 2382 is widely recognised throughout the electrical industry as an essential qualification, with a digital certificate on successful completion.
+What our agent must learn from it: WARNING — this listing is for 2382-22 covering Amendments 1 and 2 only, so it is now SUPERSEDED by the Amendment 4 (2382-26) courses above; the agent must learn from it only the enduring structure of BS 7671 (scope, protection for safety, selection and erection, special locations) and must NOT treat its amendment position as current. Included only as a third course option with this warning, not as a current-regulation source.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND
+================================================================
+- Data, telecoms and broadband — Part R
+  Reason: no verified official resource found in this pass. The gov.uk Approved Document R page could not be verified because browser access was rate-limited (HTTP 429) during this pass; the IET Electrician's Guide to the Building Regulations (Resource 9) covers "relevant parts of the Building Regulations" but its verified description does not name Part R. Recommend a live-browser follow-up to add the official gov.uk Approved Document R link.
+- Smart home electrics
+  Reason: no verified official resource found in this pass. No dedicated smart-home electrics course or official guide (e.g. KNX Association training, CEDIA, or IET smart-home guidance) was verified with a working link during this pass, and no link was guessed. Recommend a fresh search for KNX / CEDIA official training pages by live browser.
+
+================================================================
+COVERAGE — ALL 15 SKILLS
+================================================================
+1. Supply and earthing arrangements — TN-C-S / TN-S / TT — COVERED (Resources 1, 4)
+2. Consumer units — non-combustible, RCD / RCBO — COVERED (Resources 1, 2, 9)
+3. Circuits — ring / radial, lighting circuits — COVERED (Resources 1, 2, 8)
+4. Load calculation and diversity — COVERED (Resource 3)
+5. Cable sizing, routing and protection — COVERED (Resources 1, 2, 3, 8)
+6. Sockets and outlets — placement by room and use — COVERED (Resource 2)
+7. Lighting circuits and controls — COVERED (Resource 2)
+8. Data, telecoms and broadband — Part R — NO RESOURCE FOUND
+9. Smart home electrics — NO RESOURCE FOUND
+10. BS 7671 Wiring Regulations (18th Edition, as amended) — COVERED (Resources 1, 10, 11, 12)
+11. Part P — notifiable work and competent person — COVERED (Resource 9; gov.uk Approved Document P link still to be added by live-browser follow-up)
+12. Earthing and bonding, RCD protection — COVERED (Resources 1, 4, 5)
+13. Bathroom and special locations — zones — COVERED (Resources 1, 6, 9)
+14. EV charging — Part S — COVERED (Resources 1, 9; dedicated IET Code of Practice for EV Charging Equipment Installation link still to be added by live-browser follow-up)
+15. Surge and fire protection — AFDD / SPD — COVERED (Resources 1, 7)
+
+Coverage: 13 of 15 skills covered; 2 with no resource found.
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://electrical.theiet.org/guidance-and-codes-of-practice/publications-by-category/amendment-42026-to-bs-76712018-iet-wiring-regulations/bs-7671-and-guidance/
+https://mjelectricaltraining.co.uk/18th-edition-course-exeter/
+https://www.nescot.ac.uk/courses/electrical-iet-wiring-regulations-18th-edition-city-guilds-full-course-part-time-day/
+https://psstraining.co.uk/courses/city-guilds-2382-22-18th-edition
+
+================================================================
+TALLY
+================================================================
+Resources found: 12 (9 IET books, 3 City & Guilds 2382 courses)
+Unique links: 4
+Link check (text fetcher): FOUND 9 / NOT FOUND 0 / UNCONFIRMED 3
+- FOUND 9: the nine IET books, all via the one verified IET publications page (opened and read 2026-12-03).
+- UNCONFIRMED 3: the three 2382 course pages (MJ Electrical Training, Nescot, PSS Training) — blocked by HTTP 429 rate limiting when opening; NOT dead.
+- NOT FOUND 0.
+Skills covered: 13 / 15
+Skills with no resource found: Data, telecoms and broadband — Part R; Smart home electrics.
+Follow-up recommended (live browser, not text fetcher): verify the three UNCONFIRMED course pages; add official gov.uk Approved Document P, R and S links; add the IET Code of Practice for Electric Vehicle Charging Equipment Installation; search KNX Association / CEDIA official training for the smart-home skill; confirm current IET Shop prices for the nine books (prices were not shown on the fetched pages).

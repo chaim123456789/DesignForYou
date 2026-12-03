@@ -1,0 +1,291 @@
+33 KITCHENS — PHASE 2 BATCH 2
+Design for You — Prompt 6, Phase 2, Batch 2 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Date: 2026-12-03
+File 05 is DEAD and was NOT used as a source list. No Meta AI used.
+
+PHASE 1 SKILL COUNT CHECK
+- Rows extracted under "## 33. Kitchens" in the source map: exactly 12 skills. Count verified.
+- Subcategories: Layout & Workflow (3), Ergonomics & Dimensions (2), Appliances & Services (2),
+  Hygiene & Safety (2), Storage & Island (2), Lighting & Materials (1).
+
+THE 12 PHASE 1 SKILLS (exact titles from the map)
+1. Kitchen layout types (single-wall, galley, L, U, island)
+2. Work triangle (sink–hob–fridge) — PRACTICE CONVENTION ONLY
+3. Work zones (prep, cook, wash, store, serve)
+4. Worktop heights and depths
+5. Aisles, clearances and landing space
+6. Appliance specification
+7. Extraction and ventilation
+8. Food hygiene and cross-contamination
+9. Kitchen safety (gas, electric, fire, slips, burns)
+10. Kitchen storage design
+11. Island and peninsula design
+12. Kitchen lighting (task, ambient, under-cabinet)
+
+RESEARCH QUESTION (applied once per subcategory/skill group)
+"Find the best real, legal, official courses / papers / books for [Kitchens - SUBCATEGORY - TITLE]
+in interior design / architecture. Only official provider pages. No pirated downloads, no torrents.
+Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+LINK-CHECK NOTE (honest, read before using the verdicts)
+- The first 3 links were checked with browser.open and returned FOUND.
+- After that the text fetcher returned HTTP 429 (rate limit) on every further attempt, including
+  after a 75-second wait. Per the task rules those links are marked UNCONFIRMED — blocked to
+  fetcher, NOT dead. No UNCONFIRMED link was replaced with a guessed link; all links below are
+  copied verbatim from search results.
+- For UNCONFIRMED resources, the 5 teaching bullets are drawn ONLY from the search-crawled text
+  of the resource's own page (returned by the search tool), never invented. Where the search
+  crawl returned no usable page text, the bullets say so.
+- Two sources that looked like free copies of NKBA books on fliphtml5 / kuchaknig.org were NOT
+  used: they are unauthorised reposts, not official provider pages.
+
+=====================================================================
+
+Course / Paper / Book Name: Kitchen & Bath Professional Program (NKBA eLearning & Certifications)
+Type: Course
+Platform / Publisher: NKBA (National Kitchen & Bath Association) — elearning.nkba.org
+Link: https://elearning.nkba.org/lessons/outline/
+Price: Price not listed on page
+Level: Advanced (professional programme; admission is open to Certified Kitchen & Bath Specialists, pathway to CKBD)
+Link check (text fetcher): FOUND — page opened 2026-12-03; full programme outline readable, including learning outcomes and admission criteria
+Covers these Phase 1 skills: Kitchen layout types (single-wall, galley, L, U, island); Work triangle (sink–hob–fridge); Work zones (prep, cook, wash, store, serve); Aisles, clearances and landing space; Appliance specification; Kitchen storage design; Island and peninsula design; Kitchen safety (gas, electric, fire, slips, burns)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Design and planning of residential kitchens, baths and support spaces, with a focus on cabinetry, accessibility, safety, finishes, equipment and design methods.
+- Solving complex kitchen and bath design problems using the design process and knowledge of principles, theories and applications in analysing user requirements.
+- Producing kitchen and bath design solutions that integrate with available building, environmental and cabinet manufacturing systems, plus prevailing codes and standards.
+- Specifying and applying prevailing standards of use, maintenance, sustainability, regulatory compliance and aesthetics to design solutions and finish materials.
+- Providing professional services to a standard of care that protects the health, safety and welfare of homeowners, with a pathway to the CKBD examination and portfolio evaluation.
+What our agent must learn from it: This is the industry-standard professional programme behind the NKBA planning guidelines, so the agent should treat its approach to layout, clearances, appliance and cabinet planning, safety and codes as the authoritative baseline for kitchen decisions, and use its code-and-standards framing rather than style-led rules of thumb.
+
+Course / Paper / Book Name: Kitchen Planning: Guidelines, Codes, Standards, Edition 2 (NKBA)
+Type: Book
+Platform / Publisher: NKBA / John Wiley & Sons (via Google Play Books)
+Link: https://play.google.com/store/books/details/Kitchen_Planning_Guidelines_Codes_Standards_Editio?id=Dlpfw-9ikKAC&hl=en_IN
+Price: Price not listed on page (Google Play listing shows a free sample; no price confirmed on the page text returned)
+Level: Advanced (professional reference)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Search crawl returned the book's own description text.
+Covers these Phase 1 skills: Kitchen layout types (single-wall, galley, L, U, island); Work triangle (sink–hob–fridge); Work zones (prep, cook, wash, store, serve); Worktop heights and depths; Aisles, clearances and landing space; Kitchen storage design; Kitchen lighting (task, ambient, under-cabinet); Kitchen safety (gas, electric, fire, slips, burns)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Everything a professional needs to design kitchens that are convenient, functional and efficient and meet the needs of today's lifestyles.
+- Based on the NKBA's Kitchen and Bathroom Planning Guidelines and the related Access Standards, presenting best practices developed by the Association's committee through extensive research.
+- Includes the 2012 edition of the NKBA Planning Guidelines with Access Standards and up-to-date applications of the 2012 International Residential Code.
+- New and expanded information on universal design and sustainable design, with new full-colour photographs and illustrations.
+- Special emphasis on client needs, research, and references to industry information throughout.
+What our agent must learn from it: The agent should use this book as the single authoritative source for the numeric kitchen rules in the Phase 1 map (work triangle legs, aisle widths, landing space, counter heights), since those figures come from the NKBA guidelines this book publishes, and it should cite the guideline rather than a blog summary.
+
+Course / Paper / Book Name: Interior Lighting Systems (NKBA eLearning lesson)
+Type: Course
+Platform / Publisher: NKBA (National Kitchen & Bath Association) — elearning.nkba.org
+Link: https://elearning.nkba.org/lessons/interior-lighting-systems/
+Price: Price not listed on page
+Level: Advanced (professional eLearning lesson)
+Link check (text fetcher): FOUND — page opened 2026-12-03; full lesson text readable, including lighting tables for kitchen tasks
+Covers these Phase 1 skills: Kitchen lighting (task, ambient, under-cabinet)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Counter tasks need high brightness, excellent colour rendering and diffused distribution to avoid shadows; cooktop tasks need high brightness, excellent colour rendering and concentrated light.
+- The best location for countertop lighting is below the wall cabinets, with fixtures mounted near the front edge so light falls directly on the work surface with no shadows.
+- A good balance between ambient and task lighting can be had by combining under-cabinet fixtures with fixtures mounted on the ceiling.
+- Colour temperature: warm-light sources are under 3000K, 3000–4000K is neutral, above 4000K is cool; colour rendering is measured by CRI, with 100 (sunlight) the best score.
+- Under-cabinet lighting should be planned near the front edge of the cabinet or shelf for maximum illumination effectiveness, and task lighting should sit between the head and the work plane to avoid shadows.
+What our agent must learn from it: The agent must plan kitchen lighting in layers (ambient + task + accent), put bright diffused task light under the front edge of wall cabinets over worktops, concentrate light on the hob, and choose colour temperature and CRI deliberately — warm ambient for eating, accurate bright light for prep — instead of relying on a single central ceiling fitting.
+
+Course / Paper / Book Name: Kitchen renovation: the basics
+Type: Course
+Platform / Publisher: Darlo Courses (darlo.com)
+Link: https://darlo.com/courses/kitchen-renovation-the-basics
+Price: Free (listed as "free online course")
+Level: Beginner
+Link check (text fetcher): FOUND — page opened 2026-12-03; full course outline and knowledge-check questions readable (Modules 1–6)
+Covers these Phase 1 skills: Kitchen layout types (single-wall, galley, L, U, island); Work triangle (sink–hob–fridge); Worktop heights and depths; Aisles, clearances and landing space; Kitchen storage design; Appliance specification; Kitchen lighting (task, ambient, under-cabinet)
+What it teaches (5 bullets, from the resource's own page/text only):
+- A one-wall kitchen arranges everything along a single wall; it suits small spaces but offers limited counter space and can make movement less efficient in larger kitchens.
+- Minimum clearance between opposing counters is about 36 inches for one cook; wider aisles of 42 to 48 inches are better when multiple people use the kitchen or appliance doors need to open fully.
+- The classic work triangle connects the sink, refrigerator and cooktop/range; keeping these three points close together and unobstructed improves workflow efficiency.
+- Standard base-cabinet countertops sit about 36 inches above the floor, and custom heights can be chosen to suit the height of the people who use the kitchen most.
+- Taping out cabinets, appliances and walkways on the floor lets you physically test traffic flow, door swings and clearances before construction, catching layout problems early.
+What our agent must learn from it: The agent should use this free beginner course as its plain-language check for the basic kitchen numbers (layout types, triangle, 36-inch worktop, 36/42/48-inch clearances) and for the practical habit of taping out a layout at full scale, while cross-checking its figures against the NKBA guidelines, since some of its quiz answers are simplified.
+
+Course / Paper / Book Name: Kitchen ergonomics (M04 Design, Cabinetmaking Academy)
+Type: Course (lesson)
+Platform / Publisher: Easy Form Studio / Cabinetmaking Academy (easyformstudio.com)
+Link: https://easyformstudio.com/akademija/en/ak04-01/
+Price: Price not listed on page
+Level: Beginner (single lesson, 5 minutes)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429); NOT dead. Search crawl returned the lesson's own summary text.
+Covers these Phase 1 skills: Work zones (prep, cook, wash, store, serve); Work triangle (sink–hob–fridge); Worktop heights and depths; Aisles, clearances and landing space
+What it teaches (5 bullets, from the resource's own page/text only):
+- A kitchen has four work zones — storage, washing, preparation and cooking — each with what is used in it close at hand.
+- The zones follow the order in which the work flows, so food moves in one direction without going back: fridge, sink, worktop, hob.
+- The longest free stretch of worktop is between the sink and the hob, because that is where most of the work happens; the hob does not go right next to a wall or a tall unit.
+- A standard worktop is at 858 mm (100 mm legs, 720 mm carcass, 38 mm worktop); a good height is about 10 to 15 cm below the elbow of the person who cooks most.
+- Between two runs, about 1200 mm is usual, so there is room for a person to stand in front of an open drawer.
+What our agent must learn from it: The agent should plan kitchens by workflow order (store → wash → prep → cook) rather than by looks, put the longest clear worktop between sink and hob, and set worktop height from the main cook's elbow rather than defaulting to one standard height.
+
+Course / Paper / Book Name: Planning the Room by Function (Space Planning & Ergonomics)
+Type: Course (lesson)
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/space-planning-ergonomics/planning-the-room-by-function
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429); NOT dead. Search crawl returned the lesson's own text.
+Covers these Phase 1 skills: Work triangle (sink–hob–fridge); Work zones (prep, cook, wash, store, serve); Worktop heights and depths; Aisles, clearances and landing space; Kitchen storage design
+What it teaches (5 bullets, from the resource's own page/text only):
+- The kitchen work triangle has a real lineage: Lillian Gilbreth's motion studies in the 1920s, formalised by the University of Illinois Small Homes Council in the 1940s–50s, with the classic leg-length rule.
+- The triangle is a one-cook guideline now largely superseded by the work-zones approach for modern kitchens; judge it honestly rather than treating it as a universal rule.
+- Kitchen storage follows the comfortable reach band, roughly shoulder-to-hip, about 600–1400 mm above the floor — prime real estate for everyday items; heavy items go knee-to-waist, rarely-used items above the head or below the knee.
+- NKBA work aisles: at least 1065 mm for one cook, at least 1220 mm for two cooks.
+- The worktop sits roughly 50–100 mm below the elbow for general prep, and all guideline figures are scaled to the actual user.
+What our agent must learn from it: The agent must know the triangle's history and its limits (one cook, three appliances), default to work zones in open-plan and multi-cook kitchens, and place storage by reach band — daily items at 600–1400 mm, heavy items low — instead of filling every cabinet indiscriminately.
+
+Course / Paper / Book Name: Kitchens & Utility (Universal & Accessible Design)
+Type: Course (lesson)
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/universal-and-accessible-design/kitchens-and-utility
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429); NOT dead. Search crawl returned the lesson's own text.
+Covers these Phase 1 skills: Worktop heights and depths; Kitchen safety (gas, electric, fire, slips, burns); Kitchen storage design
+What it teaches (5 bullets, from the resource's own page/text only):
+- One worktop height fits no one: the familiar fixed run at around 900 mm is a compromise tuned for a standing adult of average height and is wrong for a great many people.
+- Provide worktops at more than one height where possible, or height-adjustable sections, so the same kitchen serves a seated and a standing cook.
+- A seated cook needs a lower surface they can get their knees under and work at without lifting their shoulders, with hot pipes and the underside of the bowl insulated.
+- Hob controls should be at the front, not at the back behind the pans, and everyday items should be brought within reach of the cook.
+- An accessible kitchen is not a clinical kitchen; getting worktop heights, knee space, reach and controls right makes a kitchen a family can grow older in.
+What our agent must learn from it: The agent must never assume one worktop height suits everyone; it should offer two heights (or an adjustable section) as standard practice, keep knee space open under at least one work zone, and place hob controls where they can be reached without leaning over hot pans.
+
+Course / Paper / Book Name: Design Modular Kitchens like an expert
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/designing-modular-kitchens-ideas/
+Price: Price not listed on page (Udemy prices vary by offer; no price confirmed on the page text returned)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429); NOT dead. Search crawl returned the course's own description text.
+Covers these Phase 1 skills: Kitchen layout types (single-wall, galley, L, U, island); Work triangle (sink–hob–fridge); Work zones (prep, cook, wash, store, serve); Appliance specification; Kitchen storage design; Island and peninsula design; Kitchen lighting (task, ambient, under-cabinet)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Plan every functional zone of a kitchen correctly — cooking, cleaning, storage, preparation and dining — and apply the work triangle and ergonomic principles.
+- Choose the right layout for any room size: straight, L, U, island, peninsula and other options.
+- Select and place appliances with accurate space planning, and assess client needs through the right questions.
+- Understand module construction, materials and hardware, and choose shutter finishes and countertops.
+- Design with colour, lighting and cohesive themes, then apply everything through real executed case studies.
+What our agent must learn from it: The agent should learn the end-to-end modular-kitchen workflow — zones and layout first, then appliance placement with real clearances, then materials, finishes and lighting — and ground its recommendations in executed case studies rather than showroom images.
+
+Course / Paper / Book Name: Approved Document F, Volume 1: Dwellings — Ventilation (2026 edition, Building Regulations 2010)
+Type: Paper (official government guidance document)
+Platform / Publisher: UK Government — GOV.UK / assets.publishing.service.gov.uk
+Link: https://assets.publishing.service.gov.uk/media/69c12224d588c92c483e4b6a/ADF1_2026.pdf
+Price: Free
+Level: Advanced (regulatory guidance for England)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Search crawl returned the document's own tables and diagrams text.
+Covers these Phase 1 skills: Extraction and ventilation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Minimum intermittent extract rate for a kitchen is 30 litres per second where a cooker hood extracts to the outside, and 60 litres per second where there is no cooker hood or the hood does not extract to the outside.
+- A recirculating cooker hood on its own does not provide a means of ventilation that complies with Part F of the Building Regulations.
+- The cooker hood should span at least the full width of the cooker.
+- Where a hood extracts outside and the manufacturer gives no figure, it should sit between 650 mm and 750 mm above the hob surface.
+- Hoods are rated in cubic metres per hour while the regulations use litres per second, so convert before buying (30 l/s = 108 m³/h; 60 l/s = 216 m³/h).
+What our agent must learn from it: The agent must treat ducted extraction as the compliance baseline — 30 l/s with a ducted hood, 60 l/s otherwise — never present a recirculating hood alone as satisfying ventilation, and always check hood width against the cooker and mounting height against the manufacturer's figure (650–750 mm fallback).
+
+Course / Paper / Book Name: Online food safety training (Food Standards Agency)
+Type: Course
+Platform / Publisher: Food Standards Agency (food.gov.uk)
+Link: https://www.food.gov.uk/business-guidance/online-food-safety-training
+Price: Free
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Search crawl returned the FSA's own course list via official council pages.
+Covers these Phase 1 skills: Food hygiene and cross-contamination
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Food Standards Agency offers free online food safety courses to help businesses comply with food hygiene and food standards.
+- Allergen training: free online training with a CPD certificate on passing the tests.
+- Labelling training: free online training on food labelling requirements.
+- Root cause analysis training: free online training for identifying food safety risks.
+- Traceability training and vacuum packing training are also included in the free online offer.
+What our agent must learn from it: The agent should know the FSA's free training covers allergen management, labelling, root cause analysis, traceability and vacuum packing — and, importantly, that the FSA states it does NOT provide a food hygiene course or certificates, so this resource supports hygiene awareness but does not by itself qualify as Level 2 food hygiene training.
+CAVEAT (from the FSA via the sources above): the FSA says "We do not provide a food hygiene course or certificates." Use the E. coli cross-contamination guidance below for the cross-contamination design rules specifically.
+
+Course / Paper / Book Name: Guidance on Controlling Cross Contamination (E. coli O157) — FSA guidance
+Type: Paper (official guidance)
+Platform / Publisher: Food Standards Agency guidance, hosted by West Lothian Council / Wigan Council (local authority copy of FSA guidance)
+Link: https://airquality.wigan.gov.uk/Docs/PDF/Business/Environmental-Health/Food-guidance-cross-contamination.pdf
+Price: Free
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Search crawl returned the guidance document's own text.
+Covers these Phase 1 skills: Food hygiene and cross-contamination
+What it teaches (5 bullets, from the resource's own page/text only):
+- The best way to prevent cross contamination is permanent physical separation: raw and ready-to-eat foods kept apart and handled in separate parts of the kitchen, ideally with a designated raw-food-only preparation area.
+- In small kitchens where permanent separation is not practical, use temporary physical separation: prepare raw food, then clean and disinfect the area before using it for ready-to-eat foods.
+- Use separate equipment for raw and ready-to-eat foods (knives, chopping boards); colour coding can help, and keep raw-food equipment in the raw preparation area.
+- Use separate refrigerators and freezers where possible; if not, store ready-to-eat foods on upper shelves and raw foods on lower shelves, always covered.
+- The most effective disinfection method is heat (e.g. a commercial dishwasher); otherwise use the four-step cleaning method — clean with detergent, rinse, disinfect for the correct contact time, rinse — and allow to air dry.
+What our agent must learn from it: The agent must design the kitchen workflow so raw and ready-to-eat flows never cross — separate prep areas (or a clean-down sequence in small kitchens), separate equipment and sinks where possible, raw meat stored low in the fridge — and specify smooth, non-absorbent, easy-clean surfaces that can be disinfected.
+
+Course / Paper / Book Name: Home and garden safety tips (Home safety checklist)
+Type: Course (guidance page — official safety guidance, not a taught course)
+Platform / Publisher: RoSPA — The Royal Society for the Prevention of Accidents (rospa.com)
+Link: https://www.rospa.com/home-safety/home-safety
+Price: Free
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Search crawl returned the page's own checklist text.
+Covers these Phase 1 skills: Kitchen safety (gas, electric, fire, slips, burns)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Avoid burns and scalds, particularly to children, by always using the cooker's back ring or hotplate first and positioning pan handles so they cannot be pulled over.
+- Reduce the likelihood of household fires and carbon monoxide poisoning from faulty flues or equipment by having gas, oil or solid fuel heating appliances professionally serviced once a year.
+- Reduce the risk of electrical fires and electrocution by never using appliances with cracked plugs or worn cables, and avoid overloading electric sockets with too many appliances.
+- Reduce trips, slips and falls by always quickly cleaning up spills.
+- Prevent poisoning or chemical burns by storing medicines and household chemicals out of sight and out of reach of children, preferably in a secure, high-level kitchen cupboard.
+What our agent must learn from it: The agent must design safety into the kitchen, not add it as an afterthought: hob away from traffic with pan handles turned in, gas appliances serviced annually, no overloaded sockets, non-slip flooring with spills cleaned promptly, and chemicals locked in a high cupboard away from children.
+
+Course / Paper / Book Name: Kitchen & Bath Products and Materials: Cabinetry, Equipment, Surfaces, 2nd Edition — Ellen Cheever, NKBA
+Type: Book
+Platform / Publisher: John Wiley & Sons (via Waterstones)
+Link: https://www.waterstones.com/book/kitchen-and-bath-products-and-materials/ellen-cheever/nkba-national-kitchen-and-bath-association/9781118775288
+Price: Paid — £74.95 (Waterstones listing)
+Level: Advanced (professional reference)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Search crawl returned the book's own description and price.
+Covers these Phase 1 skills: Appliance specification; Kitchen storage design; Worktop heights and depths (surfaces chapter); Island and peninsula design (cabinetry chapter)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Describes the typical materials, equipment and surfaces used in all facets of residential kitchen and bath design.
+- Part of the NKBA Professional Resource Library; fully updated and expanded to include new technologies, materials and finishes, with considerations of sustainability throughout.
+- Provides the background designers need to choose what is best for the client and the space, based on a number of objective factors and technical details.
+- Covers cabinetry in depth (cabinet types, core materials, interior and exterior finish materials/systems) and surfacing materials (solid wood, cast polymers, ceramic tile, concrete, cork flooring and more).
+- 368 pages, 2nd edition, published 10 November 2014, ISBN 9781118775288.
+What our agent must learn from it: The agent should use this book to specify appliances, cabinetry and surfaces on objective technical grounds — size, capacity, materials, durability, cleanability and sustainability — matching each choice to the household and the way the kitchen is actually used, rather than choosing on appearance alone.
+
+=====================================================================
+
+SKILLS WITH NO RESOURCE FOUND:
+- None. All 12 skills have at least one resource.
+
+COVERAGE LIST — ALL 12 SKILLS
+1. Kitchen layout types (single-wall, galley, L, U, island) — COVERED (NKBA Professional Program; NKBA Kitchen Planning book; Darlo; Udemy)
+2. Work triangle (sink–hob–fridge) — PRACTICE CONVENTION ONLY — COVERED (NKBA Professional Program; NKBA Kitchen Planning book; Darlo; EasyForm ergonomics; Studio Matrx Planning the Room by Function; Udemy)
+3. Work zones (prep, cook, wash, store, serve) — COVERED (NKBA Professional Program; NKBA Kitchen Planning book; EasyForm ergonomics; Studio Matrx Planning the Room by Function; Udemy)
+4. Worktop heights and depths — COVERED (NKBA Kitchen Planning book; Darlo; EasyForm ergonomics; Studio Matrx Planning the Room by Function; Studio Matrx Kitchens & Utility; Cheever Products and Materials)
+5. Aisles, clearances and landing space — COVERED (NKBA Professional Program; NKBA Kitchen Planning book; Darlo; EasyForm ergonomics; Studio Matrx Planning the Room by Function)
+6. Appliance specification — COVERED (NKBA Professional Program; Darlo; Udemy; Cheever Products and Materials)
+7. Extraction and ventilation — COVERED (Approved Document F Volume 1, 2026 edition)
+8. Food hygiene and cross-contamination — COVERED (FSA Online food safety training; FSA E. coli O157 cross-contamination guidance)
+9. Kitchen safety (gas, electric, fire, slips, burns) — COVERED (NKBA Professional Program; NKBA Kitchen Planning book; Studio Matrx Kitchens & Utility; RoSPA Home safety)
+10. Kitchen storage design — COVERED (NKBA Professional Program; NKBA Kitchen Planning book; Darlo; Studio Matrx Planning the Room by Function; Studio Matrx Kitchens & Utility; Udemy; Cheever Products and Materials)
+11. Island and peninsula design — COVERED (NKBA Professional Program; Udemy; Cheever Products and Materials)
+12. Kitchen lighting (task, ambient, under-cabinet) — COVERED (NKBA Kitchen Planning book; NKBA Interior Lighting Systems; Darlo; Udemy)
+
+=====================================================================
+
+ALL LINKS (one per line)
+https://elearning.nkba.org/lessons/outline/
+https://play.google.com/store/books/details/Kitchen_Planning_Guidelines_Codes_Standards_Editio?id=Dlpfw-9ikKAC&hl=en_IN
+https://elearning.nkba.org/lessons/interior-lighting-systems/
+https://darlo.com/courses/kitchen-renovation-the-basics
+https://easyformstudio.com/akademija/en/ak04-01/
+https://www.studiomatrx.org/students/space-planning-ergonomics/planning-the-room-by-function
+https://www.studiomatrx.org/students/universal-and-accessible-design/kitchens-and-utility
+https://www.udemy.com/course/designing-modular-kitchens-ideas/
+https://assets.publishing.service.gov.uk/media/69c12224d588c92c483e4b6a/ADF1_2026.pdf
+https://www.food.gov.uk/business-guidance/online-food-safety-training
+https://airquality.wigan.gov.uk/Docs/PDF/Business/Environmental-Health/Food-guidance-cross-contamination.pdf
+https://www.rospa.com/home-safety/home-safety
+https://www.waterstones.com/book/kitchen-and-bath-products-and-materials/ellen-cheever/nkba-national-kitchen-and-bath-association/9781118775288
+
+=====================================================================
+END OF FILE — 33 Kitchens, Phase 2 Batch 2. No other category covered.

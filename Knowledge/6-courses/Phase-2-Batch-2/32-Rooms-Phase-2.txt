@@ -1,0 +1,378 @@
+32 ROOMS — PHASE 2, BATCH 2
+Design for You — Prompt 6
+Date: 2026-12-03
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Category: 32. Rooms — Sub-Agent 1 Interior
+Skills in the map: exactly 8, as expected. Count verified against "## 32. Rooms" in the source map (8 rows, 8 subcategories). No count discrepancy.
+File 05 is DEAD and was NOT used as a source list. No Meta AI was used. No pirated downloads, no torrents, no Sci-Hub / LibGen / z-library. Summaries only; no full course downloaded.
+
+THE 8 PHASE 1 SKILLS (exact titles from the map)
+1. Rooms → Living Room → Living-room preference → Agent must know: anchor room for the Style Profile; seating, focal point and mood together — see also Living Room below
+2. Rooms → Bedroom → Bedroom preference → Agent must know: sleep, calm, temperature, bedding and wardrobe colour/texture — see also Bedroom below
+3. Rooms → Kitchen → Kitchen preference → Agent must know: workflow, layout, work triangle, dining link — see also Kitchens below
+4. Rooms → Bathroom → Bathroom preference → Agent must know: calm, clean, warm, practical; wet-room constraints — see also Bathrooms below
+5. Rooms → Hallway / Entrance → Entrance preference → Agent must know: welcoming, storage, first impression — see also Hallway below
+6. Rooms → Home Office → Home-office preference → Agent must know: ergonomics, separation, noise, productivity — see also Home Office below
+7. Rooms → Small Spaces / Micro-apartment → Small-space preference → Agent must know: what works under 35 m² — see also Small Spaces below
+8. Rooms → Dining / multi-use room → Dining / multi-use preference → Agent must know: eating, gathering, flexible use — see also Dining Room below
+
+LINK-CHECK NOTE
+The text fetcher (browser.open) worked for the first 4 links, then hit a rate limit (HTTP 429, "exceeded the maximum number of requests") and refused all further fetches. The 10 links below that could not be fetched are therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. Do NOT treat them as dead. Their teaching points below are taken only from the provider page text returned by web search for that exact page (no invented points); prices and levels likewise only as shown in that search text or as stated. A live-browser pass is still needed before using any UNCONFIRMED link in the app.
+
+================================================================================
+SKILL 1 — Living-room preference
+================================================================================
+
+Course / Paper / Book Name: Living Room Layout, Made Simple
+Type: Course
+Platform / Publisher: My Pocket Designer (Debbie Talianko, Certified Interior Designer)
+Link: https://mypocketdesigner.com/living-room-layout
+Price: Paid — $44 (one-time payment, no subscription; page states "Why $44?" and "This course costs $44")
+Level: Beginner (page states "Do I need design experience? Not at all. Everything is broken down into simple, clear steps")
+Link check (text fetcher): FOUND — page fetched and read; price, level and teaching points all confirmed on the page itself
+Covers these Phase 1 skills: Living-room preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Furniture Placement System: the layout method used with private clients, including exactly how to measure so everything fits before moving a single piece
+- The Focal Point & Flow Method: how to fix awkward walkways and "off" layouts, and how to set sight lines so the room feels open instead of cramped
+- Real-life lighting guidance: practical lighting fixes for how the room is lived in, not showroom lighting
+- Bonus — The 13 Rules of Accessorizing: the finishing layer that makes a well-laid-out room feel pulled together
+- How to work with the furniture already owned, with layout principles that adapt to open plans, small rooms and tricky shapes
+What our agent must learn from it: The living room is the anchor room of the Style Profile, so its layout must be solved before style or shopping: find one clear focal point, face seating to it, fix walkways and sight lines, and only then accessorise. The agent must ask about the household's real focal point (TV, fireplace, view) and flow before recommending furniture.
+
+Course / Paper / Book Name: The Living Area
+Type: Course
+Platform / Publisher: Craft & Build (Design Key programme)
+Link: https://craftnbuild.com/courses/the-living-area
+Price: Paid — $67.64 on the page (listed as $89, Christmas −24%); note the page footer also lists "Price: 111.25 USD", which conflicts with the $67.64 sale price — verify the live price before quoting it
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched and read; teaching points and price confirmed on the page itself
+Covers these Phase 1 skills: Living-room preference; Home-office preference; Dining / multi-use preference; Small-space preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Map how a household really uses its shared space across a day
+- Zone open space with furniture, light and materials, with or without walls
+- Plan for several uses without clutter
+- Select dual-use furniture that earns its place
+- Leave with a zoned, furnished plan in which one room serves several roles well
+What our agent must learn from it: A living area is defined less by what it contains than by how much it must do at once — living room, dining room, home office and guest room, sometimes in one space — so the agent must zone by use across the day, not by room name, and judge every piece by whether it earns its place in a shared, multi-use plan.
+
+Course / Paper / Book Name: Redesign a room in 7 days
+Type: Course
+Platform / Publisher: Calm Decoration
+Link: https://www.calmdecoration.com/course
+Price: Free (0 EUR; "One lesson a day in your inbox for seven days … Free")
+Level: Beginner (page description: "seven short lessons, one a day, each with a task for your own room, for beginners")
+Link check (text fetcher): FOUND — page fetched and read; free price and all seven lessons confirmed on the page itself
+Covers these Phase 1 skills: Living-room preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Day 1: decide how the room should feel, what it is for and what stays, before choosing a single colour or piece
+- Day 3: measure the room, draw it to scale, find its focal point and test furniture layouts on paper before moving anything
+- Day 4: build a palette from what stays, the 60-30-10 rule and the light the room gets, then test paint before buying
+- Day 5: get the sizes right — the measurements for rugs, curtains, art, coffee tables, dining tables and lights
+- Day 6–7: layer ambient, task and accent light, then bring it together as a moodboard, shopping order and a preview checked on a photo of the room
+What our agent must learn from it: This is a generic any-room mini-course, listed here under the living room because that is the anchor room it fits best; the agent must learn its order of operations — feeling and use first, then layout and focal point on paper, then palette, then sizes, then lighting — and never recommend a colour or a purchase before the room's use and layout are settled.
+
+================================================================================
+SKILL 2 — Bedroom preference
+================================================================================
+
+Course / Paper / Book Name: Bedroom Interior Design for Better Sleep: Practical Strategies for Sleep-Friendly Spaces
+Type: Course
+Platform / Publisher: Skillshare, taught by Ana Marcu (licensed architect, Architecture and Building Science)
+Link: https://www.skillshare.com/en/classes/bedroom-interior-design-for-better-sleep-practical-strategies-for-sleep-friendly-spaces/1703297350?via=similar-classes
+Price: Price not listed on page (Skillshare subscription platform; no price shown in the fetched page text)
+Level: Level not stated on the Skillshare page itself
+Link check (text fetcher): FOUND — page fetched and read; transcript and teaching points confirmed on the page itself
+Covers these Phase 1 skills: Bedroom preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Light: light regulates melatonin and the sleep–wake cycle; dim yellow-orange light in the evening, brighter blue-white light in the morning; blackout drapes, direct / indirect / local light, dimmers and three-way switches by the bed
+- Wall colour: dark, desaturated and pastel colours read as calm; cool colours are generally perceived as calmer than warm ones; keep the number of different colours low and within similar tones
+- Bed and furniture: mattress choice by size, support level and sleeping style; bed and furniture placement and dimensions around the bed; partners may need their own micro-climate
+- Air: air quality and room temperature in sleep, improving air circulation, and plants and fragrances that can enhance the sleep environment
+- Noise and simplicity: control noise by absorbing sounds, plugging sound leaks and reducing vibration; minimalist design, symmetry, clutter reduction and managing device use before bed
+What our agent must learn from it: The bedroom's purpose is sleep, not display, so the agent must judge it by sleep first: controllable light (colour and intensity by time of day), calm low-stimulation colour, correct bed size and mattress support, air quality and temperature, noise control, and simplicity — and must ask about the sleeper's own light sensitivity and habits rather than assuming one palette suits everyone.
+
+Course / Paper / Book Name: Bedroom Design for Better Sleep
+Type: Course
+Platform / Publisher: Liv & Bloom (wellness interior design)
+Link: https://livandbloom.com/interior-design-for-wellness-programs/
+Price: Paid — $147 (listed on the provider's wellness-programs page for this course)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) after the first 4 links; NOT dead. Evidence: provider page text returned by web search for this exact page, listing the course at $147 with the teaching points below.
+Covers these Phase 1 skills: Bedroom preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- What makes a bedroom feel restful — and what can quietly work against it
+- How light, colour, sound, temperature and materials affect the experience of the space
+- How to rethink the bedroom layout and environment
+- Which everyday habits can help the space do its job
+- How to make changes that fit the household's actual life, rather than creating another routine they will not keep
+What our agent must learn from it: A restful bedroom is a whole-environment judgement — light, colour, sound, temperature, materials, layout and daily habits together — so the agent must check all of those factors and only recommend changes the household will actually keep, not an ideal routine they will abandon.
+
+================================================================================
+SKILL 3 — Kitchen preference
+================================================================================
+
+Course / Paper / Book Name: Kitchen & Bath Professional Program (NKBA eLearning & Certifications)
+Type: Course
+Platform / Publisher: NKBA — National Kitchen & Bath Association (elearning.nkba.org)
+Link: https://elearning.nkba.org/lessons/outline/
+Price: Price not listed on page (no price shown in the search text for this page)
+Level: Advanced — this is a professional certification pathway; admission is open to Certified Kitchen & Bath Specialists (CKBSp) and it leads toward the Certified Kitchen & Bath Designer (CKBD) exam
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: NKBA page text returned by web search for this exact page, describing the programme, its outcomes and its structure.
+Covers these Phase 1 skills: Kitchen preference; Bathroom preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Design and planning of residential kitchens, baths and support spaces, with a focus on cabinetry, accessibility, safety, finishes, equipment and design methods
+- Learning from Certified Master Kitchen & Bath Designers and award-winning industry leaders, in a mix of virtual instructor-led training and asynchronous materials
+- Short video content, reading assignments, practice exercises and practice exams, with an online discussion board
+- A minimum study time of 3 hours per week, with an average completion timeline of 6 months
+- 22 NKBA Education Hours, with a further 30 hours from the Kitchen & Bath Fundamentals Program aligned to CKBD eligibility
+What our agent must learn from it: Kitchen preference is a professional planning discipline, not a style choice: the agent must learn the NKBA planning framework — workflow, layout types, cabinetry, accessibility, safety and finishes — and that a kitchen is judged by how its work centres, clearances and equipment fit the household's cooking, before any look is chosen. Note this is an advanced professional programme, so it is a source of correct standards for the agent, not a beginner course to recommend to homeowners.
+
+================================================================================
+SKILL 4 — Bathroom preference
+================================================================================
+
+Course / Paper / Book Name: Kitchen & Bath Professional Program (NKBA eLearning & Certifications)
+Type: Course
+Platform / Publisher: NKBA — National Kitchen & Bath Association (elearning.nkba.org)
+Link: https://elearning.nkba.org/lessons/outline/
+Price: Price not listed on page (no price shown in the search text for this page)
+Level: Advanced — professional certification pathway; admission open to Certified Kitchen & Bath Specialists (CKBSp), leading toward CKBD
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: NKBA page text returned by web search for this exact page.
+Covers these Phase 1 skills: Kitchen preference; Bathroom preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Design and planning of residential kitchens, baths and support spaces, with a focus on cabinetry, accessibility, safety, finishes, equipment and design methods
+- Learning from Certified Master Kitchen & Bath Designers and award-winning industry leaders, in a mix of virtual instructor-led training and asynchronous materials
+- Short video content, reading assignments, practice exercises and practice exams, with an online discussion board
+- A minimum study time of 3 hours per week, with an average completion timeline of 6 months
+- 22 NKBA Education Hours, with a further 30 hours from the Kitchen & Bath Fundamentals Program aligned to CKBD eligibility
+What our agent must learn from it: The bathroom must be planned like a kitchen — by workflow, clearances, safety and accessibility, with finishes and equipment chosen for wet use — so the agent must learn the NKBA bath-planning framework and judge a bathroom by calm, clean, warm and practical use, not by surface style alone.
+
+Course / Paper / Book Name: Introduction to Bath Design Curriculum
+Type: Course
+Platform / Publisher: NKBA — National Kitchen & Bath Association (kb.nkba.org)
+Link: https://kb.nkba.org/product/introduction-to-bath-design-curriculum/
+Price: Price not listed on page (no price shown in the search text for this page)
+Level: Level not stated (six individual courses of about one hour each; 0.6 CEUs / 6 NKBA Education Hours)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: NKBA page text returned by web search for this exact page, describing the curriculum and its learning outcomes.
+Covers these Phase 1 skills: Bathroom preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Interview a client, design a simple 5 ft × 9 ft bath and specify the proper fixtures
+- List the system parts of basic residential plumbing
+- List common vanity cabinet nomenclature
+- Apply basic NKBA Planning Guidelines to bath designs
+- Determine proper bath fixture placement and create a simple three-fixture bath design
+What our agent must learn from it: A bathroom design starts with the client interview and the fixture plan — plumbing systems, vanity nomenclature, NKBA guidelines and fixture placement in a small three-fixture room — so the agent must ask about who uses the bath and how, then place fixtures to the guidelines, before choosing finishes or mood.
+
+Course / Paper / Book Name: Professional Certificate in Bathroom Design Basics
+Type: Course
+Platform / Publisher: LSIB (London School of International Business), UK Ofqual-regulated awarding organisation
+Link: https://www.lsibonline.com/courses/diploma/professional-certificate-in-bathroom-design-basics-69139
+Price: Price not listed on page (no price shown in the search text for this page)
+Level: Level 3 (Intermediate); typically 6 months, 100% online, self-paced, with practical projects
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: provider page text returned by web search for this exact page, listing the level, duration and six core units.
+Covers these Phase 1 skills: Bathroom preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Bathroom principles and spatial awareness techniques
+- Space planning for efficient user flow
+- Materials and fixtures selection criteria
+- Lighting design for mood and function
+- Plumbing basics and technical constraints, plus client consultation and brief interpretation
+What our agent must learn from it: Bathroom design balances creative and technical knowledge — principles, space planning, water-resistant materials and fixtures, lighting, plumbing constraints and building regulations — so the agent must check the technical constraints (wet areas, plumbing, regulations) alongside the calm, clean, warm feel the homeowner wants.
+
+================================================================================
+SKILL 5 — Entrance preference
+================================================================================
+
+Course / Paper / Book Name: The Entry: Entrance & Hallway Design Course
+Type: Course
+Platform / Publisher: Craft & Build (Design Key programme)
+Link: https://craftnbuild.com/courses/the-entry
+Price: Paid — $67.64 on the page (listed as $89, Christmas −24%)
+Level: Level not stated (6 modules, 34 lessons, lifetime access, self-paced, online)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: provider page text returned by web search for this exact page, giving the price, structure and learning points below.
+Covers these Phase 1 skills: Entrance preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Map how a household arrives and leaves
+- Design the transition from outdoors to indoors
+- Plan storage for coats, shoes, bags and deliveries
+- Specify hard-wearing surfaces for heavy traffic
+- Document the room for a contractor, from a grand hall to a single apartment entry
+What our agent must learn from it: The entry is the home's handshake — the first space anyone experiences and the last they pass through, where the impression forms in seconds — so the agent must design it threshold-first: arrival and departure sequence, transition from outside to in, storage for everything worn and carried, and surfaces built for the busiest traffic in the home.
+
+================================================================================
+SKILL 6 — Home-office preference
+================================================================================
+
+Course / Paper / Book Name: The Living Area
+Type: Course
+Platform / Publisher: Craft & Build (Design Key programme)
+Link: https://craftnbuild.com/courses/the-living-area
+Price: Paid — $67.64 on the page (listed as $89, Christmas −24%); note the page footer also lists "Price: 111.25 USD" — verify the live price before quoting it
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched and read; teaching points and price confirmed on the page itself
+Covers these Phase 1 skills: Living-room preference; Home-office preference; Dining / multi-use preference; Small-space preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Map how a household really uses its shared space across a day
+- Zone open space with furniture, light and materials, with or without walls
+- Plan for several uses without clutter
+- Select dual-use furniture that earns its place
+- Leave with a zoned, furnished plan in which one room serves several roles well
+What our agent must learn from it: A home office inside a shared living area must be zoned as one use among several across the day, not as a separate room by default — the agent must learn to zone with furniture, light and materials, protect focus time, and choose dual-use pieces so work and living coexist without clutter.
+
+Course / Paper / Book Name: Physical Workspace Design For Focus And Efficiency
+Type: Course
+Platform / Publisher: Health Safety Courses (healthsafetycourses.org)
+Link: http://healthsafetycourses.org/Home/CourseDetails/1673/physical-workspace-design-for-focus-and-efficiency
+Price: Paid — from $199 Standard (2 months) / $299 Fast Track (1 month), as listed on the provider page
+Level: Level not stated (10 units, online, self-paced, verifiable certificate)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: provider page text returned by web search for this exact page, giving the price, structure and module topics below.
+Covers these Phase 1 skills: Home-office preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- The neuroscience of space: how visual clutter competes for attention, how natural light regulates circadian rhythms and alertness, and how acoustic environments affect stress and information retention
+- Ergonomics and physical health: set up a workstation for neutral spine alignment, reduce repetitive strain, with sit-stand desks, monitor placement, keyboard and mouse ergonomics and micro-breaks
+- Zoning and spatial psychology: create distinct mental contexts within a single physical area
+- How lighting, ergonomics, spatial layout and sensory inputs affect the ability to concentrate, solve problems and sustain energy
+- How subtle changes in surroundings can trigger specific psychological states, helping the user transition between creative brainstorming, focused execution and collaborative work
+What our agent must learn from it: Home-office preference is about focus and separation, not furniture alone: the agent must learn that light, acoustics, clutter, ergonomics and zoning together drive productivity and wellbeing, and must ask how the worker separates work from home life — by zone, routine, noise control and boundaries — before recommending a desk or a room.
+
+================================================================================
+SKILL 7 — Small-space preference
+================================================================================
+
+Course / Paper / Book Name: Interior design for small apartments. Space Saving Hacks for Studio and One Bedroom Apartments
+Type: Course
+Platform / Publisher: Udemy, taught by Ana Marcu (licensed architect)
+Link: https://www.udemy.com/course/interior-design-for-small-apartments/
+Price: Price not listed on page (no price shown in the search text for this page; Udemy prices vary by sale)
+Level: Beginner (listed as beginner-level in course listings for this course)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: provider page text returned by web search for this exact page, describing the 33 sqm case study and the topics below.
+Covers these Phase 1 skills: Small-space preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Work through a real small apartment of 33 sqm (361 sqft) as the case study, using paper sketching and 3D modelling in SketchUp
+- Storage solutions: where to put everything in a limited area
+- Multifunctional living: making the same space serve as bedroom, living room, play area, entertainment zone and more
+- Compact, custom-made furniture: combining multiple pieces, such as a bed with storage and a table, and extensible beds and bookshelves
+- Convertible furniture and partitioning: beds that transform into desks, ottomans with hidden storage, and bookshelves and folding screens to define areas without permanent walls
+What our agent must learn from it: Under 35 m² the agent must think in functions per square metre, not rooms: storage first, then multifunction, then compact and convertible furniture and light partitioning — and must work from a real plan (the course's 33 sqm example is just under the 35 m² threshold in the Phase 1 skill) rather than recommending generic small-room tips.
+
+Course / Paper / Book Name: Interior Design for Small Apartments. Space Saving Hacks for Studio and One Bedroom Apartments
+Type: Course
+Platform / Publisher: Skillshare, taught by Ana Marcu (licensed architect) — same course as the Udemy listing above, on a second platform
+Link: https://www.skillshare.com/en/classes/interior-design-for-small-apartments-space-saving-hacks-for-studio-and-one-bedroom-apartments/1435056131
+Price: Price not listed on page (Skillshare subscription platform; no price shown in the search text for this page)
+Level: Level not stated on the Skillshare page text returned
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: provider page text returned by web search for this exact page, including the class transcript topics below.
+Covers these Phase 1 skills: Small-space preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fundamentals of small spaces, taught by working through the design process for a 33 m² apartment
+- Natural light: how to use it in a small space
+- How to make the space look bigger, including optical approaches
+- Flexible and compact furniture: pieces that can be pushed around easily or change shape to suit different settings
+- Flexibility as a principle: the same square metres supporting different setups — bedroom and living room, workspace and living room, or kitchen and living room
+What our agent must learn from it: Flexibility is the core small-space principle — the same square metres must support different setups at different times — so the agent must recommend furniture and layouts that change shape or move easily, and must use natural light and perceived spaciousness, not just storage, to make under-35 m² living work.
+
+Course / Paper / Book Name: Planning for Multi-Functional Rooms
+Type: Course
+Platform / Publisher: Cademix Institute of Technology (programs.cademix.org)
+Link: https://programs.cademix.org/programs/planning-for-multi-functional-rooms/
+Price: Paid — Initial Registration €80, credited toward tuition (programme-specific discounts may apply; total tuition not stated on the page text returned)
+Level: Level not stated; a background in architecture, interior design or a related field is recommended
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: provider page text returned by web search for this exact page, giving the price, workload (224 hours) and curriculum below.
+Covers these Phase 1 skills: Small-space preference; Dining / multi-use preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fundamentals of space planning and principles of multi-functional design
+- User experience and behaviour analysis
+- Zoning and layout strategies
+- Acoustic and lighting considerations for multi-use spaces
+- Flexibility and adaptability in design, and sustainability in multi-functional spaces, ending in a final project to design and present a multi-functional room
+What our agent must learn from it: Multi-use rooms must be designed for diverse purposes and different stakeholders at once, so the agent must learn to zone, to weigh acoustics and lighting per use, and to build flexibility and adaptability into the plan — the same discipline a small space under 35 m² needs, and the same one a dining room that also works, gathers and hosts needs.
+
+================================================================================
+SKILL 8 — Dining / multi-use preference
+================================================================================
+
+Course / Paper / Book Name: The Living Area
+Type: Course
+Platform / Publisher: Craft & Build (Design Key programme)
+Link: https://craftnbuild.com/courses/the-living-area
+Price: Paid — $67.64 on the page (listed as $89, Christmas −24%); note the page footer also lists "Price: 111.25 USD" — verify the live price before quoting it
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched and read; teaching points and price confirmed on the page itself
+Covers these Phase 1 skills: Living-room preference; Home-office preference; Dining / multi-use preference; Small-space preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Map how a household really uses its shared space across a day
+- Zone open space with furniture, light and materials, with or without walls
+- Plan for several uses without clutter
+- Select dual-use furniture that earns its place
+- Leave with a zoned, furnished plan in which one room serves several roles well
+What our agent must learn from it: Dining in a multi-use room is one use among several across the day, so the agent must zone eating and gathering alongside living and working, choose dual-use pieces, and keep the plan uncluttered rather than treating the dining table as a fixed, single-purpose centrepiece.
+
+Course / Paper / Book Name: Planning for Multi-Functional Rooms
+Type: Course
+Platform / Publisher: Cademix Institute of Technology (programs.cademix.org)
+Link: https://programs.cademix.org/programs/planning-for-multi-functional-rooms/
+Price: Paid — Initial Registration €80, credited toward tuition (total tuition not stated on the page text returned)
+Level: Level not stated; a background in architecture, interior design or a related field is recommended
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: provider page text returned by web search for this exact page.
+Covers these Phase 1 skills: Small-space preference; Dining / multi-use preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fundamentals of space planning and principles of multi-functional design
+- User experience and behaviour analysis
+- Zoning and layout strategies
+- Acoustic and lighting considerations for multi-use spaces
+- Flexibility and adaptability in design, and sustainability in multi-functional spaces, ending in a final project to design and present a multi-functional room
+What our agent must learn from it: A dining / multi-use room must adapt to eating, gathering and other uses without failing at any of them, so the agent must learn zoning, per-use acoustics and lighting, and flexibility as a designed property — not as an afterthought — and must test the plan against real user behaviour.
+
+Course / Paper / Book Name: New York apartment — The dining room (lesson in "How to Design Your Dream Home")
+Type: Course (single lesson inside a 35-lesson course)
+Platform / Publisher: Create Academy, taught by Bunny Williams (interior designer)
+Link: https://www.createacademy.com/online-courses/interior-design/bunny-williams/how-to-design-your-dream-home/lessons/new-york-apartment-the-dining-room
+Price: Price not listed on page (Create Academy subscription; no price shown in the search text for this page)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429); NOT dead. Evidence: provider page text returned by web search for this exact page, including the lesson workbook points below.
+Covers these Phase 1 skills: Dining / multi-use preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Evaluate the best use of the space for the household's lifestyle instead of defaulting to a traditional dining room set-up
+- Think architecture first in an awkward room (one small window, several doorways), adding pilasters to give formal structure and break up long walls
+- Use a built-in bookcase for storage of work equipment and dining accessories, supporting the room's multifunctional nature
+- Use an extendable dining table and extra chairs pulled in from other rooms, so the room hosts larger gatherings without taking up room when not hosting
+- Create distinct zones with furniture — a dining area plus a comfortable seating area with sofa and armchairs — with sound-dampening sisal carpet and linen walls, and layered lighting (downlights plus a central pendant)
+What our agent must learn from it: A dining room does not have to be a dining room: the agent must first ask how the household actually eats and gathers, then design the room around that use — with flexible seating that scales up for hosting, storage that serves both work and dining, and zoning that lets the room work as a seating and gathering space every day, not only at dinner.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 8 skills have at least one resource)
+
+COVERAGE — ALL 8 SKILLS
+1. Living-room preference — COVERED (Living Room Layout Made Simple; The Living Area; Redesign a room in 7 days)
+2. Bedroom preference — COVERED (Bedroom Interior Design for Better Sleep, Skillshare; Bedroom Design for Better Sleep, Liv & Bloom)
+3. Kitchen preference — COVERED (NKBA Kitchen & Bath Professional Program)
+4. Bathroom preference — COVERED (NKBA Kitchen & Bath Professional Program; NKBA Introduction to Bath Design Curriculum; LSIB Professional Certificate in Bathroom Design Basics)
+5. Entrance preference — COVERED (The Entry, Craft & Build)
+6. Home-office preference — COVERED (The Living Area; Physical Workspace Design For Focus And Efficiency)
+7. Small-space preference — COVERED (Interior design for small apartments, Udemy; same course on Skillshare; Planning for Multi-Functional Rooms; The Living Area)
+8. Dining / multi-use preference — COVERED (The Living Area; Planning for Multi-Functional Rooms; New York apartment — The dining room, Create Academy)
+
+TALLY
+- Skills covered: 8 / 8
+- Resources found: 14 unique resources, listed 18 times in this file (several resources cover more than one skill and are repeated under each skill they cover; the NKBA Professional Program and The Living Area are each listed under two / four skills but counted once as a resource)
+- Unique links: 14
+- Link check (text fetcher): FOUND 4 / NOT FOUND 0 / UNCONFIRMED 10
+- UNCONFIRMED reason in every case: fetcher rate limit (HTTP 429) after the first 4 fetches — blocked to fetcher, NOT dead. Live-browser pass still needed for the 10 UNCONFIRMED links before use in the app.
+- Skills with no resource: none
+
+ALL LINKS (one per line)
+https://mypocketdesigner.com/living-room-layout
+https://craftnbuild.com/courses/the-living-area
+https://www.calmdecoration.com/course
+https://www.skillshare.com/en/classes/bedroom-interior-design-for-better-sleep-practical-strategies-for-sleep-friendly-spaces/1703297350?via=similar-classes
+https://livandbloom.com/interior-design-for-wellness-programs/
+https://elearning.nkba.org/lessons/outline/
+https://kb.nkba.org/product/introduction-to-bath-design-curriculum/
+https://www.lsibonline.com/courses/diploma/professional-certificate-in-bathroom-design-basics-69139
+https://craftnbuild.com/courses/the-entry
+http://healthsafetycourses.org/Home/CourseDetails/1673/physical-workspace-design-for-focus-and-efficiency
+https://www.udemy.com/course/interior-design-for-small-apartments/
+https://www.skillshare.com/en/classes/interior-design-for-small-apartments-space-saving-hacks-for-studio-and-one-bedroom-apartments/1435056131
+https://programs.cademix.org/programs/planning-for-multi-functional-rooms/
+https://www.createacademy.com/online-courses/interior-design/bunny-williams/how-to-design-your-dream-home/lessons/new-york-apartment-the-dining-room

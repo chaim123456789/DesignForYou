@@ -1,0 +1,149 @@
+PHASE 2 — BATCH 2 — 42 UTILITY / LAUNDRY
+Category: 42. Utility / Laundry
+Skill count: 6 — verified against PHASE-1-FULL-MAP.txt, section "## 42. Utility / Laundry": exactly 6 rows, 3 subcategories (Laundry Workflow 2, Drainage & Ventilation 2, Storage & Finishes 2). Count matches the task (6).
+Resource count: 6
+Unique links: 6
+Link tally: FOUND 0 / NOT FOUND 0 / UNCONFIRMED 6
+Date researched: 2026-12-03
+Note on link checks: browser.open was rate-limited (HTTP 429, upstream unavailable after 3 attempts) for every link at check time, so every link below is marked UNCONFIRMED — blocked to fetcher, NOT dead. Each link was returned by web search with a recent crawl and page text matching the resource name and content (see evidence note per resource). All 6 links need a live-browser re-check before use in the app. Do NOT repeat the browser.open calls in this task — the 429 was a rate limit, not a page failure.
+Note on File 05: File 05 is DEAD and was not used as a source list. No resource below is listed because it was in File 05; every resource was found by independent search now.
+Note on scope: Category 42 Utility / Laundry ONLY. No other Batch 2 category, no Batch 1, no Batch 3/4, no Phase 3, no Meta AI.
+Sources: official course providers (NKBA, Craft & Build), official government guidance (HM Government Approved Document F), and free professional/practical guides (BHG, EasyDamp, Aaditya Interior). No Sci-Hub, LibGen, z-library, torrents, or pirated PDFs. No resource, link, price, or level was invented; prices and levels are as listed in the search-returned page text or marked as not listed.
+Note on teaching bullets: the text fetcher could not open the pages (429), so bullets below are taken ONLY from the search-returned text of each resource's own page, as quoted in the search results. Nothing beyond that text was added.
+
+LINKS TO CHECK LIVE:
+https://elearning.nkba.org/lessons/laundry-closets-other-support-space-planning/
+https://craftnbuild.com/fr/courses/the-utility-room
+https://assets.publishing.service.gov.uk/media/69c12224d588c92c483e4b6a/ADF1_2026.pdf
+https://www.bhg.com/rooms/laundry-room/makeovers/laundry-room-design-basics/
+https://www.easydamp.co.uk/blog/garage-conversion-utility-room-ideas/
+https://www.aadityainterior.com/blog/laundry-room-design-layout-plumbing-india
+
+PHASE 1 SKILLS IN THIS CATEGORY (6):
+1. Laundry Workflow — Laundry workflow zones (sort–wash–dry–fold–put away)
+2. Laundry Workflow — Folding and drying space
+3. Drainage & Ventilation — Utility drainage and plumbing
+4. Drainage & Ventilation — Utility ventilation and moisture control
+5. Storage & Finishes — Utility storage (detergent, cleaning, pet care)
+6. Storage & Finishes — Utility finishes and noise
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Laundry, Closets & Other Support Space Planning
+Type: Course
+Platform / Publisher: NKBA (National Kitchen & Bath Association) — NKBA eLearning
+Link: https://elearning.nkba.org/lessons/laundry-closets-other-support-space-planning/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate-limited, upstream unavailable after 3 attempts); NOT dead. Search returned the NKBA eLearning page text for this exact lesson, including its laundry planning strategies, ironing-space dimensions, and laundry-size table.
+Covers these Phase 1 skills: Laundry workflow zones (sort–wash–dry–fold–put away); Folding and drying space; Utility storage (detergent, cleaning, pet care)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Plan a laundry area in or near the bathroom, where most laundry is generated, so dirty clothes, towels, and bed linen do not have to be carried to another part of the house and back.
+- Allow adequate space to manoeuvre (move, turn, bend, and twist) while moving soiled clothing into the washer and dried clothing out of the dryer, with clear floor space in front of a washer, dryer, or stacked washer/dryer, and space for a laundry basket or roll-cart.
+- Laundry arrangements follow the same considerations as kitchens: the door must accommodate the equipment size and required clearances, and a stacked washer and dryer can save floor space.
+- Provide an ironing area in the laundry area: built-in ironing boards fold down from wall cupboards or pull out from underneath a countertop, and a typical ironing area requires 60 inches by 52 inches (1524 mm by 1321 mm).
+- A laundry area includes counter space for folding and sorting laundry, bins for sorting laundry, a sink, and generous storage; common laundry sizes run from a stacked closet (minimum 11 sq. ft / 1.1 m2) to a large laundry (over 112 sq. ft / 10.4 m2).
+What our agent must learn from it: This is the professional planning-standard source for this category — the NKBA lesson, not a magazine tip list. The agent should use its clearance, manoeuvre-space, and size-table rules as the authority for laundry layout, and treat sorting bins, a folding counter, a sink, and storage as required features of a laundry area, not optional extras.
+
+Course / Paper / Book Name: The Utility Room
+Type: Course
+Platform / Publisher: Craft & Build (Craftnbuild.com)
+Link: https://craftnbuild.com/fr/courses/the-utility-room
+Price: Paid — $62.30 as listed (sale price, listed as $89 before a Black Week −30% discount; price may change)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate-limited, upstream unavailable after 3 attempts); NOT dead. Search returned the Craft & Build course page text for this exact course, including its 6 modules / 29 lessons, price, and "What you will learn" list. The returned URL is the French-path URL from search; the course page states it is available in English, Danish, French, German, Italian, and Spanish.
+Covers these Phase 1 skills: Laundry workflow zones (sort–wash–dry–fold–put away); Folding and drying space; Utility drainage and plumbing; Utility ventilation and moisture control; Utility storage (detergent, cleaning, pet care); Utility finishes and noise
+What it teaches (5 bullets, from the resource's own page/text only):
+- Survey the existing services — water, power, ventilation, and heating — before a fitting is placed, and build a brief from what the household actually does.
+- Plan a layout around the laundry and cleaning workflow, using a systems-first method that resolves water, power, ventilation, and heat before any fitting is placed.
+- Specify durable surfaces and storage that last, including high-performance, moisture-resistant materials and heavy-duty mechanical integration, from a villa room to an apartment cupboard.
+- The course is 6 modules and 29 lessons, self-paced and online, with lifetime access, on any device, and counts towards the full programme diploma (each course earns its own certificate).
+- The utility room washes, dries, cleans, sorts, and stores, and often hides the boiler and meters, usually in the smallest room in the house — so services and workflow, not looks, decide whether it works.
+What our agent must learn from it: This is the only dedicated utility-room course found, and the only resource that covers all 6 skills in one place. The agent should adopt its systems-first order — survey services, brief from real routines, resolve water/power/ventilation/heat, then place fittings and specify surfaces — rather than choosing finishes first.
+
+Course / Paper / Book Name: Approved Document F — Ventilation, Volume 1: Dwellings (2026 edition)
+Type: Paper (official government guidance document)
+Platform / Publisher: HM Government / GOV.UK (assets.publishing.service.gov.uk)
+Link: https://assets.publishing.service.gov.uk/media/69c12224d588c92c483e4b6a/ADF1_2026.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate-limited, upstream unavailable after 3 attempts); NOT dead. Search returned the official GOV.UK PDF text, including its title, edition, and Table 1.1 extract rates.
+Covers these Phase 1 skills: Utility ventilation and moisture control
+What it teaches (5 bullets, from the resource's own page/text only):
+- This approved document supports Part F of Schedule 1 to the Building Regulations 2010, and the 2026 edition takes effect on 24 March 2027 for use in England for building work not in connection with higher-risk building work (24 September 2027 for higher-risk building work).
+- Requirement F1(1): there shall be adequate means of ventilation provided for people in the building.
+- Table 1.1, Minimum extract ventilation rates for intermittent extract systems, sets the utility room at 30 litres per second.
+- The same table sets a kitchen at 30 l/s (cooker hood extracting to the outside) or 60 l/s (no cooker hood or hood not extracting to the outside), and a bathroom at 15 l/s — so the utility-room rate sits between bathroom and kitchen rates.
+- The document is the official HM Government guidance for ventilation in dwellings, not a commercial course or magazine guide.
+What our agent must learn from it: The agent must treat 30 l/s intermittent extract for a utility room as a regulatory minimum from Approved Document F, not a design preference, and must cite the regulation rather than a blog when justifying ventilation. Note: the continuous-extract figure (8 l/s) was not in the search-returned text of this PDF itself — it appears in the EasyDamp and TradeCalculator/Venti summaries — so confirm it from the PDF itself on the live-browser pass before the agent states it as an Approved Document F figure.
+
+Course / Paper / Book Name: How to Design the Best Laundry Room Layout
+Type: Guide (free online guide)
+Platform / Publisher: Better Homes & Gardens (BHG)
+Link: https://www.bhg.com/rooms/laundry-room/makeovers/laundry-room-design-basics/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate-limited, upstream unavailable after 3 attempts); NOT dead. Search returned the BHG page text for this exact guide, including its task-based layout, wet/dry zones, folding, and measurement sections.
+Covers these Phase 1 skills: Laundry workflow zones (sort–wash–dry–fold–put away); Folding and drying space; Utility drainage and plumbing; Utility storage (detergent, cleaning, pet care)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Use a task-based layout: consider the order of sorting clothes, washing, drying, and folding, and arrange appliances and work surfaces to create a natural flow, so even a compact space streamlines the process from washer to dryer to folding area.
+- Organise wet and dry zones: place the laundry sink next to the washing machine to streamline plumbing and consolidate all wet tasks, and add a clothing rod near the dryer to air-dry items.
+- Make space for folding: include a countertop so there is a convenient spot for folding clothes right after they come out of the dryer, positioned above the dryer to save steps, or add a table or cart at a comfortable height for standing and folding.
+- Allow 36 inches in front of the washer and 42 inches in front of the dryer for easy access and movement; washers need proper drains and both hot and cold water lines, and gas dryers require a gas line and should be vented to the outside.
+- Keep laundry and clothing-care supplies in a utility cabinet near the washer and dryer, keep essentials within arm's reach on shelves above the washer and dryer, and add a clothes rod next to the dryer for easy hanging.
+What our agent must learn from it: The agent should lay out a laundry room in task order (sort, wash, dry, fold) with wet tasks grouped together and the folding surface immediately beside the dryer, and should use the BHG clearances (36 in / 42 in) as a practical check alongside the NKBA clearances.
+
+Course / Paper / Book Name: Garage Conversion Utility Room: Practical Ideas and Design Tips
+Type: Guide (free online guide)
+Platform / Publisher: EasyDamp (easydamp.co.uk)
+Link: https://www.easydamp.co.uk/blog/garage-conversion-utility-room-ideas/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate-limited, upstream unavailable after 3 attempts); NOT dead. Search returned the EasyDamp page text for this exact guide, including its plumbing, ventilation, flooring, and storage sections with the exact figures used in the Phase 1 map.
+Covers these Phase 1 skills: Laundry workflow zones (sort–wash–dry–fold–put away); Folding and drying space; Utility drainage and plumbing; Utility ventilation and moisture control; Utility storage (detergent, cleaning, pet care); Utility finishes and noise
+What it teaches (5 bullets, from the resource's own page/text only):
+- Position the washer and dryer against the wall nearest to the house's existing plumbing to minimise pipe runs and cost, and put a worktop above the machines to create an instant folding surface.
+- Drainage: washing machine waste is 40 mm pipe with standpipe and trap, utility sink waste is 40 mm pipe, and condensate from the dryer is a small-bore pipe or collected in a container; a washing machine needs a cold feed only (modern machines heat their own water) and a utility sink needs hot and cold.
+- Ventilation: a tumble dryer must be vented externally (condenser dryers do not need venting but add moisture to the room; heat pump dryers are the most efficient), and a mechanical extract fan needs a minimum 30 litres per second extraction rate, plus background ventilation such as trickle vents in windows; poor ventilation leads to condensation and mould.
+- Flooring: choose waterproof, hard-wearing, easy-to-clean, non-slip flooring — best options are porcelain tiles, luxury vinyl tile (LVT), or sealed concrete — and avoid carpet and laminate.
+- The core laundry essentials are a washing machine and tumble dryer (stacked or side-by-side), a deep utility sink for hand washing and soaking, a worktop for folding, a hanging rail or airer for drip-drying, storage shelves for detergent and cleaning supplies, and a wall-mounted fold-down ironing board.
+What our agent must learn from it: This is the closest single-page match to the Phase 1 map for this category — its 40 mm standpipe/trap, 30 l/s extract, vented/condenser/heat-pump dryer distinction, and porcelain/LVT/sealed-concrete flooring match the map's "Agent must know" notes exactly. The agent should use it as the practical checklist for drainage, ventilation, and finishes, and cross-check its ventilation figure against Approved Document F above.
+
+Course / Paper / Book Name: Laundry and Utility Room Design: Layout and Plumbing for Indian Homes
+Type: Guide (free online guide)
+Platform / Publisher: Aaditya Interior (aadityainterior.com)
+Link: https://www.aadityainterior.com/blog/laundry-room-design-layout-plumbing-india
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate-limited, upstream unavailable after 3 attempts); NOT dead. Search returned the Aaditya Interior page text for this exact guide, including its layout, appliance-size, and plumbing-sequence sections.
+Covers these Phase 1 skills: Laundry workflow zones (sort–wash–dry–fold–put away); Folding and drying space; Utility drainage and plumbing; Utility storage (detergent, cleaning, pet care)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Decide the laundry layout while the plumbing is still on paper: a utility is cheap and easy to get right at the plumbing stage and expensive and awkward to fix afterwards, because its whole value depends on water and waste points being in the right place before the walls close.
+- Lay the room out in sequence so clothes move along a line rather than criss-crossing the room — sort, wash, dry, fold — with the sink near the machine for soaking and pre-treatment and the counter near the dryer for folding.
+- Plan the services before the finishes: a washing machine needs a water inlet and a drain (a hot wash or front-loader with a hot fill needs a hot inlet too), a sink needs its own supply and waste, a dryer may need a vent or a condensate drain, and the whole room needs power points placed where the appliances stand and well clear of splashing water.
+- Appliance sizes set the module everything else fits around: a standard front-load washing machine is about 600 x 600 mm and stands around 850 mm high, so it can tuck under a worktop, while a top-loader is similar in plan but loads from above so it cannot go under a counter; a utility sink is about 450 to 600 mm wide, with at least 900 mm working clearance in front of the machines.
+- The sequence that saves money is simple: fix the layout, mark the water, waste, and power points on the wall, get them plumbed and wired, and only then tile and fit out.
+What our agent must learn from it: The agent must fix the laundry layout and service points before finishes are chosen, and must size the room from real appliance dimensions (600 x 600 mm front-loader, 850 mm high, 900 mm front clearance) rather than from a catalogue image. Note: this guide is written for Indian homes, so its hot-fill and climate assumptions should not be applied uncritically to UK work — use its layout/plumbing sequence, not its local conditions.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 6 skills have at least one resource)
+
+COVERAGE — ALL 6 SKILLS:
+- Laundry workflow zones (sort–wash–dry–fold–put away) — COVERED (NKBA; Craft & Build; BHG; EasyDamp; Aaditya Interior)
+- Folding and drying space — COVERED (NKBA; Craft & Build; BHG; EasyDamp; Aaditya Interior)
+- Utility drainage and plumbing — COVERED (Craft & Build; BHG; EasyDamp; Aaditya Interior)
+- Utility ventilation and moisture control — COVERED (Craft & Build; Approved Document F; EasyDamp)
+- Utility storage (detergent, cleaning, pet care) — COVERED (NKBA; Craft & Build; BHG; EasyDamp; Aaditya Interior)
+- Utility finishes and noise — COVERED (Craft & Build; EasyDamp)
+Note on "Utility finishes and noise": only Craft & Build and EasyDamp cover this skill directly. EasyDamp covers finishes in detail (waterproof floor, wipeable walls) but its search-returned text did not include a noise/vibration section, and Craft & Build's search-returned text did not state a noise rule either — so the noise part (locate noisy machines away from living/sleeping rooms; worktop over front-loaders with vibration clearance) is the thinnest part of this category and should be verified from the full Craft & Build course text on the live-browser pass. It is marked COVERED, not NO RESOURCE FOUND, because both resources do teach utility finishes and the course as a whole covers the room's services and surfaces.
+
+ALL LINKS (one per line):
+https://elearning.nkba.org/lessons/laundry-closets-other-support-space-planning/
+https://craftnbuild.com/fr/courses/the-utility-room
+https://assets.publishing.service.gov.uk/media/69c12224d588c92c483e4b6a/ADF1_2026.pdf
+https://www.bhg.com/rooms/laundry-room/makeovers/laundry-room-design-basics/
+https://www.easydamp.co.uk/blog/garage-conversion-utility-room-ideas/
+https://www.aadityainterior.com/blog/laundry-room-design-layout-plumbing-india

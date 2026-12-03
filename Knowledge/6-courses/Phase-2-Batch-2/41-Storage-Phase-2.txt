@@ -1,0 +1,253 @@
+PHASE 2 — BATCH 2 — CATEGORY 41: STORAGE
+================================================
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section verified: "## 41. Storage" — exactly 10 skills extracted. Count matches the task (10). No discrepancy.
+Research date: 2026-12-03
+Research question used (once per subcategory/skill group): "Find the best real, legal, official courses / papers / books for [Storage - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+File 05 was NOT used as a source list (File 05 is DEAD). No Meta AI used. No Sci-Hub, LibGen, z-library, torrents or pirated PDFs used.
+
+IMPORTANT — LINK CHECK STATUS: every link below is UNCONFIRMED, because the text fetcher (browser.open) returned a rate-limit error (429, upstream unavailable) on every attempt on 2026-12-03, including single spaced attempts. This is a fetcher block, NOT evidence any link is dead. Per the task rules, no link has been called dead and none was replaced with a guessed link. All links below are copied verbatim from search-result full URLs. Teaching points below are taken ONLY from the search-indexed copy of each resource's own page text (the search engine's fetched copy); no bullet was invented. A live-browser re-check pass is still needed before these links are used in the app (same as Batch 1, where the fetcher 429s were later resolved live).
+
+THE 10 PHASE 1 SKILLS (exact titles from the map):
+1. Built-in storage design (Built-in & Walk-in)
+2. Walk-in wardrobe / dressing storage (Built-in & Walk-in)
+3. Pantry and food storage (Pantry & Utility)
+4. Utility and cleaning storage (Pantry & Utility)
+5. Decluttering and possessions framework — Marco et al. 2020 (Possessions Framework)
+6. Seasonal and rarely-used storage (Possessions Framework)
+7. Open vs hidden storage (Open vs Hidden & Access)
+8. Storage access and ergonomics (Open vs Hidden & Access)
+9. Storage safety (anchoring and tipping) (Open vs Hidden & Access)
+10. Storage and organisation systems (Storage / organisation systems)
+
+================================================================
+RESOURCE 1
+================================================================
+Course / Paper / Book Name: Construct a Built-In Wardrobe - Fully Captioned!
+Type: Course
+Platform / Publisher: Udemy (instructor: Stephen Fawcett, Carpenter & Joiner, 50+ years experience)
+Link: https://www.udemy.com/course/construct-a-built-in-wardrobe-fully-captioned/
+Price: Paid + price not listed on page (page could not be read; Udemy prices vary by sale)
+Level: Intermediate (as listed)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) on every attempt; search index returned the course page text, confirming the course exists at this URL as indexed. NOT dead.
+Covers these Phase 1 skills: Built-in storage design; Walk-in wardrobe / dressing storage; Seasonal and rarely-used storage
+What it teaches (5 bullets, from the resource's own page/text only):
+- A built-in wardrobe offers significantly more storage capacity per cubic foot than most freestanding, store-bought wardrobes, because it is tailored to the room's dimensions and the owner's storage needs.
+- Door decisions come first: hinged doors vs sliding door systems, and top-hung roller doors vs bottom-roller doors, each affecting installation, durability and space saving.
+- Internal fitments are covered: hanging rails, shelving and door gear, with a hanging rail positioned halfway up for shirts and jackets.
+- The entire upper section is reserved for storage — ideal for boxes, seasonal clothing, bedding and other less frequently used items.
+- A walk-in wardrobe is presented as the luxurious, spacious alternative where room allows, while a built-in wardrobe often provides superior storage.
+What our agent must learn from it: Built-in storage is a measurement-first decision — door mechanism, hanging-rail height and the split between daily hanging and high seasonal storage are decided before any panel is cut. The agent should plan fitted wardrobes by garment and item type, put seasonal and bulky items in the upper zone, and treat walk-in as a space-hungry luxury option, not the default.
+
+================================================================
+RESOURCE 2
+================================================================
+Course / Paper / Book Name: Professional Certificate in Stylish Storage Designs
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://level5.lsib.co.uk/2022/course-details.aspx?id=192308&CourseTitle=Professional+Certificate+in+Stylish+Storage+Designs&Subject=&Award=
+Price: Paid — £90 (2-month standard mode) / £140 (1-month fast-track mode), as listed
+Level: Level not stated (open enrolment; no specific entry requirements)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) on every attempt; search index returned the course page text, confirming the course exists at this URL as indexed. NOT dead.
+Covers these Phase 1 skills: Built-in storage design; Walk-in wardrobe / dressing storage; Pantry and food storage; Open vs hidden storage; Storage and organisation systems
+What it teaches (5 bullets, from the resource's own page/text only):
+- Space planning and optimisation for stylish storage solutions, including designing storage for different room types (bedrooms, kitchens, bathrooms).
+- Custom closet design as a deep dive, alongside closet organisation and kitchen pantry design.
+- Material selection and finishes for elegant and functional storage.
+- The psychology of stylish storage: creating calm and organised spaces.
+- Software and tools for storage design (e.g. SketchUp, AutoCAD), plus case studies of successful storage projects.
+What our agent must learn from it: This is the broadest single storage course found — it teaches storage as a whole-home system (space planning, materials, psychology, software, room-by-room application) rather than one cupboard at a time. The agent should use its room-type and custom-closet modules as the backbone for storage decisions, and its psychology module for why calm, organised storage matters to the homeowner.
+
+================================================================
+RESOURCE 3
+================================================================
+Course / Paper / Book Name: A dedicated dressing room (lesson 13 of "Designing Spaces with Purpose" with Alex Dauley)
+Type: Course
+Platform / Publisher: Create Academy (instructor: Alex Dauley, British interior designer)
+Link: https://www.createacademy.com/online-courses/interior-design/alex-dauley/designing-spaces-with-purpose/lessons/a-dedicated-dressing-room
+Price: Paid — subscription; price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) on every attempt; search index returned the lesson page text, confirming the lesson exists at this URL as indexed. NOT dead.
+Covers these Phase 1 skills: Walk-in wardrobe / dressing storage
+What it teaches (5 bullets, from the resource's own page/text only):
+- Sacrificing a bedroom to create a walk-in wardrobe / dressing room can be the best decision to fulfil a client brief and enable the lifestyle the client wants.
+- Bespoke joinery is designed to meet the exact storage requirements of the client — storage design starts from the inventory.
+- When designing any storage, pay close attention to the inventory: what exactly needs storing and how it needs storing feeds into the number of drawers and the dimensions of hanging space.
+- Custom joinery maximises the usability of a small space while offering unparalleled function and practicality.
+- Open shelving is used deliberately to display a collection (in the project, the client's bag collection), i.e. open storage as display, not as overflow.
+What our agent must learn from it: A dressing room is designed from the wardrobe inventory outward — count garments, bags and accessories first, then set drawer numbers and hanging dimensions; never plan from a catalogue image. The agent should also know when open shelving is a deliberate display choice (beautiful items, e.g. bags) and when closed storage is the right call.
+
+================================================================
+RESOURCE 4
+================================================================
+Course / Paper / Book Name: Kitchen Organization Course
+Type: Course
+Platform / Publisher: Catch Wisdom (free certificate course)
+Link: https://catchwisdom.com/course/kitchen-organization
+Price: Free
+Level: Beginner (beginner-friendly progression, as described)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) on every attempt; search index returned the course page text, confirming the course exists at this URL as indexed. NOT dead.
+Covers these Phase 1 skills: Pantry and food storage; Utility and cleaning storage; Open vs hidden storage; Storage access and ergonomics; Storage and organisation systems
+What it teaches (5 bullets, from the resource's own page/text only):
+- Pantry and inventory control: categorise and group similar items, assign a home for each item, and run a "first in, first out" system so expired goods do not linger.
+- Work-zone design: organise the kitchen into zones (store, wash, prep, cook) and place items where the task happens, with cleaning supplies centralised in a cleaning station near the sink.
+- Cabinet and drawer layouts, refrigerator and freezer systems, and countertop and open-storage management.
+- Decluttering and purge strategies, item categorisation, and kitchen usage assessment before any storage is designed.
+- Maintenance routines and customisation for special needs and lifestyle patterns, so the system stays organised rather than reverting to clutter.
+What our agent must learn from it: Pantry and utility storage are inventory systems, not furniture: categorise, zone by task, rotate by expiry (FIFO), and keep cleaning supplies together in one closed, centralised station. The agent should apply the same zone logic beyond the kitchen — store each item where its task happens — and build a maintenance routine into every storage plan.
+
+================================================================
+RESOURCE 5
+================================================================
+Course / Paper / Book Name: Too Much 'Stuff' and the Wrong Space: A Conceptual Framework of Material Possessions (Marco, Williams & Oliveira, 2020, Interiority 3(2), 219-242)
+Type: Paper
+Platform / Publisher: University of Strathclyde repository — Strathprints (open-access final published version, free PDF download)
+Link: https://strathprints.strath.ac.uk/84712/
+Price: Free
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) on every attempt; search index returned the repository page text, confirming the record and free PDF exist at this URL as indexed. NOT dead.
+Covers these Phase 1 skills: Decluttering and possessions framework — Marco et al. 2020; Seasonal and rarely-used storage; Storage and organisation systems
+What it teaches (5 bullets, from the resource's own page/text only):
+- Three universal characteristics of material possessions — value, temporality and visibility — are used to identify the space in the home that possessions require.
+- The paper presents a conceptual framework integrating those characteristics with spatial information about the interior of the home.
+- The material possessions considered are the accumulated items a household gathers over time that are not generally planned for or accommodated in a standardised house-type layout (clothes, ornaments, sports equipment, collections, photographs).
+- One consistent criticism of new housing is that it does not provide enough space for the storage/display of material possessions, and the space provided is not fit for purpose.
+- The framework is intended to help designers, policymakers and house builders better understand the nature of material possessions and how they could be accommodated in contemporary homes, supporting quality of life and wellbeing.
+What our agent must learn from it: This is the exact paper named in the Phase 1 map, and it is the agent's core possessions framework: sort every item by value, temporality (how often / when it is used) and visibility (display vs hide), and let storage follow that decision. Seasonal and rarely-used items fall out of the temporality axis — they belong in high, deep or out-of-room storage, not in prime space.
+
+================================================================
+RESOURCE 6
+================================================================
+Course / Paper / Book Name: Prioritising Storage Practices: A New Approach to Housing Design Thinking (Marco, Williams & Oliveira, 2021, Interiority 4(2), 223-248)
+Type: Paper
+Platform / Publisher: University of Strathclyde repository — Pure (open-access final published version, free PDF download)
+Link: https://pure.strath.ac.uk/ws/portalfiles/portal/130339101/Marco_etal_Interiority_2021_Prioritising_storage_practices_a_new_approach_to_housing_design_thinking.pdf
+Price: Free
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) on every attempt; search index returned the paper text, confirming the paper exists at this URL as indexed. NOT dead.
+Covers these Phase 1 skills: Decluttering and possessions framework — Marco et al. 2020; Storage and organisation systems
+What it teaches (5 bullets, from the resource's own page/text only):
+- The acquisition of material possessions, and how it affects space and inhabitants' wellbeing, has not previously been considered in architectural practice or housing policy research — this study addresses that gap.
+- It explores how practising architects design for the storage of material possessions in housing, using a storage-focused conceptual design framework (developed from Marco et al. 2020).
+- Storage is defined as the practice of ordering, sorting and disposing of material possessions in space and time; it is a fundamental but invisible dimension of inhabitants' relationships and lifestyles.
+- Storage design practices are given even lower priority than other spaces, as more valued rooms (e.g. the en-suite) take precedence, compromising space for living.
+- Diagrams representing the framework were used as probes to stimulate dialogue with practising architects, i.e. the framework is a working design tool, not only theory.
+What our agent must learn from it: Storage is systematically under-prioritised in real design practice, so the agent must deliberately put it at the forefront of housing design thinking instead of treating it as leftover space. Storage is a practice — ordering, sorting and disposing in space and time — so the agent's storage plans must include the keep / display / hide / let-go decision, not just cupboard sizes.
+
+================================================================
+RESOURCE 7
+================================================================
+Course / Paper / Book Name: Anchor It! — Furniture and TV Tip-Over Prevention (AnchorIt.gov)
+Type: Guide — official safety resource (not a course/paper/book; no closer category fits, so it is listed as a guide rather than mislabelled)
+Platform / Publisher: U.S. Consumer Product Safety Commission (CPSC)
+Link: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov?language=en
+Price: Free
+Level: Level not stated (written for the general public)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) on every attempt; search index returned the CPSC page text, confirming the guidance exists at this URL as indexed. NOT dead.
+Covers these Phase 1 skills: Storage safety (anchoring and tipping)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Secure top-heavy furniture: existing furniture can be anchored with inexpensive anti-tip brackets, and new furniture such as dressers is sold with anti-tip devices — install them right away.
+- Televisions should only be placed on furniture designed to hold a television, such as television stands or media centres; televisions that are not wall mounted should still be anchored to the wall.
+- Mount flat-screen TVs to the wall or to furniture to prevent them from toppling over, and follow the manufacturer's instructions to secure TVs and furniture properly.
+- Remove items that might tempt children to climb, such as toys and remote controls, from the top of the TV and furniture.
+- Store heavier items on lower shelves or in lower drawers.
+What our agent must learn from it: Anchoring is a non-negotiable safety rule, not a styling option: every tall wardrobe, bookcase and dresser must be anchored to wall studs, heavy items go low, and nothing tempting sits on top where a child could climb for it. This is critical in children's rooms, and the agent must specify anchoring in every storage plan involving tall or top-heavy furniture.
+
+================================================================
+RESOURCE 8
+================================================================
+Course / Paper / Book Name: Human Dimension and Interior Space: A Source Book of Design Reference Standards (Panero & Zelnik, 1979; ebook edition 2014)
+Type: Book
+Platform / Publisher: Clarkson Potter / Ten Speed (via Google Books)
+Link: https://www.google.cz/books/edition/_/awFwDwAAQBAJ?sa=X&ved=2ahUKEwifvoabuP-WAxWeGtAFHbVtLMwQ8fIDegQIDRAO
+Price: Paid + price not listed on page
+Level: Advanced (professional reference standard)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) on every attempt; search index returned the Google Books page text, confirming the book exists at this URL as indexed. NOT dead.
+Covers these Phase 1 skills: Storage access and ergonomics
+What it teaches (5 bullets, from the resource's own page/text only):
+- Anthropometrics is the study of human body measurements; its applicability to design is the physical fit, or interface, between the human body and the components of interior space.
+- The book covers reach, clearance and adjustability, and exposes the fallacy of designing to accommodate the so-called "average man", who does not exist — design to percentile ranges instead.
+- It contains illustrated anthropometric tables giving human body size by age and percentile groupings, including range of joint motion and body sizes of children.
+- It contains hundreds of dimensioned drawings, in plan and section, showing the proper anthropometrically based relationship between user and space, including residential spaces (living, dining, cooking, sleeping, bathrooms).
+- It includes a special section on elderly and physically disabled people, and on the anthropometrics of seating.
+What our agent must learn from it: Reach and clearance are measurable, not guesswork — the agent must place storage by percentile-based reach data (daily items in the comfortable reach band, heavy items low, rarely-used items high) and never design storage heights for a mythical "average" person. This is the reference behind the reach-band numbers used in storage planning.
+
+================================================================
+RESOURCE 9
+================================================================
+Course / Paper / Book Name: Residential Organizing Specialist Certificate
+Type: Course
+Platform / Publisher: NAPO University (National Association of Productivity and Organizing — NAPO)
+Link: https://www.pathlms.com/napo/courses/35322
+Price: Paid — $349 certificate bundle (as listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) on every attempt; search index returned the course page text, confirming the certificate exists at this URL as indexed. NOT dead.
+Covers these Phase 1 skills: Open vs hidden storage; Storage and organisation systems
+What it teaches (5 bullets, from the resource's own page/text only):
+- Participants learn to define and implement organising strategies for diverse residential environments and challenges.
+- Participants learn to design effective systems and routines for paper, digital and residential spaces, while managing client expectations.
+- Required courses include "Eliminating Excess", "Less is More: Maximizing Small Residential Spaces" and "Smart Space Design".
+- Required courses include "Creating Home and Business Inventories" and "Closets, Pantries, Cabinets, Offices — Beyond the Basics".
+- Participants learn to effectively communicate with, motivate and transfer skills to residential clients, so the client can maintain the system.
+What our agent must learn from it: Professional organising is a system with routines, not a one-off tidy: inventory first, eliminate excess, then design the system (including closets, pantries and cabinets) and teach the household to maintain it. The agent should apply this sequence — inventory, eliminate, system, routine — to every storage plan, and choose open vs hidden storage per item and per household, not by fashion.
+
+================================================================
+RESOURCE 10
+================================================================
+Course / Paper / Book Name: Planning the Room by Function (reach zones and clearances — kitchen, bathroom, wardrobe and workstation)
+Type: Guide — free learning resource (not a course/paper/book; listed as a guide rather than mislabelled)
+Platform / Publisher: StudioMatrx (free study resource)
+Link: https://www.studiomatrx.org/students/space-planning-ergonomics/planning-the-room-by-function
+Price: Free
+Level: Level not stated (student learning resource)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) on every attempt; search index returned the page text, confirming the resource exists at this URL as indexed. NOT dead.
+Covers these Phase 1 skills: Storage access and ergonomics; Seasonal and rarely-used storage
+What it teaches (5 bullets, from the resource's own page/text only):
+- Kitchen storage follows reach: the comfortable reach band — roughly shoulder-to-hip, about 600-1400 mm above the floor — is prime real estate for everyday items.
+- Heavy items go knee-to-waist; rarely-used items go above the head or below the knee.
+- The worktop sits approximately 50-100 mm below the elbow for general prep.
+- NKBA work aisles: at least 1065 mm for one cook, at least 1220 mm for two.
+- The modern successor to the work triangle is work zones — store, wash, prep, cook — with adjacent storage, rather than a single triangle.
+What our agent must learn from it: This gives the agent the actual numbers for the Phase 1 ergonomics skill: everyday items at 600-1400 mm, heavy items knee-to-waist, rarely-used items above head or below knee. The agent must apply the same reach-band logic to wardrobes and pantries, not only kitchens, and keep clearances (aisles) in the plan so storage is reachable in use, not only on paper.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 10 skills have at least one resource.
+
+================================================================
+COVERAGE — ALL 10 SKILLS:
+================================================================
+1. Built-in storage design — COVERED (Resources 1, 2)
+2. Walk-in wardrobe / dressing storage — COVERED (Resources 1, 2, 3)
+3. Pantry and food storage — COVERED (Resources 2, 4)
+4. Utility and cleaning storage — COVERED (Resource 4)
+5. Decluttering and possessions framework — Marco et al. 2020 — COVERED (Resources 5, 6)
+6. Seasonal and rarely-used storage — COVERED (Resources 1, 5, 10)
+7. Open vs hidden storage — COVERED (Resources 2, 4, 9)
+8. Storage access and ergonomics — COVERED (Resources 4, 8, 10)
+9. Storage safety (anchoring and tipping) — COVERED (Resource 7)
+10. Storage and organisation systems — COVERED (Resources 2, 4, 5, 6, 9)
+
+================================================================
+LINK-CHECK TALLY:
+================================================================
+Total resources: 10
+Unique links: 10
+FOUND: 0
+NOT FOUND: 0
+UNCONFIRMED: 10 — all ten because the text fetcher (browser.open) was rate-limited (429, upstream unavailable) on every attempt on 2026-12-03. No link was found dead; none was replaced. A live-browser re-check pass is still needed before these links are used in the app.
+
+================================================================
+ALL LINKS (one per line):
+================================================================
+https://www.udemy.com/course/construct-a-built-in-wardrobe-fully-captioned/
+https://level5.lsib.co.uk/2022/course-details.aspx?id=192308&CourseTitle=Professional+Certificate+in+Stylish+Storage+Designs&Subject=&Award=
+https://www.createacademy.com/online-courses/interior-design/alex-dauley/designing-spaces-with-purpose/lessons/a-dedicated-dressing-room
+https://catchwisdom.com/course/kitchen-organization
+https://strathprints.strath.ac.uk/84712/
+https://pure.strath.ac.uk/ws/portalfiles/portal/130339101/Marco_etal_Interiority_2021_Prioritising_storage_practices_a_new_approach_to_housing_design_thinking.pdf
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov?language=en
+https://www.google.cz/books/edition/_/awFwDwAAQBAJ?sa=X&ved=2ahUKEwifvoabuP-WAxWeGtAFHbVtLMwQ8fIDegQIDRAO
+https://www.pathlms.com/napo/courses/35322
+https://www.studiomatrx.org/students/space-planning-ergonomics/planning-the-room-by-function

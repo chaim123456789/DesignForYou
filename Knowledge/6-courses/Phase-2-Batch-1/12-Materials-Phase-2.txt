@@ -1,0 +1,353 @@
+PHASE 2 — BATCH 1
+Category: 12 — Materials
+Skill count: 25
+Resource count: 18
+Link tally (text fetcher): FOUND 16 / NOT FOUND 0 / UNCONFIRMED 2
+Note: File 05 is DEAD and was not used as a source list. Every resource below was found by independent search and verified now, except the 2 marked UNCONFIRMED, whose link check was blocked by a fetcher rate limit (429) — they are NOT dead, and no guessed replacement link was used.
+No Meta AI used. No full course downloaded — summaries only, in own words.
+
+LINKS TO CHECK LIVE:
+https://vdci.edu/courses/materials-and-finishes-course-online
+https://www.studiomatrx.org/students/workshop-glass-stone-metal
+https://www.studiomatrx.org/students/bio-based-and-living-materials
+https://www.coursera.org/specializations/healthier-materials-and-sustainable-building
+https://books.google.cat/books?id=XgbguEkYT_0C&
+https://www.perlego.com/book/1831088/materials-experience-fundamentals-of-materials-and-design-pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10379609/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11765425/
+https://bioresources.cnr.ncsu.edu/resources/multimodal-evaluation-of-warmth-perception-in-wood-an-experimental-study-based-on-visual-tactile-and-visual-tactile-interactions/
+https://www.mdpi.com/2075-5309/15/19/3626
+https://research.aalto.fi/en/publications/quantifying-the-sensation-of-temperature-a-new-method-for-evaluat/
+https://www.createacademy.com/online-courses/interior-design/maria-speake/designing-with-salvaged-and-reclaimed-materials
+https://www.domestika.org/en/courses/1566-furniture-restoration-and-transformation-for-beginners/h_175?exp_set=1
+https://www.isbmlibrary.com/books/interior-design-principles/chapter/materials-finishes-and-surface-systems
+https://www.isbmlibrary.com/books/materials-interior-technology/chapter/foundations-of-interior-materials-and-technology
+https://university2u.com/architecture-design/materials-manufacturing/papers/materials-processes/
+https://mdpi-res.com/d_attachment/buildings/buildings-15-00846/article_deploy/buildings-15-00846.pdf?version=1741354917
+https://www.researchgate.net/publication/265624373_Sensory_interaction_with_materials
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Interior Design Materials and Finishes Course Online
+Type: Course
+Platform / Publisher: VDCI (Virtual Design & Construction Institute)
+Link: https://vdci.edu/courses/materials-and-finishes-course-online
+Price: Paid — $579 one-time payment
+Level: Beginner (page FAQ: "Yes, this course is open to beginners")
+Link check (text fetcher): FOUND — page read in full; course description, curriculum, tuition $579 and beginner FAQ all confirmed on the page
+Covers these Phase 1 skills: Natural vs synthetic material preference; Solid wood vs engineered / composite wood; Wood species, colour and emotion; Stone — marble, granite, limestone, slate; Metal — steel, brass, aluminium, copper; Glass — clear, frosted, textured, low-iron; Ceramics and porcelain — tile, terracotta, sanitaryware; Composites — HPL, WPC, solid surface, engineered stone; Surface finish durability — scratch, abrasion, chemical and stain resistance; Finish maintenance, cleaning and repair; Durability, wear, abrasion and slip resistance; Fire rating and flammability
+What it teaches (5 bullets, from the resource's own page/text only):
+- Evaluate interior materials based on performance, durability, maintenance, and design intent
+- Apply masonry, concrete, stone, and brick finishes in functional and decorative interior applications
+- Select and specify glass, ceramics, plaster, and gypsum materials for walls, floors, and surfaces
+- Understand wood species, engineered wood products, millwork, and cabinetry detailing
+- Assess metals, synthetics, laminates, and composite materials for modern interior environments, and interpret fire-resistance classifications, acoustic metrics, code-compliance factors and sustainability certifications
+What our agent must learn from it: This is the core spine for Materials — one course that teaches the agent to compare material families by performance, durability, maintenance and lifecycle, and to read fire ratings and standards instead of choosing by looks alone. The agent must learn its selection logic: shortlist by performance, then check ratings, codes and maintenance before specifying.
+
+Course / Paper / Book Name: Workshop — Glass, Stone & Metal (Interior Design, Semester 4)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (free, in memory of Amogh N P)
+Link: https://www.studiomatrx.org/students/workshop-glass-stone-metal
+Price: Free (page states "Forever Free", price 0 INR)
+Level: Level not stated (B.Arch curriculum, Semester 4 workshop)
+Link check (text fetcher): FOUND — full workshop page read; 5 units live, glass/stone/metal content and free price confirmed
+Covers these Phase 1 skills: Stone — marble, granite, limestone, slate; Metal — steel, brass, aluminium, copper; Glass — clear, frosted, textured, low-iron; Composites — HPL, WPC, solid surface, engineered stone
+What it teaches (5 bullets, from the resource's own page/text only):
+- Architectural flat glass is made by the float process (molten glass on molten tin, Pilkington 1959), not by glassblowing
+- Toughened glass is 4–5x stronger and shatters into blunt granules but is not unbreakable; laminated glass holds together on a plastic interlayer
+- Granite is hard, igneous and largely acid-resistant, while marble is softer metamorphosed limestone etched by lemon juice, vinegar and cleaners; sealing only slows absorption, it does not make stone stain-proof
+- Engineered "quartz" stone is about 90% crushed quartz in 7–10% polymer resin, so it is less heat-tolerant than granite and dry cutting releases silica dust (banned in Australia from 1 July 2024)
+- Stainless steel resists corrosion only via a self-healing chromium-oxide film and still pits in chlorides (304 general use, marine 316); brass is copper plus zinc, bronze is copper plus tin; galvanising protects sacrificially even at a scratch
+What our agent must learn from it: The agent must learn to distrust showroom folklore and grade every material claim against evidence — especially the granite-vs-marble, sealing, and "quartz is natural stone" myths — and to join dissimilar materials honestly, allowing for galvanic corrosion and different thermal movement.
+
+Course / Paper / Book Name: Bio-based & Living Materials — A Free Deep-Dive Academy Course
+Type: Course
+Platform / Publisher: Studio Matrx Academy (free, in memory of Amogh N P)
+Link: https://www.studiomatrx.org/students/bio-based-and-living-materials
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full course page read; 11 modules, 44 lessons, ~15 hrs, all live, free
+Covers these Phase 1 skills: Bio-materials — bamboo, cork, hemp, mycelium, bio-composites; Natural vs synthetic material preference; Recycled and reclaimed materials; Fire rating and flammability; Moisture, mould and hygiene performance; VOCs, formaldehyde and indoor emissions
+What it teaches (5 bullets, from the resource's own page/text only):
+- Bio-based materials are grown from renewable biological sources and can store carbon; living materials are grown or even alive — and bio-based is NOT automatically green
+- Timber and wood-based materials, including mass timber, bamboo (the grass that builds), cork and wood-fibre products
+- Plant and agri-based materials: hemp and hempcrete, straw and straw-bale, agricultural waste and residue, natural fibres and composites
+- Living and grown materials: mycelium, bacterial bio-cement, algae and bioplastics, plus green walls, green roofs and self-healing bio-materials
+- Performance, durability and safety: structural performance, fire, moisture and durability, pests, rot and protection, health, air and life-cycle — with a reality check on bio-washing and when bio-materials do not fit
+What our agent must learn from it: The agent must learn the full bio-material palette (bamboo, cork, hemp, mycelium, bio-composites) with honest limits — carbon, fire, moisture and health performance must be checked against verified test data and codes, never assumed from the word "natural".
+
+Course / Paper / Book Name: Healthier Materials and Sustainable Building Specialization
+Type: Course
+Platform / Publisher: Coursera / Parsons School of Design, The New School (Healthy Materials Lab)
+Link: https://www.coursera.org/specializations/healthier-materials-and-sustainable-building
+Price: Paid — price not listed on page (page states it cannot be taken for free; financial aid available)
+Level: Advanced (page recommends advanced or leadership-level experience as a designer or contractor)
+Link check (text fetcher): FOUND — specialization page read; 4-course series, Parsons instructors, outcomes and FAQ confirmed
+Covers these Phase 1 skills: VOCs, formaldehyde and indoor emissions; Recycled and reclaimed materials; Moisture, mould and hygiene performance; Fire rating and flammability (via specification and circular-economy courses — partial); Natural vs synthetic material preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Investigate the intersection of building materials and human health, including classification of toxic chemicals
+- Learn how chemistry and toxicology affect the built world and how humans are exposed to chemicals in the home and built environment
+- Examine design specifications from a healthier materials perspective and create healthier alternative approaches to traditional material selection
+- Employ cutting-edge practices to execute a healthier materials project, from design to construction to the use phase
+- Apply circular-economy construction thinking, including material reuse and lifecycle assessment
+What our agent must learn from it: The agent must learn to specify by health evidence — chemical classification, exposure routes, ingredient transparency and low-emission alternatives — and to write specifications that prioritise healthier materials and get client and contractor buy-in, not just pick a "green" label.
+
+Course / Paper / Book Name: Materials for Interior Environments, 2nd edition — Corky Binggeli
+Type: Book
+Platform / Publisher: John Wiley & Sons (2013); Google Books page used as the official listing
+Link: https://books.google.cat/books?id=XgbguEkYT_0C&
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — Google Books page read; description, contents scope and 550+ illustrations confirmed
+Covers these Phase 1 skills: Natural vs synthetic material preference; Solid wood vs engineered / composite wood; Wood species, colour and emotion; Stone — marble, granite, limestone, slate; Metal — steel, brass, aluminium, copper; Glass — clear, frosted, textured, low-iron; Ceramics and porcelain — tile, terracotta, sanitaryware; Composites — HPL, WPC, solid surface, engineered stone; Paint, lacquer and powder-coat finishes; Surface finish durability — scratch, abrasion, chemical and stain resistance; Finish maintenance, cleaning and repair; Durability, wear, abrasion and slip resistance; Fire rating and flammability; VOCs, formaldehyde and indoor emissions; Moisture, mould and hygiene performance
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to know, evaluate and select materials that look good, work well and respect human and environmental needs, organised by material type and application
+- Health and safety codes, human factors in material selection, and economic and environmental criteria for finishes
+- Aesthetic qualities, manufacturing and fabrication, applications, installation and maintenance for each material, in a concise reference format
+- Practical estimating and installation tools, industry standards, testing and code requirements, and written specification guides for each application
+- Finishes for walls, windows, ceilings, flooring, and millwork and furniture materials, with over 550 colour illustrations
+What our agent must learn from it: This is the reference backbone for the whole category — the agent must learn its per-material reference format (aesthetics, manufacture, application, installation, maintenance, specification) so every material recommendation carries the same complete, checkable structure, including codes, standards and indoor-air-quality checks.
+
+Course / Paper / Book Name: Materials Experience: Fundamentals of Materials and Design — edited by Elvin Karana, Owain Pedgley and Valentina Rognoli
+Type: Book
+Platform / Publisher: Elsevier / Butterworth-Heinemann (2013); Perlego listing page used
+Link: https://www.perlego.com/book/1831088/materials-experience-fundamentals-of-materials-and-design-pdf
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — Perlego page read; book description, themes and chapter list confirmed
+Covers these Phase 1 skills: Material and emotion by sight and touch; Tactile preference — soft, hard, warm, cool, grainy; Texture, tactility and positive affect; Rough vs smooth texture preference; Naturalness, restoration and perceived authenticity; Visual warmth of materials
+What it teaches (5 bullets, from the resource's own page/text only):
+- How people approach, sense and attribute meanings to materials, and build deeper relationships with them over time
+- Designing material experience: aesthetic experience, experience of meaning, and emotional experience as three distinct but related components
+- Sensing materials and the tactile aesthetics of materials and design, including how a material can feel artificial, sound reliable, look "cool", or cause disgust, admiration or surprise
+- How meanings are attributed to materials — universal vs learned meanings, and how meanings change with product, user and context
+- Sustainability, user interaction, technology and selection as the four organising themes, with designer interviews giving practical perspectives
+What our agent must learn from it: The agent must learn that material choice is not only technical — it must predict the aesthetic, meaning and emotional experience a material will create (luxury, cosy, modern, artificial, natural), and understand that the same material can mean different things in different products, cultures and contexts.
+
+Course / Paper / Book Name: The Effects of Interior Materials on the Restorativeness of Home Environments — Zhao, Nagai, Gao, Shen & Fan (2023)
+Type: Paper
+Platform / Publisher: Int. J. Environ. Res. Public Health 2023, 20(14), 6364 — open access via PubMed Central
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10379609/
+Price: Free (open access, CC BY)
+Level: Advanced (research paper)
+Link check (text fetcher): FOUND — full PMC article read; abstract, methods and findings confirmed
+Covers these Phase 1 skills: Natural vs synthetic material preference; Naturalness, restoration and perceived authenticity; Material and emotion by sight and touch; Wood species, colour and emotion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Interior materials are a crucial environmental element influencing people's perceived restorativeness at home, tested across 10 materials (wall paint, textile, wood, plastic, glass, metals, tile, brick, stone, concrete) with 85 interior-design participants
+- Glass had the best restorative potential in home environments in this study; doubts were raised about wood's restorativeness, and more consideration is needed when designing a restorative home with wood
+- Metal is not recommended for restorative home design in this study's findings
+- Wood may convey positive psychological impacts (bright, pleasant, warm) and stress-reducing potential, while white steel showed negative impacts, evoking impressions of being unhealthy, closed or even depressed
+- The benefits of natural materials instead of artificial materials were noted, but the restorative effects of non-wood natural materials such as stone and soil were still unknown — a gap this study set out to address
+What our agent must learn from it: The agent must learn that "natural = restorative" is not a safe blanket rule — in this evidence glass scored best, wood was questioned, and metal scored poorly — so it must weigh each material's measured restorative effect, and be honest about gaps (stone, soil) rather than assuming.
+
+Course / Paper / Book Name: Comparative Analysis of Restorative Interior Design Elements: Screen-Based Versus Virtual Reality Evaluations — Tural & Tural (2024/2025)
+Type: Paper
+Platform / Publisher: Int. J. Environ. Res. Public Health 2025, 22(1), 44 — open access via PubMed Central
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC11765425/
+Price: Free (open access, CC BY)
+Level: Advanced (research paper)
+Link check (text fetcher): FOUND — full PMC article read; abstract, hypotheses and findings confirmed
+Covers these Phase 1 skills: Naturalness, restoration and perceived authenticity; Natural vs synthetic material preference; Material and emotion by sight and touch
+What it teaches (5 bullets, from the resource's own page/text only):
+- Natural materials were perceived as significantly more restorative than other materials, particularly in VR presentations, in a study of 35 students assessing 16 interior environments
+- VR presentations generally produced higher restorativeness scores than screen-based presentations, though the effect varied across stimuli
+- Larger windows consistently correlated with higher restorativeness scores in both presentation modes; views of water were rated most restorative, followed by wooded areas
+- Biophilic design theory (innate affinity towards nature) and attention restoration theory (being away, extent, fascination, compatibility) explain why natural materiality supports restoration
+- The findings can inform evidence-based design strategies for healthcare and home spaces, supporting treatment processes and patient well-being
+What our agent must learn from it: The agent must learn to use natural materials deliberately as a restorative tool — backed by biophilic and attention-restoration theory — while remembering that how a material is presented (immersive vs flat image) changes how restorative it feels, so renders and samples can mislead.
+
+Course / Paper / Book Name: Multimodal evaluation of warmth perception in wood — Zhang, Xiong, Guo, Wei & Yi (2025)
+Type: Paper
+Platform / Publisher: BioResources 20(3), 7495–7513 (open access journal)
+Link: https://bioresources.cnr.ncsu.edu/resources/multimodal-evaluation-of-warmth-perception-in-wood-an-experimental-study-based-on-visual-tactile-and-visual-tactile-interactions/
+Price: Free (open access full text on the journal site)
+Level: Advanced (research paper)
+Link check (text fetcher): FOUND — full article read; abstract, method and findings confirmed
+Covers these Phase 1 skills: Visual warmth of materials; Thermal perception — touch temperature and comfort; Wood species, colour and emotion; Texture, tactility and positive affect; Tactile preference — soft, hard, warm, cool, grainy
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour dominated warmth perception under visual assessment, while thermal properties and hand–material interface temperature differences significantly influenced tactile warmth perception
+- Wood species exhibited substantial effects on warmth perception, whereas surface treatments showed limited impact
+- Visual-tactile warmth perception was significantly positively correlated with both modalities, predominantly mediated by tactile inputs during direct contact, with visual characteristics providing critical complementary information
+- Tactile warmth is governed by thermal conductivity and specific heat capacity, which determine heat transfer between materials and skin; rough surfaces are generally perceived as warmer than smooth ones, and low-gloss wood creates a warmer impression than high-gloss wood
+- The study used 10 material samples (Chinese fir, white oak, black walnut, plus aluminium as reference) evaluated under vision-only, touch-only and combined visual-tactile conditions, with infrared thermography
+What our agent must learn from it: The agent must learn that visual warmth and felt warmth are different mechanisms — colour drives what looks warm, thermal conductivity and contact temperature drive what feels warm — so it must not promise a "warm" room from colour alone, and must know species matters more than surface treatment for perceived warmth.
+
+Course / Paper / Book Name: The Perception and Performance of Wood in Relation to Tourist Experience — A Pilot Study — Kotradyová & Vavrinsky (2025)
+Type: Paper
+Platform / Publisher: Buildings 2025, 15, 3626 (MDPI, open access)
+Link: https://www.mdpi.com/2075-5309/15/19/3626
+Price: Free (open access, CC BY)
+Level: Advanced (research paper)
+Link check (text fetcher): FOUND — full MDPI article read; abstract and findings confirmed
+Covers these Phase 1 skills: Naturalness, restoration and perceived authenticity; Natural vs synthetic material preference; Wood ageing, patina and refinishing; Visual warmth of materials; Material and emotion by sight and touch
+What it teaches (5 bullets, from the resource's own page/text only):
+- Natural wood — especially untreated or minimally treated timber — evokes significantly more positive emotional responses and is strongly associated with authenticity, sustainability and comfort
+- A physiological experiment compared solid oak, chipboard and white laminate: natural wood won on emotion and authenticity, though concerns about hygiene and surface ageing persist
+- Wood surfaces convey authenticity and ecological alignment, supporting stress reduction, emotional restoration and increased environmental satisfaction
+- Contact comfort combines balanced surface temperature, heat transmission, surface roughness, surface elasticity/hardness, moisture sorption and visual comfort — all measurable and optimisable
+- Without surface finishing (oil, wax or varnish), wood is more prone to surface defects and irregular patina from wear, and wet maintenance with chemical detergents is a crucial issue
+What our agent must learn from it: The agent must learn the trade-off at the heart of natural wood: untreated wood reads as most authentic and emotionally positive, but it ages unevenly and is harder to keep hygienic — so it must present that choice honestly, with maintenance and patina consequences, rather than selling "natural" as free of downsides.
+
+Course / Paper / Book Name: Quantifying the sensation of temperature: A new method for evaluating the thermal behaviour of building materials — Bhatta et al. (Aalto University)
+Type: Paper
+Platform / Publisher: Energy and Buildings, Vol. 195 (2019), pp. 26–32; Aalto University research portal (abstract page)
+Link: https://research.aalto.fi/en/publications/quantifying-the-sensation-of-temperature-a-new-method-for-evaluat/
+Price: Free abstract on the Aalto portal; full journal paper price not listed on page (Energy and Buildings is a subscription journal)
+Level: Advanced (research paper)
+Link check (text fetcher): FOUND — Aalto portal page read; abstract, journal, volume and DOI confirmed
+Covers these Phase 1 skills: Thermal perception — touch temperature and comfort; Visual warmth of materials; Tactile preference — soft, hard, warm, cool, grainy
+What it teaches (5 bullets, from the resource's own page/text only):
+- When touched, dissimilar materials such as metal and wood evoke different thermal sensations at the same room temperature, due to differences in their thermo-physical properties
+- Psychophysical experiments quantified tactile perception of surface temperature using pine wood, oak wood and ceramic floor tile, with 24 participants
+- A pine surface at 20.0 °C feels equally cold to an oak surface at 20.9 °C; changing the oak by 1.2 °C makes it feel warmer or colder than the pine
+- A pine surface at 20.0 °C and a ceramic tile at 22.8 °C evoked an equal sensation of cold; changing the tile by 0.9 °C tipped the comparison
+- Quantifying temperature perception offers a promising approach to precisely evaluating tactile warmth and thermal behaviour, with implications for reducing heating/cooling energy through careful material selection
+What our agent must learn from it: The agent must learn that "warm to the touch" is measurable, not just a feeling — the same room-temperature surface can feel different by over 2 °C depending on the material — so it can justify material choices (wood over tile in a bedroom, for example) with numbers, and use them to support energy-saving design.
+
+Course / Paper / Book Name: Designing with Salvaged and Reclaimed Materials — Maria Speake (Retrouvius)
+Type: Course
+Platform / Publisher: Create Academy
+Link: https://www.createacademy.com/online-courses/interior-design/maria-speake/designing-with-salvaged-and-reclaimed-materials
+Price: Paid — $197 single course (page product offer); or $30/month billed annually for all courses
+Level: Level not stated (page says suitable for practising designers and confident homeowners)
+Link check (text fetcher): FOUND — full course page read; lessons, content and $197 price confirmed
+Covers these Phase 1 skills: Recycled and reclaimed materials; Wood ageing, patina and refinishing; Naturalness, restoration and perceived authenticity; Finish maintenance, cleaning and repair
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to specify and work with architectural salvage, from reclaimed parquet and tropical hardwoods to marble, limestone, terrazzo, antique sanitary ware and reused windows
+- How to assess raw salvaged stock, plan layouts that minimise waste, and choose finishes and sealants for reclaimed pieces
+- How to re-contextualise unexpected pieces such as brass kick plates, museum picture frames and pine cheeseboards, letting the found material lead the design
+- Practical applications: reclaimed parquet in brick bond or low-waste "ladder" pattern, salvaged Iroko and teak desktops as worktops, brass door plates as splashbacks, reclaimed marble remnants combined with modern tiles
+- How to source from salvage yards, auctions and dealers, check for hidden nails, tacks and staples in reclaimed parquet, buy a reserve because quantities are finite, and brief contractors so reclaimed schemes actually get built
+What our agent must learn from it: The agent must learn reclaimed design as a method, not a style — let the found material lead, check stock honestly for defects and finite quantities, plan layouts to minimise waste, and brief contractors on the practical realities, so reclaimed schemes are buildable and not just inspirational.
+
+Course / Paper / Book Name: Furniture Restoration and Transformation for Beginners — Antic&Chic
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/1566-furniture-restoration-and-transformation-for-beginners/h_175?exp_set=1
+Price: Paid — $31.99
+Level: Beginner (page states Level: Beginner; the page FAQ also describes it as intermediate — discrepancy noted, page level used)
+Link check (text fetcher): FOUND — full course page read; lessons, content, level and $31.99 price confirmed
+Covers these Phase 1 skills: Wood ageing, patina and refinishing; Paint, lacquer and powder-coat finishes (paint, lacquered and distressed effects; powder-coat not covered); Finish maintenance, cleaning and repair
+What it teaches (5 bullets, from the resource's own page/text only):
+- The difference between restoration and transformation, and what to take into account when buying materials, including designing the finish for a piece in advance
+- How to evaluate a piece's state, clean it, treat woodworm, remove the original varnish, and make small repairs such as gluing or applying filler
+- How to mend a surface by sanding or priming, then paint and varnish, demonstrating the different possible finishes
+- How to create effects such as distressed, lacquered or dip-dyed finishes to give a piece more personality
+- How to assess structural condition, detect woodworm, evaluate materials and decide if restoration is feasible, plus care and maintenance of the finished piece
+What our agent must learn from it: The agent must learn the practical sequence of refinishing — diagnose, clean, treat, strip, repair, sand/prime, finish — and that patina and aged effects are deliberate techniques (distressed, lacquered, waxed), not accidents, with long-term care built into the recommendation.
+
+Course / Paper / Book Name: Materials, Finishes and Surface Systems (Chapter 8, Interior Design Principles)
+Type: Book (chapter — full chapter text freely readable on the publisher's site)
+Platform / Publisher: ISBM Library
+Link: https://www.isbmlibrary.com/books/interior-design-principles/chapter/materials-finishes-and-surface-systems
+Price: Free (chapter text readable on the site); price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — full chapter read; learning objectives, evaluation framework, durability, health/fire and maintenance sections confirmed
+Covers these Phase 1 skills: Paint, lacquer and powder-coat finishes; Surface finish durability — scratch, abrasion, chemical and stain resistance; Finish maintenance, cleaning and repair; Durability, wear, abrasion and slip resistance; Fire rating and flammability; VOCs, formaldehyde and indoor emissions; Moisture, mould and hygiene performance; Natural vs synthetic material preference; Composites — HPL, WPC, solid surface, engineered stone; Recycled and reclaimed materials
+What it teaches (5 bullets, from the resource's own page/text only):
+- A material, a finish and a surface system are different things: a finish is the visible or protective treatment (paint, stain, powder coating, laminate, veneer, polish, sealant) and a surface system is the complete assembly including substrate, adhesive, backing, joints and maintenance
+- A multi-criteria evaluation framework: establish performance requirements, shortlist technically suitable systems, compare physical samples, verify certification and testing, assess lifecycle cost, and document the selected system
+- Durability is the capacity to retain required performance under intended service conditions — not the same as hardness — with failure modes including abrasion, impact, staining, chemical attack, moisture, UV, thermal movement and biological growth
+- Health and indoor air quality: low-emitting products may reduce VOCs, but "natural", "green" or "non-toxic" claims need defined test methods; adhesives, sealants, coatings and composite boards may be significant emission sources, including formaldehyde
+- Fire behaviour is a property of the complete assembly, not a decorative finish: ignitability, flame spread, heat release, smoke production and reaction-to-fire classification must be verified from tested assemblies, and decorative intent never overrides life-safety requirements
+What our agent must learn from it: The agent must learn to specify surface systems, not samples — substrate, adhesive, joints, cleaning regime and repair method included — and to ask "durable against what, for how long, under which maintenance regime?" while treating fire, VOC and moisture as assembly-level checks, never as label claims.
+
+Course / Paper / Book Name: Foundations of Interior Materials and Technology (Chapter 1, Materials and Interior Technology)
+Type: Book (chapter — full chapter text freely readable on the publisher's site)
+Platform / Publisher: ISBM Library
+Link: https://www.isbmlibrary.com/books/materials-interior-technology/chapter/foundations-of-interior-materials-and-technology
+Price: Free (chapter text readable on the site); price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — full chapter read; classification, properties and manufacturing sections confirmed
+Covers these Phase 1 skills: Natural vs synthetic material preference; Solid wood vs engineered / composite wood; Stone — marble, granite, limestone, slate; Metal — steel, brass, aluminium, copper; Glass — clear, frosted, textured, low-iron; Ceramics and porcelain — tile, terracotta, sanitaryware; Composites — HPL, WPC, solid surface, engineered stone; Bio-materials — bamboo, cork, hemp, mycelium, bio-composites; Paint, lacquer and powder-coat finishes; Surface finish durability — scratch, abrasion, chemical and stain resistance; Durability, wear, abrasion and slip resistance; Fire rating and flammability; VOCs, formaldehyde and indoor emissions; Moisture, mould and hygiene performance
+What it teaches (5 bullets, from the resource's own page/text only):
+- Classify interior materials by origin (natural vs manufactured/synthetic), composition, structure, use and manufacture — and that natural does not automatically mean sustainable or safe
+- Composition is not performance: a natural stone and a ceramic imitation may look alike yet differ in porosity, weight, repairability and thermal response; two timber panels may differ in adhesive chemistry, formaldehyde emissions and moisture tolerance
+- Physical and mechanical properties: density, porosity, moisture movement, strength, stiffness, hardness, toughness, brittleness and creep, each assessed against actual service conditions
+- Thermal, acoustic and fire behaviour: metals conduct heat readily while cellular materials conduct poorly; fire performance must be evaluated by regulations, classification and tested assembly, not by the word "fireproof"
+- Surface and finishing processes: sanding, polishing, brushing, anodising, plating, powder coating, painting, staining, sealing, glazing, printing and embossing — each changing cleanability, slip resistance, corrosion resistance, repairability and ageing behaviour
+What our agent must learn from it: The agent must learn the classification and property vocabulary that underpins every other Materials resource — origin, composition, structure, assembly — so it can explain WHY a material behaves as it does (structure determines properties) instead of repeating a supplier's claim.
+
+Course / Paper / Book Name: Materials and Manufacturing for Designers (ARC128)
+Type: Course
+Platform / Publisher: University2u
+Link: https://university2u.com/architecture-design/materials-manufacturing/papers/materials-processes/
+Price: Price not listed on page
+Level: Level not stated (Year 1 introduction paper, 120 study hours)
+Link check (text fetcher): FOUND — full paper page read; topic map, study notes and worked examples confirmed
+Covers these Phase 1 skills: Metal — steel, brass, aluminium, copper; Glass — clear, frosted, textured, low-iron; Ceramics and porcelain — tile, terracotta, sanitaryware; Composites — HPL, WPC, solid surface, engineered stone; Bio-materials — bamboo, cork, hemp, mycelium, bio-composites; Solid wood vs engineered / composite wood; Visual warmth of materials; Thermal perception — touch temperature and comfort; Tactile preference — soft, hard, warm, cool, grainy; Durability, wear, abrasion and slip resistance
+What it teaches (5 bullets, from the resource's own page/text only):
+- Material families and their shared behaviour: metals (steel, aluminium, copper) are strong, stiff, ductile and recyclable; ceramics including porcelain are hard, heat-resistant and chemically stable but brittle; glass is a non-crystalline ceramic, transparent and hard but brittle
+- Natural materials include wood, bamboo, rattan, cork, leather, wool and plant fibres; bio-based materials include cork, natural fibre composites, bioplastics such as PLA, and grown materials such as mycelium composites
+- Ceramics are shaped from clay or powders and fired: earthenware stays porous unless glazed, while stoneware and porcelain fire hotter and vitrify, becoming dense and strong; glazes add colour, gloss and impermeability
+- Sensory properties are specifiable: warmth or coldness to touch (thermal conductivity and heat capacity), weight in the hand, softness, gloss, translucency and smell — a metal handle feels cold because it conducts heat away quickly, while wood or dense polymer feels warmer
+- Material selection by screening hard constraints, then ranking survivors by performance index (e.g. stiffness divided by density), with trade-offs against cost, availability, appearance, environmental impact and safety regulations
+What our agent must learn from it: The agent must learn the family-level logic — properties come from structure (metallic bonds give ductility, ceramic bonds give hardness and brittleness, wood fibres give direction-dependent strength) — and a disciplined selection method: screen out what fails hard constraints first, then rank, then check cost, supply and regulations.
+
+Course / Paper / Book Name: Emotion Drives Material Innovation — A Method for Investigating Emotional Reactions to Wood Materials — Long et al. (2025)
+Type: Paper
+Platform / Publisher: Buildings 2025, 15, 846 (MDPI, open access)
+Link: https://mdpi-res.com/d_attachment/buildings/buildings-15-00846/article_deploy/buildings-15-00846.pdf?version=1741354917
+Price: Free (open access paper; PDF link as found in search results)
+Level: Advanced (research paper)
+Link check (live browser): UNCONFIRMED — live browser 2026-12-03: browser did not display the PDF in a tab in 3 attempts, consistent with a file download, not a viewable page; file was NOT downloaded. No title seen.
+Covers these Phase 1 skills: Wood species, colour and emotion; Rough vs smooth texture preference; Texture, tactility and positive affect; Material and emotion by sight and touch; Tactile preference — soft, hard, warm, cool, grainy
+What it teaches (5 bullets, from the resource's own page/text only):
+- The study evaluates perception of wood with an emotion-oriented, multisensory method combining vision and touch, plus subjective emotions and physiological responses
+- Rough-textured materials elicited higher positive affectivity than smooth-textured ones, and bright materials were associated with more positive emotions
+- Significant correlations were found between subjective assessment and physiological responses, highlighting the influence of material appearance on emotional reactions
+- The furniture market is being taken over by wood-based composite materials at the expense of solid wood, yet research had not explained why the two receive such disparate evaluations — this method addresses that gap
+- Findings offer insights into processing techniques that enhance the value of wood product design
+What our agent must learn from it: The agent must learn that texture and brightness measurably change emotion — rough beats smooth and bright beats dull for positive affect in this wood study — so it should use texture deliberately to lift a room's feeling, and treat solid-vs-composite wood as an emotional choice as well as a technical one. (Live-browser re-check recommended before relying on this link.)
+
+Course / Paper / Book Name: Sensory interaction with materials — Zuo, Hope, Jones & Castle
+Type: Paper
+Platform / Publisher: ResearchGate (conference paper, Southampton Institute)
+Link: https://www.researchgate.net/publication/265624373_Sensory_interaction_with_materials
+Price: Price not listed on page
+Level: Advanced (research paper)
+Link check (live browser): FOUND — live browser 2026-12-03: 'Sensory interaction with materials' (Zuo, Hope & Jones, Oct 2003)
+Covers these Phase 1 skills: Rough vs smooth texture preference; Texture, tactility and positive affect; Material and emotion by sight and touch; Tactile preference — soft, hard, warm, cool, grainy
+What it teaches (5 bullets, from the resource's own page/text only):
+- People's perception of a material's inherent and perceived properties — "material representation" — is signalled through visual and tactile feedback, and the paper studies sensory interaction between materials and their users
+- Subjective texture description by touch falls into four dimensions: geometrical, physical-chemical, emotional, and associative
+- Experiments tested 29 material samples (steel, plastic, thermoplastic elastomer, aluminium) with both visual touch and blindfold touch
+- The largest spread of responses was on "smooth–rough", emotional items ("dull/depressing–lively/cheerful", "ugly–elegant", "traditional–modern") and physical-chemical items ("shiny–nonshiny", "dry–moist", "sticky–nonsticky")
+- Except for soft–hard and slippery–resistant responses, all evaluation items correlated with roughness — especially the emotional responses, which correlated comparatively strongly with roughness
+What our agent must learn from it: The agent must learn the four dimensions people use to describe texture by touch, and that roughness is the strongest lever on emotional response — a rougher or smoother choice changes how lively, elegant or modern a material feels, not just how it looks. (Live-browser re-check recommended before relying on this link.)
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 25 skills have at least one resource above.
+
+================================================================
+SKILL COVERAGE:
+================================================================
+Natural vs synthetic materials | Natural vs synthetic material preference — Covered
+Natural vs synthetic materials | Naturalness, restoration and perceived authenticity — Covered
+Wood | Solid wood vs engineered / composite wood — Covered
+Wood | Wood species, colour and emotion — Covered
+Wood | Wood ageing, patina and refinishing — Covered
+Stone / metal / glass | Stone — marble, granite, limestone, slate — Covered
+Stone / metal / glass | Metal — steel, brass, aluminium, copper — Covered
+Stone / metal / glass | Glass — clear, frosted, textured, low-iron — Covered
+Ceramics / composites / bio-materials | Ceramics and porcelain — tile, terracotta, sanitaryware — Covered
+Ceramics / composites / bio-materials | Composites — HPL, WPC, solid surface, engineered stone — Covered
+Ceramics / composites / bio-materials | Bio-materials — bamboo, cork, hemp, mycelium, bio-composites — Covered
+Ceramics / composites / bio-materials | Recycled and reclaimed materials — Covered
+Texture — rough vs smooth | Rough vs smooth texture preference — Covered
+Texture — rough vs smooth | Texture, tactility and positive affect — Covered
+Visual warmth / thermal perception | Visual warmth of materials — Covered
+Visual warmth / thermal perception | Thermal perception — touch temperature and comfort — Covered
+Material & emotion / tactile preference | Material and emotion by sight and touch — Covered
+Material & emotion / tactile preference | Tactile preference — soft, hard, warm, cool, grainy — Covered
+Finishes | Paint, lacquer and powder-coat finishes — Covered (note: powder-coat is covered by the ISBM chapters; lacquer is covered lightly, via lacquered/distressed effects in the Domestika course — no dedicated lacquer-only course was found)
+Finishes | Surface finish durability — scratch, abrasion, chemical and stain resistance — Covered
+Finishes | Finish maintenance, cleaning and repair — Covered
+Performance / specification | Durability, wear, abrasion and slip resistance — Covered
+Performance / specification | Fire rating and flammability — Covered
+Performance / specification | VOCs, formaldehyde and indoor emissions — Covered
+Performance / specification | Moisture, mould and hygiene performance — Covered

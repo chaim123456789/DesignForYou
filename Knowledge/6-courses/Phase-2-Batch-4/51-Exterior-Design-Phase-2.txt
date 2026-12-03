@@ -1,0 +1,306 @@
+51 EXTERIOR DESIGN — PHASE 2 (BATCH 4)
+================================================
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section used: "## 51. Exterior Design" only.
+Skills in map: 18 — count verified against the map, matches the task (18).
+Subcategories: Massing & Form (3), Roof Forms (2), Exterior Materials & Colour (4),
+Curb Appeal & Entrance (4), Site & Orientation (5).
+Research date: 2026-12-03.
+File 05 is DEAD — not used as a source list. No Meta AI used.
+Note on link checks: two fetches first hit the fetcher's rate limit (429) and
+succeeded on retry; every link below was eventually read with browser.open and
+is therefore marked FOUND. No link is marked UNCONFIRMED.
+
+================================================================
+MASSING & FORM
+================================================================
+
+Course / Paper / Book Name: Architecture: Form, Space, and Order (4th Edition) — Francis D. K. Ching
+Type: Book
+Platform / Publisher: John Wiley & Sons (via Google Books)
+Link: https://books.google.com/books?id=yBzVBAAAQBAJ
+Price: Paid + price not listed on page (book; Google Books page shows no price)
+Level: Beginner (described on the page as "the classic introduction to the basic vocabulary of architectural design")
+Link check (text fetcher): FOUND — Google Books page read 2026-12-03; contents list shows "Proportion scale" (p. 305) and "Principles" (p. 349); topics list includes form and space, light, view, openings, and enclosures, proportion and scale including proportioning systems and anthropometry.
+Covers these Phase 1 skills: Massing, scale & proportion; Openness & enclosure of the building form; Exterior window hierarchy
+What it teaches (5 bullets, from the resource's own page/text only):
+- Primary elements and the principles of space design.
+- Form and space, including light, view, openings, and enclosures.
+- Organisation of space, and the elements and relationships of circulation.
+- Proportion and scale, including proportioning systems and anthropometry.
+- How form and space are ordered in the built environment, illustrated throughout to show relationships between fundamental elements of architecture through the ages and across cultures.
+What our agent must learn from it: The core vocabulary of massing — how volume, proportioning systems and human scale (anthropometry) make a building read correctly from the street, and how degrees of openness/enclosure and the placing of openings and windows shape that reading. This is the foundation reference for judging a facade's massing before any style or material decision.
+
+Course / Paper / Book Name: The Architectural Imagination: Introduction to the History & Theory of Architecture — HarvardX (Harvard Graduate School of Design)
+Type: Course
+Platform / Publisher: edX / HarvardX (syllabus page on courses.edx.org)
+Link: https://courses.edx.org/courses/course-v1:HarvardX+GSD1x+2T2019/f3fb2698966845eeaa251f09f51b9e33/
+Price: Free to audit (historical record); optional verified certificate is fee-based, fee not listed on the syllabus page
+Level: Level not stated
+Link check (text fetcher): FOUND — edX syllabus page read 2026-12-03; lists 10 modules in three parts (Form and History; The Technology Effect; Representation and Context).
+Covers these Phase 1 skills: Massing, scale & proportion; Architectural style & period character (exterior)
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to read, analyse, and understand different forms of architectural representation.
+- Social and historical contexts behind major works of architecture.
+- Basic principles to produce your own architectural drawings and models.
+- Form and history: reading architecture through column and wall, Hegel and architectural history, and Aldo Rossi and typology (Modules 1-4).
+- Technology and context: the Crystal Palace, the dialectics of glass and steel, Le Corbusier's machines for living, and the Pompidou Center in the city of Paris (Modules 5-9).
+What our agent must learn from it: How to "read" a building as a cultural expression as well as a technical achievement, so it can recognise an exterior style language and keep it coherent across facade, roof and entrance instead of mixing period details. CAUTION: the syllabus page states this 2019 run closed to learners on 31 July 2020 — check edX for a current run before using it as a live enrolment link.
+
+Course / Paper / Book Name: Apply Urban Scale Mapping Techniques Using SketchUp — EDUCBA
+Type: Course
+Platform / Publisher: Coursera
+Link: https://www.coursera.org/learn/apply-urban-scale-mapping-techniques-using-sketchup
+Price: Price not listed on page (certificate purchase / subscription required for full access; page states "To access course materials, assignments, and earn a Certificate, you'll need to purchase the Certificate experience")
+Level: Beginner (stated on the page: "Beginner level", 5 hours)
+Link check (text fetcher): FOUND — Coursera page read 2026-12-03; "What you'll learn" and 2-module outline visible.
+Covers these Phase 1 skills: Massing, scale & proportion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Interpret urban survey data and create structured AutoCAD drawings for large-scale mapping projects.
+- Build efficient urban base maps in SketchUp using layers, massing, and visual hierarchy techniques.
+- Communicate urban design outcomes through clear, professional presentations and mapped visuals.
+- Organise large-scale spatial data using logical layers, colour hierarchies, and simplified massing strategies suitable for urban analysis and visualisation.
+- Prepare structured AutoCAD drawings and develop urban-scale base maps (2-module course outcome).
+What our agent must learn from it: Simplified massing as a working method — how to block out building volumes quickly, use layers and visual hierarchy to test how massing reads at street and plot scale, and present it clearly. This is a practical, tool-based complement to Ching's theory; it does not teach human-body canons or numerical proportioning systems.
+
+================================================================
+ROOF FORMS
+================================================================
+
+Course / Paper / Book Name: Roofing of Building (FAST-H37) — Brno University of Technology (VUT), Faculty of Civil Engineering
+Type: Course
+Platform / Publisher: Brno University of Technology (official university course page)
+Link: https://www.vut.cz/en/students/courses/detail/252588
+Price: Free to view (official university syllabus page; enrolment is via the university, no price listed)
+Level: Advanced (prerequisites stated: fundamental knowledge in design of building constructions, building physics, building mechanics, and design of steel, timber, concrete and masonry structures)
+Link check (text fetcher): FOUND — VUT course page read 2026-12-03; full 13-point curriculum visible.
+Covers these Phase 1 skills: Roof form & roofscape; Eaves, overhangs & rainwater details; Sustainable exterior design — daylight, ventilation, green, low carbon (green-roof part only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Pitched and flat roof definitions and principles, types of roof structures, and structural principles of sloping roofs (collar and classic timber roofs, trussed rafter and truss roof structures).
+- Roofing and covering of sloping roofs, including eaves and ridge ventilation systems and components.
+- Flat roofs: principles of warm and cold roofs, typical drainage layouts and design of falls, thermal design and moisture problems.
+- Energy-conscious design of roof constructions for low-energy buildings and passive solar houses, including principles of solar and bioclimatic design for site climatic conditions.
+- Green roofs and roof gardens, plus skylights and transparent roof construction for daylighting.
+What our agent must learn from it: The full technical vocabulary of roofs — pitched, flat, hipped, shed and green — how roofline shapes character and weather protection, how eaves/ridge ventilation and falls/drainage actually work, and how roof choices connect to solar and bioclimatic design. CAUTIONS: language of instruction is stated as Czech, so the English syllabus page is a reference, not a takeable English course; rain chains are not mentioned in the syllabus, so that specific detail is not covered here.
+
+Course / Paper / Book Name: Green walls and Green roofs — Techniques and application
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/green-walls-and-green-roofs/
+Price: Price not listed on page
+Level: Beginner (stated on the page: "This is a beginner level course... You don't require any prior knowledge in landscape architecture")
+Link check (text fetcher): FOUND — Udemy page read 2026-12-03 after an initial fetcher rate-limit (429) retry; "What you'll learn", course content and description visible.
+Covers these Phase 1 skills: Roof form & roofscape (green-roof part only); Sustainable exterior design — daylight, ventilation, green, low carbon (green-roof part only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Identify the differences in horizontal and vertical landscape techniques.
+- List the different types of green wall systems.
+- Enumerate steps in installing green roof systems.
+- Describe the benefits of green wall and green roof systems.
+- Green roofs as living roof systems with plants in a growing medium above waterproofing, root barriers, drainage and irrigation, classified as extensive, semi-intensive, or intensive; plus structural capacity, substrates, native climate-responsive plants, stormwater reduction and recycled water.
+What our agent must learn from it: When a green roof is the right roof form choice — the extensive / semi-intensive / intensive types, their build-up layers, weight and maintenance implications, and the insulation, cooling-load and biodiversity benefits that make it a sustainability decision, not just a look.
+
+================================================================
+EXTERIOR MATERIALS & COLOUR
+================================================================
+
+Course / Paper / Book Name: Which Exterior Material Is Best for a Modern House — Rowui guide
+Type: Course (online guide / article — not a formal taught course; the best freely available material found for this skill group)
+Platform / Publisher: Rowui (rowui.com)
+Link: https://rowui.com/blog/which-exterior-material-is-best-for-a-modern-house
+Price: Free
+Level: Beginner (homeowner-facing guide; no level stated on the page — treated as Beginner)
+Link check (text fetcher): FOUND — Rowui page read 2026-12-03; sections on brick, render/stucco, timber, metal, stone and colour choices visible.
+Covers these Phase 1 skills: Exterior cladding & material combinations; Architectural materials — natural vs concrete / brick / paint; Exterior colour palette (render-colour part only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Brick: durability, low maintenance, thermal mass, weather resistance, and visual richness that improves with age; brick bonds (stretcher, Flemish, stack) and mortar colour/joint profile change the visual character of a facade.
+- Render and stucco: a smooth, uninterrupted surface that lets colour, proportion and massing speak; traditional sand-and-cement render vs monocouche through-coloured render vs external wall insulation systems.
+- Timber cladding: western red cedar, Siberian larch and Accoya, weathering to silver-grey, and charred timber (Shou Sugi Ban) for rot, fire, insect and UV resistance.
+- Metal cladding: natural zinc weathering to a matte warm grey patina, standing-seam vs flat-lock installation, and Cor-Ten steel and aluminium composite.
+- Colour choices for rendered facades: crisp white, warm off-white and pale stone tones, light grey-blue or greige, and bold dark charcoal, olive, terracotta or deep inky blue — with the warning that dark render shows surface imperfections and cracking far more visibly.
+What our agent must learn from it: How to compare stucco, stone, brick, timber, fibre cement and metal on durability, weathering, climate fit and maintenance — not just looks — and how combinations and colour create rhythm across a facade. Also that material choice is constrained by planning/conservation context and by the street around the house. NOTE: this is a commercial blog guide, not an academic or provider course; use it for material knowledge, not as a credential.
+
+Course / Paper / Book Name: House Paint Color Visualizer: Real Paint Codes, Your Home
+Type: Course (interactive guide / visualiser — not a formal taught course)
+Platform / Publisher: housecolorvisualizer.com
+Link: https://housecolorvisualizer.com/house-paint-color-visualizer
+Price: Free
+Level: Beginner (no level stated on the page — treated as Beginner)
+Link check (text fetcher): FOUND — page read 2026-12-03; four house-style schemes, undertone guidance and per-colour reviews with LRV values visible.
+Covers these Phase 1 skills: Exterior colour palette; Front door as focal point (door-colour part only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- One colour scheme for each of four common house styles (warm greige ranch, charcoal and cream Cape Cod, white farmhouse, brick colonial revival), each with real Sherwin-Williams / Benjamin Moore paint names and codes for siding, trim and front door.
+- Start from the style of the house: ranches suit calm low-contrast greige/soft gray-greens/warm whites; Colonials and Cape Cods carry classic contrast; farmhouses lean on white siding with black accents; Craftsman bungalows like earthy body colours with contrasting trim.
+- Undertones decide whether a colour works: two greys of the same lightness can lean green, blue or warm beige, and must be checked against the fixed parts of the house (roof, stone, brick, windows).
+- Exterior colours look lighter and brighter in full sun than on a chip, so many people end up choosing one step darker; very dark colours on large walls look almost black from the street.
+- Every colour is listed with brand, name, code and published LRV (light reflectance value), with where each works or fails outside — e.g. Urbane Bronze SW 7048 (LRV 8.1) vs Alabaster SW 7008 (LRV 82.2).
+What our agent must learn from it: The working method for an exterior palette — body colour, trim and accent door colour chosen as one scheme tied to the house style, judged by undertone and LRV and by how light and climate change the read, with a real sample checked on the wall in daylight before committing. Screen colours are an approximation; the sample is the truth.
+
+================================================================
+CURB APPEAL & ENTRANCE
+================================================================
+
+Course / Paper / Book Name: Front and Center — This Old House
+Type: Course (expert guide / article — not a formal taught course)
+Platform / Publisher: This Old House (thisoldhouse.com)
+Link: https://www.thisoldhouse.com/curb-appeal/front-and-center
+Price: Free
+Level: Beginner (no level stated on the page — treated as Beginner)
+Link check (text fetcher): FOUND — page read 2026-12-03; full article text visible, including style, practical pointers and building-to-last sections.
+Covers these Phase 1 skills: Curb appeal as a whole composition; Entrance design — portico, canopy, loggia, door; Front door as focal point
+What it teaches (5 bullets, from the resource's own page/text only):
+- A well-designed entry should reflect the architectural heritage of the house and be appropriately scaled to its surroundings; "Think of an entry not as a separate entity but as part of a whole... All the elements should work together as a composition, so it looks like it's always been there."
+- Ideally an entry offers overhead protection, to shelter guests and to keep the door from being pounded by the elements — from deep roof eaves or a recessed entry to a portico ranging from a simple gable overhang on wooden brackets to a wide semicircular flat roof with columns or a classical pediment.
+- Steps and a landing factor into the entryway equation: even a step-up of six inches creates a nice threshold; stone steps can connect the entry to the surrounding landscape.
+- The front door should have much more detail than the rest of the house because it will be viewed from just inches away; sidelights and a transom or fanlight add period detail and bring light into a dark vestibule.
+- Practical rules: an entryway landing at least 6 feet wide and 4 feet deep; porch overhang minimum 2.5 feet deep and generally covering the whole landing depth; entry lighting (pendant/recessed over the landing, sconces flanking the door) on a dimmer for a warm glow, not a glare.
+What our agent must learn from it: Curb appeal is one arrival composition, not separate decisions — the entry must match the house's style and scale, shelter the visitor, and make the door the most detailed, most deliberate element of the facade, with landing size, overhang depth and lighting all sized to real use.
+
+Course / Paper / Book Name: How to Design a Front Door Facade That Stands Out — Engineer Fix
+Type: Course (expert guide / article — not a formal taught course)
+Platform / Publisher: Engineer Fix (engineerfix.com)
+Link: https://engineerfix.com/how-to-design-a-front-door-facade-that-stands-out/
+Price: Free
+Level: Beginner (no level stated on the page — treated as Beginner)
+Link check (text fetcher): FOUND — page read 2026-12-03; full article text visible.
+Covers these Phase 1 skills: Entrance design — portico, canopy, loggia, door; Front door as focal point
+What it teaches (5 bullets, from the resource's own page/text only):
+- Door material trade-offs: wood offers natural warmth and customisation but needs periodic refinishing; fibreglass gives excellent thermal performance; steel is the most cost-effective and secure but can dent and transfer temperature.
+- Door style must harmonise with the home's architectural language — multi-panelled for traditional homes, simple flush slab for modern, Craftsman lite patterns in the upper third; sidelights widen the entryway visually and a transom increases perceived height.
+- A portico adds architectural weight and visual prominence; its roof pitch should generally match or complement the main house roof, and a minimum overhang projection of 36 inches is suggested for adequate coverage at the threshold.
+- Stoop and steps: materials (poured concrete, natural stone, matching brick) should complement the cladding; risers typically 7–7.5 inches, treads minimum 11 inches, stoop sloped slightly away from the door to direct rainwater run-off.
+- Finishing details unify the facade: hardware (handleset, deadbolt, knocker) in one consistent finish; sconces mounted either side of the door at about 66 inches from the stoop floor; door colour contrasting sharply yet harmoniously with trim and body, in high-sheen or semi-gloss for visibility and durability.
+What our agent must learn from it: The entrance as a designed assembly — door material, glazing, sidelights, transom, trim width, portico pitch, overhang depth, step dimensions and hardware finish all chosen together so the door anchors the facade composition and signals welcome and orientation.
+
+Course / Paper / Book Name: Front Yard Design Guide: Curb Appeal, Entry, and Layout — AILandscape
+Type: Course (guide — not a formal taught course)
+Platform / Publisher: AILandscape (ailandscape.garden)
+Link: https://www.ailandscape.garden/blog/front-yard-design-guide
+Price: Free
+Level: Beginner (no level stated on the page — treated as Beginner)
+Link check (text fetcher): FOUND — page read 2026-12-03; full guide text visible.
+Covers these Phase 1 skills: Curb appeal as a whole composition; Driveway, front garden & arrival sequence; Front door as focal point (entry-emphasis part only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- A strong design makes the front door feel like the destination while helping the house, path, driveway, planting, and property edges read as one composition.
+- Read the house and street first: architecture, materials and colour, approach direction, sun/shade/wind/slope/drainage, and fixed features (driveway, walks, steps, utilities).
+- Review the complete arrival sequence: where a visitor first steps onto the property, whether they can see the path and front door from that point, whether the route feels direct without being abrupt, room to pass and carry packages, and whether the landing allows someone to stand while the door opens.
+- Frame the driveway without blocking visibility: keep planting low near the street and driveway exit, repeat a simple plant or material along part of the edge, add a clear pedestrian route from parking to the entrance, and check sightlines from the driver's seat.
+- Match the landscape to the house (modern, cottage/traditional, Mediterranean, Craftsman/farmhouse, minimal) and phase the work: clean/repair/reveal, fix circulation and hardscape, add structural planting, then add seasonal detail.
+What our agent must learn from it: The arrival sequence as a designed journey from street to door — driveway, path, planting and lighting composed so the door is the obvious destination, the driveway never visually overpowers the arrival, and practical access (bins, deliveries, mobility, sightlines, drainage, HOA/utility rules) is solved before decoration.
+
+================================================================
+SITE & ORIENTATION
+================================================================
+
+Course / Paper / Book Name: Net-Zero Building Fundamentals — Indian Institute for Human Settlements (IIHS)
+Type: Course
+Platform / Publisher: Coursera
+Link: https://www.coursera.org/organizations/udeg/learn/net-zero-building-fundamentals
+Price: Price not listed on page (certificate purchase / subscription required for full access, as per Coursera's standard wording)
+Level: Level not stated on the page (learner reviews describe it as "excellent course for beginners in sustainable design" — that is a review, not a stated level)
+Link check (text fetcher): FOUND — Coursera page read 2026-12-03; 13-module outline visible.
+Covers these Phase 1 skills: Site orientation, sun & wind; Sustainable exterior design — daylight, ventilation, green, low carbon
+What it teaches (5 bullets, from the resource's own page/text only):
+- Heat transfer through the envelope: modes of heat transfer, identifying heat gain/loss sources, and design decisions that impact envelope heat gain/loss such as orientation, sizes of surfaces, and choice of materials; U-value and SHGC.
+- Passive design: the 3-tier pyramid approach, natural sources and sinks for passive heating and cooling, passive solar heating strategies, passive cooling strategies, and solar movement and shading.
+- Thermal comfort: its parameters, variation in preferences across seasons, locations and cultures, and the Adaptive Thermal Comfort model.
+- Natural ventilation: how air movement affects operative temperature, the driving forces for natural ventilation, simple calculations for sizing openings, and tools for evaluating ventilation effectiveness.
+- Materials and carbon: the impact of building materials and construction on carbon emissions, lifecycle stages, embodied emissions, and strategies for reducing embodied carbon.
+What our agent must learn from it: Orientation as a performance decision, not a taste one — how siting for sun and prevailing wind, shading, opening sizes and material choice together deliver daylight, ventilation and low-carbon comfort before any mechanical system is needed, and how to judge those choices with U-value, SHGC and embodied-carbon thinking.
+
+Course / Paper / Book Name: Architectural Acoustics — Indian Institute of Technology Kharagpur (via Swayam / NPTEL)
+Type: Course
+Platform / Publisher: Swayam / NPTEL, listed on Class Central (link below is the Class Central listing page; enrolment is via Swayam/NPTEL)
+Link: https://www.classcentral.com/course/swayam-architectural-acoustics-13902
+Price: Free (Price: 0 USD on the listing)
+Level: Level not stated
+Link check (text fetcher): FOUND — Class Central page read 2026-12-03; 8-week syllabus visible.
+Covers these Phase 1 skills: Architectural acoustics — insulation, reverberation, quiet side
+What it teaches (5 bullets, from the resource's own page/text only):
+- Introduction to architectural acoustics and building physics: characteristic and measurement of sound, frequency, intensity, loudness.
+- Room acoustics and reverberation: behaviour of sound in an enclosed space, concept of reverberation and reverberation time.
+- Sound absorption: acoustical materials — acoustical tiles, fiberboard, resonator absorption units, carpets, acoustical plaster, resilient packing composite materials — their use, selection criteria and construction.
+- Air and structure-borne sound propagation: propagation of noise of mechanical operation and impact noise, sound transmission through wall and partition.
+- Environmental acoustics: type and measurement of noise, and reduction of noise by town planning and regional planning consideration.
+What our agent must learn from it: How sound is blocked vs absorbed, how reverberation time is set by materials and volume, and how to design a quiet side to a building — using planning, orientation and envelope/insulation choices to cut environmental noise before it reaches the interior. NOTE: the syllabus is room/interior-weighted (auditoria, lecture halls); the exterior/quiet-side application must be drawn from Weeks 7-8 (transmission through walls/partitions, environmental acoustics) rather than the auditorium weeks.
+
+Course / Paper / Book Name: Inclusive Planning and Universal Design — Prof. Haimanti Banerji (NPTEL / Swayam)
+Type: Course
+Platform / Publisher: NPTEL / Swayam, listed on Class Central (link below is the Class Central listing page; enrolment is via Swayam/NPTEL)
+Link: https://www.classcentral.com/course/swayam-inclusive-planning-and-universal-design-452106
+Price: Free (Price: 0 USD on the listing)
+Level: Level not stated (intended audience stated: UG students including B.Arch, B.Tech Civil and B.Plan, and PG M.Plan students)
+Link check (text fetcher): FOUND — Class Central page read 2026-12-03; course overview and 4-week syllabus visible.
+Covers these Phase 1 skills: Ergonomics, accessibility & inclusive design
+What it teaches (5 bullets, from the resource's own page/text only):
+- Background and need for universal planning and design: vulnerable populations (people with disabilities, elderly, women, LGBTQ and children), categories of barriers — physical, psychological, social and institutional — and levels of access (reasonable accommodation, visitable, barrier-free, universal design).
+- Theories, principles, policies and models: medical vs social model of disability, the 7 Principles of Universal Design, and the 5 Universal Design India Principles (UDIP).
+- Global and national guidelines: RPWD Act 2016, Accessible India Campaign 2015, UNCRPD, and norms and standards for barrier-free design including the Harmonized Guidelines 2021.
+- Universal design for the built environment at building and precinct level for new design and retrofitting, including universal design consideration for internal and external environment, and access-audit approach and methodology with a simulation exercise.
+- Inclusive urban planning across sectors — housing, infrastructure, outdoor environment, urban mobility and public transport — and the Inclusive City Framework (ICF) toolkit with a checklist for a Strategic Accessibility Audit.
+What our agent must learn from it: Accessibility as a design-first discipline, not an add-on — the 7 Principles of Universal Design applied to the exterior and arrival route (ageing, mobility, inclusive use), the barrier-free norms that govern it, and how to run an access audit of a route from street to front door. NOTE: the course is India-norms based (RPWD Act 2016, Harmonized Guidelines 2021); UK/EU equivalents (e.g. Part M, BS 8300) are not covered and must be checked separately for a UK project.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND
+================================================================
+- Grounding plinth & base detailing — no dedicated resource found in searches. The VUT "Roofing of Building" course and the Rowui cladding guide touch envelope/base build-ups only in passing and do not teach plinth materials, splash protection or visual-weight anchoring as a topic. No course, paper or book specifically on plinth/base detailing was found; do NOT invent one.
+
+================================================================
+COVERAGE — ALL 18 PHASE 1 SKILLS
+================================================================
+1. Massing, scale & proportion — COVERED (Ching; Architectural Imagination; Coursera SketchUp massing)
+2. Openness & enclosure of the building form — COVERED (Ching)
+3. Architectural style & period character (exterior) — COVERED (Architectural Imagination; Ching)
+4. Roof form & roofscape — COVERED (VUT Roofing of Building; Udemy Green walls and Green roofs)
+5. Eaves, overhangs & rainwater details — COVERED, PARTIAL (VUT Roofing of Building covers eaves/ridge ventilation and falls/drainage; rain chains are NOT covered in any resource found)
+6. Exterior cladding & material combinations — COVERED (Rowui guide)
+7. Architectural materials — natural vs concrete / brick / paint — COVERED (Rowui guide)
+8. Exterior colour palette — COVERED (Rowui guide; House Paint Color Visualizer)
+9. Grounding plinth & base detailing — NO RESOURCE FOUND
+10. Curb appeal as a whole composition — COVERED (This Old House; AILandscape Front Yard Design Guide)
+11. Entrance design — portico, canopy, loggia, door — COVERED (This Old House; EngineerFix)
+12. Front door as focal point — COVERED (This Old House; EngineerFix; AILandscape; House Paint Color Visualizer)
+13. Driveway, front garden & arrival sequence — COVERED (AILandscape Front Yard Design Guide)
+14. Site orientation, sun & wind — COVERED (Coursera Net-Zero Building Fundamentals)
+15. Exterior window hierarchy — COVERED, PARTIAL (Ching covers openings, view and light; no resource found that teaches window hierarchy — picture vs clerestory vs slot, aligned heights — as a dedicated system)
+16. Sustainable exterior design — daylight, ventilation, green, low carbon — COVERED (Coursera Net-Zero Building Fundamentals; Udemy Green walls and Green roofs; VUT Roofing of Building green-roof part)
+17. Architectural acoustics — insulation, reverberation, quiet side — COVERED (IIT Kharagpur Architectural Acoustics)
+18. Ergonomics, accessibility & inclusive design — COVERED (NPTEL Inclusive Planning and Universal Design)
+
+Coverage: 17 of 18 skills covered (1 NO RESOURCE FOUND; 2 covered only partially — see notes on skills 5 and 15).
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://books.google.com/books?id=yBzVBAAAQBAJ
+https://courses.edx.org/courses/course-v1:HarvardX+GSD1x+2T2019/f3fb2698966845eeaa251f09f51b9e33/
+https://www.coursera.org/learn/apply-urban-scale-mapping-techniques-using-sketchup
+https://www.vut.cz/en/students/courses/detail/252588
+https://www.udemy.com/course/green-walls-and-green-roofs/
+https://rowui.com/blog/which-exterior-material-is-best-for-a-modern-house
+https://housecolorvisualizer.com/house-paint-color-visualizer
+https://www.thisoldhouse.com/curb-appeal/front-and-center
+https://engineerfix.com/how-to-design-a-front-door-facade-that-stands-out/
+https://www.ailandscape.garden/blog/front-yard-design-guide
+https://www.coursera.org/organizations/udeg/learn/net-zero-building-fundamentals
+https://www.classcentral.com/course/swayam-architectural-acoustics-13902
+https://www.classcentral.com/course/swayam-inclusive-planning-and-universal-design-452106
+
+================================================================
+TALLY
+================================================================
+Resources found: 13
+Unique links: 13
+Link check (text fetcher): FOUND 13 / NOT FOUND 0 / UNCONFIRMED 0
+(Two fetches first returned a fetcher rate-limit error, 429, and succeeded on
+retry; all 13 links were read and verified FOUND on 2026-12-03.)
+Skills covered: 17 / 18
+Skills with NO RESOURCE FOUND: 1 — Grounding plinth & base detailing
+Partial coverage flagged: Eaves, overhangs & rainwater details (rain chains not
+covered); Exterior window hierarchy (no dedicated window-hierarchy resource;
+covered via Ching on openings/view/light only).
+Caveats recorded in-file: edX Architectural Imagination 2019 run closed
+31 July 2020 (check for a current run); VUT Roofing course is taught in
+Czech; Class Central links are listing pages (enrol via Swayam/NPTEL);
+NPTEL accessibility course is India-norms based; Rowui / This Old House /
+EngineerFix / AILandscape / House Paint Color Visualizer are expert guides,
+not formal taught courses.

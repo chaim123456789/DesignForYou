@@ -1,0 +1,610 @@
+================================================================================
+DESIGN FOR YOU — PROMPT 6, PHASE 2, BATCH 2
+CATEGORY 50: CROSS-CUTTING ROOM SKILLS
+File: 50-Cross-cutting-Room-Skills-Phase-2.txt
+Date: 2026-12-03
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+(read only, not edited)
+================================================================================
+
+SKILL COUNT CHECK
+-----------------
+Rows extracted from "## 50. Cross-cutting Room Skills" in the Phase 1 map: exactly 5.
+Expected: 5. Count matches — no discrepancy to report.
+
+THE 5 PHASE 1 SKILLS (exact titles, with subcategory and "Agent must know" note)
+--------------------------------------------------------------------------------
+1. Subcategory: Circulation & Services
+   Title: Room services coordination (water, electric, ventilation)
+   Agent must know: fix drains, soil pipes, electrics and extract before
+   finishes; moving services late is costly — bathrooms and kitchens first
+
+2. Subcategory: Circulation & Services
+   Title: Room-to-room circulation and thresholds
+   Agent must know: level thresholds where possible, clear routes, no
+   furniture blocking doors or radiators / sockets
+
+3. Subcategory: Safety & Accessibility
+   Title: Room safety (fire, slips, children, elderly)
+   Agent must know: non-slip wet floors, safe storage for chemicals / knives /
+   medicines, smoke / CO alarms by room use, clear escape routes
+
+4. Subcategory: Safety & Accessibility
+   Title: Universal and inclusive design by room
+   Agent must know: step-free access, reachable controls, contrast and good
+   light benefit every room, not only accessible bathrooms — CIDA Standard 7 /
+   NCIDQ human-centred design
+
+5. Subcategory: Mood per Room
+   Title: Mood and atmosphere by room
+   Agent must know: each room needs its own PAD / Coherence-Fascination-
+   Hominess profile: calm bedroom, energising kitchen, welcoming hall —
+   see also Mood 11.1–11.8
+
+RESEARCH METHOD AND HONESTY NOTES
+----------------------------------
+- Research question used once per skill (see each skill section below).
+- Only official provider pages, official paper sources (publisher / PubMed /
+  university repositories / author pages) and official books. No Sci-Hub,
+  LibGen, z-library, torrents or pirated PDFs. File 05 was NOT used.
+- Every link was checked with the text fetcher (browser.open), one at a time
+  with pauses, because the fetcher rate-limited (HTTP 429) during this task.
+  Five links returned 429 and were NOT retried (per instruction not to repeat
+  a failed request). They are marked UNCONFIRMED — blocked to fetcher, NOT
+  dead. For those five, the teaching bullets below are taken ONLY from the
+  search-result extract of that same page's own text; no point was invented.
+  A live-browser re-check is still needed for those five before relying on
+  them in the app.
+- NKBA note: the Kitchen & Bath Planning Guidelines used here are the 4th
+  edition. A 5th edition was published June 2026, so all NKBA numbers in this
+  file must be re-checked against the 5th edition before use.
+- Jurisdiction note: sources mix UK (RoSPA, CEUD, Day and Nightcare) and US
+  (NVCC, NKBA) material. UK and US numbers/standards must not be mixed in
+  the app; the agent must know which jurisdiction a rule comes from.
+- Prices and levels are given only as listed on the resource's own page.
+  Where a page lists no price or level, that is stated, not guessed.
+
+================================================================================
+SKILL 1 — Room services coordination (water, electric, ventilation)
+Subcategory: Circulation & Services
+Research question: "Find the best real, legal, official courses / papers /
+books for [Cross-cutting Room Skills - Circulation & Services - Room services
+coordination (water, electric, ventilation)] in interior design /
+architecture. Only official provider pages. No pirated downloads, no
+torrents. Give Course Name, Platform, Direct Link, Price Free or Paid +
+price, Level Beginner or Advanced."
+================================================================================
+
+Course / Paper / Book Name: IDS 130 — Introduction to Kitchen and Bath Design Systems
+Type: Course
+Platform / Publisher: Northern Virginia Community College (NVCC)
+Link: https://www.nvcc.edu/courses/ids/ids130.html
+Price: Price not listed on page
+Level: Level not stated (prerequisites: IDS 100 and IDS 105)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429
+  (rate-limit); not retried, not dead. Bullets below are from the
+  search-result extract of this same NVCC page's own text only.
+Covers these Phase 1 skills: Room services coordination (water, electric, ventilation)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Teaches coordination of kitchen and bath design with existing structural,
+  electrical, mechanical, plumbing, and ventilation systems.
+- Covers assessment of existing conditions and construction systems,
+  measurement, product selection, specification, and communication of the design.
+- Presents quality kitchen and bath design elements in accordance with
+  recognised industry standards.
+- Lists "Systems coordination (mechanical, electrical, plumbing,
+  ventilation)" as a major topic.
+- Covers elements and principles of interior design related to kitchen and bath.
+What our agent must learn from it: Fix drains, soil pipes, electrics and
+extract before finishes are chosen, because this course teaches design
+coordinated with the systems that already exist in the building. It gives the
+agent the core rule for this skill: bathrooms and kitchens first, and moving
+services late is costly.
+
+Course / Paper / Book Name: BS25403 — Interior Services I (Anna University UG Syllabus, Regulation 2025)
+Type: Course
+Platform / Publisher: Anna University syllabus, as reproduced on eeeonline.org
+  (note: this link is a syllabus reproduction site, not Anna University's own site)
+Link: https://www.eeeonline.org/bs25403-interior-services-i-syllabus-anna-university-ug-syllabus-regulation-2025/
+Price: Price not listed on page (university syllabus page)
+Level: Level not stated (undergraduate syllabus, Anna University Regulation 2025)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429
+  (rate-limit); not retried, not dead. Bullets below are from the
+  search-result extract of this same syllabus page's own text only.
+Covers these Phase 1 skills: Room services coordination (water, electric, ventilation)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Introduces the fundamentals of electrical, lighting, water supply, and
+  sanitation systems used in interior environments.
+- Covers electrical wiring systems, circuits, earthing and safety measures,
+  switches, sockets, conduits and cable management.
+- Covers water supply, plumbing fixtures, fittings, valves, pumps, piping
+  materials, and kitchen and toilet plumbing layouts.
+- Covers drainage and sanitation systems in accordance with the National
+  Building Code (NBC) and Energy Conservation Building Code (ECBC).
+- Teaches preparation and interpretation of service layouts, lighting plans,
+  and plumbing drawings for residential and commercial interiors.
+What our agent must learn from it: The agent must learn to read a room as a
+set of services first — power, water, drainage, ventilation — and to put
+those services on a plan before finishes. This syllabus gives it the
+electrical, plumbing and drainage vocabulary to do that, and the habit of
+checking the applicable code rather than guessing.
+
+Course / Paper / Book Name: Chapter 9 — Building Services and Multidisciplinary Coordination
+  (from the book "Construction Site Management", ISBM Library)
+Type: Book (free online textbook chapter)
+Platform / Publisher: ISBM Library (isbmlibrary.com)
+Link: https://www.isbmlibrary.com/books/construction-site-management/chapter/building-services-and-multidisciplinary-coordination
+Price: Free (chapter freely readable online)
+Level: Level not stated
+Link check (text fetcher): FOUND — full chapter text read via browser.open,
+  2026-12-03.
+Covers these Phase 1 skills: Room services coordination (water, electric, ventilation);
+  also covers Room safety (fire, slips, children, elderly) — fire protection
+  and life-safety section only
+What it teaches (5 bullets, from the resource's own page/text only):
+- Explains building services as four layers: source/plant, distribution,
+  terminal devices, and control and feedback.
+- Teaches spatial zones for coordination: ceiling/overhead, wall/partition,
+  floor/underfloor, and furniture/equipment zones, each with its own
+  coordination concern.
+- Covers HVAC, electrical power and distribution, lighting, and plumbing and
+  drainage interfaces with interiors in detail, including condensate drainage
+  falls and access for maintenance.
+- Covers fire protection and life safety: detection, sprinklers, fire doors
+  and protected escape routes, which interior design must never obstruct.
+- Teaches a structured coordination process: information maturity, a
+  responsibility matrix, clash detection, sequencing, testing, commissioning
+  and handover.
+What our agent must learn from it: The agent must learn coordination as a
+process, not a checklist: design from performance requirements to physical
+interfaces, zone services in three dimensions, and catch clashes (duct vs
+beam, outlet behind furniture, drain without fall) before work starts. It
+also teaches that local building regulations, fire codes, electrical rules
+and plumbing standards must always be consulted, because legal requirements
+vary by jurisdiction.
+
+================================================================================
+SKILL 2 — Room-to-room circulation and thresholds
+Subcategory: Circulation & Services
+Research question: "Find the best real, legal, official courses / papers /
+books for [Cross-cutting Room Skills - Circulation & Services - Room-to-room
+circulation and thresholds] in interior design / architecture. Only official
+provider pages. No pirated downloads, no torrents. Give Course Name,
+Platform, Direct Link, Price Free or Paid + price, Level Beginner or
+Advanced."
+================================================================================
+
+Course / Paper / Book Name: Kitchen & Bath Planning Guidelines with Support
+  Spaces and Accessibility, 4th Edition (National Kitchen & Bath Association)
+Type: Book (official guidelines PDF)
+Platform / Publisher: National Kitchen & Bath Association (NKBA)
+Link: https://d1nt1hxve4jn1b.cloudfront.net/organizations/nkba/san-diego/contests/2023-star-design-awards/downloadable/4th-EditionKitchenBathGuidelines.pdf
+Price: Free (PDF publicly downloadable)
+Level: Level not stated (professional planning guidelines)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429
+  (rate-limit); not retried, not dead. Bullets below are from the
+  search-result extract of this same NKBA document's own text only.
+Covers these Phase 1 skills: Room-to-room circulation and thresholds;
+  also covers Room safety (fire, slips, children, elderly) — doorway,
+  transition and glazing safety rules; and Universal and inclusive design by
+  room — wheelchair clearances and access standards
+What it teaches (5 bullets, from the resource's own page/text only):
+- Sets a minimum clear opening of 34 in (865 mm) for a single doorway
+  (36 in / 915 mm door leaf), minimum 78 in high, with wheelchair
+  manoeuvring clearances on the pull and push sides.
+- Requires floor transitions between material surfaces to be flush; where
+  heights vary, the transition must be eased to no higher than 1/4 in
+  (6 mm), or bevelled to no higher than 1/2 in (13 mm).
+- Requires that no entry door interfere with the safe operation of
+  appliances, and that appliance doors do not interfere with one another.
+- Sets walkway minimum 36 in and work aisle minimum 42 in (one cook) /
+  48 in (multiple cooks); work triangle legs 4–9 ft, total maximum 26 ft.
+- Sets door glazing rules: fully glazed doors need tempered glass with a
+  visible pattern, mullions or markings at eye level for safety.
+What our agent must learn from it: The agent must learn exact, checkable
+numbers for thresholds and circulation instead of vague advice: flush
+transitions, 1/4 in eased / 1/2 in bevelled maxima, 36 in walkways, and
+door swings that never block appliances or routes. CAUTION: this is the 4th
+edition; the 5th edition (June 2026) must be checked before these numbers
+are used in the app.
+
+Course / Paper / Book Name: Flow, Storage & Everyday Life (Home Renovation &
+  Remodelling — Studio Matrx Academy)
+Type: Course (free online lesson)
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/home-renovation-and-remodelling/flow-storage-and-everyday-life
+Price: Free (no price on the page; Studio Matrx Academy describes itself as free)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429
+  (rate-limit); not retried, not dead. Bullets below are from the
+  search-result extract of this same lesson page's own text only.
+Covers these Phase 1 skills: Room-to-room circulation and thresholds
+What it teaches (5 bullets, from the resource's own page/text only):
+- Teaches flow (circulation) as the movement space of a home — hallways and
+  routes between rooms — invisible when right and maddening when wrong.
+- First principle: keep movement to the edges of rooms, not through their
+  hearts; a room that must be walked across to reach another is never fully usable.
+- Teaches tracing the real journeys a household makes — the desire lines
+  (entrance to kitchen with shopping, kitchen to dining, bedrooms to
+  bathrooms) — and designing circulation to serve them directly.
+- Second principle: circulation should be generous enough to work but lean
+  enough not to waste space that must be built, heated and cooled.
+- Covers storage and everyday life/routines as the other two tests of a
+  layout, alongside flow: the final test is how a plan works on an ordinary day.
+What our agent must learn from it: The agent must learn to judge a plan by
+how people actually move through it on an ordinary day, not how it
+photographs. Keep routes at room edges, serve desire lines directly, and
+never let furniture, doors or radiators/sockets block a route.
+
+Course / Paper / Book Name: Traffic Circulation at Home: Rules, Dimensions, and Flow
+Type: Course (free online guide)
+Platform / Publisher: Floor Plan to 3D blog (blog.floorplanto3dapp.com)
+Link: https://blog.floorplanto3dapp.com/en/traffic-circulation-at-home-rules-dimensions-and-flow
+Price: Free (blog guide, no paywall)
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide text read via browser.open,
+  2026-12-03. Published 2025-10-04, updated 2026-09-01.
+Covers these Phase 1 skills: Room-to-room circulation and thresholds;
+  also covers Universal and inclusive design by room — its Accessibility and
+  Universal Design section only (clear widths, turning radius, flush
+  thresholds, lever handles)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Distinguishes primary paths ("arterials" between big destinations, e.g.
+  entry to living room, kitchen to dining, bedrooms to bath) from secondary
+  paths within zones, with width and clarity prioritised on primary paths.
+- Teaches desire lines: map the shortest, most obvious lines between
+  habitual tasks (entry to coat closet, sofa to kitchen, bed to bath,
+  cooktop to sink) and align furniture and openings to reinforce them.
+- Teaches door swings and thresholds: keep swing arcs clear, avoid placing
+  a critical circulation path directly behind a door, and consider
+  pocket/sliding doors in tight rooms.
+- Gives a dimension table: main circulation path 36 in minimum / 42 in
+  comfortable / 48 in best; wheelchair turning circle 60 in; thresholds
+  flush or under 1/4 in, with bevels where needed.
+- Gives room-by-room flow fixes and a 7-step method to map circulation on a
+  plan (trace plan, mark fixed points, plot destinations, draw desire lines,
+  overlay widths, test door arcs, iterate), plus a flow score.
+What our agent must learn from it: The agent must learn to measure
+circulation, not guess it: 36–48 in primary paths, 60 in turning circles,
+flush thresholds, and door arcs tested on the plan before furniture is
+placed. It also gives the agent a repeatable method — map desire lines,
+overlay widths, test swings — for any room-to-room route.
+
+================================================================================
+SKILL 3 — Room safety (fire, slips, children, elderly)
+Subcategory: Safety & Accessibility
+Research question: "Find the best real, legal, official courses / papers /
+books for [Cross-cutting Room Skills - Safety & Accessibility - Room safety
+(fire, slips, children, elderly)] in interior design / architecture. Only
+official provider pages. No pirated downloads, no torrents. Give Course
+Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or
+Advanced."
+================================================================================
+
+Course / Paper / Book Name: Preventing falls in later life: Safety tips for older adults
+Type: Course (free official safety guidance, with videos and checklists)
+Platform / Publisher: RoSPA — The Royal Society for the Prevention of Accidents (rospa.com)
+Link: https://preproduction.rospa.com/home-safety/falls-prevention/later-life
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full page text read via browser.open,
+  2026-12-03. NOTE: this URL is on RoSPA's preproduction domain as returned
+  by search; the same content is expected on the live rospa.com site, but
+  that live URL was not verified in this task.
+Covers these Phase 1 skills: Room safety (fire, slips, children, elderly) —
+  falls and elderly safety, plus fire safety via its downloadable fire checklist
+What it teaches (5 bullets, from the resource's own page/text only):
+- States that falls at home are what older people worry about most: falls
+  cause four out of five accident-related hospital admissions among people
+  over 65, and every 15 minutes two people are admitted to A&E with a hip
+  fracture, almost always from a fall.
+- Teaches a 4-step home-safety method: spot the hazard, find out how to
+  reduce the risk, make the changes, and keep up the good work (re-check
+  when new hazards arise).
+- Covers spotting and controlling common home hazards with simple
+  adjustments, and proactively adapting the home environment as needs change
+  to maintain safety, independence and dignity.
+- Provides downloadable checklists for preventing falls at home, preventing
+  fires at home, and preventing accidents at home.
+- Includes a room-by-room falls prevention video, a preventing-falls guide to
+  safety aids, and strength-and-balance exercises (with Later Life Training)
+  to reduce fall risk.
+What our agent must learn from it: The agent must learn that most room
+safety is hazard-spotting plus simple fixes, done room by room, and that
+falls are the biggest risk for elderly users. It must also learn to point
+people to a checklist and to re-check after any change. LIMIT: this page
+focuses on falls in later life; it does not cover child-proofing or safe
+storage of chemicals, knives and medicines — see the handbook below for those.
+
+Course / Paper / Book Name: Living safely at home (handbook, 61 pages)
+Type: Book (free official handbook PDF)
+Platform / Publisher: Day and Nightcare (dayandnightcare.co.uk)
+Link: https://www.dayandnightcare.co.uk/leaflets/brochure-living-safely.pdf
+Price: Free (handbook PDF publicly downloadable)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429
+  (rate-limit); not retried, not dead. Bullets below are from the
+  search-result extract of this same handbook's own text only.
+Covers these Phase 1 skills: Room safety (fire, slips, children, elderly)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Gives a room-by-room home safety checklist for older people, covering
+  falls, fire safety, gas and carbon monoxide, electrics, heating, hot
+  water, and managing medication.
+- Covers falls throughout the home: floors clear of clutter, trailing wires
+  and loose rugs or mats; bright lighting with switches easy to reach; night
+  lights between bedroom and bathroom.
+- Covers fire safety: at least one working smoke alarm on every floor,
+  tested monthly and replaced past its expiry date; a heat alarm suits the
+  kitchen; no overloaded sockets or extension leads plugged into each other.
+- Covers safe management of medication at home and keeping everyday items
+  between waist and shoulder height, so there is no need to climb or bend low.
+- Advises asking the local fire and rescue service about a free home fire
+  safety visit, and the council's adult social care team about an
+  occupational therapy assessment.
+What our agent must learn from it: The agent must learn room safety as a
+room-by-room walkthrough — falls, fire, gas, electrics, hot water and
+medicines in every room — with concrete checks (smoke alarm on every floor,
+heat alarm in the kitchen, clear floors, night lights on the bedroom-to-
+bathroom route). It also teaches the agent when to send the user to a human
+professional (fire service visit, occupational therapy assessment).
+ALSO COVERS THIS SKILL: the NKBA Planning Guidelines 4th Edition (listed
+under Skill 2 above) also cover this skill through doorway, floor-transition
+and glazing safety rules; and the ISBM Library Chapter 9 (listed under Skill
+1 above) also covers it through its fire protection and life-safety section.
+
+================================================================================
+SKILL 4 — Universal and inclusive design by room
+Subcategory: Safety & Accessibility
+Research question: "Find the best real, legal, official courses / papers /
+books for [Cross-cutting Room Skills - Safety & Accessibility - Universal
+and inclusive design by room] in interior design / architecture. Only
+official provider pages. No pirated downloads, no torrents. Give Course
+Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or
+Advanced."
+================================================================================
+
+Course / Paper / Book Name: eLearning Module — Building for Everyone: Central Bank of Ireland
+Type: Course (free official eLearning module)
+Platform / Publisher: Centre for Excellence in Universal Design (CEUD),
+  National Disability Authority (NDA), Ireland (universaldesign.ie)
+Link: https://universaldesign.ie/built-environment/built-environment-training/e-learning-modules/elearning-module-building-for-everyone-central-bank-of-ireland
+Price: Free (free of charge; sign-up to the NDA Learning Hub required)
+Level: Level not stated (aimed at professionals involved in the design and
+  procurement of buildings)
+Link check (text fetcher): FOUND — full page text read via browser.open,
+  2026-12-03.
+Covers these Phase 1 skills: Universal and inclusive design by room
+What it teaches (5 bullets, from the resource's own page/text only):
+- Self-paced eLearning module on Universal Design in the built environment,
+  aimed at professionals involved in the design and procurement of buildings
+  but open to anyone interested.
+- Fully accessible; takes up to one hour to complete and carries 1 CPD point.
+- Requires passing a short quiz at the end of the module to receive a
+  certificate of completion.
+- Free of charge, accessed by signing up to the NDA Learning Hub.
+- 96% of users who completed a survey after the course said they would
+  recommend the module to others.
+What our agent must learn from it: The agent must learn universal design as
+a whole-building approach grounded in a real project, not as a checklist
+bolted on at the end: step-free access, reachable controls, contrast and
+good light that benefit every room and every user, not only accessible
+bathrooms. This is the closest official free course found to the CIDA
+Standard 7 / NCIDQ human-centred design requirement in the Phase 1 row.
+
+Course / Paper / Book Name: Universal Design in the Built Environment — Lunchtime Webinar Series
+  (Centre for Excellence in Universal Design, with the Royal Institute of the
+  Architects of Ireland, RIAI)
+Type: Course (free official webinar series)
+Platform / Publisher: Centre for Excellence in Universal Design (CEUD),
+  National Disability Authority (NDA), Ireland (universaldesign.ie)
+Link: https://universaldesign.ie/built-environment/built-environment-training/ud_be_webinars
+Price: Free (free to attend)
+Level: Level not stated
+Link check (text fetcher): FOUND — full page text read via browser.open,
+  2026-12-03.
+Covers these Phase 1 skills: Universal and inclusive design by room
+What it teaches (5 bullets, from the resource's own page/text only):
+- Lunchtime webinars run by CEUD in association with the Royal Institute of
+  the Architects of Ireland (RIAI), exploring different areas of Universal
+  Design in the built environment.
+- Free to attend, and recorded for audiences to watch in their own time.
+- Each webinar is introduced by an RIAI representative and features
+  prominent speakers engaging the Universal Design Approach in their own work.
+- All webinars have Irish Sign Language (ISL) interpretation and captions included.
+- Email info@ceud.ie to hear more about the webinars and get notified of
+  live events.
+What our agent must learn from it: The agent must learn universal design
+from practising architects and access specialists, room by room and project
+by project, including how inclusive thinking applies across a whole home —
+not only in bathrooms. NOTE (from search results, that events page itself
+not opened): the 2025 series included "Designing Homes for Life: the
+lasting value of Universal Design" (16 September 2025) — the most directly
+relevant session for this skill; the recording should be checked on the
+CEUD site before use.
+ALSO COVERS THIS SKILL: the NKBA Planning Guidelines 4th Edition (listed
+under Skill 2 above) also cover this skill through wheelchair clearances
+and access standards; and the Floor Plan to 3D Traffic Circulation guide
+(listed under Skill 2 above) also covers it through its Accessibility and
+Universal Design section (clear widths, 60 in turning radius, flush
+thresholds, lever handles).
+
+================================================================================
+SKILL 5 — Mood and atmosphere by room
+Subcategory: Mood per Room
+Research question: "Find the best real, legal, official courses / papers /
+books for [Cross-cutting Room Skills - Mood per Room - Mood and atmosphere
+by room] in interior design / architecture. Only official provider pages. No
+pirated downloads, no torrents. Give Course Name, Platform, Direct Link,
+Price Free or Paid + price, Level Beginner or Advanced."
+================================================================================
+
+Course / Paper / Book Name: Interior Design Psychology (free online course)
+Type: Course (free online course)
+Platform / Publisher: Darlo Courses (darlo.com)
+Link: https://darlo.com/courses/interior-design-psychology
+Price: Free (page title: "free online course")
+Level: Level not stated
+Link check (text fetcher): FOUND — full course text read via browser.open,
+  2026-12-03 (Modules 1–5+ shown).
+Covers these Phase 1 skills: Mood and atmosphere by room; also covers
+  Room-to-room circulation and thresholds — Module 2 (Spatial Layout and
+  Behavior) only (wayfinding, proxemics, circulation routes)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Module 1, Color Perception and Mood: soft blue is associated with calm,
+  relaxation and lower heart rate and is chosen for bedrooms and spas; warm
+  colours feel advancing and intimate; value and saturation shape mood.
+- Module 2, Spatial Layout and Behavior: seating in loose circles or
+  L-shapes encourages lingering and conversation; proxemic distance (Hall)
+  plans spacing between seats, desks and circulation routes; wayfinding uses
+  layout, landmarks, lighting and signage.
+- Module 3, Lighting and Emotional Response: warm white light around
+  2700K–3000K creates a warm, relaxed atmosphere; dimmable lighting lets the
+  mood shift from energising brightness to calm low light; layered
+  ambient/task/accent lighting gives depth and comfort.
+- Module 4, Materials, Texture, and Comfort: natural wood is linked with
+  warmth and comfort; layered textiles (rugs, cushions, bouclé) add tactile
+  richness and a cocooning, inviting feel; matte finishes under warm,
+  diffused light support comfort.
+- Module 5, Personal Space and Territoriality: clearly defined zones with
+  buffers such as bookshelves, plants or rugs reduce feelings of intrusion;
+  personal-space norms shape where people feel comfortable.
+What our agent must learn from it: The agent must learn that a room's mood
+is built from colour, light, material and layout together — not from one
+feature — and that each room's job decides its mood: calm and low-stimulus
+for rest, warm and layered for welcome, bright and clear for activity. It
+gives the agent the psychology vocabulary (colour perception, lighting and
+emotion, proxemics, territoriality) to justify a per-room mood choice.
+
+Course / Paper / Book Name: Colour Room by Room (Colour Theory & Application
+  — Studio Matrx Academy)
+Type: Course (free online lesson)
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/colour-theory-and-application/colour-room-by-room
+Price: Free (Studio Matrx Academy: "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text read via browser.open,
+  2026-12-03.
+Covers these Phase 1 skills: Mood and atmosphere by room
+What it teaches (5 bullets, from the resource's own page/text only):
+- Method: before any swatch, answer three questions in order — what happens
+  here, what light does it get, and who uses it; the colour follows honestly
+  from the answers.
+- Evidence check: brighter, more saturated colour is more arousing and
+  dimmer, more muted colour is more restful, largely regardless of hue; fixed
+  hue meanings ("green calms", "red energises") are far weaker and more
+  culture- and context-dependent than magazines claim.
+- Room-by-room briefs: living room warm and social (flexible warm base with
+  changeable accents); bedroom low-chroma and soft for rest; kitchen clean
+  and durable with materials chosen first; workspace calm with one focus.
+- Bathroom colour is mostly a light-and-material problem: pale, clean
+  colours read as hygienic and make small baths feel larger, but a small
+  bathroom is a low-risk place for a deep colour; watch undertones hard.
+- One-line rule: a room's colour is not a style choice but the answer to a
+  question — what happens here, in what light, for whom — answered mainly in
+  value and chroma, not hue.
+What our agent must learn from it: The agent must learn to set a room's
+mood by reasoning from function, light and people — in value and chroma
+first, not by copying a "best colours for each room" list. Calm bedroom,
+energising kitchen, welcoming hall each get their own profile, but within
+one shared palette family so the home still reads as one home.
+
+Course / Paper / Book Name: Psychological and neural responses to architectural
+  interiors (Coburn, Vartanian, Kenett, Nadal, Hartung, Hayn-Leichsenring,
+  Navarrete, González Mora & Chatterjee, 2020, Cortex)
+Type: Paper
+Platform / Publisher: Cortex (Elsevier), via PubMed (National Library of Medicine)
+Link: https://pubmed.ncbi.nlm.nih.gov:443/32092492/
+Price: Free abstract on PubMed; full text Paid at the publisher
+  (price not listed on the PubMed page)
+Level: Advanced (peer-reviewed academic paper)
+Link check (text fetcher): FOUND — full abstract text read via browser.open,
+  2026-12-03.
+Covers these Phase 1 skills: Mood and atmosphere by room
+What it teaches (5 bullets, from the resource's own page/text only):
+- Experiment 1 (n = 798) rated 200 images of architectural interiors on 16
+  aesthetic response measures; three components explained 90% of the
+  variance: coherence, fascination, and hominess.
+- Coherence is the ease with which one organises and comprehends a scene;
+  fascination is a scene's informational richness and generated interest;
+  hominess is the extent to which a scene reflects a personal space.
+- Experiment 2 (n = 614) replicated the three-component result in an
+  independent sample, indicating the robustness of these dimensions.
+- Experiment 3 (fMRI, n = 18): fascination covaried with neural activity in
+  the right lingual gyrus; coherence with the left inferior occipital gyrus
+  (beauty judgements only); hominess with the left cuneus (approach-avoidance
+  decisions only).
+- Shows that aesthetic responses to architectural interiors reduce to a few
+  key psychological dimensions that are sensitive to design features — the
+  scientific basis for giving each room its own Coherence / Fascination /
+  Hominess profile.
+What our agent must learn from it: The agent must learn the evidence base
+for per-room mood profiles: coherence, fascination and hominess are the
+three dimensions that explain almost all of how people judge interiors, and
+they are real psychological (and neural) responses, not decoration taste.
+A calm bedroom needs high coherence and hominess with low fascination; an
+energising kitchen can carry more fascination; a welcoming hall needs
+hominess first. (The Phase 1 row also names PAD — Pleasure-Arousal-
+Dominance — which this paper does not cover; no PAD-specific source was
+found in this task.)
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+--------------------------------------------------------------------------------
+None. All 5 skills have at least one resource.
+
+COVERAGE LIST — ALL 5 SKILLS
+--------------------------------------------------------------------------------
+1. Room services coordination (water, electric, ventilation) — COVERED
+   (3 resources: NVCC IDS 130; Anna University BS25403 Interior Services I;
+   ISBM Library Ch. 9 Building Services and Multidisciplinary Coordination)
+2. Room-to-room circulation and thresholds — COVERED
+   (3 resources: NKBA Planning Guidelines 4th Edition; Studio Matrx Flow,
+   Storage & Everyday Life; Floor Plan to 3D Traffic Circulation at Home)
+3. Room safety (fire, slips, children, elderly) — COVERED
+   (2 resources: RoSPA Preventing falls in later life; Day and Nightcare
+   Living safely at home handbook; plus NKBA Guidelines and ISBM Ch. 9
+   cross-cover, listed under Skills 2 and 1)
+4. Universal and inclusive design by room — COVERED
+   (2 resources: CEUD eLearning Building for Everyone; CEUD/RIAI Universal
+   Design in the Built Environment webinars; plus NKBA Guidelines and Floor
+   Plan to 3D guide cross-cover, listed under Skill 2)
+5. Mood and atmosphere by room — COVERED
+   (3 resources: Darlo Interior Design Psychology; Studio Matrx Colour Room
+   by Room; Coburn et al. 2020, Cortex, via PubMed)
+
+TALLY
+--------------------------------------------------------------------------------
+- Skills covered: 5 / 5
+- Resources found: 13
+- Unique links: 13
+- Link check (text fetcher): FOUND 8 / NOT FOUND 0 / UNCONFIRMED 5
+  - FOUND: ISBM Ch. 9; Floor Plan to 3D Traffic Circulation; RoSPA falls in
+    later life; CEUD eLearning; CEUD webinars; Darlo Interior Design
+    Psychology; Studio Matrx Colour Room by Room; PubMed Coburn et al. 2020
+  - NOT FOUND: none
+  - UNCONFIRMED (browser.open HTTP 429 rate-limit, not retried, not dead):
+    NVCC IDS 130; Anna University BS25403; NKBA Planning Guidelines 4th
+    Edition PDF; Studio Matrx Flow, Storage & Everyday Life; Day and
+    Nightcare Living safely at home PDF. These five need a live-browser
+    re-check before use in the app.
+- Skills with no resource: none.
+
+ALL LINKS (one per line)
+--------------------------------------------------------------------------------
+https://www.nvcc.edu/courses/ids/ids130.html
+https://www.eeeonline.org/bs25403-interior-services-i-syllabus-anna-university-ug-syllabus-regulation-2025/
+https://www.isbmlibrary.com/books/construction-site-management/chapter/building-services-and-multidisciplinary-coordination
+https://d1nt1hxve4jn1b.cloudfront.net/organizations/nkba/san-diego/contests/2023-star-design-awards/downloadable/4th-EditionKitchenBathGuidelines.pdf
+https://www.studiomatrx.org/students/home-renovation-and-remodelling/flow-storage-and-everyday-life
+https://blog.floorplanto3dapp.com/en/traffic-circulation-at-home-rules-dimensions-and-flow
+https://preproduction.rospa.com/home-safety/falls-prevention/later-life
+https://www.dayandnightcare.co.uk/leaflets/brochure-living-safely.pdf
+https://universaldesign.ie/built-environment/built-environment-training/e-learning-modules/elearning-module-building-for-everyone-central-bank-of-ireland
+https://universaldesign.ie/built-environment/built-environment-training/ud_be_webinars
+https://darlo.com/courses/interior-design-psychology
+https://www.studiomatrx.org/students/colour-theory-and-application/colour-room-by-room
+https://pubmed.ncbi.nlm.nih.gov:443/32092492/
+
+================================================================================
+END OF FILE — Category 50, Phase 2 Batch 2. No other category covered.
+================================================================================

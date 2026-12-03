@@ -1,0 +1,342 @@
+PROMPT 6 — PHASE 2, BATCH 2
+CATEGORY: 05 Floors / Flooring
+SOURCE MAP: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+SECTION READ: "## 05. Floors / Flooring" (lines 245-261 of the map)
+SKILL COUNT CHECK: Exactly 15 skills found in the map — matches the task. No discrepancy.
+DATE RESEARCHED: 2026-12-03
+NOTE ON LINK CHECKS: 8 of 15 links were checked with the text fetcher (browser.open) and returned FOUND. The remaining 7 link checks failed because the fetcher hit a rate limit (HTTP 429, "maximum number of requests allowed within a given time frame") — they are marked UNCONFIRMED (blocked to fetcher, NOT dead). No further fetcher calls were made after the rate limit. For those 7, the "What it teaches" bullets below are drawn ONLY from search-result excerpts of the resource's own page text, and are flagged as such; no bullet was invented. File 05 was NOT used as a source list.
+RESEARCH QUESTION USED (once per subcategory/skill group): "Find the best real, legal, official courses / papers / books for [Floors / Flooring - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+THE 15 PHASE 1 SKILLS (exact titles from the map):
+1. Flooring material preference (wood / tile / stone / vinyl / carpet)
+2. Wood flooring colour and species
+3. Floor pattern and tile layout (herringbone, straight, large vs small tile)
+4. Floor comfort, underfoot feel and warmth
+5. Floor durability and practicality by room
+6. Rugs and floor covering
+7. Flooring systems (solid/engineered wood, LVT, tile, stone, resilient, carpet)
+8. Subfloor, screed and installation preparation
+9. Slip resistance (pendulum PTV ≥36, R-ratings)
+10. Underfloor heating compatibility (max 27°C at the floor surface)
+11. Acoustic flooring and impact sound reduction (dB)
+12. Wear / use classification (EN 685 classes 23/34/43)
+13. Moisture, expansion and movement joints
+14. Floor transitions, thresholds and level changes
+15. Floor maintenance, cleanability and lifecycle
+
+================================================================================
+
+Course / Paper / Book Name: Flooring Aesthetics - Flooring in Interior
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/flooring-aesthetics-flooring-in-interior/
+Price: Price not listed on page (Udemy prices vary by offer; no price shown on the fetched page)
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, lists 10 flooring types covered (concrete, stones, flooring tiles, carpets, wooden, PVC, epoxy, glass, rubber, metal), published 2022-09-20, rating 3.8/5 (4 reviews)
+Covers these Phase 1 skills: Flooring material preference (wood / tile / stone / vinyl / carpet); Floor comfort, underfoot feel and warmth; Floor durability and practicality by room; Flooring systems (solid/engineered wood, LVT, tile, stone, resilient, carpet)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Covers 10 flooring types: concrete, stones, flooring tiles, carpets, wooden, PVC, epoxy, glass, rubber and metal.
+- Teaches the area of use, significance, materials and purpose of each flooring option.
+- Teaches the challenges and solutions for each flooring type, including installation challenges.
+- Teaches estimation for flooring options.
+- Gives styling ideas for each flooring type.
+What our agent must learn from it: Flooring is chosen per room from a wide menu of systems, not one default material; each type has different limits, installation challenges and suitable rooms. The agent must match material to room use, comfort and practicality, and know that a floor's look, warmth and durability are decided together at selection time.
+
+================================================================================
+
+Course / Paper / Book Name: NWFA Hands-On Training (Basic Installation; Intermediate Installation; Advanced Installation; Moisture Testing)
+Type: Course
+Platform / Publisher: National Wood Flooring Association (NWFA)
+Link: https://nwfa.org/hands-on-training/
+Price: Paid — Basic Installation $549 member / $649 non-member (2025 NWFA Education & Training Programs catalogue); other courses priced per course on the NWFA site (no prices shown on the fetched training page itself)
+Level: Beginner to Advanced (Basic = no experience necessary; Intermediate = 1 year experience; Advanced = 3 years experience)
+Link check (text fetcher): FOUND — page fetched 2026-12-03, lists Basic, Intermediate and Advanced Installation, moisture testing, nail-down and glue-down workshops, and pattern/parquetry courses
+Covers these Phase 1 skills: Wood flooring colour and species; Floor pattern and tile layout (herringbone, straight, large vs small tile); Flooring systems (solid/engineered wood, LVT, tile, stone, resilient, carpet); Subfloor, screed and installation preparation; Moisture, expansion and movement joints; Floor maintenance, cleanability and lifecycle
+What it teaches (5 bullets, from the resource's own page/text only):
+- Basic Installation covers wood flooring history, wood properties, tools/equipment, and nail, glue and floating installation methods for unfinished and factory-finished solid/engineered floors.
+- Intermediate Installation covers advanced jobsite prep, layout, wood science, analysis of solid/engineered flooring, and simple herringbone patterns.
+- Advanced Installation covers creating, designing and installing unique patterns/designs, parquetry, marquetry, wood bending, and designing with circles/curves.
+- A dedicated moisture course covers moisture meters, moisture testing tools and ASTM testing methods, assessing moisture content, and dealing with wood and substrate materials.
+- Nail-down and glue-down workshops cover jobsite evaluation, acclimation, subfloor preparation, working lines, fastener schedules and expansion space.
+What our agent must learn from it: Wood flooring is a system, not a surface: species and board construction decide how it behaves, the subfloor and moisture readings decide whether it survives, and expansion space plus correct fixing method decide whether it stays flat. The agent must know solid vs engineered construction, how patterns like herringbone are set out, and that moisture testing is compulsory before any wood floor goes down.
+
+================================================================================
+
+Course / Paper / Book Name: UZIN Subfloor Preparation & Floor Installation Training — Subfloor Preparation & Correct Adhesive Selection (1 day); Mastering Modern Screed Solutions (2 days); Subfloor Preparation & LVT Installation (2 days); PALLMANN Wood Flooring Excellence (3 days)
+Type: Course
+Platform / Publisher: UZIN UTZ (UZIN UTZ Campus, Stafford, UK)
+Link: https://uk.uzin.com/service/uzin-training-2027
+Price: Paid — £100 + VAT per person (1-day course); £150 + VAT (2-day courses); £200 + VAT (3-day courses), as listed on the page
+Level: Level not stated (described as practical training for contractors and site professionals)
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full course descriptions, 2027 dates and prices all visible
+Covers these Phase 1 skills: Flooring systems (solid/engineered wood, LVT, tile, stone, resilient, carpet); Subfloor, screed and installation preparation; Underfloor heating compatibility (max 27°C at the floor surface); Moisture, expansion and movement joints
+What it teaches (5 bullets, from the resource's own page/text only):
+- Subfloor identification and initial site assessment, including identifying contamination, laitance, weak screeds and surface defects.
+- Moisture considerations and an introduction to testing methods, including moisture testing, interpreting results and recording findings.
+- Preparation options: removal, abrasion, repairs, priming and smoothing, and matching primers and preparation products to the substrate.
+- Screed systems: practical application of smoothing and levelling compounds over concrete, timber and calcium sulphate screeds, and differences between traditional wet screed and modern dry-board systems.
+- Key considerations when installing floorcoverings over underfloor heating, including heated-floor installation risks and checks before, during and after installation.
+What our agent must learn from it: A floor only performs if the subfloor is sound, smooth, dry and level — the agent must treat subfloor assessment, moisture testing and screed preparation as part of the flooring choice itself, not as the installer's problem. It must also know that LVT, wood and resilient systems each need different adhesives, primers and preparation, and that underfloor heating changes the preparation rules.
+
+================================================================================
+
+Course / Paper / Book Name: ARDEX UK Training Courses — Subfloor Preparation & Adhesive Selection; The Complete Guide to Controlling Moisture; Moisture Testing and Subfloor Preparation with Tramex; Subfloor Preparation & LVT Installation; Intermediate Subfloor Preparation
+Type: Course
+Platform / Publisher: ARDEX UK
+Link: https://ardex.co.uk/courses-and-fees/
+Price: Paid — £50 non-refundable stated for the Subfloor Preparation & LVT Installation course; no price stated on the page for the other listed courses
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full flooring and tiling course lists visible
+Covers these Phase 1 skills: Subfloor, screed and installation preparation; Moisture, expansion and movement joints
+What it teaches (5 bullets, from the resource's own page/text only):
+- "For the perfect floor you need the perfect subfloor" — subfloor preparation courses mix theory and practical hands-on exercises, from moisture testing through to selecting the correct floorcovering adhesive.
+- Moisture testing: the correct methods of testing for moisture in subfloors, understanding testing equipment and readings, and the different types of moisture in the subfloor.
+- Moisture control systems, repair mortars, and smoothing and levelling compounds, including application of rapid-drying sand and cement screed and methods of screed testing.
+- Identification and preparation of anhydrite / calcium sulphate screeds, including laitance removal, moisture testing and smoothing compound selection.
+- LVT installation: marking out, straight lay and border work, and luxury vinyl tile installation after subfloor preparation.
+What our agent must learn from it: Moisture is the main hidden risk under a floor, and it must be measured (not guessed) with the right test for the screed type; the agent must know that anhydrite screeds, laitance and damp substrates each need a different preparation system, and that the adhesive and smoothing compound are chosen to match the substrate, not the finish alone.
+
+================================================================================
+
+Course / Paper / Book Name: Assessing the slip resistance of flooring (GEIS2) — HSE technical information sheet
+Type: Paper (official technical information sheet, PDF)
+Platform / Publisher: Health and Safety Executive (HSE), UK
+Link: https://www.hse.gov.uk/pubns/geis2.pdf?jumpid=va_b1js4fyqki
+Price: Free
+Level: Level not stated (technical information sheet aimed at employers, manufacturers and testing bodies)
+Link check (text fetcher): FOUND — PDF fetched 2026-12-03, all 8 pages readable, including PTV table, R-value tables and references
+Covers these Phase 1 skills: Slip resistance (pendulum PTV ≥36, R-ratings)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The pendulum coefficient-of-friction test is HSE's preferred method of slipperiness assessment; it uses a swinging imitation heel with a standardised rubber slider, under BS 7976 Parts 1-3.
+- Pendulum results are interpreted as: PTV 0-24 high slip potential, 25-35 moderate slip potential, 36+ low slip potential (UKSRG 2011 table).
+- Surface microroughness (Rz) predicts slipperiness in water-wet conditions: below 10 µm high slip potential, 10-20 µm moderate, 20+ µm low.
+- DIN 51130 R-values run R9 to R13 (slip angles 6-10° up to over 35°); DIN 51097 barefoot classes run A to C — and HSE has reservations about these ramp tests because they do not use contaminants representative of workplaces.
+- Slip resistance changes after installation and with wear and maintenance: grouting, cleaning, burnishing, polishing and inappropriate maintenance can change it, so test data must relate to the finished floor in its intended use.
+What our agent must learn from it: Wet areas need a measured slip figure, not a "non-slip" claim: PTV 36+ (wet) is the benchmark for low slip potential, R-ratings come from a different (ramp) test with no conversion to PTV, and a floor's slip performance is not fixed at the factory — cleaning and wear change it over time.
+
+================================================================================
+
+Course / Paper / Book Name: Slip Resistance Explained: PTV and R Values
+Type: Course (online guide)
+Platform / Publisher: Homes & Floors Ltd
+Link: https://homesandfloors.com/guides/slip-resistance-explained/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full guide readable including PTV bands, R-value section and room-by-room advice
+Covers these Phase 1 skills: Slip resistance (pendulum PTV ≥36, R-ratings); Wear / use classification (EN 685 classes 23/34/43)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Three different measurements are sold under one word "slip resistance": pendulum test value (PTV), the declaration-of-performance slip line (EN 13893, dry only), and the R-value ramp-test class — and none converts into the others.
+- HSE grades PTV 36 or above as low slip potential, 25 to 35 as moderate, and 0 to 24 as high; the pendulum can be run wet as well as dry, which is why it is the figure used where floors get wet.
+- The declaration slip line under EN 13893 measures dynamic coefficient of friction on dry surfaces only, so it answers nothing about a wet floor.
+- R11 on a tile comes from a ramp test, not a pendulum; a higher R class is a more slip-resistant surface, but there is no conversion between an R class and a PTV.
+- Room by room: for bathrooms ask for a wet pendulum value (Slider 55 rubber for barefoot areas) or a barefoot ramp class under DIN 51097 (A, B or C); the use class under EN ISO 10874 (21-23 domestic) tells you a floor is fit for the traffic and says nothing about slip.
+What our agent must learn from it: The agent must never quote one slip figure as if it were another — PTV, R-rating and the dry declaration line are three different tests. For wet rooms it must ask for a wet pendulum value, and it must know that a use class (durability) is not a slip rating.
+
+================================================================================
+
+Course / Paper / Book Name: Best Flooring for Underfloor Heating: Complete UK Guide 2026
+Type: Course (online guide)
+Platform / Publisher: underfloorheating.info
+Link: https://underfloorheating.info/best-flooring-underfloor-heating/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full guide readable including compatibility table, thermal conductivity figures and temperature limits
+Covers these Phase 1 skills: Underfloor heating compatibility (max 27°C at the floor surface); Floor comfort, underfoot feel and warmth; Flooring systems (solid/engineered wood, LVT, tile, stone, resilient, carpet)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Stone and ceramic tile are the best all-round flooring for underfloor heating, with the highest thermal conductivity (0.9-2.5 W/mK) and heat output (up to 150 W/m²); LVT, laminate and engineered wood all work well within a 27°C surface temperature limit.
+- The 2.5 TOG rule: the combined thermal resistance of flooring plus underlay should not exceed 2.5 TOG (1.5 TOG or below for heat-pump systems), or the system must run hotter and loses efficiency.
+- Most LVT, vinyl and laminate products carry a strict 27°C maximum surface temperature; exceeding it risks softening, discolouring, delaminating, and a floor sensor thermostat is the only reliable way to enforce the limit.
+- Engineered wood is the preferred wood choice for UFH because its cross-laminated construction resists expansion and contraction; solid wood is more likely to gap, cup or warp once heating is switched on.
+- Carpet is fine over UFH only if the combined TOG of carpet plus underlay stays below 2.5, and tile/stone can safely run up to 29-30°C in habitable rooms (up to 33°C in wetrooms) under BS EN 1264.
+What our agent must learn from it: Most floor finishes suit underfloor heating only up to about 27°C at the floor surface, and the agent must check both the temperature limit and the TOG budget for each material. Engineered wood, LVT and tile each have different limits, solid wood is a risk, and a thick carpet or wrong underlay can block the heat the system is meant to deliver.
+
+================================================================================
+
+Course / Paper / Book Name: Wood flooring: everything you need to know
+Type: Course (online guide)
+Platform / Publisher: Tarkett
+Link: https://home.tarkett.co.uk/en_GB/node/everything-you-need-to-know-about-wood-flooring-14500
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full guide readable including species profiles, finishes, hardness and maintenance sections
+Covers these Phase 1 skills: Wood flooring colour and species; Floor comfort, underfoot feel and warmth; Flooring systems (solid/engineered wood, LVT, tile, stone, resilient, carpet); Floor maintenance, cleanability and lifecycle
+What it teaches (5 bullets, from the resource's own page/text only):
+- Each wood species has its own characteristics and the species selected influences the floor's colour and grain: oak (natural brown hues, matures more golden), ash (warm golden tone), walnut (light brown to warm dark-chocolate), maple (calm even shades, turns darker and golden in sunlight), beech (warm yellow nuances), birch (very light, calm tone).
+- Wood is a living material and no two wooden floors are alike; knots, sapwood, brushing, saw marks and indentation marks all change the colour and character of the finished floor.
+- Hardness is measured by the Brinell test — the higher the Brinell number, the harder and more resistant the wood is to indentation.
+- Lacquered floors are smoother and shinier; oiled floors are more natural and matte; a thick wear layer means the floor can be sanded and refinished several times, increasing its lifespan.
+- Maintenance differs by finish: lacquered and hardwax-oiled floors need different cleaning routines and products, and oiled floors must be maintenance-oiled every two or three years.
+What our agent must learn from it: Wood species and colour change the warmth and tone of a whole room, and the change continues over time as the wood matures in sunlight. The agent must match species to room and traffic (hardness, stability, finish), and know that a wood floor's lifespan depends on its wear layer and on finish-specific maintenance.
+
+================================================================================
+
+Course / Paper / Book Name: Herringbone Floor Tile Pattern: Complete Guide
+Type: Course (online guide)
+Platform / Publisher: BELK Tile
+Link: https://www.belktile.com/blogs/pattern/herringbone-floor-tile-pattern
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) when this link was checked; NOT dead. Teaching points below are from search-result excerpts of the page's own text only, not a full page fetch.
+Covers these Phase 1 skills: Floor pattern and tile layout (herringbone, straight, large vs small tile)
+What it teaches (5 bullets, from search-result excerpts of the resource's own page text only):
+- Herringbone is a rectangular tile layout in which each tile is placed perpendicular to its neighbours, short end to long side, creating a continuous V-shaped zigzag.
+- The pattern runs either at 45 degrees to the room walls (classic diagonal herringbone) or parallel to the walls (straight or horizontal herringbone); only the angle relative to the room changes.
+- Unlike chevron, herringbone uses standard rectangular tile with square ends — the V shape comes from placement, not from cutting the tile.
+- The interlocking V shape creates directional movement and visual energy, drawing the eye in a specific direction and making rooms feel longer, wider or more dynamic depending on orientation.
+- It works across a broad range of tile formats, from 3x6 ceramic subway tile to 4x16 porcelain plank to 6x24 wood-look tile, and the same pattern logic gives a distinctly different character with each format.
+What our agent must learn from it: Pattern scale and layout direction change how a room reads: herringbone adds movement and direction that a straight lay cannot, and the choice of tile size and of 45° vs 90° orientation decides whether a room feels longer, wider or more formal. The agent must treat layout as a design decision, not just an installation detail.
+
+================================================================================
+
+Course / Paper / Book Name: How to Choose a Rug: Sizes, Materials and What to Spend
+Type: Course (online guide)
+Platform / Publisher: Compare Furnishings
+Link: https://www.comparefurnishings.com/guides/how-to-choose-a-rug/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) when this link was checked; NOT dead. Teaching points below are from search-result excerpts of the page's own text only, not a full page fetch.
+Covers these Phase 1 skills: Rugs and floor covering; Floor comfort, underfoot feel and warmth
+What it teaches (5 bullets, from search-result excerpts of the resource's own page text only):
+- The two mistakes that account for most bad rug choices are buying one that is too small, and buying a material that cannot cope with where it is going.
+- Living rooms: the rug should tie the seating together, so it has to touch the furniture — all legs on, front legs on (the workhorse arrangement), or floating with a coffee table as anchor.
+- Dining rooms: the chairs must stay on the rug when pulled out — the table plus about 60 cm on every side (a 180 x 90 cm six-seater needs roughly a 300 x 210 cm rug).
+- Bedrooms: the rug follows where feet land — under the bottom two-thirds of the bed, extending well past the sides, is one of the three workable options.
+- Pile height matters as much as size: a low pile or flatweave lets dining chairs slide, wipes clean and does not trap crumbs, while a shaggy rug under a dining table is a mistake.
+What our agent must learn from it: Rug size, pile and pattern affect warmth, comfort and sound softening, and the most common error is a rug that is too small to connect the furniture. The agent must size rugs to the furniture footprint (not the empty floor), choose pile by room use, and remember rug sizes are practice conventions, not verified rules.
+
+================================================================================
+
+Course / Paper / Book Name: How to Soundproof a Floor: Stop Footstep & Impact Noise
+Type: Course (online guide)
+Platform / Publisher: Perfect Acoustic
+Link: https://perfectacoustic.co.uk/how-to-soundproof-a-floor/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) when this link was checked; NOT dead. Teaching points below are from search-result excerpts of the page's own text only, not a full page fetch.
+Covers these Phase 1 skills: Acoustic flooring and impact sound reduction (dB)
+What it teaches (5 bullets, from search-result excerpts of the resource's own page text only):
+- Footsteps are impact noise: the floor itself is struck, and the fix is a soft, springy layer between the surface walked on and the building structure.
+- Carpet is the most effective simple fix: carpet tiles reduce impact noise by 16-33 dB, laminate on a good underlay by about 16-21 dB, and hard floors on their own by only 1-6 dB.
+- Two laboratory figures describe floors: ΔLw (EN ISO 717-2) tells how much a floor covering reduces footstep noise in the room below (higher is better); Rw (EN ISO 717-1) tells how much airborne noise a whole floor holds back.
+- A drop of about 10 dB sounds roughly half as loud.
+- Soundproof the floor where the footsteps happen — a soft layer on the floor above stops impact noise before it enters the structure; a treatment on the ceiling below can only catch it afterwards, for a smaller result at greater cost.
+What our agent must learn from it: Acoustic-backed floors cut impact sound between floors by a measured dB figure, and the agent must quote ΔLw (impact reduction) rather than a vague "soundproof" claim. Carpet and a good underlay do far more than a hard floor alone, and the treatment belongs on the floor above, where the impact happens.
+
+================================================================================
+
+Course / Paper / Book Name: Flooring usage class and wear claims: EN 685, ISO 10874
+Type: Course (technical factsheet)
+Platform / Publisher: Make Bespoke Studio (James Fiddy), Technical library — Flooring
+Link: https://www.makebespokestudio.com/trade/technical/flooring-usage-class-and-wear-claims
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) when this link was checked; NOT dead. Teaching points below are from search-result excerpts of the page's own text only, not a full page fetch.
+Covers these Phase 1 skills: Wear / use classification (EN 685 classes 23/34/43)
+What it teaches (5 bullets, from search-result excerpts of the resource's own page text only):
+- A usage class grades a floor covering by intensity of use: 21 to 23 domestic, 31 to 34 commercial, 41 to 43 light industrial.
+- The scheme began as EN 685, was withdrawn by BSI in 2012, and now lives in BS EN ISO 10874; it classifies resilient, textile and laminate coverings, not solid or engineered wood.
+- Class 23 is domestic heavy (areas with heavy use); class 34 is commercial very heavy (areas with intense use); class 43 is light industrial heavy (other light industrial areas).
+- A class is a promise made against a product standard, so every claim needs a standard, an edition and a report behind it — it is not a free-standing measurement.
+- Wear and appearance are affected by installation, maintenance, the subfloor, the kind of use (including footwear) and concentrated traffic, so the class alone does not guarantee performance.
+What our agent must learn from it: Use-class ratings separate domestic, commercial and heavy-use floors, and the agent must quote the class with its standard (EN 685 is superseded — the current scheme is BS EN ISO 10874). A class 23 floor is heavy domestic, 34 is very heavy commercial and 43 is heavy light-industrial, and the class applies to resilient, textile and laminate coverings, not to solid or engineered wood.
+
+================================================================================
+
+Course / Paper / Book Name: Flooring Expansion Gaps: How Wide, Why, and What Happens If You Skip It
+Type: Course (online guide)
+Platform / Publisher: Meigan Flooring
+Link: https://www.meiganflooring.com/flooring-expansion-gaps-explained/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) when this link was checked; NOT dead. Teaching points below are from search-result excerpts of the page's own text only, not a full page fetch.
+Covers these Phase 1 skills: Moisture, expansion and movement joints
+What it teaches (5 bullets, from search-result excerpts of the resource's own page text only):
+- Every floor is a moving assembly: wood flooring is hygroscopic, taking on and giving off moisture as the air changes, and changing dimension while it does.
+- The NWFA Installation Guidelines put the interior comfort band for solid wood at 30 to 50 percent relative humidity and 60 to 80 degrees Fahrenheit; outside that band the same floor moves much further.
+- Wood moves across the grain, not along it: tangential shrinkage is roughly double radial shrinkage (USDA Forest Products Laboratory Wood Handbook), and longitudinal shrinkage is small enough that normal building practice ignores it.
+- The NWFA rule: unless the flooring manufacturer directs otherwise, the expansion space left between the flooring and vertical obstructions is generally equal to the thickness of the material being installed (a 1/2 inch thick material requires 1/2 inch of expansion space).
+- A worked example: a 5 inch wide red oak board that changes moisture content by 4 percent changes width by about 0.0738 inch (dimensional change coefficient 0.00369 for red oak).
+What our agent must learn from it: Wood and tile need expansion gaps and moisture checks, or they cup, crack or lift — the agent must know that wood moves across the grain with humidity, that the perimeter gap is sized by material (NWFA: about the thickness of the board), and that the manufacturer's figure on the carton overrides any general rule.
+
+================================================================================
+
+Course / Paper / Book Name: Transition Strips: T-Bars, Reducers and Thresholds for UK Floors in 2026
+Type: Course (online guide)
+Platform / Publisher: BuildWiz UK
+Link: https://www.buildwiz.uk/knowledge/materials/flooring/transition-strip
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher check not attempted because the fetcher rate limit (HTTP 429) had already been hit; NOT dead. Teaching points below are from search-result excerpts of the page's own text only, not a full page fetch.
+Covers these Phase 1 skills: Floor transitions, thresholds and level changes
+What it teaches (5 bullets, from search-result excerpts of the resource's own page text only):
+- A transition strip is a metal, wood or plastic profile that bridges two floor finishes, at doorways between rooms with different floors, at level changes, and at exposed floor edges.
+- It does four jobs at once: it covers the expansion gap every floating floor needs, protects the raw edge of the flooring, smooths any height difference so nobody trips, and provides a clean visual break between two finishes.
+- Every click-together floor sold in the UK (laminate, LVT, engineered wood) is a floating floor, free to expand and contract; omitting the strip in a doorway pins the floor, so it buckles, peaks at the joints, or splits at the click seams.
+- Approved Document M (Building Regulations, accessibility) defines an accessible threshold as no more than 15 mm high in total, with any upstand above 5 mm chamfered; as a rule of thumb, any floor-to-floor step over 3-4 mm is a trip risk that needs a reducer.
+- Three profile shapes cover most domestic installations: T-bar (two floors at the same level, 0-3 mm difference), reducer/ramp (different heights), and end cap, plus stair nosing and carpet door bars.
+What our agent must learn from it: Changes between floor materials need a planned threshold, especially for step-free access: the agent must plan the profile type (T-bar, reducer or end cap) from the height difference, keep accessible thresholds within the 15 mm Document M limit, and never omit the doorway strip on a floating floor, or the floor will buckle.
+
+================================================================================
+
+Course / Paper / Book Name: How to Maintain and Clean Different Types of Flooring
+Type: Course (online guide)
+Platform / Publisher: Flooring Help Desk
+Link: https://flooringhelpdesk.com/blog/flooring-maintenance-guide.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher check not attempted because the fetcher rate limit (HTTP 429) had already been hit; NOT dead. Teaching points below are from search-result excerpts of the page's own text only, not a full page fetch.
+Covers these Phase 1 skills: Floor maintenance, cleanability and lifecycle
+What it teaches (5 bullets, from search-result excerpts of the resource's own page text only):
+- Proper maintenance can dramatically extend the life of any flooring material, and using the wrong cleaning method can cause irreversible damage — each type has its own care requirements.
+- Hardwood: avoid excessive water, never wet-mop; sweep or vacuum daily, damp-mop with a wood-specific cleaner, and refinish typically every 7 to 10 years.
+- Laminate: moisture is its biggest enemy — water in the seams swells the fibreboard core permanently; never use a wet mop or steam cleaner, and do not use wax, polish or oil soaps.
+- Vinyl: sweep and mop regularly with a pH-neutral cleaner or mild dish soap; avoid steam mops (heat damages the adhesive) and abrasive pads or bleach.
+- Tile and grout: tile is durable and moisture-resistant, but grout lines are the weak point — grout is porous, absorbs dirt, spills and moisture, and needs sealing and regular cleaning.
+What our agent must learn from it: Cleaning effort and lifespan are part of the flooring choice, not an afterthought: the agent must match the cleaning routine to the material (water is the enemy of wood and laminate, grout is the weak point of tile), and know that refinishing, resealing and correct cleaners decide how long a floor actually lasts.
+
+================================================================================
+
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 15 skills have at least one resource)
+
+COVERAGE — ALL 15 PHASE 1 SKILLS:
+1. Flooring material preference (wood / tile / stone / vinyl / carpet) — COVERED (Udemy Flooring Aesthetics)
+2. Wood flooring colour and species — COVERED (NWFA Hands-On Training; Tarkett wood flooring guide)
+3. Floor pattern and tile layout (herringbone, straight, large vs small tile) — COVERED (NWFA Hands-On Training; BELK herringbone guide)
+4. Floor comfort, underfoot feel and warmth — COVERED (Udemy Flooring Aesthetics; Underfloor Heating guide; Tarkett wood flooring guide; Compare Furnishings rug guide)
+5. Floor durability and practicality by room — COVERED (Udemy Flooring Aesthetics)
+6. Rugs and floor covering — COVERED (Compare Furnishings rug guide)
+7. Flooring systems (solid/engineered wood, LVT, tile, stone, resilient, carpet) — COVERED (Udemy Flooring Aesthetics; NWFA Hands-On Training; UZIN training; Underfloor Heating guide; Tarkett wood flooring guide)
+8. Subfloor, screed and installation preparation — COVERED (NWFA Hands-On Training; UZIN training; ARDEX courses)
+9. Slip resistance (pendulum PTV ≥36, R-ratings) — COVERED (HSE GEIS2; Homes & Floors slip guide)
+10. Underfloor heating compatibility (max 27°C at the floor surface) — COVERED (UZIN training; Underfloor Heating guide)
+11. Acoustic flooring and impact sound reduction (dB) — COVERED (Perfect Acoustic soundproof-a-floor guide)
+12. Wear / use classification (EN 685 classes 23/34/43) — COVERED (Make Bespoke usage-class factsheet; Homes & Floors slip guide)
+13. Moisture, expansion and movement joints — COVERED (NWFA Hands-On Training; UZIN training; ARDEX courses; Meigan expansion gaps guide)
+14. Floor transitions, thresholds and level changes — COVERED (BuildWiz transition strips guide)
+15. Floor maintenance, cleanability and lifecycle — COVERED (NWFA Hands-On Training; Tarkett wood flooring guide; Flooring Help Desk maintenance guide)
+
+TALLY:
+- Skills covered: 15 / 15
+- Skills with NO RESOURCE FOUND: 0
+- Resources found: 15
+- Unique links: 15
+- Link check (text fetcher): FOUND 8 / NOT FOUND 0 / UNCONFIRMED 7
+- UNCONFIRMED reason for all 7: text fetcher rate limit (HTTP 429); links are NOT dead and were not replaced with guessed links. Two of the seven (BuildWiz, Flooring Help Desk) were not fetch-attempted because the rate limit had already been hit.
+
+ALL LINKS (one per line):
+https://www.udemy.com/course/flooring-aesthetics-flooring-in-interior/
+https://nwfa.org/hands-on-training/
+https://uk.uzin.com/service/uzin-training-2027
+https://ardex.co.uk/courses-and-fees/
+https://www.hse.gov.uk/pubns/geis2.pdf?jumpid=va_b1js4fyqki
+https://homesandfloors.com/guides/slip-resistance-explained/
+https://underfloorheating.info/best-flooring-underfloor-heating/
+https://home.tarkett.co.uk/en_GB/node/everything-you-need-to-know-about-wood-flooring-14500
+https://www.belktile.com/blogs/pattern/herringbone-floor-tile-pattern
+https://www.comparefurnishings.com/guides/how-to-choose-a-rug/
+https://perfectacoustic.co.uk/how-to-soundproof-a-floor/
+https://www.makebespokestudio.com/trade/technical/flooring-usage-class-and-wear-claims
+https://www.meiganflooring.com/flooring-expansion-gaps-explained/
+https://www.buildwiz.uk/knowledge/materials/flooring/transition-strip
+https://flooringhelpdesk.com/blog/flooring-maintenance-guide.html

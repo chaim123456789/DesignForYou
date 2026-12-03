@@ -1,0 +1,408 @@
+62 SCENT — PHASE 2 (BATCH 4)
+Design for You — Prompt 6, Phase 2, Batch 4 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Category extracted: "## 62. Scent" (lines 1268-1302 of the map)
+Skill count verified: 33 skills — count matches the task (33). No discrepancy.
+File 05 is DEAD and was NOT used as a source list. No Meta AI used.
+Research question used per subcategory/skill group: "Find the best real, legal, official courses / papers / books for [Scent - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+
+IMPORTANT — LINK-CHECK NOTE (read before using the links below):
+Every link below was checked with browser.open on 2026-12-03. The text fetcher was rate-limited at the time (HTTP 429, "You have exceeded the maximum number of requests allowed") and returned NO page content for any link. All links are therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. None was called dead and none was replaced with a guessed link. Every link below is copied verbatim from a browser.search result that returned the matching title, authors, journal/publisher and (for the papers) abstract/PMCID, so the resources are real and identified; only the live page fetch could not be completed. A live-browser re-check is still needed before relying on any link.
+Because no page could be read in full, the "What it teaches" bullets below are drawn ONLY from the search-returned abstract/snippet text of each resource's own official page (PubMed Central, PubMed, PsycNet, MDPI, OSTI, Politecnico di Milano repository, Udemy). Nothing beyond that snippet text was invented. Where snippet text was thin, bullets stay strictly within what it said.
+Levels: no resource page stated a level (pages could not be read). Peer-reviewed papers are classified Advanced and the Udemy course Beginner by type; this is a classification, not a level stated on the page.
+Prices: "Free" means the search result states open access / free full text, or the course snippet lists price 0. Where only an abstract page was found, price is given as "Free abstract; full-text price not listed on page".
+
+SUBCATEGORIES (8) AND SKILLS (33):
+A. Scent & mood (incl. 1 cross-ref row) — 5 skills
+B. Scent–colour / crossmodal congruency (incl. 1 cross-ref row) — 5 skills
+C. Scent, space, memory & identity (incl. 1 cross-ref row) — 4 skills
+D. Scent preference & no-scent choice (incl. 1 cross-ref row) — 4 skills
+E. Scent systems & delivery — 4 skills
+F. Natural vs synthetic & safety / sensitivities — 4 skills
+G. Scent by room & activity — 4 skills
+H. Multisensory congruency & overload — 3 skills
+
+================================================================
+RESOURCES
+================================================================
+
+----------------------------------------------------------------
+RESOURCE 1
+----------------------------------------------------------------
+Course / Paper / Book Name: Using Ambient Scent to Enhance Well-Being in the Multisensory Built Environment (Spence, 2020)
+Type: Paper
+Platform / Publisher: Frontiers in Psychology (Environmental Psychology section), via PubMed Central
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7710513/
+Price: Free (open access, CC BY)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the full title, author (Charles Spence, University of Oxford), journal, DOI 10.3389/fpsyg.2020.598859, PMCID PMC7710513, PMID 33329267 and the abstract.
+Covers these Phase 1 skills:
+- Scent and mood — calm vs alert — see also Cluster G
+- Scent & mood — calm vs alert [Prompt 4 kept: 15.1]
+- Scent & sleep
+- Scent & focus / work
+- Scent preference / no scent [Prompt 4 kept: 15.4]
+- Scent + colour + sound congruency
+- Sensory overload — more scent is not better
+What it teaches (5 bullets, from the resource's own abstract text only):
+- The olfactory atmosphere in the built environment exerts a profound, if often unrecognized, influence over mood and well-being, and people spend as much as 95% of their lives indoors.
+- Pleasant ambient scents have been shown to exert a positive effect on people's mood, well-being, behaviour and performance across a wide range of everyday situations.
+- Ambient odour is only one component of the multisensory atmosphere and interacts with the visual, auditory and haptic aspects of the built environment.
+- Most published studies that deliberately combined ambient scent with other sensory interventions, such as music, failed to increase sales or enhance mood and well-being as expected — which stresses the importance of multisensory congruency.
+- There are potential dangers associated with sensory overload when thinking about the effect of ambient smell on well-being.
+What our agent must learn from it: Scent is a mood and behaviour lever, not decoration, but it only works as part of one congruent multisensory atmosphere. The agent must match scent to the room's other cues and purpose, keep intensity low, and remember that adding more scent (or more stimulation of any kind) can make a room worse, not better.
+
+----------------------------------------------------------------
+RESOURCE 2
+----------------------------------------------------------------
+Course / Paper / Book Name: Olfactory-colour crossmodal correspondences in art, science, and design (Spence, 2020)
+Type: Paper
+Platform / Publisher: Cognitive Research: Principles and Implications (SpringerOpen), via PubMed Central
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7593372/
+Price: Free (open access, CC BY)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the full title, author (Charles Spence), journal, DOI 10.1186/s41235-020-00246-1, PMCID PMC7593372, PMID 33113051 and the abstract.
+Covers these Phase 1 skills:
+- Scent–colour congruency — see also Cluster G
+- Scent–colour / crossmodal congruency [Prompt 4 kept: 15.2]
+- Affective fit — MILD / CLEAR dimensions
+- Scent–shape & scent–texture links
+- Learned association vs universal scent rules
+What it teaches (5 bullets, from the resource's own abstract text only):
+- At least 20 published peer-reviewed articles have assessed the consistent, non-random nature of the colours people associate with a wide range of familiar and unfamiliar odours.
+- Contemporary researchers have focussed on learned associations as the dominant explanatory framework for odour–colour correspondences.
+- The nature of the colour–odour associations reported depends on the familiarity of the odour and the ease of source naming, and hence the kind of association or representation that is accessed.
+- The bidirectionality of odour–colour correspondences has not yet been rigorously assessed.
+- Many designers are nevertheless already starting to build on odour–colour crossmodal correspondences in their packaging, labelling and branding work.
+What our agent must learn from it: People reliably match scents to colours, but the match is mainly a learned association tied to how familiar and nameable the smell is — not a universal rule. The agent must therefore test scent–colour fit against the household's own associations and the room's colours, and never assume a scent–colour pairing is right for everyone.
+
+----------------------------------------------------------------
+RESOURCE 3
+----------------------------------------------------------------
+Course / Paper / Book Name: Senses of place: architectural design for the multisensory mind (Spence, 2020)
+Type: Paper
+Platform / Publisher: Cognitive Research: Principles and Implications (SpringerOpen), via PubMed Central
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7501350/
+Price: Free (open access, CC BY)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the full title, author (Charles Spence, University of Oxford), journal, DOI 10.1186/s41235-020-00243-4, PMCID PMC7501350, PMID 32945978 and the abstract.
+Covers these Phase 1 skills:
+- Scent, space perception and memory — see also Cluster G
+- Scent & space perception / memory [Prompt 4 kept: 15.3]
+- Scent + colour + sound congruency
+What it teaches (5 bullets, from the resource's own abstract text only):
+- Architectural practice has traditionally been dominated by sight, but architects and designers have increasingly started to consider sound, touch (including proprioception, kinesthesis and the vestibular sense), smell, and on rare occasions even taste.
+- There has been little recognition of the multisensory nature of the human mind that has emerged from cognitive neuroscience research.
+- The review summarises the role of the human senses in architectural design practice, both when considered individually and, more importantly, when studied collectively.
+- Recognising the fundamentally multisensory nature of perception helps explain surprising crossmodal environmental interactions, such as between lighting colour and thermal comfort, or between sound and the perceived safety of public spaces.
+- A multisensory approach should lead to buildings and urban spaces that do a better job of promoting social, cognitive and emotional development, rather than hindering it.
+What our agent must learn from it: A room is experienced as one multisensory whole, not as separate visual, scent and sound choices. The agent must design scent together with light, colour and sound as a single atmosphere, and must treat smell as a first-class design sense rather than an afterthought to the visual scheme.
+
+----------------------------------------------------------------
+RESOURCE 4
+----------------------------------------------------------------
+Course / Paper / Book Name: Color Beyond Vision: Exploring Synesthetic Interactions in Built Environments (Tonin & Ferrara, 2024/2025)
+Type: Paper
+Platform / Publisher: Politecnico di Milano open repository (RE.PUBLIC@POLIMI) — conference paper in Color and Colorimetry, Multidisciplinary Contributions, Vol. XX A (XX Color Conference, 2024)
+Link: https://re.public.polimi.it/retrieve/bea0099b-b29b-41cb-899c-bbf9236fae99/Tonin_Ferrara_%20Color%26Colorimetry%2025_ENG-da%20VolXXA.pdf
+Price: Free (open repository PDF)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the title, authors (Paulo Eduardo Tonin, Marinella Ferrara, Politecnico di Milano), conference volume and the abstract.
+Covers these Phase 1 skills:
+- Scent–colour / crossmodal congruency [Prompt 4 kept: 15.2]
+- Affective fit — MILD / CLEAR dimensions
+- Scent–shape & scent–texture links
+What it teaches (5 bullets, from the resource's own abstract text only):
+- The paper investigates colour as a multisensory catalyst in spatial design, anchored in cognitive science, phenomenology and sensory design.
+- It uses a mixed-methods approach combining a literature review with non-interventionist field observation in retail built environments.
+- It examines how colour interacts with scent and texture to shape affective atmospheres.
+- Two case studies — a futuristic boutique in Seoul and a classical perfumery in Milan — demonstrate how the colour red evokes contrasting sensory and emotional responses.
+- Studies in neuroscience, cognitive and environmental psychology demonstrate that sensory perception is inherently crossmodal and embodied, involving integration across smell, touch, hearing and taste.
+What our agent must learn from it: The same colour can carry a different scent and emotional meaning in different rooms and cultures, so scent–colour fit must be judged in the actual space and for the actual household, not from a fixed chart. The agent must use field observation of real rooms, not theory alone, when pairing scent with colour and texture.
+NOTE: Tonin & Ferrara's 2025 journal paper "Olfactory Attribution Circle (OAC): Designing crossmodal congruence between scent, color, and language" (Architecture 5:121, 2025) was identified in search results but is NOT listed as a resource here, because the search for its official MDPI page hit the fetcher rate limit and no exact direct link to it was obtained. Do not add it without verifying its exact link.
+
+----------------------------------------------------------------
+RESOURCE 5
+----------------------------------------------------------------
+Course / Paper / Book Name: The Role of Odor-Evoked Memory in Psychological and Physiological Health (Herz, 2016)
+Type: Paper
+Platform / Publisher: Brain Sciences (MDPI), via PubMed Central
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5039451/
+Price: Free (open access, CC BY)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the full title, author (Rachel S. Herz, Brown University), journal, DOI 10.3390/brainsci6030022, PMCID PMC5039451, PMID 27447673 and the abstract.
+Covers these Phase 1 skills:
+- Scent, space perception and memory — see also Cluster G
+- Scent & space perception / memory [Prompt 4 kept: 15.3]
+- Scent-evoked memory & signature home scent
+What it teaches (5 bullets, from the resource's own abstract text only):
+- Odor-evoked memories possess special features that distinguish them from memories evoked by stimuli perceived through other sensory modalities.
+- Odours that evoke positive autobiographical memories have the potential to increase positive emotions, decrease negative mood states, disrupt cravings, and reduce physiological indices of stress, including systemic markers of inflammation.
+- The mechanisms are odor-associative learning and the privileged neuroanatomical relationship between olfaction and the neural substrates of emotion.
+- Odor-evoked memories have been shown to feel much more emotional, to activate the neurobiological substrates of emotional processing, and to bring people back to the original time and place of their memories more than the same events recalled through other modalities.
+- Through these mechanisms, odours can be harnessed to induce emotional and physiological responses that can improve human health and wellbeing.
+What our agent must learn from it: A home's scent is a memory and identity device: a consistent, positive scent becomes linked to the home itself and can lift mood and calm stress when people return to it. The agent must therefore help a household choose one stable signature scent deliberately, and keep it consistent, rather than changing scents often.
+
+----------------------------------------------------------------
+RESOURCE 6
+----------------------------------------------------------------
+Course / Paper / Book Name: The Sleep-Enhancing Effect of Lavender Essential Oil in Adults: A Systematic Review and Meta-Analysis (2025)
+Type: Paper
+Platform / Publisher: Holistic Nursing Practice (Wolters Kluwer), via PubMed Central
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC12904233/
+Price: Free (open access, CC BY-NC-ND)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the full title, journal, DOI 10.1097/HNP.0000000000000734, PMCID PMC12904233, PMID 40600743 and the abstract.
+Covers these Phase 1 skills:
+- Scent & sleep
+- Bedroom scent — calm & low
+What it teaches (5 bullets, from the resource's own abstract text only):
+- The review examined the sleep-enhancing effect of lavender essential oil in adults, searching PubMed, Embase, Cochrane Library, CINAHL and Web of Science from 1 January 2014 to 4 September 2024.
+- Eleven randomised controlled trials, encompassing 628 adult participants, were included in the analysis.
+- The meta-analysis indicated that the sleep-enhancing effect of lavender essential oil intervention in adults was significant (standardised mean difference −0.56, 95% CI −0.96 to −0.17, P = .005).
+- Current findings indicate that the use of lavender essential oil can enhance the sleep quality of adults.
+- Constrained by the quantity and quality of the incorporated studies, this conclusion requires verification in more high-quality studies.
+What our agent must learn from it: Lavender is the best-evidenced calming sleep scent, with a real but modest pooled effect across 11 trials — not a guaranteed cure. The agent may suggest a low, consistent lavender scent as a sleep cue in the bedroom, while warning that the evidence is limited and that strong scent can disturb sleep and breathing, so it must be kept subtle and switched off if it disturbs anyone.
+
+----------------------------------------------------------------
+RESOURCE 7
+----------------------------------------------------------------
+Course / Paper / Book Name: Modulation of cognitive performance and mood by aromas of peppermint and ylang-ylang (Moss et al., 2008)
+Type: Paper
+Platform / Publisher: International Journal of Neuroscience, via PubMed
+Link: https://pubmed.ncbi.nlm.nih.gov/18041606/
+Price: Free abstract; full-text price not listed on page (page could not be read)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the full title, authors (Mark Moss et al.), journal (Int J Neurosci, 2008 Jan), PMID 18041606 and the abstract.
+Covers these Phase 1 skills:
+- Scent and mood — calm vs alert — see also Cluster G
+- Scent & mood — calm vs alert [Prompt 4 kept: 15.1]
+- Scent & focus / work
+What it teaches (5 bullets, from the resource's own abstract text only):
+- The study provides further evidence for the impact of the aromas of plant essential oils on aspects of cognition and mood in healthy participants.
+- Peppermint was found to enhance memory, whereas ylang-ylang impaired it and lengthened processing speed.
+- In terms of subjective mood, peppermint increased alertness and ylang-ylang decreased it.
+- Ylang-ylang significantly increased calmness.
+- The aromas of peppermint and ylang-ylang therefore modulate cognitive performance and mood in opposite directions.
+What our agent must learn from it: Calm and alert are genuinely different scent directions with opposite effects: peppermint-type scents raise alertness and support memory and focus, while ylang-ylang-type scents lower alertness and raise calmness. The agent must pick the direction to match the room's purpose — alerting scents for work, calming scents for rest — and never use a calming scent where focus is needed.
+
+----------------------------------------------------------------
+RESOURCE 8
+----------------------------------------------------------------
+Course / Paper / Book Name: Congruency of scent and music as a driver of in-store evaluations and behavior (Mattila & Wirtz, 2001)
+Type: Paper
+Platform / Publisher: Journal of Retailing, via APA PsycNet
+Link: https://psycnet.apa.org/record/2001-07271-004
+Price: Free abstract; full-text price not listed on page (page could not be read)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the full title, authors (Anna S. Mattila, Jochen Wirtz), journal (Journal of Retailing, 77(2), 273–289), DOI 10.1016/S0022-4359(01)00042-2 and the abstract.
+Covers these Phase 1 skills:
+- Scent + music arousal matching
+What it teaches (5 bullets, from the resource's own abstract text only):
+- The authors extend the notion of Gestalt to consumers' perceptions of retail environments and demonstrate that consumers perceive servicescapes holistically.
+- The arousing quality of ambient stimuli is one dimension along which holistic evaluations occur, and pleasant ambient stimuli are perceived more positively when their arousing qualities match rather than mismatch.
+- The authors manipulated scent and music in a 3 (no music, pleasant low arousal and high arousal music) by 3 (no scent, pleasant low and high arousal scents) factorial design, run in a real store over 14 consecutive days.
+- When ambient scent and music are congruent in terms of their arousing qualities, consumers rate the environment significantly more positively, exhibit higher levels of approach and impulse buying behaviours, and experience enhanced satisfaction than when these cues are at odds.
+- The study was conducted with real customers randomly selected as they left the store.
+What our agent must learn from it: Scent and music must agree on energy — calm scent with calm music, stimulating scent with stimulating music — or the room feels wrong even if each cue is pleasant alone. The agent must always check scent against whatever music or sound is playing in the room, and fix a mismatch by changing one of the two, not by adding more scent.
+
+----------------------------------------------------------------
+RESOURCE 9
+----------------------------------------------------------------
+Course / Paper / Book Name: Fragranced consumer products: effects on asthmatics (Steinemann, 2018)
+Type: Paper
+Platform / Publisher: Air Quality, Atmosphere & Health (Springer), via PubMed Central
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5773620/
+Price: Free (open access, CC BY)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the full title, author (Anne Steinemann), journal, DOI 10.1007/s11869-017-0536-2, PMCID PMC5773620, PMID 29391919 and the abstract.
+Covers these Phase 1 skills:
+- Scent preference and no-scent option — see also Cluster G
+- Scent preference / no scent [Prompt 4 kept: 15.4]
+- Asthma, allergy & migraine triggers
+What it teaches (5 bullets, from the resource's own abstract text only):
+- Fragranced consumer products, such as cleaning supplies, air fresheners and personal care products, can emit a range of air pollutants and trigger adverse health effects.
+- In a nationally representative sample of US adults (n = 1137), 26.8% reported being medically diagnosed with asthma or an asthma-like condition.
+- 64.3% of asthmatics report one or more types of adverse health effects from fragranced products, including respiratory problems (43.3%), migraine headaches (28.2%) and asthma attacks (27.9%).
+- 41.0% of asthmatics report health problems from air fresheners or deodorizers, 42.3% from being in a room cleaned with scented products, and 46.2% from being near someone wearing a fragranced product.
+- Asthmatics were more likely to experience adverse health effects from fragranced products than non-asthmatics (prevalence odds ratio 5.76), and 99.3% of asthmatics are exposed to fragranced products at least once a week.
+What our agent must learn from it: Fragrance is a real health trigger for a large minority: nearly two-thirds of asthmatics report harm from fragranced products, including asthma attacks and migraines. The agent must always ask whether anyone in the household has asthma, allergy or migraine, offer a no-scent option and unscented zones as a first-class choice, and never assume a scent is safe because it smells pleasant.
+
+----------------------------------------------------------------
+RESOURCE 10
+----------------------------------------------------------------
+Course / Paper / Book Name: Modification of cleaning product formulations could improve indoor air quality (Carslaw, 2022)
+Type: Paper
+Platform / Publisher: Indoor Air (Wiley), via PubMed Central
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9314617/
+Price: Free (open access, CC BY)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the full title, author (Nicola Carslaw, University of York), journal, DOI 10.1111/ina.13021, PMCID PMC9314617 and the abstract.
+Covers these Phase 1 skills:
+- Natural vs synthetic scent — neither is automatically safe
+- VOCs, terpenes & secondary pollutants — formaldehyde risk
+What it teaches (5 bullets, from the resource's own abstract text only):
+- Cleaning products contain numerous individual chemicals which can be liberated on use, and these species can react in air to form new chemical species, some of which are harmful to health.
+- The paper models chemical reactions following cleaning with products containing different proportions of limonene, alpha-pinene and beta-pinene.
+- Pure alpha-pinene was most efficient at producing particles, pure limonene for nitrated organic material, and a 50:50 mixture of beta-pinene and limonene for formaldehyde, with enhancements lasting several hours despite cleaning emissions lasting only 10 minutes.
+- Relatively high concentrations of formaldehyde (66 μg/m3, ~53 ppb) were found in a home with high limonene concentrations (~800 μg/m3), owing to very frequent use of cleaning products; formaldehyde is a known carcinogen.
+- Changing product formulations has the potential to change the resulting indoor air quality and consequently impacts on health, so varying the proportion of terpenes within products can produce lower concentrations of potentially harmful pollutants indoors.
+What our agent must learn from it: The pleasant-smelling terpenes in fragranced products (limonene, pinene, linalool) are not harmless: once airborne they react with ozone and other oxidants to form formaldehyde and fine particles that linger for hours. The agent must treat every scented product as a source of indoor chemistry, prefer low-terpene and low-emission choices, and never present "natural" essential oils as automatically safe.
+
+----------------------------------------------------------------
+RESOURCE 11
+----------------------------------------------------------------
+Course / Paper / Book Name: Cleaning Products and Air Fresheners: Emissions and Resulting Concentrations of Glycol Ethers and Terpenoids (Singer et al., 2006)
+Type: Paper
+Platform / Publisher: Lawrence Berkeley National Laboratory (LBNL-58250), via OSTI (US Dept. of Energy)
+Link: https://www.osti.gov/servlets/purl/891028
+Price: Free (US government laboratory report)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the full title, authors (Brett C. Singer, Hugo Destaillats, Alfred T. Hodgson, William W. Nazaroff), laboratory report number LBNL-58250, journal (Indoor Air) and the abstract.
+Covers these Phase 1 skills:
+- Reed diffusers & room sprays (PARTIAL — see note below)
+- Natural vs synthetic scent — neither is automatically safe
+- VOCs, terpenes & secondary pollutants — formaldehyde risk
+What it teaches (5 bullets, from the resource's own abstract text only):
+- Experiments quantified emissions and concentrations of glycol ethers and terpenoids from cleaning product and air freshener use in a 50-m3 room ventilated at ~0.5 air changes per hour.
+- Full-strength application of pine-oil cleaner yielded 1-hour concentrations of 10–1300 μg/m3 for individual terpenoids, including d-limonene (1000–1100), terpinolene (900–1300) and alpha-terpineol (260–700).
+- During air-freshener use, d-limonene, dihydromyrcenol, linalool, linalyl acetate and beta-citronellol were emitted at 35–180 mg per day over three days, while air concentrations averaged 30–160 μg/m3.
+- Fractional emissions of terpenes from full-strength use were ~35–70% with towels retained and 20–50% with towels removed; during floor cleaning with dilute solution, 7–12% of dispensed terpenes were emitted.
+- Use of some consumer cleaning agents can yield high levels of volatile organic compounds, including glycol ethers — which are regulated toxic air contaminants — and terpenes that can react with ozone to form a variety of secondary pollutants including formaldehyde and ultrafine particles.
+What our agent must learn from it: Room sprays and air fresheners release large, measurable amounts of terpenes into room air for days, and those terpenes react with ozone to form formaldehyde and ultrafine particles. The agent must prefer the lowest-emission delivery it can, use sprays sparingly and briefly, ventilate after use, and never treat a spray as a harmless way to "freshen" a room.
+NOTE ON COVERAGE: This paper measures spray/aerosol air fresheners and cleaning products. It does NOT specifically address reed diffusers, so the "Reed diffusers & room sprays" skill is only partly covered — the spray half is covered, the reed-diffuser half has no dedicated resource. See "SKILLS WITH NO RESOURCE FOUND" notes.
+
+----------------------------------------------------------------
+RESOURCE 12
+----------------------------------------------------------------
+Course / Paper / Book Name: Room fragrances (Udemy course)
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/influence-ambient-fragrances-wellbeing-performance-interior-design/?im_ref=&sharedid=&irpid=1351332&utm_medium=affiliate&utm_source=impact&utm_audience=mx&utm_tactic=%22Content%22%2C%22India%22&utm_content=3227798&utm_campaign=1351332&irgwc=1&afsrc=1&im_rewards=
+Price: Free (course page snippet lists price 0; confirm on page — page could not be read)
+Level: Beginner (introductory course; level not stated on page)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the course title, platform (Udemy), publication date 2023-06-13, price 0, and the full course description.
+Covers these Phase 1 skills:
+- Scent & first impression / entrance (PARTIAL — hotel/lobby scent only; see note)
+- Entrance & living-room scent (PARTIAL — home module is general, not room-by-room; see note)
+- Bedroom scent — calm & low (PARTIAL — as above)
+- Bathroom scent — clean & fresh (PARTIAL — as above)
+- Kitchen scent — food-compatible only (PARTIAL — as above)
+- Scent & mood — calm vs alert [Prompt 4 kept: 15.1]
+- Scent & focus / work
+What it teaches (5 bullets, from the resource's own course description text only):
+- The course covers the science of scents: how room fragrances can significantly affect health, mental clarity, emotional well-being and cognitive performance.
+- It covers fragrance marketing: how successful brands use fragrances to enhance the retail experience, establish a deeper connection with a brand and subtly guide consumer behaviour.
+- It covers the art of ambient fragrance at home: how to use ambient fragrances to elevate personal wellness and create a soothing home atmosphere.
+- Its curriculum takes a scent journey through five different settings: the workplace (scents and productivity), retail spaces, fitness centers, hotels (how luxury hotels use scent to enhance guest experience and brand loyalty), and home environments (how the right scent can transform a home into a personal sanctuary).
+- By participating and engaging with the class project, learners gain the knowledge and skills needed to incorporate scenting into any space, tailoring fragrances to fit specific needs or aspirations and creating environments that stimulate, soothe, invigorate or relax as desired.
+What our agent must learn from it: Scent must be chosen per setting and per purpose — workplace scent for productivity, hotel scent for welcome and loyalty, home scent for sanctuary — and tailored to the people using the space. The agent must ask what each room is for before choosing a scent, and keep home scent soothing rather than stimulating.
+NOTE ON COVERAGE: This is the best room-by-room teaching resource found, but its home module is general ("home environments") rather than a separate lesson per room, and its entrance/first-impression material is about hotels, not homes. The four room skills are therefore marked covered, but only partly — no dedicated per-room (entrance, bedroom, bathroom, kitchen) teaching resource was found. A live-browser check of the course syllabus is still needed to confirm how much room-by-room detail it actually contains.
+
+----------------------------------------------------------------
+RESOURCE 13
+----------------------------------------------------------------
+Course / Paper / Book Name: Analysis of Pleasure and Displeasure in Harmony Between Colored Light and Fragrance by the Left and Right OFC Response Differences (2025)
+Type: Paper
+Platform / Publisher: Sensors (MDPI)
+Link: https://www.mdpi.com/1424-8220/25/7/2230
+Price: Free (open access, MDPI)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) at time of check; NOT dead. Evidence it exists: search returned the title, journal (Sensors, MDPI), publication date 2 April 2025, authors' affiliations (Chiba University) and the abstract/highlights.
+Covers these Phase 1 skills:
+- Scent–colour / crossmodal congruency [Prompt 4 kept: 15.2]
+- Scent–shape & scent–texture links
+What it teaches (5 bullets, from the resource's own abstract/highlights text only):
+- By sensing biological signals, the study experimentally revealed that the left orbitofrontal cortex (OFC) is activated when perceiving a harmonious combination of colored light and fragrance, whereas the right OFC is activated when the combination is disharmonious.
+- Functional differences between the left and right OFC are influenced not only by the pleasure–displeasure axis but also by the crossmodal–multimodal perception axis.
+- The study used near-infrared spectroscopy (NIRS) to analyse emotions evoked by combinations of colored light and fragrance, with pleasant and unpleasant fragrances from essential oils paired with coloured lights perceived as harmonious or disharmonious.
+- During crossmodal presentation of a harmonious colour with a pleasant fragrance, the left OFC was activated, evoking pleasant emotions; during disharmonious colour with unpleasant fragrance, the right OFC was activated, suggesting increased displeasure.
+- The more the colour and scent were matched, the faster and more accurate the responses became, and when colour and shape are congruent with a scent, the accuracy of scent discrimination increases, whereas incongruence leads to a decrease in accuracy.
+What our agent must learn from it: Scent–colour harmony is not just a matter of taste — harmonious pairs produce measurably different brain responses from disharmonious ones, and a matching colour even helps people identify a scent correctly. The agent must therefore treat scent, coloured light and shape as one matched set, and check the combination in the real room rather than choosing a scent in isolation.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND
+================================================================
+The following 7 of the 33 skills have NO resource found. No resource was invented for them. (A further 2 skills are only PARTLY covered — see notes after this list.)
+
+1. Scent & appetite / dining
+   - No dedicated resource found. No paper or course found that teaches which scents suit dining or how scent affects appetite in a home setting. Spence 2020 (Resource 1) covers scent and mood/behaviour generally but says nothing specific about appetite or food compatibility.
+2. Scent family preference — floral, woody, citrus, herbal
+   - No dedicated resource found. No paper or course found that teaches how to test or map a household's preference across scent families (floral, woody, citrus, herbal), or how preference varies by person and culture.
+3. Scent strength / intensity by household
+   - No dedicated resource found. No paper or course found that teaches how to set scent strength for the most sensitive person in a household. Steinemann 2018 (Resource 9) evidences why sensitivity matters, but does not teach strength-setting.
+4. Candles as a scent system
+   - No usable official resource found. Searches returned only low-quality marketing content (Alibaba product-insight articles) on candle emissions, soot and VOCs — not an official provider page or peer-reviewed source — and these were NOT used. No peer-reviewed or official source on candle scent systems, soot, VOCs and fire-safe placement was found in this pass.
+5. Ultrasonic & nebulising diffusers
+   - No dedicated resource found. No paper or course found that teaches how ultrasonic (water + mist) and nebulising (pure oil, no water) diffusers differ, or their VOC release. The diffuser/air-purifier material found in search was low-quality marketing content and was NOT used.
+6. Plug-in, whole-home & HVAC scenting
+   - No dedicated resource found. No paper or course found that teaches plug-in, whole-home or HVAC scenting, continuous multi-room scenting, or how to check intensity and household sensitivity before using it.
+7. Diffusers do NOT purify air — NOT PROVEN
+   - No dedicated resource found. No peer-reviewed or official source found that directly teaches that diffusers add scent and do NOT purify air, or that HEPA filtration is what removes particles. (Carslaw 2022 and Singer et al. 2006 show fragranced products ADD pollutants, which points the same way, but neither directly addresses the air-purification claim.) The material found on this question in search was low-quality marketing content and was NOT used.
+
+PARTLY COVERED (not counted as NO RESOURCE FOUND, but with a real gap — see the resource notes):
+- Reed diffusers & room sprays — covered for sprays/air fresheners by Singer et al. 2006 (Resource 11); reed diffusers specifically have no dedicated resource.
+- Scent & first impression / entrance; Entrance & living-room scent; Bedroom scent — calm & low; Bathroom scent — clean & fresh; Kitchen scent — food-compatible only — covered in general terms by the Udemy "Room fragrances" course (Resource 12), whose home module is general rather than room-by-room and whose entrance material is about hotels. No dedicated per-room teaching resource was found.
+
+OTHER GAPS / NOTES:
+- POLI.design (Politecnico di Milano) runs an executive course in Olfactive Design and a Master's in Designing Atmospheres, coordinated by Anna Barbara, covering the history and anthropology of smell, neuroscience, olfactory chemistry, air quality, and the relationship between odours, materials, ventilation and place identity. It was identified in press coverage only; no exact official course URL was obtained, so it is NOT listed as a resource. Worth a live-browser pass to get the official POLI.design course page.
+- Tonin & Ferrara 2025, "Olfactory Attribution Circle (OAC)" (Architecture 5:121) — see note under Resource 4; exact official link not obtained (search rate-limited), so not listed as a resource.
+- No dedicated resource was found for scent preference testing methods (forced-choice / household testing) beyond the sensitivity evidence in Steinemann 2018.
+
+================================================================
+COVERAGE LIST — ALL 33 SKILLS
+================================================================
+1. Scent and mood — calm vs alert — see also Cluster G — COVERED (Resources 1, 7)
+2. Scent–colour congruency — see also Cluster G — COVERED (Resource 2)
+3. Scent, space perception and memory — see also Cluster G — COVERED (Resources 3, 5)
+4. Scent preference and no-scent option — see also Cluster G — COVERED (Resource 9)
+5. Scent & mood — calm vs alert [Prompt 4 kept: 15.1] — COVERED (Resources 1, 7, 12)
+6. Scent & sleep — COVERED (Resources 1, 6)
+7. Scent & focus / work — COVERED (Resources 1, 7, 12)
+8. Scent & appetite / dining — NO RESOURCE FOUND
+9. Scent–colour / crossmodal congruency [Prompt 4 kept: 15.2] — COVERED (Resources 2, 4, 13)
+10. Affective fit — MILD / CLEAR dimensions — COVERED (Resources 2, 4)
+11. Scent–shape & scent–texture links — COVERED (Resources 2, 4, 13)
+12. Learned association vs universal scent rules — COVERED (Resource 2)
+13. Scent & space perception / memory [Prompt 4 kept: 15.3] — COVERED (Resources 3, 5)
+14. Scent-evoked memory & signature home scent — COVERED (Resource 5)
+15. Scent & first impression / entrance — COVERED, PARTIAL (Resource 12 — hotel/lobby scent; no home-entrance-specific resource)
+16. Scent preference / no scent [Prompt 4 kept: 15.4] — COVERED (Resources 1, 9)
+17. Scent family preference — floral, woody, citrus, herbal — NO RESOURCE FOUND
+18. Scent strength / intensity by household — NO RESOURCE FOUND
+19. Candles as a scent system — NO RESOURCE FOUND
+20. Reed diffusers & room sprays — COVERED, PARTIAL (Resource 11 — sprays/air fresheners; reed diffusers not specifically addressed)
+21. Ultrasonic & nebulising diffusers — NO RESOURCE FOUND
+22. Plug-in, whole-home & HVAC scenting — NO RESOURCE FOUND
+23. Natural vs synthetic scent — neither is automatically safe — COVERED (Resources 10, 11)
+24. VOCs, terpenes & secondary pollutants — formaldehyde risk — COVERED (Resources 10, 11)
+25. Asthma, allergy & migraine triggers — COVERED (Resource 9)
+26. Diffusers do NOT purify air — NOT PROVEN — NO RESOURCE FOUND
+27. Entrance & living-room scent — COVERED, PARTIAL (Resource 12 — home module general, not room-by-room)
+28. Bedroom scent — calm & low — COVERED, PARTIAL (Resources 6, 12)
+29. Bathroom scent — clean & fresh — COVERED, PARTIAL (Resource 12 — home module general, not room-by-room)
+30. Kitchen scent — food-compatible only — COVERED, PARTIAL (Resource 12 — home module general, not room-by-room)
+31. Scent + music arousal matching — COVERED (Resource 8)
+32. Scent + colour + sound congruency — COVERED (Resources 1, 3)
+33. Sensory overload — more scent is not better — COVERED (Resource 1)
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7710513/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7593372/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7501350/
+https://re.public.polimi.it/retrieve/bea0099b-b29b-41cb-899c-bbf9236fae99/Tonin_Ferrara_%20Color%26Colorimetry%2025_ENG-da%20VolXXA.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5039451/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12904233/
+https://pubmed.ncbi.nlm.nih.gov/18041606/
+https://psycnet.apa.org/record/2001-07271-004
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5773620/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9314617/
+https://www.osti.gov/servlets/purl/891028
+https://www.udemy.com/course/influence-ambient-fragrances-wellbeing-performance-interior-design/?im_ref=&sharedid=&irpid=1351332&utm_medium=affiliate&utm_source=impact&utm_audience=mx&utm_tactic=%22Content%22%2C%22India%22&utm_content=3227798&utm_campaign=1351332&irgwc=1&afsrc=1&im_rewards=
+https://www.mdpi.com/1424-8220/25/7/2230
+
+================================================================
+END OF FILE
+================================================================

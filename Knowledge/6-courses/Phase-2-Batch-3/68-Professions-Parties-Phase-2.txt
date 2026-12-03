@@ -1,0 +1,750 @@
+PROMPT 6 — PHASE 2 — BATCH 3
+Category 68: Professions / Parties
+File: 68-Professions-Parties-Phase-2.txt
+Date: 2026-12-03
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt (read only, not edited)
+
+COUNT VERIFICATION (from the Phase 1 map, section "## 68. Professions / Parties"):
+- Rows verified: 305 (308 lines in the section, 305 with "→"). No discrepancy.
+- Roles verified: 51 (47 roles x 6 rows = 282, plus Contracts / Procurement 5, RIBA Plan of Work 8, Team Coordination 4, Sign-off / Handover 6 = 305).
+- Standard 6 row titles per role: What they do; When involved; What they decide; What they need from client/designer; Working with them — agent must know; Deliverables / qualifications.
+- Framework exceptions: Contracts / Procurement — Traditional (design–bid–build), Design and Build, JCT forms by project size, Tender and valuations, Variations and instructions; RIBA Plan of Work — Stages 0–7; Team Coordination — Lead Designer and design team, Responsibility matrix, Information exchange at stage gates, Clash and coordination checks; Sign-off / Handover — Practical Completion, Building control completion certificate, Defects liability period, Commissioning and testing, Handover pack and Building Manual, Final Certificate.
+
+METHOD NOTE: Per the task instruction, 305 separate courses were NOT sought. The 51 roles were grouped by family (design, engineering, cost/survey/management, trades, specialist consultants, client, frameworks) and the best qualification / training / course route found per role or role-family. One good resource may cover several roles; each entry lists exactly which Phase 1 roles it covers.
+
+COUNTRY NOTE (Phase 1 flag kept): Qualifications vary by country. This file stays country-neutral and names the country where a qualification is country-specific (e.g. UK RIBA/ARB, US/Canada NCIDQ/CIDA). Examples: Interior Designer (US/Canada CIDA degree + NCIDQ; UK title not protected the same way); Architect (UK "architect" protected, ARB registration, RIBA chartered membership common); Civil/Structural (UK Chartered via ICE/IStructE); Electrical/Mechanical/HVAC/Plumbing (UK Chartered via IET/CIBSE); Lighting Designer (no single universal licence); Landscape Designer (title protection varies); Contractor, Carpenter, Painter, Joiner, Plasterer (licensing/trade qualification varies); Stylist, Stager (no regulated qualification); Fire (jurisdiction-sensitive); Building Surveyor, QS (UK Chartered via RICS); Project Manager (e.g. APM/PRINCE2-type credentials in the UK).
+
+LINK-CHECK NOTE: Every link was checked with the text fetcher (browser.open), at most 2–3 in parallel. 35 FOUND, 0 NOT FOUND, 3 UNCONFIRMED. The 3 UNCONFIRMED pages (LSBU IOA Diploma, RICS chartered surveyor, APM PMQ) failed only because the fetcher returned a 429 rate-limit at that moment; they are NOT dead links and must be re-checked in the live-browser pass (as happened for Batch 1, where fetcher-429 items were confirmed live). For those 3, teaching bullets come from the resource's own page text as returned in search results, or are marked "Could not verify" where no page text was available; nothing was invented.
+
+NO META AI USED. FILE 05 NOT USED (dead — not a source list). Summaries only; no full course downloaded. No Sci-Hub, LibGen, z-library, torrents or pirated PDFs.
+
+================================================================================
+FAMILY 1 — DESIGN
+================================================================================
+
+Course / Paper / Book Name: About the Exams (NCIDQ Examination)
+Type: Course
+Platform / Publisher: CIDQ (Council for Interior Design Qualification)
+Link: https://www.cidq.org/for-exam-candidates/about-the-exams/
+Price: Price not listed on page (fees are shown as images on the page, not readable as text)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; describes the three exam sections and the 500 pass mark.
+Covers these Phase 1 skills: Interior Designer
+What it teaches (5 bullets, from the resource's own page/text only):
+- The NCIDQ Examination has three sections: IDFX (Interior Design Fundamentals Exam), IDPX (Interior Design Professional Exam) and IDIX (Interior Design Practicum, renamed from PRAC from 2026).
+- IDFX covers the fundamentals of interior design practice.
+- IDPX covers the professional level of interior design practice.
+- IDIX is the practicum section of the examination.
+- The pass mark is 500 on a 200–800 scale.
+What our agent must learn from it: In the US and Canada, NCIDQ Certification is the recognised professional credential for interior designers, earned by passing the three-part NCIDQ Examination. The agent must know that an NCIDQ-certified interior designer has passed a standardised, graded examination (pass mark 500/800), and must not present a US/Canada interior designer as equivalently qualified on the basis of a degree alone.
+
+Course / Paper / Book Name: Program Accreditation History (CIDA accredited-programme directory)
+Type: Course
+Platform / Publisher: CIDA (Council for Interior Design Accreditation)
+Link: https://cida.org/program-accreditation-history
+Price: Price not listed on page (tuition varies by school)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; lists accredited programmes and their degree level.
+Covers these Phase 1 skills: Interior Designer
+What it teaches (5 bullets, from the resource's own page/text only):
+- CIDA publishes a directory of accredited interior design programmes, of around 200 programmes.
+- The programmes listed are in North America (US/Canada).
+- Currently accredited programmes are professional-level bachelor's degrees.
+- Currently accredited programmes are also professional-level master's degrees.
+- The page is CIDA's official accreditation history, i.e. the authoritative list of which programmes hold CIDA accreditation.
+What our agent must learn from it: A CIDA-accredited degree is the recognised education route into the interior design profession in the US and Canada and the normal basis for NCIDQ eligibility. The agent must check whether a US/Canada interior designer's degree is from a CIDA-accredited programme before treating their education as professionally accredited, and must remember this is a North American system, not a UK one.
+
+Course / Paper / Book Name: BIID Registered Interior Designer
+Type: Course
+Platform / Publisher: BIID (British Institute of Interior Design)
+Link: https://biid.org.uk/become-member/biid-registered-interior-designer
+Price: Paid — £420 + VAT per year UK (£35 + VAT monthly); international £378/year
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; states the 6-year requirement, the 8 Core Competencies and the fees.
+Covers these Phase 1 skills: Interior Designer
+What it teaches (5 bullets, from the resource's own page/text only):
+- BIID Registered Interior Designer status requires 6 years of combined education and work experience.
+- A diploma or HND counts as 2 years of that total; a BA, BSc or MA counts as 3 years.
+- Applicants must pass a Professional Review evidencing the 8 Core Competencies.
+- Professional indemnity insurance and public liability insurance are required.
+- Registered Interior Designer is the BIID's professional membership grade for practising interior designers in the UK.
+What our agent must learn from it: In the UK the interior designer title is not protected the way "architect" is, so BIID Registered status — 6 years of education plus experience, a Professional Review against 8 Core Competencies, and required insurances — is the meaningful quality signal. The agent must treat BIID registration as the UK benchmark for a professional interior designer and must not confuse it with a licence.
+
+Course / Paper / Book Name: How to become an architect
+Type: Course
+Platform / Publisher: Prospects (prospects.ac.uk)
+Link: https://www.prospects.ac.uk/jobs-and-work-experience/job-sectors/property-and-construction/how-to-become-an-architect/
+Price: Price not listed on page (university tuition varies)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the UK Part 1 / Part 2 / Part 3 route.
+Covers these Phase 1 skills: Architect
+What it teaches (5 bullets, from the resource's own page/text only):
+- Part 1: a 3–4 year architecture degree, followed by 1 year out in practice (recorded as PEDR).
+- Part 2: a further degree such as MArch, BArch or Diploma.
+- 24 months of practical experience in total, of which 12 months must be under the direct supervision of an architect.
+- Part 3: a written and oral examination, after which the architect registers with the ARB.
+- RIBA Chartered Membership is optional after ARB registration; alternatives include an apprenticeship and RIBA Studio (Oxford Brookes).
+What our agent must learn from it: In the UK "architect" is a protected title: only ARB-registered architects may use it, after the Part 1 + Part 2 + Part 3 route. The agent must never call someone an architect in a UK project unless they are ARB-registered, must know the difference between ARB registration (legal) and RIBA Chartered Membership (professional, optional), and must respect the staged involvement of the architect across the RIBA Plan of Work.
+
+Course / Paper / Book Name: Pathways to qualification with the Chartered Institute of Architectural Technologists (CIAT)
+Type: Course
+Platform / Publisher: Designing Buildings (designingbuildings.co.uk) — CIAT pathways
+Link: https://www.designingbuildings.co.uk/wiki/Pathways_to_qualification_with_the_Chartered_Institute_of_Architectural_Technologists_(CIAT)
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the CIAT grades and assessment routes.
+Covers these Phase 1 skills: Architectural Technologist
+What it teaches (5 bullets, from the resource's own page/text only):
+- Student membership of CIAT is free.
+- Associate membership is ACIAT.
+- Chartered Membership (MCIAT) is gained through a Professional Assessment in three stages — educational, practice, and professional standards — plus an interview, or through a POP record (self-assessment, supervision/sign-off, CIAT assessment, interview).
+- Fellow membership is FCIAT.
+- CIAT also offers Chartered Practice status and specialist registers, including Accredited Conservationist and Chartered Environmentalist (CEnv).
+What our agent must learn from it: An Architectural Technologist is a distinct profession from an architect, chartered through CIAT as MCIAT, focused on the technical design and detailing of buildings. The agent must know when to route technical design, detailing and Building Regulations work to the architectural technologist rather than the architect, and must recognise MCIAT/ACIAT/FCIAT as the relevant credentials.
+
+Course / Paper / Book Name: CLD Brochure (Certified Lighting Designer)
+Type: Course
+Platform / Publisher: IALD (International Association of Lighting Designers) — brochure hosted on edisonreport.com
+Link: http://edisonreport.com/files/4914/3059/5637/CLD_Brochure.pdf
+Price: Paid — application fee $625 USD ($525 for professional members of approved lighting design associations), as printed in the brochure. NOTE: the brochure is older; the current fee should be verified at cld.global.
+Level: Advanced
+Link check (text fetcher): FOUND — PDF crawled 2026-12-03; describes CLD eligibility, the 7 domains of practice and recertification.
+Covers these Phase 1 skills: Lighting Designer
+What it teaches (5 bullets, from the resource's own page/text only):
+- CLD is IALD's evidence-based certification and the first/only certification in lighting design.
+- Eligibility requires a minimum of 3 years as a lead architectural lighting designer plus 2–4 portfolio projects.
+- Candidates are assessed on written responses and portfolio exhibits across 7 domains of practice.
+- The 7 domains are: Goals and Outcomes, Collaboration, Ingenuity, Synthesis, Science, Stewardship, Human Experience.
+- Certification must be renewed (recertified) every 5 years; applications are made at cld.global.
+What our agent must learn from it: There is no single universal licence for lighting designers, so the CLD — an evidence-based certification requiring at least 3 years as a lead lighting designer, a portfolio, and assessment across 7 domains — is the strongest available credential. The agent must treat a CLD holder as a verified specialist and must not assume any lighting designer holds a regulated licence.
+
+Course / Paper / Book Name: NKBA Certifications (CKBD / CMKBD)
+Type: Course
+Platform / Publisher: NKBA (National Kitchen & Bath Association)
+Link: https://nkba.org/certifications/
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the three CKBD pathways and the CMKBD level.
+Covers these Phase 1 skills: Kitchen Designer, Bathroom Designer
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Certified Kitchen & Bath Designer (CKBD) credential is available through three pathways: Professional Qualification, Education, and Industry Experience.
+- Professional Qualification pathway: NCIDQ certification or a licensed architect.
+- Education pathway: a minimum of 30 credit hours in interior design/architecture plus 3 years of industry experience, including 1 year as a kitchen/bath designer.
+- Industry Experience pathway: 7 years of industry experience, including 3 years as a kitchen/bath designer.
+- All candidates must demonstrate the NKBA Kitchen & Bath Planning Guidelines (5th edition) and drawing standards; CMKBD is the higher-level certification above CKBD.
+What our agent must learn from it: Kitchen and bathroom design is a specialist discipline in the US and Canada, certified by the NKBA as CKBD (with CMKBD above it), and certification requires demonstrated knowledge of the NKBA Kitchen & Bath Planning Guidelines (5th edition) and drawing standards. The agent must know that a certified kitchen/bath designer works to those published planning guidelines, and must not treat a general interior designer as automatically qualified in kitchen/bath planning.
+
+Course / Paper / Book Name: Certificate in Residential Interior Design — Part Time (KLC School of Design)
+Type: Course
+Platform / Publisher: West Dean College of Arts and Conservation (KLC School of Design)
+Link: https://www.westdean.ac.uk/degrees-and-diplomas/certificate-residential-interior-design-pt
+Price: Paid — £11,350 (January 2027 entry) / £11,700 (September 2027 entry), UK Home students
+Level: Beginner (no previous art and design experience required)
+Link check (text fetcher): FOUND — page crawled 2026-12-03; gives the syllabus, fees and entry requirements. NOTE: this is the part-time London certificate; the £1,000 figure seen in search results is the separate online certificate, not this course.
+Covers these Phase 1 skills: Stylist
+What it teaches (5 bullets, from the resource's own page/text only):
+- A 1-year part-time course (January or September entry, London campus) teaching the essentials of residential interior design, style and sourcing; no previous art or design experience is required.
+- Design process: taking the brief, research and conceptual work, design analysis and development, design implementation and evaluation.
+- Colour, texture and styling: theory and psychology of colour; suitability, composition and application of textiles and trimmings, wall and floor coverings, materials and finishes; upholstery; window treatments; accessories, art and antiques; styling.
+- Decorative schemes and sourcing: putting together decorative schemes with patterned and plain fabrics, paint finishes and wallpaper; sourcing furniture and accessories for a brief from trade suppliers; writing a professional design statement.
+- Professional practice: specifying, ordering, estimating and invoicing; fee proposals; trade accounts and showrooms; planning permissions; contracts and insurance; introduction to BIID; portfolio preparation. The course ends in a final live project with an actual client, and graduates leave ready to work in residential design — including as a Home Stylist.
+What our agent must learn from it: Styling is a vocational skill, not a regulated profession — there is no licence for a stylist — so a recognised vocational certificate like this KLC one (design process, colour and styling, decorative schemes, sourcing, professional practice, live client project) is the practical benchmark. The agent must know what a trained stylist can actually do (schemes, sourcing, styling, presentation) and must not present styling as a regulated qualification.
+
+Course / Paper / Book Name: Home Staging Education (RESA Accredited Education)
+Type: Course
+Platform / Publisher: RESA (Real Estate Staging Association)
+Link: https://realestatestagingassociation.com/content.aspx?page_id=22&club_id=304550&module_id=235700
+Price: Paid — a comprehensive home staging course typically costs $1,000–$3,000 depending on the provider (as listed on the page); RESA membership under $250/year adds contracts, webinars and the on-demand library
+Level: Beginner (no licence required; a certificate gives the foundation to build a business)
+Link check (text fetcher): FOUND — page crawled 2026-12-03; describes RESA accreditation, course content, costs and duration.
+Covers these Phase 1 skills: Stager
+What it teaches (5 bullets, from the resource's own page/text only):
+- RESA has run a professional pathway for stagers since 2007 through RESA Accredited Education, continuing education and ongoing learning that reflects real-world practice.
+- Accreditation is earned through review of curriculum, ethics and accountability — never "pay to play" — so an accredited provider meets clear standards.
+- No licence is required to become a home stager, but a certificate programme teaches the business of staging, not just design: business structure, logistics, sourcing and client systems.
+- Continuing education covers pricing, systems and niche services, including Certified Color Expert (CCE), occupied consultations and short-term rental design.
+- Most staging programmes can be completed in a few days to a few weeks; RESA members also get live monthly professional-development webinars, 50+ hours of on-demand education, member-exclusive contracts and discounted RESACON access.
+What our agent must learn from it: Home staging is a non-regulated industry — there is no licence — so the quality signal is a RESA-accredited education provider, vetted for curriculum, ethics and accountability. The agent must know staging is a different skill set from interior design (pricing, logistics, inventory, contracts, working with agents and sellers) and must not present a stager as a licensed professional.
+
+Course / Paper / Book Name: Art Advising (5-Day Intensive, London)
+Type: Course
+Platform / Publisher: Sotheby's Institute of Art
+Link: https://sothebysinstitute.com/courses/5-day-intensive/london-art-advising/
+Price: Paid — £2,150; early booking rate £2,000
+Level: Advanced (a bachelor's degree or equivalent experience is preferred)
+Link check (text fetcher): FOUND — page crawled 2026-12-03; gives the syllabus, learning outcomes, dates and price.
+Covers these Phase 1 skills: Art Consultant
+What it teaches (5 bullets, from the resource's own page/text only):
+- An introduction to art advisory services: starting an art advisory firm, art business planning, legal and ethical best practices, networking and client assessment.
+- Art selection and acquisition for collection building, and how the art market functions.
+- Valuation of artwork, marketing and branding.
+- Collection management in practice: art handling, conservation and installation.
+- Investment strategies for building a collection, including art as an asset class, art funds and art loans, data and financial tools — with guest speakers from art advisory and art investment — and a final project in which participants develop a business plan for their own art advisory firm.
+What our agent must learn from it: An art consultant (art advisor) advises clients on selecting, acquiring, valuing and managing art, and on building a collection — including legal and ethical practice, handling, conservation and installation. The agent must know what an art consultant does and does not do (advisory and collection management, not interior design), and that a recognised short intensive such as this Sotheby's Institute course is a credible route into the field.
+
+================================================================================
+FAMILY 2 — ENGINEERING
+================================================================================
+
+Course / Paper / Book Name: How to become a professionally qualified engineer
+Type: Course
+Platform / Publisher: ICE (Institution of Civil Engineers)
+Link: https://www.ice.org.uk/your-career/how-to-become-a-professionally-qualified-engineer
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the three stages and the EngTech / IEng / CEng grades.
+Covers these Phase 1 skills: Civil Engineer, Geotechnical Engineer
+What it teaches (5 bullets, from the resource's own page/text only):
+- Becoming a professionally qualified engineer has three stages: academic qualifications, Initial Professional Development (IPD), and Professional Review.
+- EngTech (Engineering Technician) requires a Level 3 diploma, HND or foundation degree.
+- IEng (Incorporated Engineer) requires an accredited bachelor's degree.
+- CEng (Chartered Engineer) requires an accredited MEng, or a bachelor's degree plus an accredited master's degree, further learning, or the technical report route.
+- The CEng title and the Chartered Civil Engineer title are protected by law; the Joint Board of Moderators (JBM) accredits engineering courses.
+What our agent must learn from it: Civil and geotechnical engineers are chartered through ICE as CEng (with IEng and EngTech below it), and the Chartered Civil Engineer title is protected by law in the UK. The agent must only treat a civil or geotechnical engineer as chartered where they hold CEng, must know the academic + IPD + Professional Review route, and must route ground, foundations and structural-earthworks questions to the appropriately qualified engineer.
+
+Course / Paper / Book Name: How do I become Chartered? (Structural Engineering)
+Type: Course
+Platform / Publisher: IStructE (Institution of Structural Engineers)
+Link: https://www.istructe.org/membership/how-do-i-become-chartered/
+Price: Paid — application £125, interview £250, assessment £115 (as listed on this page)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the three elements, the mutual recognition route and the fees.
+Covers these Phase 1 skills: Structural Engineer
+What it teaches (5 bullets, from the resource's own page/text only):
+- Becoming Chartered has three elements: academic qualifications (an accredited course), Initial Professional Development (IPD, covering 10 core objectives), and Professional Review (an exam plus an interview).
+- There is a mutual recognition route for CEng holders of ICE, Engineers Ireland, IMechE, CIBSE, RINA, RAeS, IMarEST, Engineers Australia (Structural College), Engineering NZ, IntPE/NCEES.
+- There is also a research and development route to Chartered membership.
+- The fees listed on the page are: application £125, interview £250, assessment £115.
+- The outcome is Chartered Structural Engineer status with IStructE.
+What our agent must learn from it: Structural engineers are chartered through IStructE, via accredited education, IPD against 10 core objectives, and a Professional Review (exam + interview). The agent must know that structural decisions — loads, beams, openings, removals — belong to a Chartered Structural Engineer, must never substitute its own judgement for one, and must recognise that CEng holders of other institutions can cross over by mutual recognition.
+
+Course / Paper / Book Name: Membership FAQs
+Type: Course
+Platform / Publisher: CIBSE (Chartered Institution of Building Services Engineers)
+Link: https://www.cibse.org/membership-registration/membership-faqs/
+Price: Price not listed on page (fees are on a separate Subscription Fees page)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the grades, the MCIBSE/CEng assessment and CPD requirements.
+Covers these Phase 1 skills: Electrical Engineer, Mechanical / HVAC Engineer, Plumbing Engineer
+What it teaches (5 bullets, from the resource's own page/text only):
+- Membership grades: Student (free), Affiliate (no entry requirements), Licentiate/EngTech, Associate ACIBSE/IEng, Member MCIBSE/CEng.
+- MCIBSE/CEng is assessed against 17 competences through an Engineering Practice Report and an interview of about 1 hour (5-minute introduction, 15–20-minute presentation, 30–35-minute Q&A).
+- MCIBSE membership is required for CEng registration through CIBSE.
+- An application typically takes about 6 months.
+- Members can obtain a PQP CSCS card via SKILLcard, and from January 2024 mandatory CPD activities on sustainability and building safety apply.
+What our agent must learn from it: Electrical, mechanical/HVAC and plumbing engineers in building services are chartered through CIBSE as MCIBSE/CEng, assessed against 17 competences. The agent must route electrical, heating/cooling/ventilation and plumbing design questions to the relevant CIBSE-chartered building services engineer, and must know that these are distinct disciplines with their own competence requirements, not interchangeable trades.
+
+Course / Paper / Book Name: How to Join SFE (Society of Façade Engineering)
+Type: Course
+Platform / Publisher: CIBSE / SFE (Society of Façade Engineering)
+Link: https://www.cibse.org/get-involved/societies/society-of-facade-engineering-sfe/join-sfe
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the SFE grades and benefits.
+Covers these Phase 1 skills: Façade Engineer
+What it teaches (5 bullets, from the resource's own page/text only):
+- SFE membership grades are: Student, Affiliate, Associate (AMSFE, 3+ years of experience), Member (MSFE, 5+ years), and Fellow (FSFE).
+- Benefits include the use of post-nominals, SFE Hubs, technical evenings, and mentoring for Chartership via the façade engineering route.
+- Associate membership (AMSFE) requires 3 or more years of experience.
+- Member grade (MSFE) requires 5 or more years of experience.
+- SFE also offers a tailored MCIBSE CEng route for façade engineers.
+What our agent must learn from it: Façade engineering is a specialist discipline with its own society (SFE, within CIBSE) and its own grades (AMSFE/MSFE/FSFE) and a tailored route to CEng. The agent must route façade, glazing-system, cladding and building-envelope questions to a façade engineer, and must not treat façade design as ordinary architectural or structural work.
+
+Course / Paper / Book Name: IFE Level 4 Diploma in Fire Science and Fire Safety (syllabus, 2026)
+Type: Course
+Platform / Publisher: IFE (Institution of Fire Engineers)
+Link: https://www.ife.org.uk/Portals/0/Education/2026%20Syllabus/IFE%20Level%204%20Diploma%20in%20Fire%20Science%20and%20Fire%20Safety.pdf?ver=XibMw2X7ZFrz-_g7SnWkkA%3d%3d
+Price: Price not listed on page
+Level: Advanced (Level 4 — senior professional; CertHE/HNC/NVQ Level 4 equivalent)
+Link check (text fetcher): FOUND — PDF crawled 2026-12-03; gives the qualification number, structure, hours and recognition.
+Covers these Phase 1 skills: Fire Engineer / Fire Safety Consultant
+What it teaches (5 bullets, from the resource's own page/text only):
+- Qualification number 500/5924/5, issued 03/2026; formerly the Level 4 Certificate in Fire Science and Fire Safety.
+- It is aimed at senior professional roles such as fire risk auditors/inspectors, fire investigators, and station/area managers.
+- It has 4 components: 2 mandatory (Fire Engineering Science, Fire Safety) and 2 optional chosen from Fire Service Operations and Incident Command, Aviation Fire Operations, Leadership and Management, Fire Investigation, Fire Risk Assessment.
+- Each component is examined separately and all 4 must be completed within 5 years.
+- Total qualification time is 615 hours; it meets the academic requirement for MIFireE/AIFireE membership, and Level 4 is equivalent to CertHE/HNC/NVQ Level 4.
+What our agent must learn from it: Fire engineering and fire safety consultancy are jurisdiction-sensitive and senior professional work, with the IFE Level 4 Diploma (615 hours, examined components, MIFireE/AIFireE academic requirement) as the recognised qualification. The agent must never give fire-safety design advice itself, must route fire strategy, escape, detection and compartmentation questions to a qualified fire engineer, and must always name the jurisdiction (UK rules differ from other countries).
+
+Course / Paper / Book Name: Student, Training and Career (IOA)
+Type: Course
+Platform / Publisher: IOA (Institute of Acoustics)
+Link: https://www.ioa.org.uk/student-training-career
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; describes the Diploma, short courses and accredited centres.
+Covers these Phase 1 skills: Acoustic Consultant
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Diploma in Acoustics and Noise Control runs for 1 year part-time, with coursework, written exams and a project.
+- Successful completion of the Diploma qualifies the holder for AMIOA membership.
+- Short 5-day courses lead to Certificates of Competence, which lead to TechIOA membership.
+- Accredited centres for 2026–27 are LSBU, the University of Derby, and KP Acoustics (Manchester at Salford, Southampton).
+- Distance learning is available via IOA HQ in Milton Keynes, with residential laboratory sessions (Liverpool, Trinity College Dublin, Dubai); exams are in the first/second week of June 2027.
+What our agent must learn from it: Acoustic consultancy is a specialist discipline qualified through the IOA, principally via the 1-year part-time Diploma in Acoustics and Noise Control (leading to AMIOA), with shorter Certificates of Competence leading to TechIOA. The agent must route sound, noise, insulation and reverberation questions to an acoustic consultant and must not guess acoustic performance figures.
+
+Course / Paper / Book Name: Diploma in Acoustics and Noise Control (course page)
+Type: Course
+Platform / Publisher: LSBU (London South Bank University) — IOA-accredited centre
+Link: https://www.lsbu.ac.uk/study/course-finder/acoustics-diploma
+Price: Price not listed on page (fetcher rate-limited 429, page not opened; a search result gave a UK fee of £6,800 for 2026/27 — NOT verified by opening the page)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit when this link was opened; page is NOT dead. Re-check in the live-browser pass. Page content is evidenced in search results only.
+Covers these Phase 1 skills: Acoustic Consultant
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: No teaching points could be confirmed from this page in this pass because the text fetcher was rate-limited (429) when it was opened. The agent must re-check the LSBU IOA Diploma page before relying on it, and must use the IOA's own page (above) as the confirmed source for the acoustic consultant route in the meantime.
+
+================================================================================
+FAMILY 3 — COST / SURVEY / MANAGEMENT
+================================================================================
+
+Course / Paper / Book Name: How to become a chartered surveyor
+Type: Course
+Platform / Publisher: RICS (Royal Institution of Chartered Surveyors)
+Link: https://www.rics.org/surveyor-careers/how-to-become-a-surveyor/chartered-surveyor
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit when this link was opened; page is NOT dead. Re-check in the live-browser pass. Bullets below are from the resource's own page text as returned in search results.
+Covers these Phase 1 skills: Building Surveyor, Quantity Surveyor / Cost Consultant, Contract Administrator / Employer's Agent
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Assessment of Professional Competence (APC) for an accredited-degree holder is 24 months of structured training (400 days).
+- The APC also requires 96 hours of CPD alongside the structured training.
+- With 5 or more years of experience, the APC is 12 months of structured training with 48 hours of CPD.
+- With 10 or more years of experience, no structured training is required.
+- Assessment is by a summary of experience, a 3,000-word case study, and a final interview.
+What our agent must learn from it: Building surveyors, quantity surveyors/cost consultants and contract administrators are chartered through RICS by the APC — structured training plus CPD, a summary of experience, a 3,000-word case study and a final interview — with the length depending on experience. The agent must know that the QS & Construction pathway covers contract administration, that RICS chartered status is the UK benchmark for these roles, and that cost, measurement and contract administration belong to these professionals, not to the designer.
+
+Course / Paper / Book Name: Project Management Qualification (PMQ)
+Type: Course
+Platform / Publisher: APM (Association for Project Management)
+Link: https://www.apm.org.uk/qualifications-and-training/project-management-qualification/
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit when this link was opened; page is NOT dead. Re-check in the live-browser pass.
+Covers these Phase 1 skills: Project Manager
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: No teaching points could be confirmed from this page in this pass because the text fetcher was rate-limited (429) when it was opened. The agent must re-check the APM PMQ page before relying on it; the PMQ is APM's chartered-level project management qualification and the expected route for a Project Manager, but no detail from the page itself was verified in this pass.
+
+Course / Paper / Book Name: Pathway to Chartership (Landscape Institute)
+Type: Course
+Platform / Publisher: Landscape Institute
+Link: https://old.landscapeinstitute.org/support-article/1-introducing-the-pathway-to-chartership/
+Price: Price not listed on page (fees are on a linked fees page)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; describes the Pathway, mentoring, supervision and the oral exam.
+Covers these Phase 1 skills: Landscape Architect
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Pathway to Chartership is based on continual assessment: with a mentor, the candidate plans, reviews and reflects on learning and receives regular feedback from an LI-appointed supervisor via the Pathway online system.
+- Candidates record their experience in quarterly submissions and receive feedback from their mentor and supervisor.
+- When the candidate can demonstrate sufficient knowledge and understanding and meets the Chartership requirements, they register for the final stage, the oral examination.
+- On average a recent graduate takes three years to pass the Chartership oral exam; there is no minimum time on the Pathway, and experienced candidates may become Chartered much sooner.
+- Joining the Pathway leads to Chartered Member of the Landscape Institute (CMLI), an independent and external verification of professional status, a globally recognised qualification, and a commitment to lifelong learning and CPD.
+What our agent must learn from it: A Landscape Architect is a chartered professional (CMLI) through the Landscape Institute's Pathway to Chartership — mentored continual assessment plus an oral exam, averaging about 3 years after graduation, following an LI-accredited BLA or MLA degree. The agent must distinguish the Landscape Architect (chartered, CMLI) from the Landscape Designer (title protection varies by country) and route external landscape, planting and site design to the right one.
+
+Course / Paper / Book Name: Pre-registered Membership
+Type: Course
+Platform / Publisher: SGLD (Society of Garden and Landscape Designers)
+Link: https://sgld.org.uk/join-us/pre-registered-membership/
+Price: Paid — £254 per year for those living in the UK, £290 in Europe, £316 in the Rest of the World; Graduate route £108 per year for two years only (fees include up to three accreditation project submissions per year)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the qualification, review, graduate and experienced routes and the fees.
+Covers these Phase 1 skills: Garden Designer, Landscape Designer
+What it teaches (5 bullets, from the resource's own page/text only):
+- Pre-registered membership is the first step towards becoming accredited by the SGLD as a professional garden designer, on the way to Registered Membership.
+- Qualification route: graduates of a diploma, foundation degree, honours degree or higher-level garden or landscape design or landscape architecture course, of at least 200 learning hours.
+- Review route: if no formal qualification can be provided, the applicant emails a CV and a single-sheet PDF layout design plan (a master plan or concept plan) to the accreditation committee for approval.
+- All Pre-registered members must show proof of up-to-date professional indemnity insurance and are expected to undertake 25 hours of CPD per year.
+- Graduate route: for those who completed a Level 3 (diploma) or higher garden/landscape design course within the last 12 months with at least 200 guided learning hours, at a discounted fee for 2 years. Experienced Pathway: for established garden designers with a minimum of 8 years of practice, requiring a CV, a portfolio of 10 completed projects, and one full project submitted for panel assessment.
+What our agent must learn from it: Garden and landscape designers are accredited through the SGLD, from Pre-registered membership (qualification or review route, 200+ learning hours, PI insurance, 25 hours CPD/year) to Registered Membership (MSGD/MSGLD, assessed by a panel on projects). The agent must know this is a membership/accreditation route, not a chartered licence, and that the title "landscape designer" has varying protection by country — unlike the chartered Landscape Architect (CMLI).
+
+Course / Paper / Book Name: Associate APC (A-APC)
+Type: Course
+Platform / Publisher: RTPI (Royal Town Planning Institute)
+Link: http://www.rtpi.org.uk/a-apc
+Price: Price not listed on page (an administration fee is required on submission; the amount is on a linked fees page)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out eligibility, the 7,000-word submission and the fee position.
+Covers these Phase 1 skills: Planning Consultant
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Associate Assessment of Professional Competence (A-APC) is the route to becoming a Chartered Town Planner for those who do not have a fully accredited RTPI qualification.
+- Applicants must be a current registered Associate Member of the RTPI.
+- Applicants must have a minimum of 2 years of professional planning experience (full-time equivalent), all gained while registered as an Associate.
+- The written submission is 7,000 words (±10%) in three parts: Practical Experience Statement (PES), Professional Competence Statement (PCS) and Professional Development Plan (PDP).
+- The application also requires a signed sponsor declaration form, corroborator declaration form(s), a reflective journal as an Associate if applicable, employment history, and payment of an administration fee.
+What our agent must learn from it: Planning consultants are chartered town planners through the RTPI, and the A-APC is the route for experienced planners without a fully accredited RTPI qualification — 2 years as an Associate plus a 7,000-word submission (PES, PCS, PDP). The agent must route planning applications, planning policy and permitted-development questions to a chartered town planner, and must know planning permission is a separate system from Building Regulations.
+
+Course / Paper / Book Name: Become a Chartered Member (MCIOB)
+Type: Course
+Platform / Publisher: CIOB (Chartered Institute of Building)
+Link: https://www.ciob.org/membership/mciob
+Price: Price not listed on page (fees vary depending on pathway and location; see the CIOB Fees page)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the requirements, routes, Professional Review and benefits.
+Covers these Phase 1 skills: Site Manager / Contracts Manager, Contractor
+What it teaches (5 bullets, from the resource's own page/text only):
+- Becoming Chartered generally requires 3–5 years of experience and a degree-level qualification, with alternative pathways for different combinations of education and industry experience.
+- Candidates complete an assessed report designed to evaluate their knowledge, experience and competence in construction management.
+- Most candidates must complete a Professional Review (PR) as the final step to becoming a Chartered Member; the PR assesses knowledge, experience and competence in construction management.
+- Depending on experience, a candidate could be a member within as little as three months.
+- Chartered membership gives the MCIOB post-nominal and the Chartered Construction Manager or Chartered Builder designation, is comparable to a bachelor's degree, and is internationally recognised.
+What our agent must learn from it: Site managers, contracts managers and contractors are chartered through CIOB as MCIOB — generally 3–5 years of experience plus a degree-level qualification, an assessed report and a Professional Review. The agent must know that the contractor and the site/contracts manager are the delivery side of the project (programme, site, subcontractors, health and safety on site), distinct from the design team, and that MCIOB is the recognised credential for them.
+
+Course / Paper / Book Name: RIBA Plan of Work
+Type: Course
+Platform / Publisher: RIBA (Royal Institute of British Architects)
+Link: https://www.architecture.com/knowledge-and-resources/resources-landing-page/riba-plan-of-work
+Price: Price not listed on page (the RIBA Plan of Work 2020 Overview is offered as a download on the page)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; describes the eight stages, the core project strategies and the overlays.
+Covers these Phase 1 skills: RIBA Plan of Work, Team Coordination, Sign-off / Handover
+What it teaches (5 bullets, from the resource's own page/text only):
+- The RIBA Plan of Work is the definitive model for the design and construction process of buildings, organising briefing, designing, constructing and operating into eight stages.
+- The stages explain the stage outcomes, core tasks and information exchanges required at each stage.
+- Core project strategies are provided for Conservation, Cost, Fire Safety, Health and Safety, Inclusive Design, Planning, Plan for Use, Procurement and Sustainability.
+- The RIBA Plan of Work Toolbox contains a Design Responsibility Matrix.
+- Overlays give detailed guidance on specific considerations through each stage, including Design for Manufacture and Assembly (DfMA), Passivhaus, Security, Inclusive Design, Engagement and Smart Building.
+What our agent must learn from it: The RIBA Plan of Work (2020) is the definitive UK model for running a building project through its eight stages (0 Strategic Definition to 7 Use), with defined stage outcomes, core tasks and information exchanges — including the Design Responsibility Matrix that underpins team coordination, and the stage-gate process that ends in handover and use. The agent must structure every project around these stages, know who is responsible for what at each stage gate, and treat practical completion, commissioning and the handover pack as formal stage-6/7 events, not informal handovers.
+
+Course / Paper / Book Name: Standard form contracts: JCT (Out-Law guide)
+Type: Course
+Platform / Publisher: Pinsent Masons (Out-Law)
+Link: https://www.pinsentmasons.com/en-gb/out-law/guides/standard-form-contracts-jct
+Price: Free (guide)
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; describes the JCT suite, contract structure and the main provisions. NOTE: the guide text still describes the 2016 suite as the most recent, with a 2023 version expected; the 2024 Edition of the JCT suite is now current (DB April 2024, MW May 2024, IC July 2024, SBC August 2024) and the 2016 Edition was withdrawn 31 March 2026 — verify the current edition before relying on the guide's edition references.
+Covers these Phase 1 skills: Contracts / Procurement
+What it teaches (5 bullets, from the resource's own page/text only):
+- JCT contracts are the most common standard form construction contract in the UK, accounting for about 70% of UK projects; the Joint Contracts Tribunal (JCT) is made up of seven member organisations and produces standard forms intended as a balanced allocation of risk.
+- The suite includes different forms for projects of varying scale, value and complexity; the most commonly used main contracts are Design & Build (DB), Intermediate (IC/ICD), Standard Building Contract (SBC/Q, SBC/AQ, SBC/XQ) and Minor Works (MW/MWD), plus sub-contracts that dovetail with the main forms.
+- A JCT contract follows the same structure: Articles of Agreement, Contract Particulars (a "fill the blanks" section, e.g. completion date, date of possession, defects rectification period, liquidated damages), Conditions, and Schedules (insurance options, design submission procedure, fluctuations, bonds).
+- The conditions cover nine main areas: definitions and interpretation; carrying out the works (including completion and defects rectification); control of the works; payment (interim payment and final account under the 1996 Housing Grants, Construction and Regeneration Act as amended); changes; injury, damage and insurance; assignment, performance bonds and guarantees, third party rights and collateral warranties; termination; and settlement of disputes.
+- Under the Design & Build contract the contractor has "single point design responsibility" — designing the works from the Employer's Requirements, producing the Contractor's Proposals, and carrying out the works for an agreed lump sum. Retention is applied to interim sums and halves at practical completion, with the remainder retained until the final account.
+What our agent must learn from it: In the UK, JCT is the standard form of construction contract (about 70% of projects), and the choice of form — traditional SBC, Design & Build, Intermediate or Minor Works — decides who carries design responsibility, how payment and variations work, and what happens at practical completion and during the defects period. The agent must know the difference between traditional (design–bid–build) and Design & Build procurement, must never draft or amend a contract itself, and must always flag that the current JCT edition (2024) should be verified, since the guide's edition references are out of date.
+
+================================================================================
+FAMILY 4 — TRADES
+================================================================================
+
+Course / Paper / Book Name: Apprenticeship standards and frameworks
+Type: Course
+Platform / Publisher: CITB (Construction Industry Training Board) — Standards Setting Body for construction
+Link: https://www.citb.co.uk/delivering-training/standards-setting-body/apprenticeship-standards-and-frameworks
+Price: Price not listed on page (funding for apprenticeships in England is via Skills England; the page points to the Skills England Apprenticeship Finder for the maximum funding per standard)
+Level: Level 2–4+ frameworks (as listed)
+Link check (text fetcher): FOUND — page crawled 2026-12-03; describes the standards, the England/Scotland/Wales/NI arrangements and the trade schedules.
+Covers these Phase 1 skills: Carpenter, Joiner, Painter, Decorator, Plasterer, Tiler
+What it teaches (5 bullets, from the resource's own page/text only):
+- Apprenticeship standards and frameworks set out the learning to be acquired and the level of competence to be demonstrated in a chosen field; CITB, as the Standards Setting Body for construction, co-ordinates this work.
+- Apprenticeship standards in construction in England follow vocational training meeting gateway requirements (including English and Maths), followed by practical and knowledge tests to complete the apprenticeship (End-Point Assessment).
+- The Skills England Apprenticeship Finder holds all approved apprenticeship standards for England, showing the trade, approval date, level, length and maximum funding available.
+- Frameworks exist at Foundation (Level 2), Apprenticeship (Level 3) and Higher (Level 4 and above) in Construction Building, Construction Civil Engineering, Construction Specialist, and Construction Technical and Professional.
+- The training schedules list trades including Carpentry and Joinery (site carpentry, architectural joinery, timber frame erection), Painting and Decorating, Plastering, and Wall and Floor Tiling.
+What our agent must learn from it: Carpenters, joiners, painters, decorators, plasterers and tilers are qualified through apprenticeship standards (Levels 2–4+) set by CITB as the Standards Setting Body, with an End-Point Assessment after gateway requirements. The agent must know that these are skilled trades with formal competence standards, that licensing and trade qualifications vary by country, and that each trade has its own standard, level and scope — a carpenter is not a joiner, and a painter is not a plasterer.
+
+Course / Paper / Book Name: Building Futures Through Skills — A guide to our construction qualifications and apprenticeships (October 2026)
+Type: Course
+Platform / Publisher: City & Guilds
+Link: https://www.cityandguilds.com/-/media/cityandguilds-site/documents/what-we-offer/our-sectors/building-futures-through-skills-construction-guide-pdf.pdf
+Price: Price not listed on page (apprenticeships are funded by the government or via an employer levy)
+Level: Entry Level 3 to Level 4 (as listed)
+Link check (text fetcher): FOUND — PDF crawled 2026-12-03; lists the qualifications, levels, guided learning hours and apprenticeship standards per trade.
+Covers these Phase 1 skills: Carpenter, Joiner, Painter, Decorator, Plasterer, Tiler
+What it teaches (5 bullets, from the resource's own page/text only):
+- City & Guilds offers construction qualifications from entry level 3 to level 4, plus apprenticeships and specialised short courses, developed with employers and industry experts.
+- Carpentry and joinery: Level 1–3 Diplomas in Carpentry and Joinery, Site Carpentry and Bench Joinery; Technical Certificates; Level 2/3 NVQ Diplomas in Wood Occupations; Level 2 and Level 3 Craft Carpentry and Joinery apprenticeships (ST0264, ST0263).
+- Construction skills qualifications give a comprehensive introduction to core trades — bricklaying, carpentry and joinery, plastering, painting and tiling — from Entry Level Awards/Certificates to Level 1 Diplomas.
+- The guide also covers plastering, painting and decorating, and wall and floor tiling qualifications, and a new Level 2 Foundation Apprenticeship in Onsite Trades (bricklaying, site carpentry, plastering).
+- Apprenticeships are available for learners over 16 and are funded by the government or via an employer levy; City & Guilds is an approved End-Point Assessment Organisation (EPAO) for the main trade standards in construction.
+What our agent must learn from it: City & Guilds is the main UK awarding body for trade qualifications (diplomas, technicals, NVQs, apprenticeships) in carpentry/joinery, plastering, painting/decorating and tiling, from Entry Level to Level 4. The agent must know which qualification level a tradesperson holds before judging their competence, must distinguish site carpentry from bench joinery, and must remember that trade qualification and licensing requirements vary by country.
+
+Course / Paper / Book Name: NICEIC Registration 2026: How to Join & Requirements (guide)
+Type: Course
+Platform / Publisher: Elec-Mate (elec-mate.com) — third-party guide, NOT NICEIC itself
+Link: https://www.elec-mate.com/guides/niceic-registration
+Price: Paid — annual registration fee approximately £400–£650 per year depending on scheme type, plus a one-off initial assessment fee of approximately £300–£500 (as listed in this guide; verify the current figures with NICEIC)
+Level: Advanced (NVQ Level 3 plus 18th Edition and inspection/testing qualifications)
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the schemes, requirements, process and costs.
+Covers these Phase 1 skills: Electrician
+What it teaches (5 bullets, from the resource's own page/text only):
+- NICEIC (National Inspection Council for Electrical Installation Contracting) is the largest competent person scheme for electricians in the UK, allowing self-certification of notifiable domestic electrical work under Part P of the Building Regulations; registration is a mark of assessed competence, not a qualification.
+- There are two main registration types: Domestic Installer (domestic-only, lower cost) and Approved Contractor (all electrical work including commercial, higher credibility).
+- Registration requires appropriate qualifications (18th Edition IET Wiring Regulations, e.g. City & Guilds 2382; inspection and testing, e.g. City & Guilds 2391 or the older 2394/2395; NVQ Level 3 in Electrical Installation or equivalent such as City & Guilds 2357/2365 with AM2), relevant experience, adequate premises, calibrated test instruments, and public liability insurance of at least £2 million.
+- The application is made online to NICEIC with qualifications, insurance and calibration certificates; an initial assessment visit of 2–4 hours at the business premises follows, and registration is confirmed within a few working days if satisfactory.
+- Registration requires ongoing compliance: an annual assessment visit, current qualifications and insurance, instruments within calibration, and notification of all notifiable domestic work to NICEIC within 30 days of completion.
+What our agent must learn from it: In the UK, an electrician's competence is demonstrated by qualifications (NVQ Level 3, 18th Edition, 2391 inspection and testing) plus registration with a government-authorised competent person scheme such as NICEIC, which allows Part P self-certification. This resource is a third-party guide, not NICEIC's own site — the agent must verify current fees and requirements with NICEIC itself, and must never give electrical design or safety advice; all electrical work belongs to a qualified, scheme-registered electrician.
+
+Course / Paper / Book Name: GCSE results day: A career in plumbing (blog)
+Type: Course
+Platform / Publisher: CIPHE (Chartered Institute of Plumbing and Heating Engineering)
+Link: https://www.ciphe.org.uk/news-and-advice/blog-articles/gcse-results-day-a-career-in-plumbing/
+Price: Free (blog); Trainee membership of CIPHE costs £30 per year (as listed on the page)
+Level: Beginner–Advanced (Level 2/3 qualifications)
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the entry routes, qualification levels, durations and earnings.
+Covers these Phase 1 skills: Plumber
+What it teaches (5 bullets, from the resource's own page/text only):
+- There are three main ways into the industry: via an apprenticeship, via a college course or private training provider, or by working towards the role (e.g. as a plumber's mate or labourer without a formal qualification).
+- Entry usually requires English and Maths at Level 2 (GCSE grade 4–9); some courses have no formal requirements but expect a good basic understanding of English and maths.
+- In England the industry-recommended Level 3 Plumbing and Domestic Heating Technician apprenticeship normally takes up to four years; in Scotland the Level 3 modern apprenticeship usually takes three years; in Wales and Northern Ireland NVQ Level 2 usually lasts two years with Level 3 taking a further one to two years.
+- Level 1 courses are an introduction only and do not leave a person qualified to undertake employed plumbing work; a full Level 2 qualification gives an entry-level NVQ but must include on-the-job work experience; CIPHE recommends a full Level 3 qualification (NVQ Level 3 or apprenticeship).
+- Trainee membership of CIPHE costs £30 per year and gives access to an e-learning portal with learning modules, demonstration videos and technical information, plus awards and bursaries; look for a training provider with CIPHE Approved Training Centre (ATC) status.
+What our agent must learn from it: Plumbers are qualified through apprenticeships or college courses to NVQ Level 2/3, with CIPHE recommending a full Level 3 qualification including on-the-job experience — classroom-only qualifications are not adequate. The agent must know that a plumber's competence depends on the qualification level and workplace experience, that entry routes and durations differ across England, Scotland, Wales and Northern Ireland, and that CIPHE Approved Training Centre status is the quality signal for a course.
+
+================================================================================
+FAMILY 5 — SPECIALIST CONSULTANTS
+================================================================================
+
+Course / Paper / Book Name: BREEAM Advisory Professional Course (BREEAM AP — Design & Site)
+Type: Course
+Platform / Publisher: BRE Academy (BRE)
+Link: https://bre.ac/course/breeam-advisory-professional/
+Price: Price not listed on page (an exam resit fee of £120 + VAT is noted on the page; licensed BREEAM assessors are eligible for a £300 discount)
+Level: Advanced (prerequisites required)
+Link check (text fetcher): FOUND — page crawled 2026-12-03; gives the course structure, learning outcomes, prerequisites and exam format.
+Covers these Phase 1 skills: Sustainability Consultant
+What it teaches (5 bullets, from the resource's own page/text only):
+- The course enables learners to become a BREEAM Advisory Professional and guide projects through the BREEAM assessment process, supporting project teams, scheduling activities, setting priorities and negotiating the trade-offs needed to realise BREEAM target ratings.
+- After completing the course, learners can understand the BREEAM assessment process and use the BREEAM framework to achieve sustainability goals; offer expert advice to design teams on environmental sustainability and environmental design; champion on-site sustainability; project manage the BREEAM assessment; and identify the evidence required by the BREEAM certification process.
+- The course is 30 hours of online self-study plus a 1-day classroom/virtual workshop, followed by a 1-hour online examination in open-book format (invigilated by ProctorU); learners have 12 months to complete it.
+- The online units cover the BREEAM environmental categories: Energy and Water; Materials and Waste; Management and Transport; Pollution and Health & Wellbeing; Land use & ecology.
+- Prerequisites: a recognised qualification in a built environment discipline plus 1 year's full-time relevant experience in the last 5 years (design, construction or sustainability of the built environment), or 3 years' full-time professional experience in sustainability in the built environment in the last 5 years. Successful completion enables application for the BREEAM AP Design and Site subscription and a GreenBookLive listing.
+What our agent must learn from it: A sustainability consultant in the built environment is typically a BREEAM Advisory Professional — a recognised expert who guides a project team through the BREEAM assessment to a target rating, advising on energy, water, materials, waste, transport, pollution, health and wellbeing, and land use and ecology. The agent must know that BREEAM AP is an advisory accreditation (not the same as BREEAM certification of a building), and must route sustainability strategy and evidence to a qualified BREEAM AP.
+
+Course / Paper / Book Name: Why use NRAC?
+Type: Course
+Platform / Publisher: NRAC (National Register of Access Consultants)
+Link: https://www.nrac.org.uk/why-nrac
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; describes the services, the assessment and the core competencies.
+Covers these Phase 1 skills: Accessibility Consultant
+What it teaches (5 bullets, from the resource's own page/text only):
+- NRAC members provide expertise on inclusive design advisory services for projects, access audits of existing environments, policy and procedural advice, assistance with Heritage Lottery and other funding, and training in access and inclusive design.
+- Members have been subject to a rigorous two-part assessment including a professional interview to prove their competence.
+- To join the register, members must demonstrate defined core competencies: a combination of understanding of legislation, technical standards and user needs applicable to disability access and inclusive design, including the Equality Act 2010 (which replaced the DDA).
+- Members are accountable to their clients under the NRAC's code of practice, must maintain professional indemnity insurance, and must evidence continuing professional development (CPD) annually.
+- NRAC-accredited Access Consultants and Access Auditors must act with integrity, independence and objectivity, and have a duty to regard their client's interests as paramount at all times.
+What our agent must learn from it: Access consultancy is a specialist discipline accredited by the NRAC, requiring a two-part assessment including a professional interview, proven competence in legislation (including the Equality Act 2010), technical standards and user needs, plus PI insurance and annual CPD. The agent must route inclusive design and accessibility questions to an NRAC-accredited consultant or auditor and must never guess at accessibility compliance.
+
+Course / Paper / Book Name: Access Consultant Certification
+Type: Course
+Platform / Publisher: RICS (Royal Institution of Chartered Surveyors) — in collaboration with NRAC
+Link: https://www.rics.org/surveyor-careers/career-development/accreditations/access-consultant-certification
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-11-06 (page last crawled 26 days before 2026-12-03); sets out the purpose, benefits and eligibility.
+Covers these Phase 1 skills: Accessibility Consultant
+What it teaches (5 bullets, from the resource's own page/text only):
+- Certification in access consultancy promotes a best practice standard for built environment professionals who advise on improvements to buildings and infrastructure in accordance with the Equality Act 2010 and on broader inclusive environment issues.
+- RICS and the National Register of Access Consultants (NRAC) collaborate on this certification, and the NRAC provides an online register of accredited specialists, many of whom are also RICS professionals.
+- Benefits: the NRAC provides official recognition of members' access-related consultancy/auditing skills, and members may use the accreditation NRAC Auditor or NRAC Consultant after their names.
+- Benefits also include marketing through the NRAC online member database, a monthly news bulletin on legislation, products, seminars, technical matters and training, and conferences for members, affiliates and non-members.
+- Eligibility: knowledge of a range of user needs; experience on four access-related projects within the last two years; evidence of five days' access-related CPD within the last two years; and construction knowledge (evidenced by RICS membership). Applications are made to the NRAC directly.
+What our agent must learn from it: This RICS page confirms the NRAC route from the RICS side: access consultant certification is a joint RICS/NRAC recognition, with NRAC Auditor or NRAC Consultant post-nominals, and eligibility requiring four access-related projects and five days of access CPD in the last two years plus construction knowledge. The agent must use this as the cross-check for the NRAC route and must know that RICS membership evidences the construction knowledge element.
+
+Course / Paper / Book Name: Progress your Career (Arboriculture)
+Type: Course
+Platform / Publisher: Arboricultural Association (trees.org.uk)
+Link: https://www.trees.org.uk/Careers/Progress-your-Career
+Price: Price not listed on page
+Level: Advanced (Level 5/6 qualifications)
+Link check (text fetcher): FOUND — page crawled 2026-12-02; sets out the Level 5/6 routes, the ATP and professional memberships.
+Covers these Phase 1 skills: Arborist / Horticulturist
+What it teaches (5 bullets, from the resource's own page/text only):
+- Level 5 qualifications such as an HND or FdSc in Arboriculture provide the knowledge and skills for consultancy and management roles such as Arboricultural Consultant, Arboricultural Contracts Manager, Local Authority Tree Officer, Environmental Advisor and Researcher.
+- The key route for Level 6 qualifications is the BSc in Arboriculture, delivered part-time or full-time via college or university; it is a sought-after qualification with only the best achieving it.
+- Candidates applying for either Level 6 option will preferably have completed the Level 3 Technician's Certificate in Arboriculture (NQF), BTEC or City & Guilds Level 3 Diplomas, or the current ABC Level 4 Diploma in Arboriculture (QCF).
+- Tree Life offers the Accredited Training Programme (ATP), accredited by the Skills and Education Group (SEG) and supported by the Arboricultural Association; it is not an accredited Ofqual qualification but offers the same level of education as the old ABC Awards Level 6 Diploma.
+- Level 5 and 6 qualifications give access to professional membership of the Arboricultural Association (AA) and the Institute of Chartered Foresters (ICF); the Association also offers training courses, some qualifications such as Professional Tree Inspection can result in certification, and at Level 7 (MSc) a person can apply for Chartered Environmentalist accreditation from the Society for the Environment.
+What our agent must learn from it: Arborists and horticulturists are qualified through arboriculture-specific education — Level 5 HND/FdSc for consultancy and management roles, Level 6 BSc as the senior route, plus professional membership of the Arboricultural Association or Institute of Chartered Foresters. The agent must route tree, planting and horticulture questions to a qualified arborist/horticulturist, must know that tree work can be legally constrained (e.g. protected trees), and must not guess at tree health, species or planting requirements.
+
+Course / Paper / Book Name: Principal Designer and Design Risk Management (3 day) — APS accredited course
+Type: Course
+Platform / Publisher: APS (Association for Project Safety) — delivered by AtkinsRéalis
+Link: https://www.aps.org.uk/membership/accredited-courses/principal-designer-and-design-risk-management-3-day
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): FOUND — page crawled 2026-12-03; describes the course aim, format and APS membership points.
+Covers these Phase 1 skills: Principal Designer (CDM / Building Safety Act)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The course gives delegates an awareness and understanding of the roles of a designer and principal designer under the Construction (Design and Management) Regulations 2015, along with undertaking successful design risk management during a project.
+- It teaches how to identify and manage health and safety risks, and the design strategies to be followed.
+- The course spends considerable time exploring case studies and undertaking design risk reduction workshops to bring CDM 2015 to life.
+- It runs over three intensive days, utilising two trainers so candidates receive a highly personalised learning experience.
+- It is aimed at individuals wanting to take on the Principal Designer role and those in construction who wish to improve their knowledge, understanding and ability in practical design risk management while achieving a professional and benchmarked standard set by APS; successful completion earns points towards APS membership (a copy of the certificate must be included with an application).
+What our agent must learn from it: The Principal Designer is a legal role under the CDM Regulations 2015 (and under the Building Safety Act regime), responsible for planning, managing, monitoring and co-ordinating health and safety in the pre-construction phase and for design risk management. The agent must know that only a competent person may act as Principal Designer, that the role is about identifying and reducing design risk through the design, and that the agent must never take on Principal Designer duties itself.
+
+Course / Paper / Book Name: AMUSF Course (Association of Master Upholsterers and Soft Furnishers qualification)
+Type: Course
+Platform / Publisher: Oxford School of Upholstery (oxfordschoolofupholstery.com) — AMUSF qualification
+Link: https://oxfordschoolofupholstery.com/courses/amusf-course/
+Price: Price not listed on page
+Level: Level not stated (three stages, from Craft Certificate to Diploma)
+Link check (text fetcher): FOUND — page crawled 2026-12-03; sets out the three stages and their contents.
+Covers these Phase 1 skills: Upholsterer, Curtain Maker
+What it teaches (5 bullets, from the resource's own page/text only):
+- The AMUSF qualifications in both Upholstery and Soft Furnishings are based on acquiring good practical and relevant skills, are reviewed regularly to stay consistent with current industry practices, and may lead to employment in the industry or to starting a small business.
+- The qualification is delivered in three stages, each a qualification in its own right and certificated separately, each delivered with a minimum of 210 hours.
+- Stage 1 — Craft Certificate: drop-in seats (modern and traditional materials), stitched and stuffed footstool or chair, sprung dining chair, scatter cushion with piping and zip, sprung arm exercise, box cushion, bolster end, upholstered and lined box with deep-buttoned lid, plus a portfolio and a written research project.
+- Stage 2 — Intermediate Craft Certificate: T-shaped cushion with piping and zips, tailoring including fitting caps and collars, independent sprung edge, armless chair with traditionally upholstered seat and back (coil springs), post-1950s armchair in modern materials and methods, plus a portfolio and a written research project.
+- Stage 3 — Diploma: a substantial traditional armchair of advanced techniques (at least two of: caps and collars, scroll arms or stitched-up edges, sprung arms, coil sprung seats, independent sprung edges, deep buttoning, fluting, or an iron framed chair) and a modern chair with a concave inside back with tailored fitting and top stitching, plus a portfolio and a written research project. Successful completion of all three stages in Upholstery results in the award of the AMUSF Diploma.
+What our agent must learn from it: Upholsterers and curtain makers (soft furnishers) are qualified through the AMUSF — three stages of at least 210 hours each, from Craft Certificate to Intermediate to Diploma, covering traditional and modern materials and methods, with a portfolio and a written research project at every stage. The agent must know that upholstery and soft furnishings are practical craft qualifications, that the AMUSF Diploma is the full qualification, and that fabric, filling and construction choices for upholstered pieces and curtains belong to these specialists.
+
+================================================================================
+FAMILY 6 — COST / SURVEY / MANAGEMENT (continued)
+================================================================================
+
+Course / Paper / Book Name: Application for Associate Membership of the Institute of Clerks of Works and Construction Inspectorate (May 2025)
+Type: Course
+Platform / Publisher: ICWCI (Institute of Clerks of Works and Construction Inspectorate)
+Link: https://www.icwci.org/attachments/download.asp?file=263&type=pdf
+Price: Paid — entry fee £100.00 (as listed on the form)
+Level: Advanced
+Link check (text fetcher): FOUND — PDF crawled 2026-12-03; gives the eligibility criteria, the entry fee and the application requirements.
+Covers these Phase 1 skills: Clerk of Works
+What it teaches (5 bullets, from the resource's own page/text only):
+- Associate Membership of the ICWCI requires an application with a current CV, evidence of qualifications, an employer reference (or client reference if self-employed), and an entry fee of £100.00.
+- Eligibility route 1: a Level 4 relevant qualification and at least 1 year's relevant experience.
+- Eligibility route 2: a Level 3 or relevant Construction Trade Qualification and at least 2 years' relevant experience.
+- Eligibility route 3: no relevant qualifications but at least 4 years' relevant experience.
+- A Level 4 qualification typically means an HNC, NVQ 4 or equivalent; a Level 3 or Construction Trade Qualification typically means an ONC, NVQ 3, City & Guilds Advanced Craft Certificate or a formal trade qualification through an apprenticeship or similar approved route. Relevant experience means the minimum number of years (post-qualification) with personal responsibility in construction inspection, construction supervision/management, surveying or similar.
+What our agent must learn from it: A Clerk of Works is the independent site inspector who checks that construction matches the drawings, specification and quality standards, and ICWCI Associate Membership is the recognised route in (Level 4 + 1 year, Level 3/trade + 2 years, or 4 years of experience, plus a CV, qualification evidence and a reference). The agent must know the Clerk of Works is the quality watchdog on site, distinct from the site manager and the design team, and must route site-inspection and workmanship questions to them.
+
+Course / Paper / Book Name: Faculty Training — Seminars (ABBE Qualification in Party Wall Matters; Two Day Party Wall Seminar)
+Type: Course
+Platform / Publisher: FPWS (Faculty of Party Wall Surveyors)
+Link: https://fpws.org.uk/seminarsold/
+Price: Price not listed on page
+Level: Level not stated (courses cover all levels, from those new to party wall matters to the highly experienced)
+Link check (text fetcher): FOUND — page crawled 2026-12-03; describes the ABBE qualification, the two-day seminar, third surveyor and legal overview seminars, and CPD events.
+Covers these Phase 1 skills: Party Wall Surveyor
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Faculty offers a variety of training courses, seminars and other events covering all levels of proficiency, from those new to party wall matters to those with great experience of working in the party wall field.
+- ABBE Qualification in Party Wall Matters: for students and those wishing to obtain a good grounding in party wall matters — aimed at those studying construction, building engineering, property surveying and architectural qualifications and those intending to practise in party wall matters who wish to obtain a formally accredited qualification.
+- Two Day Party Wall Seminar: covers the whole of the Party Wall etc. Act 1996, designed for surveyors, architects, engineers and all those with a responsibility for, and associated with, construction works, for those with little experience in party wall matters who would like to become more proficient with the workings of the Act.
+- Third Surveyor Seminars: for the more experienced party wall surveyors who would like to include Third Surveyor in their skill set.
+- Legal Overview Seminars: aimed at party wall surveyors of all levels, designed to assist in identifying and avoiding common mistakes and providing best practice tips; plus CPD events and local forums in a number of regions across England and Wales.
+What our agent must learn from it: Party wall work is governed by the Party Wall etc. Act 1996 (England and Wales) and is handled by party wall surveyors, whose training route runs through the FPWS — the ABBE Qualification in Party Wall Matters and the two-day seminar covering the whole Act. NOTE: FPWS membership is a membership body, not a chartered qualification; the chartered route for a party wall surveyor is through RICS. The agent must flag party wall issues (shared walls, excavations near a neighbour's foundations, loft and basement works) early, and must never give party wall legal advice itself.
+
+Course / Paper / Book Name: Thinking about a career in Building Control? (careers leaflet, September 2021)
+Type: Course
+Platform / Publisher: LABC (Local Authority Building Control)
+Link: https://buildingcontrolcareersjobs.co.uk/sites/default/files/2021-11/Careers%20leaflet%20-%20Sep%2021%20-%20Digital.pdf
+Price: Free (leaflet); the leaflet states learners generally will not personally be expected to pay for their formal education
+Level: Level 3–6 qualifications plus a degree apprenticeship (as listed)
+Link check (text fetcher): FOUND — PDF crawled 2026-12-03; sets out the role, the routes in, the LABC qualifications and the endpoints.
+Covers these Phase 1 skills: Building Control / Planning Officer
+What it teaches (5 bullets, from the resource's own page/text only):
+- Building Control Surveyors (also known as Building Inspectors) make sure building regulations are followed during construction, covering fire safety, structure, acoustics, drainage, energy conservation and accessibility; they work for a Local Authority or in private practice.
+- Routes in: many new entrants have A-levels, an HNC, HND or a degree or equivalent in building studies, or a trade background; the LABC qualifications pathway combines formal virtual learning with residential courses, on-the-job mentoring and remote study, and learners earn while they learn.
+- A building control professional works predominantly on the design and construction phases, checking designs and plans meet regulations, carrying out regular site inspections at each stage, writing inspection reports, attending dangerous structures, and checking safety at public venues.
+- LABC qualifications: Level 3 Technical Support Certificate; Level 4 Residential Surveying Diploma; Level 5 Low Risk Non-Residential Surveying Diploma; Public Service Building Control Apprenticeship Degree; Level 6 certificates in Fire Safety in Complex Buildings, Managing Legislative Compliance, Management of Public Service Building Control, and SASG and other Public Events.
+- The endpoint is qualification as a Chartered Building Control Surveyor with RICS, a Chartered Building Engineer with CABE, or a Chartered member of CIOB; Registered Building Inspector status with the Building Safety Regulator is required from 2024.
+What our agent must learn from it: Building control is the regulatory check that building work complies with the Building Regulations — a separate system from planning permission — delivered by Building Control Surveyors/Inspectors through LABC qualifications (Levels 3–6 plus a degree apprenticeship) to chartered status (RICS, CABE or CIOB), with Registered Building Inspector status required since 2024. The agent must know the difference between building control (regulations compliance) and planning (permission), must never present a design as compliant without building control sign-off, and must route completion-certificate questions to building control.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================================
+- Glazier — NO RESOURCE FOUND. No glazier-specific official resource was verified in this pass. The general CITB apprenticeship standards page and the City & Guilds construction guide cover carpentry/joinery, plastering, painting/decorating and tiling, but neither was verified as covering glazing specifically, so neither is claimed for this role. (6 rows uncovered.)
+- Client / Homeowner — NO RESOURCE FOUND. Not a profession; no qualification exists. The client/homeowner is the party who commissions the work, not a role with a training or qualification route. (6 rows uncovered.)
+
+================================================================================
+COVERAGE — ALL 51 ROLES
+================================================================================
+1. Interior Designer — COVERED (CIDQ NCIDQ; CIDA; BIID)
+2. Architect — COVERED (Prospects UK route; ARB/RIBA)
+3. Civil Engineer — COVERED (ICE)
+4. Structural Engineer — COVERED (IStructE)
+5. Electrical Engineer — COVERED (CIBSE)
+6. Lighting Designer — COVERED (IALD CLD)
+7. Landscape Designer — COVERED (SGLD)
+8. Contractor — COVERED (CIOB MCIOB)
+9. Carpenter — COVERED (CITB; City & Guilds)
+10. Painter — COVERED (CITB; City & Guilds)
+11. Stylist — COVERED (West Dean/KLC Certificate in Residential Interior Design, part-time)
+12. Stager — COVERED (RESA)
+13. Mechanical / HVAC Engineer — COVERED (CIBSE)
+14. Plumbing Engineer — COVERED (CIBSE)
+15. Fire Engineer / Fire Safety Consultant — COVERED (IFE Level 4 Diploma)
+16. Building Surveyor — COVERED (RICS chartered surveyor — UNCONFIRMED, fetcher 429, re-check live)
+17. Quantity Surveyor / Cost Consultant — COVERED (RICS chartered surveyor — UNCONFIRMED, fetcher 429, re-check live)
+18. Project Manager — COVERED (APM PMQ — UNCONFIRMED, fetcher 429, re-check live; no teaching points confirmed in this pass)
+19. Joiner — COVERED (CITB; City & Guilds)
+20. Plasterer — COVERED (CITB; City & Guilds)
+21. Tiler — COVERED (CITB; City & Guilds)
+22. Electrician — COVERED (elec-mate NICEIC guide — third-party guide, not NICEIC official)
+23. Plumber — COVERED (CIPHE)
+24. Glazier — NO RESOURCE FOUND
+25. Decorator — COVERED (CITB; City & Guilds)
+26. Upholsterer — COVERED (AMUSF, Oxford School of Upholstery)
+27. Curtain Maker — COVERED (AMUSF, Oxford School of Upholstery)
+28. Kitchen Designer — COVERED (NKBA)
+29. Bathroom Designer — COVERED (NKBA)
+30. Garden Designer — COVERED (SGLD)
+31. Arborist / Horticulturist — COVERED (Arboricultural Association)
+32. Art Consultant — COVERED (Sotheby's Institute Art Advising)
+33. Acoustic Consultant — COVERED (IOA; LSBU IOA Diploma — UNCONFIRMED, fetcher 429, re-check live)
+34. Sustainability Consultant — COVERED (BRE Academy BREEAM AP)
+35. Accessibility Consultant — COVERED (NRAC; RICS Access Consultant Certification)
+36. Building Control / Planning Officer — COVERED (LABC)
+37. Client / Homeowner — NO RESOURCE FOUND (not a profession; no qualification exists)
+38. Architectural Technologist — COVERED (CIAT)
+39. Planning Consultant — COVERED (RTPI Associate APC)
+40. Party Wall Surveyor — COVERED (FPWS; RICS is the chartered route)
+41. Principal Designer (CDM / Building Safety Act) — COVERED (APS 3-day course)
+42. Contract Administrator / Employer's Agent — COVERED (RICS chartered surveyor — UNCONFIRMED, fetcher 429, re-check live)
+43. Site Manager / Contracts Manager — COVERED (CIOB MCIOB)
+44. Clerk of Works — COVERED (ICWCI)
+45. Landscape Architect — COVERED (Landscape Institute Pathway to Chartership)
+46. Geotechnical Engineer — COVERED (ICE)
+47. Façade Engineer — COVERED (CIBSE/SFE)
+48. RIBA Plan of Work — COVERED (RIBA Plan of Work)
+49. Team Coordination — COVERED (RIBA Plan of Work — Design Responsibility Matrix)
+50. Contracts / Procurement — COVERED (Pinsent Masons JCT guide)
+51. Sign-off / Handover — COVERED (RIBA Plan of Work — stages 6/7, handover and use)
+
+TOTALS: Roles covered 49 / 51. Roles with no resource: 2 (Glazier; Client / Homeowner). Rows covered 293 / 305 (305 − 12 uncovered rows: Glazier 6 + Client / Homeowner 6).
+
+================================================================================
+ALL LINKS (one per line)
+================================================================================
+https://www.cidq.org/for-exam-candidates/about-the-exams/
+https://cida.org/program-accreditation-history
+https://biid.org.uk/become-member/biid-registered-interior-designer
+https://www.prospects.ac.uk/jobs-and-work-experience/job-sectors/property-and-construction/how-to-become-an-architect/
+https://www.designingbuildings.co.uk/wiki/Pathways_to_qualification_with_the_Chartered_Institute_of_Architectural_Technologists_(CIAT)
+http://edisonreport.com/files/4914/3059/5637/CLD_Brochure.pdf
+https://nkba.org/certifications/
+https://www.ice.org.uk/your-career/how-to-become-a-professionally-qualified-engineer
+https://www.istructe.org/membership/how-do-i-become-chartered/
+https://www.cibse.org/membership-registration/membership-faqs/
+https://www.cibse.org/get-involved/societies/society-of-facade-engineering-sfe/join-sfe
+https://www.ife.org.uk/Portals/0/Education/2026%20Syllabus/IFE%20Level%204%20Diploma%20in%20Fire%20Science%20and%20Fire%20Safety.pdf?ver=XibMw2X7ZFrz-_g7SnWkkA%3d%3d
+https://www.ioa.org.uk/student-training-career
+https://www.lsbu.ac.uk/study/course-finder/acoustics-diploma
+https://www.rics.org/surveyor-careers/how-to-become-a-surveyor/chartered-surveyor
+https://www.apm.org.uk/qualifications-and-training/project-management-qualification/
+https://old.landscapeinstitute.org/support-article/1-introducing-the-pathway-to-chartership/
+https://sgld.org.uk/join-us/pre-registered-membership/
+http://www.rtpi.org.uk/a-apc
+https://www.ciob.org/membership/mciob
+https://www.architecture.com/knowledge-and-resources/resources-landing-page/riba-plan-of-work
+https://www.pinsentmasons.com/en-gb/out-law/guides/standard-form-contracts-jct
+https://www.citb.co.uk/delivering-training/standards-setting-body/apprenticeship-standards-and-frameworks
+https://www.cityandguilds.com/-/media/cityandguilds-site/documents/what-we-offer/our-sectors/building-futures-through-skills-construction-guide-pdf.pdf
+https://www.elec-mate.com/guides/niceic-registration
+https://www.ciphe.org.uk/news-and-advice/blog-articles/gcse-results-day-a-career-in-plumbing/
+https://bre.ac/course/breeam-advisory-professional/
+https://www.nrac.org.uk/why-nrac
+https://www.trees.org.uk/Careers/Progress-your-Career
+https://www.aps.org.uk/membership/accredited-courses/principal-designer-and-design-risk-management-3-day
+https://oxfordschoolofupholstery.com/courses/amusf-course/
+https://realestatestagingassociation.com/content.aspx?page_id=22&club_id=304550&module_id=235700
+https://sothebysinstitute.com/courses/5-day-intensive/london-art-advising/
+https://www.westdean.ac.uk/degrees-and-diplomas/certificate-residential-interior-design-pt
+https://www.icwci.org/attachments/download.asp?file=263&type=pdf
+https://fpws.org.uk/seminarsold/
+https://buildingcontrolcareersjobs.co.uk/sites/default/files/2021-11/Careers%20leaflet%20-%20Sep%2021%20-%20Digital.pdf
+https://www.rics.org/surveyor-careers/career-development/accreditations/access-consultant-certification
+
+END OF FILE

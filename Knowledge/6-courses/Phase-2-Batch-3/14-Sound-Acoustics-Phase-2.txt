@@ -1,0 +1,320 @@
+14 Sound & Acoustics — PHASE 2 (Batch 3) — Design for You — Prompt 6
+Date: 2026-12-03
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 14. Sound & Acoustics"
+Skill count check: EXACTLY 41 skills verified in the map (grep count of "Sound & Acoustics →" rows under section 14 = 41). No discrepancy.
+Scope: Category 14 ONLY. Batch 3 only. No other category, no Batch 1/2/4, no Phase 3. No Meta AI used. File 05 is DEAD and was NOT used as a source list.
+Research question per subcategory/skill group: "Find the best real, legal, official courses / papers / books for [Sound & Acoustics - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+Sources used: official course providers, publisher open access, PubMed Central, university repositories (UCL Discovery), trade/professional press. No Sci-Hub, LibGen, z-library, torrents, pirated PDFs.
+
+IMPORTANT — LINK-CHECK LIMIT (read before using this file):
+The browser text fetcher was rate-limited (HTTP 429) during this task. 7 of the 14 links below were verified FOUND by direct fetch. The other 7 are marked UNCONFIRMED — blocked to the fetcher, NOT dead — and were NOT re-tried, per instruction. For those 7, the "What it teaches" bullets are taken ONLY from the provider's own page text as returned in web-search results (search-index excerpts of the provider page); nothing was invented. Prices and levels for those 7 are likewise only as shown in the retrieved search text. A live-browser re-check of the 7 UNCONFIRMED links is recommended before the agent relies on them (same as the Batch 1 live-browser pass). Do NOT treat UNCONFIRMED as dead and do NOT replace any link with a guessed link.
+Caveats also flagged inside entries: LSIB certificates state on their own pages that they are "not accredited by a recognised awarding body"; where a retrieved excerpt did not name a metric explicitly (e.g. flanking, STI), that is stated in the entry rather than claimed.
+
+Subcategories in the map (13): Indoor soundscape comfort; Noise / neighbours / privacy; Noise sensitivity; Positive sound / pleasant sound vs silence; Acoustics by activity; Sound insulation; Reverberation / absorption; Soundscape design / noise control; Noise, neighbours & privacy; Sound by activity; Sound systems, music & masking; Sound, sleep & health. (Plus Prompt 4-kept rows 16.1–16.5 inside those subcategories.)
+
+================================================================================
+RESOURCES (each listed once, in full format; "Covers these Phase 1 skills" lists every skill it serves)
+================================================================================
+
+Course / Paper / Book Name: Building Acoustics and Noise Control (Udemy)
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/building-acoustics-and-noise-control/
+Price: Price not listed on page (no price shown in retrieved text)
+Level: Beginner (described on the course page as "entry level acoustics knowledge")
+Link check (text fetcher): UNCONFIRMED — direct fetch blocked by browser-service rate limiting (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: STC / Rw — airborne sound insulation; IIC / Ln,w — impact sound insulation; Flanking, seals, doors and windows; RT60 reverberation time; NRC and absorption coefficients; Acoustics for work vs relax vs sleep; Acoustics for conversation and gathering; Traffic & building services noise; Sound insulation basics — see also Cluster B/C; Noise / neighbours / privacy [Prompt 4 kept: 16.2]
+What it teaches (5 bullets, from the resource's own page/text only):
+- Aimed at anyone considering entering the acoustic consultancy profession, including university students and engineering and architectural professionals looking for a career change, plus construction industry contractors.
+- Provides the fundamental knowledge to understand the key design aspects of building acoustics and noise control, at entry level; by the end, students with an undergraduate degree in engineering, science or architecture (or mature-age building/construction experience) have enough background to qualify for entry level acoustic consultant jobs.
+- Topics covered include acoustic fundamentals, sound outdoors, room acoustics, sound insulation, impact noise, and acoustics for sustainable design.
+- Acoustic fundamentals section covers what sound is, decibel arithmetic, describing sound sources, acoustic properties of materials, and sound absorption in more detail.
+- Room acoustics section covers sound propagation in rooms, types of surfaces, reverberation time calculations, reverberant sound level calculations, room acoustic modelling, 3D modelling software, and auralisations including a Beijing Watercube example; example spreadsheet calculations and sound demonstrations (auralisations) are provided, with spreadsheets as separate downloads.
+What our agent must learn from it: The technical core of building acoustics in one place — how sound is measured, how rooms reverberate, and how walls and floors block airborne and impact sound. This is the agent's foundation for every insulation, reverberation and room-suitability question; note the flanking/seals content sits inside its sound-insulation teaching and was not named separately in the retrieved excerpt, so verify that detail on the course page before quizzing it.
+
+Course / Paper / Book Name: Professional Certificate in Room Acoustics (London School of International Business, LSIB)
+Type: Course
+Platform / Publisher: London School of International Business (level5.lsib.co.uk)
+Link: https://level5.lsib.co.uk/2022/course-details.aspx?id=196592&CourseTitle=Professional+Certificate+in+Room+Acoustics&Subject=&Award=
+Price: Paid — £140 (1-month fast-track mode) / £90 (2-month standard mode), as listed
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — direct fetch blocked by browser-service rate limiting (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: RT60 reverberation time; NRC and absorption coefficients; Acoustic materials — panels, textiles, wool, cork
+What it teaches (5 bullets, from the resource's own page/text only):
+- Designed for architects, engineers, and audio professionals, covering acoustic treatment, sound absorption, and noise reduction techniques, including use of software for acoustic modeling and simulations.
+- Introduction to room acoustics and psychoacoustics, and the principles of reverberation, diffraction, and interference.
+- Sound absorption, reflection, and diffusion: materials and techniques; room modes and standing waves: measurement and control.
+- Reverberation time: calculation, measurement, and target values; sound insulation and noise control in rooms.
+- Architectural acoustics design principles for different room types; room acoustic simulation software and modeling; practical measurement techniques including sound level meters and analysis software; case studies in room acoustic design and problem solving; professional practice and standards in room acoustics.
+What our agent must learn from it: How to calculate, measure and target reverberation time, and how absorption, reflection and diffusion materials behave in a real room — the practical side of taming echo with panels, textiles and other soft materials. Note the provider page states this certificate "is not accredited by a recognised awarding body", so the agent must not present it as an accredited qualification.
+
+Course / Paper / Book Name: Global Certificate Course in Architectural Acoustics (London School of International Business, LSIB)
+Type: Course
+Platform / Publisher: London School of International Business (othm.lsib.co.uk)
+Link: https://othm.lsib.co.uk/2022/course-details.aspx?id=3396&CourseTitle=Global+Certificate+Course+in+Architectural+Acoustics&Subject=&Award=
+Price: Paid — £140 (1-month fast-track mode) / £90 (2-month standard mode), as listed
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — direct fetch blocked by browser-service rate limiting (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: STC / Rw — airborne sound insulation; Flanking, seals, doors and windows; RT60 reverberation time; Sound insulation basics — see also Cluster B/C
+What it teaches (5 bullets, from the resource's own page/text only):
+- Comprehensive understanding of sound within built environments, covering room acoustics, sound insulation, noise control, and building codes.
+- Sound propagation and absorption: principles and materials; room acoustics: reverberation time and sound diffusion.
+- Noise control in buildings: strategies and techniques, including sound insulation.
+- Building codes and standards for acoustics; architectural design for acoustics through case studies and best practices.
+- Sound system design and electroacoustics; measurement techniques in architectural acoustics; environmental noise and its impact on buildings.
+What our agent must learn from it: The whole-building view — how insulation, reverberation, codes and environmental noise fit together in architectural acoustics, so the agent can explain why a wall build-up, a room shape and a noise source must be decided together, not separately. Note the provider page states this certificate "is not accredited by a recognised awarding body".
+
+Course / Paper / Book Name: Masterclass Certificate in Acoustic Design for Learning Spaces (London School of International Business, LSIB)
+Type: Course
+Platform / Publisher: London School of International Business (level5.lsib.co.uk)
+Link: https://level5.lsib.co.uk/2022/course-details.aspx?id=182317&CourseTitle=Masterclass+Certificate+in+Acoustic+Design+for+Learning+Spaces&Subject=&Award=
+Price: Paid — £140 (1-month fast-track mode) / £90 (2-month standard mode), as listed
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched; course overview, content list, fees and awarding-body note all read on the provider page.
+Covers these Phase 1 skills: Acoustics for work vs relax vs sleep; Acoustics for conversation and gathering; Background noise — NC/NR curves and STI speech intelligibility; RT60 reverberation time; NRC and absorption coefficients; Acoustic materials — panels, textiles, wool, cork
+What it teaches (5 bullets, from the resource's own page/text only):
+- Equips educators, architects, and acousticians with the skills to design optimal learning environments; learn to control noise levels and reverberation, and understand the impact of acoustics on speech intelligibility and student concentration.
+- Classroom acoustics, including sound absorption, diffusion, and isolation techniques, plus practical knowledge of building codes and regulations related to acoustics.
+- Noise control strategies and techniques for improved speech intelligibility; architectural acoustics design principles for optimal learning spaces.
+- Acoustic materials and their applications in educational settings (soundproofing, absorption); measurement and analysis of room acoustics (reverberation time, RT60).
+- Designing for inclusive acoustics: addressing the needs of diverse learners; case studies of successful acoustic designs in schools and universities; acoustic design software and simulation tools.
+What our agent must learn from it: Speech intelligibility is the practical test of a room's acoustics — moderate reverberation plus low background noise so speech stays clear without shouting — and that the same principles (absorption, isolation, RT60 control) apply to home conversation, gathering and work spaces, not only classrooms. Note the provider page states this certificate "is not accredited by a recognised awarding body", and its NC/NR/STI content is taught as noise criteria and speech intelligibility rather than by naming the STI scale in the retrieved text, so do not quiz STI values from this course alone.
+
+Course / Paper / Book Name: IOA Diploma in Acoustics and Noise Control (London South Bank University, LSBU)
+Type: Course
+Platform / Publisher: London South Bank University (IOA-accredited centre)
+Link: https://www.lsbu.ac.uk/study/course-finder/acoustics-diploma
+Price: Paid — UK fee £6,800; International fee £9,472.22, for entry 2026/27, as listed
+Level: Advanced (described on the page as postgraduate level)
+Link check (text fetcher): UNCONFIRMED — direct fetch blocked by browser-service rate limiting (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: STC / Rw — airborne sound insulation; IIC / Ln,w — impact sound insulation; Flanking, seals, doors and windows; RT60 reverberation time; Background noise — NC/NR curves and STI speech intelligibility
+What it teaches (5 bullets, from the resource's own page/text only):
+- The IOA Diploma in Acoustics and Noise Control is widely recognised as the educational qualification of choice for professional practitioners in acoustics, noise and vibration, taught since 1975.
+- Provides sufficient specialist academic training to satisfy the educational requirements for membership of the Institute of Acoustics (IOA).
+- Five modules available at LSBU: General Principles of Acoustics (GPA), Laboratory, Building Acoustics, Noise and Vibration Control, and Project.
+- Taught in person at LSBU's Southwark campus through lectures, tutorials, practical laboratory sessions, and supported self-study; LSBU houses the only centre for study in the South-East with full-size reverberant and anechoic chambers and a well-equipped laboratory.
+- Part-time, 1 year, starting September; successful completion exempts students from five out of eight modules of the LSBU MSc Environmental and Architectural Acoustics; standard entry is a 2:2 degree or equivalent experience in a science or branch of engineering, or a cognate discipline such as construction, sonic arts or environmental health.
+What our agent must learn from it: The professional-standard depth behind the ratings the agent quotes — STC/Rw, impact ratings, background-noise criteria and reverberation — taught with laboratory measurement, so the agent treats those numbers as measured test results, not opinions. This is the advanced reference for the category, not a beginner course; a homeowner-facing agent needs only its concepts, not the diploma itself.
+
+Course / Paper / Book Name: Institute of Acoustics Diploma in Acoustics and Noise Control (University of Derby)
+Type: Course
+Platform / Publisher: University of Derby (IOA-accredited centre)
+Link: https://www.derby.ac.uk/short-courses-cpd/engineering/acoustics-and-noise-control-ioa-diploma/
+Price: Paid — £4,980 for the full course, academic year 2026/2027, as listed
+Level: Advanced (entry requires an undergraduate degree, diploma, or higher national diploma in a science or related discipline)
+Link check (text fetcher): UNCONFIRMED — direct fetch blocked by browser-service rate limiting (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: STC / Rw — airborne sound insulation; IIC / Ln,w — impact sound insulation; RT60 reverberation time; Background noise — NC/NR curves and STI speech intelligibility
+What it teaches (5 bullets, from the resource's own page/text only):
+- Practical and inspiring accredited course; the IOA Diploma is a sought-after, accredited qualification which can lead to Associate Membership of the IOA, the UK's leading professional body in acoustics.
+- Students choose specialist modules to reflect their role, including Building Acoustics, Environmental Noise: Prediction, Measurement and Control, Regulation and Assessment of Noise, and Noise and Vibration Control Engineering, plus an individual research study.
+- The Building Acoustics module considers the acoustical parameters that define the sound quality in a space, and reviews case studies including theatres and teaching spaces.
+- Part-time course delivered on campus at Derby (the only IOA Diploma centre in the Midlands, around 20 students per year, studying on a Wednesday), commencing in September with modules running until June the following year.
+- Includes site visits to major transport and building infrastructure, e.g. HS2 and The Building Test Centre; the Diploma can put students on the fast track to a masters degree.
+What our agent must learn from it: Same professional core as the LSBU diploma (building acoustics parameters that define sound quality in a space, environmental noise, regulation and assessment) at a lower listed fee — the agent should know the IOA Diploma is one national qualification delivered through several accredited centres, not a different qualification per university.
+
+Course / Paper / Book Name: Indoor soundscape assessment: A principal components model of acoustic perception in residential buildings (Torresin et al., 2020, Building and Environment 182, 107152)
+Type: Paper
+Platform / Publisher: Elsevier, Building and Environment (open access, CC BY-NC-ND); DOI 10.1016/j.buildenv.2020.107152
+Link: https://doi.org/10.1016/j.buildenv.2020.107152
+Price: Free (open access article under the CC BY-NC-ND license, as stated on the paper)
+Level: Advanced (academic research paper)
+Link check (text fetcher): UNCONFIRMED — direct DOI fetch returned no extractable content ("page not found" in the fetcher); the DOI itself is NOT proven dead and was not re-tried. Teaching points below are from the paper text returned in search results only.
+Covers these Phase 1 skills: Indoor soundscape comfort at home; Positive and pleasant sound — nature, water, music; Silence vs background sound preference; Soundscape design — wanted sound by design; Indoor soundscape comfort [Prompt 4 kept: 16.1]; Wanted vs unwanted sound; Perceived control & privacy in sound; Positive sound / pleasant sound vs silence [Prompt 4 kept: 16.4]; Natural sounds as positive sound; Silence as restorative & quiet rooms
+What it teaches (5 bullets, from the resource's own page/text only):
+- A laboratory listening test in a mock-up living room with a window sight was used to develop an indoor soundscape model for residential buildings, because outdoor soundscape models had not been validated indoors.
+- Principal component analysis extracted Comfort, Content, and Familiarity as the main perceptual dimensions, explaining respectively 58%, 25% and 7% of the total variance.
+- Comfort, Content, and Familiarity were found to be better predicted respectively by loudness N10, level variability LA10-LA90, and sharpness S; accounting for sound categories improved the predictions, pointing at the importance of the semantic meaning of sounds in indoor soundscape assessment.
+- A measurement system is proposed based on a 2-D space defined by two orthogonal axes, Comfort and Content, and two additional axes, Engagement and Privacy–Control, rotated 45 degrees on the same plane.
+- The model indicates the perceptual constructs to be measured (e.g. in post-occupancy evaluations), the attribute scales to be employed, and actions to improve indoor soundscape quality, providing a reference for both research and practice.
+What our agent must learn from it: Indoor comfort is not a decibel number — it is Comfort, Content and Familiarity, and the same loudness can feel good or bad depending on what the sound means (wanted nature/music vs unwanted noise) and whether the person feels private and in control. This paper is the scientific basis for asking about wanted vs unwanted sound and about control/privacy instead of assuming silence is always best. Caveat: the "silence as restorative" skill is covered here only through the model's low-Content / high-Comfort quadrant, not by a direct statement about silence in the retrieved text.
+
+Course / Paper / Book Name: Measuring, representing and analysing indoor soundscapes: A data collection campaign in residential buildings with natural and mechanical ventilation in England (Torresin et al., 2023, Building and Environment 243, 110726)
+Type: Paper
+Platform / Publisher: Elsevier, Building and Environment (open access, CC BY-NC-ND); UCL Discovery repository
+Link: https://discovery.ucl.ac.uk/id/eprint/10175748/
+Price: Free (open access article under the CC BY-NC-ND license; "An open access version is available from UCL Discovery")
+Level: Advanced (academic research paper)
+Link check (text fetcher): FOUND — UCL Discovery page fetched; title, authors, abstract, open-access status and DOI all read on the repository page.
+Covers these Phase 1 skills: Indoor soundscape comfort at home; Soundscape by room — living, bedroom, work; Neighbour noise and sound privacy; Noise sensitivity by person and activity; Noise sensitivity [Prompt 4 kept: 16.3]; Noise sensitivity by activity — work, rest, sleep; Acoustics for work vs relax vs sleep; Indoor vs outdoor sound through windows; Perceived control & privacy in sound; Noise / neighbours / privacy [Prompt 4 kept: 16.2]; Traffic & building services noise; Soundscape design — wanted sound by design; Acoustics by activity — work vs relax vs sleep [Prompt 4 kept: 16.5]; Sound, stress & wellbeing at home
+What it teaches (5 bullets, from the resource's own page/text only):
+- A model for the assessment of perceived affective quality of indoor residential soundscapes was applied in a field survey in 61 dwellings in England, with parallel questionnaire and monaural/binaural acoustic measurements.
+- Objectives included characterising soundscape appropriateness for home working and relaxation, testing differences by ventilation strategy, and identifying factors predicting indoor soundscapes.
+- Soundscapes appropriate for work and relaxation are characterised by high comfort and low content — perceived as private and under control.
+- Indoor soundscapes are strongly related to the perception of traffic noise, window opening, and sound pressure level, especially the energy content of interference in speech perception through the Speech Interference Level parameter (SIL); a threshold value of 32.7 dB for SIL was identified at which a neutral comfort is attained.
+- Psychoacoustics (sharpness), contextual and building-related factors (ownership status and floor level) and cross-modal effects from other sensory modalities (perceived air quality and air temperature) also have an impact; dwellings with natural ventilation (N = 34) were surveyed with windows open, mechanical ventilation (N = 27) with windows closed and the system in operation.
+What our agent must learn from it: In real homes, comfort depends on traffic noise, whether windows are open, and speech interference — not on silence alone — and a soundscape that feels private and under control suits both work and relaxation. The agent must ask about activity (work vs relax vs sleep) and about window/ventilation trade-offs, because open windows bring wanted outdoor sound and unwanted traffic together. Caveats: this paper's evidence is on traffic, windows and speech interference rather than neighbour noise specifically, so for neighbour-noise questions it supports the privacy/control framing, not a neighbour-noise dose finding; and the noise-sensitivity skills are covered here only through person- and activity-dependent comfort, as no dedicated noise-sensitivity-scale resource was found.
+
+Course / Paper / Book Name: Environmental Noise and Effects on Sleep: An Update to the WHO Systematic Review and Meta-Analysis (Smith, Cordoza & Basner, 2022, Environmental Health Perspectives)
+Type: Paper
+Platform / Publisher: Environmental Health Perspectives (open access, via PubMed Central, PMCID PMC9272916)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9272916/
+Price: Free (open-access journal; all content public domain unless otherwise noted)
+Level: Advanced (systematic review and meta-analysis)
+Link check (text fetcher): FOUND — full PMC article fetched; abstract, methods, results and discussion all read.
+Covers these Phase 1 skills: Acoustics for work vs relax vs sleep; Traffic & building services noise; Acoustics by activity — work vs relax vs sleep [Prompt 4 kept: 16.5]; Sound, stress & wellbeing at home
+What it teaches (5 bullets, from the resource's own page/text only):
+- Updates the WHO evidence review on the effects of environmental noise on sleep, adding 11 studies (106,882 responses) to the 25 studies (64,090 responses) from the original WHO analysis, covering studies published up to 2021.
+- When sleep disturbance questions specifically mentioned noise as the source, there was moderate quality evidence for the probability of being highly sleep disturbed per 10-dB increase in average nighttime outdoor noise level: aircraft odds ratio 2.18, road 2.52, railway 2.97.
+- The WHO 2018 guidelines' recommended target nighttime noise levels were 45 dB Lnight for road traffic, 44 dB for rail traffic, and 40 dB for air traffic, and the updated findings do not suggest these recommendations need revisiting.
+- Nighttime noise can fragment sleep structure by inducing awakenings and shifts to lighter, less restorative sleep, and these effects do not seem to habituate fully; experimental studies found adverse effects of nocturnal aircraft noise on endothelial function, oxidative stress and inflammation.
+- Chronic short or interrupted sleep is associated with negative health outcomes including obesity, diabetes, hypertension, cardiovascular disease, all-cause mortality, and poorer cognitive function; in 2011 the WHO attributed the majority of the European disease burden from environmental noise to noise-induced sleep disturbance.
+What our agent must learn from it: Night noise harms sleep and health at levels far below "loud" — the WHO night limits are 40–45 dB outside — so the agent must treat bedroom quiet as a health matter, not a luxury, and must never confuse these outdoor traffic limits with a safe-volume guide for sleep sounds played in the room (that guide was not found — see NO RESOURCE FOUND list).
+
+Course / Paper / Book Name: The neurophysiological approach to misophonia: Theory and treatment (Jastreboff & Jastreboff, 2023, Frontiers in Neuroscience 17:895574)
+Type: Paper
+Platform / Publisher: Frontiers in Neuroscience (open access, CC BY), via PubMed Central, PMCID PMC10076672
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10076672/
+Price: Free (open-access article under the Creative Commons Attribution License)
+Level: Advanced (academic research paper)
+Link check (text fetcher): FOUND — full PMC article fetched; abstract, introduction and trigger table all read.
+Covers these Phase 1 skills: Heightened sensitivity, misophonia & tinnitus — clinical, ask don't diagnose; Natural sounds as positive sound
+What it teaches (5 bullets, from the resource's own page/text only):
+- Misophonia was coined in 2001 for abnormally strong negative reactions to patterns of sound specific to a given patient; in the majority of patients the physical characteristics of bothersome sounds were secondary, and patients could tolerate other sounds louder than the ones bothering them.
+- The dominant feature determining the presence and strength of negative reactions is specific to a given patient's patterns and meaning of bothersome sounds, and reactions frequently depend on the situation and by whom the sound is produced.
+- Physiological and emotional reactions to bothersome sounds are very similar (even identical) for hyperacusis and misophonia, so reactions cannot be used to diagnose and differentiate them; hyperacusis is driven by loudness, misophonia by pattern and meaning.
+- The proposed mechanism is subconscious conditioned reflexes linking the auditory system with the limbic and sympathetic parts of the autonomic nervous system; the auditory pathways work the same in people with and without misophonia.
+- Treatment based on the model (specific counseling and sound therapy, a tinnitus retraining therapy approach modified for misophonia) has been used for over 20 years with a published success rate of 83%.
+What our agent must learn from it: Misophonia, tinnitus and hyperacusis are clinical matters — the agent must ask about needs and never diagnose or promise a cure — and the key insight is that the meaning and pattern of a sound, not its loudness, drives the reaction. Also from this paper's trigger table: sounds of nature such as bird songs, running water, wind and rain are rarely reported as negative, which supports natural sounds as the most consistently positive indoor sounds.
+
+Course / Paper / Book Name: Decreased Sound Tolerance in Tinnitus Patients (Raj-Koziak et al., 2021, Life 11(2):87)
+Type: Paper
+Platform / Publisher: MDPI Life (open access, CC BY), via PubMed Central, PMCID PMC7911028
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7911028/
+Price: Free (open-access article under the Creative Commons Attribution License)
+Level: Advanced (academic research paper)
+Link check (text fetcher): FOUND — full PMC article fetched; abstract, introduction, methods and results all read.
+Covers these Phase 1 skills: Heightened sensitivity, misophonia & tinnitus — clinical, ask don't diagnose
+What it teaches (5 bullets, from the resource's own page/text only):
+- In 74 patients with tinnitus and decreased sound tolerance, the majority (69%) reported that noise aggravated their tinnitus; the correlation between tinnitus and hyperacusis was statistically significant and positive (r = 0.44), while there was no correlation between misophonia and hyperacusis, or between misophonia and tinnitus.
+- Hyperacusis is an intolerance to sounds of low to moderate intensity not considered loud by most people, driven primarily by the physical character of the sound, with the sound's meaning and context irrelevant; Tyler's distinction separates loudness, annoyance, fear, and pain hyperacusis.
+- Misophonia is characterised by emotional reactions such as anger and irritability to specific sounds, commonly human-produced sounds (munching, chewing, sniffing, audible breathing, whistling) and repetitive sounds, with reactions that are context-specific.
+- Diagnosis uses detailed interviews identifying evoking and well-tolerated sounds, uncomfortable loudness level (ULL) measurement (typically 60–80 dB HL in hyperacusis), and the Hyperacusis Questionnaire; there is no standard for how to diagnose decreased sound tolerance.
+- The authors conclude that for tinnitus patients the more significant problem was hyperacusis rather than misophonia, and that diagnosis and treatment of decreased sound tolerance should take into account not only audiological but also psychological problems.
+What our agent must learn from it: How to tell the three apart in plain language — hyperacusis is about loudness, misophonia is about specific meaningful sounds (often eating/breathing), tinnitus is sound with no external source — and that all three are clinical, so the agent asks about needs and refers on rather than diagnosing. The paper also grounds the Phase 1 rule that sensitivity must be asked about, not assumed.
+
+Course / Paper / Book Name: Tuning into sound masking technology (Moeller, 2015, The Construction Specifier)
+Type: Paper (trade/professional article)
+Platform / Publisher: The Construction Specifier (CSI)
+Link: https://www.constructionspecifier.com/tuning-into-sound-masking-technology/
+Price: Free (article on the publisher's site)
+Level: Level not stated (professional trade article)
+Link check (text fetcher): FOUND — full article fetched; masking principle, white/pink noise sections and tuning section all read.
+Covers these Phase 1 skills: Speech privacy between rooms; Sound masking vs soundproofing — masking does NOT remove sound; White / pink / brown noise — type & use
+What it teaches (5 bullets, from the resource's own page/text only):
+- Sound masking distributes an engineered background sound throughout a facility, raising its ambient level in a controlled fashion; noises below the new engineered level are covered up, while the impact of those still above is lessened because the change between baseline and peak volumes is smaller.
+- Conversations are either entirely masked or their intelligibility is reduced, improving speech privacy and decreasing disruptions to occupants' concentration; masking is used in commercial offices and, more recently, patient rooms in hospitals.
+- White noise is a random broadband sound spanning the audible range of 20 to 20,000 Hz, equal in volume at each frequency, described by most people as static with an uncomfortable hissing quality; early masking systems using white noise generators were typically turned down or shut off soon after installation.
+- Pink noise is also a random broadband sound, but volume decreases at 3 dB per octave as frequency increases, so it is constant in volume per octave, less hissy than white noise, with relatively louder low frequencies giving it a rumbling, waterfall-like quality.
+- Modern masking systems do not emit white or pink noise, or any other colour (e.g. brown, blue, or violet); a masking spectrum ("curve") is engineered, typically from at least 100 to 5,000 Hz, and must be tuned for the particular environment by a qualified technician using a sound level meter at ear height after ceilings and furnishings are in place.
+What our agent must learn from it: Masking adds sound to make interruptions less distinct — it does NOT remove sound or soundproof a room — and white, pink and brown noise are different spectra with different characters, none of which is what a modern masking system actually emits. This is the agent's source for correcting the common "white noise = soundproofing" mistake.
+
+Course / Paper / Book Name: Sound Masking: Techniques & Acoustic Design (StudySmarter)
+Type: Course (free online study guide / explainer)
+Platform / Publisher: StudySmarter (studysmarter.co.uk)
+Link: https://www.studysmarter.co.uk/explanations/architecture/interior-design-in-architecture/sound-masking/
+Price: Free (page content freely readable; sign-up prompts appear for flashcards)
+Level: Level not stated (introductory study guide for students)
+Link check (text fetcher): FOUND — full page fetched; techniques, importance, applications, masking-vs-absorption and benefits sections all read.
+Covers these Phase 1 skills: Speech privacy between rooms; Sound masking vs soundproofing — masking does NOT remove sound; White / pink / brown noise — type & use; Sound insulation basics — see also Cluster B/C
+What it teaches (5 bullets, from the resource's own page/text only):
+- Sound masking is the practice of adding background sound to reduce noise interference and enhance privacy within a space; white noise systems introduce a consistent, unobtrusive sound, while pink noise devices have a balanced frequency spectrum for nuanced noise reduction.
+- Sound panels are strategically placed to absorb sound and reduce reverberation; carpets and special flooring materials can diminish echo and sound transmission between floors; cubicle walls with built-in masking reduce speech intelligibility and increase privacy.
+- Benefits stated are increased focus (fewer audio distractions), privacy protection (conversations not overheard), stress reduction, and enhanced speech intelligibility where communication is critical.
+- Architectural acoustics design principles are absorption (materials like acoustic panels and carpets), diffusion (dispersing sound waves evenly), blocking (barriers preventing noise travelling between rooms), and masking (creating background noise).
+- Sound masking vs sound absorption: masking adds background sound to make undesired noise less noticeable, while absorption uses materials to soak up sound, reducing echoes and reverberation; both aim at a pleasant acoustic environment, they can be used in tandem, and the page's example pairs masking systems with sound-absorbing wall panels in a large open-plan office.
+What our agent must learn from it: The four-part toolkit — absorb, diffuse, block, mask — and the sharp line between masking (adds sound) and absorption (removes sound energy), so the agent never tells a homeowner that acoustic panels "soundproof" a wall or that a white-noise machine "removes" neighbour noise.
+
+Course / Paper / Book Name: Building Acoustics and Noise Control Training Course (CoreConcept Training Center)
+Type: Course
+Platform / Publisher: CoreConcept Training Center (en.coreconcept.sa)
+Link: https://en.coreconcept.sa/course/building-acoustics-and-noise-control-training-course
+Price: Paid — 19,500 SAR (approx. $5,200) to 23,500 SAR (approx. $6,250) per participant, depending on city, as listed
+Level: Level not stated (professional 1-week training for architectural, building services and facility teams)
+Link check (text fetcher): UNCONFIRMED — direct fetch not completed (browser-service rate limiting, HTTP 429, during this task); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: STC / Rw — airborne sound insulation; IIC / Ln,w — impact sound insulation; RT60 reverberation time; Background noise — NC/NR curves and STI speech intelligibility; Traffic & building services noise
+What it teaches (5 bullets, from the resource's own page/text only):
+- One-week course for architectural, building services and facility teams covering sound insulation, reverberation and HVAC noise, ending with an Acoustic Design Brief and Noise Control Plan for a case building.
+- Set noise criteria and reverberation targets for each room type using NC, NR and RC curves and occupant activity.
+- Select wall, floor and ceiling build-ups that meet airborne and impact sound insulation targets and control flanking paths; Day 2 covers the ISO 717-1 weighted sound reduction index rating method, STC and OITC ratings, the mass law, decoupling and cavity absorption in wall design.
+- Predict reverberation time with the Sabine and Eyring formulas and choose absorptive finishes rated to ISO 11654; floating floors and resilient ceilings for impact sound isolation are covered on Day 3.
+- Day 4 covers HVAC noise, environmental noise intrusion and acoustic testing, including ISO 16283 field measurement of airborne and impact insulation and ISO 3382 reverberation measurement and pre-completion test failures.
+What our agent must learn from it: The explicit NC/NR/RC noise-criteria method — set a target curve per room and activity, then choose build-ups and finishes to meet it — plus the standards behind the ratings (ISO 717-1, ISO 11654, ISO 16283, ISO 3382) and that flanking paths must be controlled, not just the wall itself. This is the most expensive resource in this file and an in-person professional course; it is included because it is the only resource found that names NC/NR curves explicitly. Caveat: STI is not named in the retrieved excerpt, so STI values must not be quizzed from this course alone.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND (7 of 41)
+================================================================================
+These skills had no best 1–3 resource found that actually teaches them. No resource, link, price or level was invented for them. Notes say what was searched / what came closest.
+1. Sound for eating & social time — NO RESOURCE FOUND. No course or paper found on sound design specifically for eating/social time at home (conversation audibility over meals). Closest: Torresin et al. 2023 (appropriateness for relaxation/gathering in general) and LSIB Learning Spaces (speech intelligibility in general) — neither addresses eating/social sound specifically, so not claimed as covering it.
+2. Sound for exercise & play at home — NO RESOURCE FOUND. No course or paper found on sound levels/design for home exercise and play.
+3. Sound for children, babies & homework — NO RESOURCE FOUND. No course or paper found on sound needs for children/babies/homework at home (quiet for homework/sleep, predictable sound for play, safe volume for children's hearing).
+4. Speaker placement & background music — NO RESOURCE FOUND. No course or paper found on home speaker placement or background-music systems by room. Closest: StudySmarter sound masking page (white-noise systems and masking in rooms) — it does not cover speaker placement or music choice, so not claimed.
+5. Music choice by room & activity — NO RESOURCE FOUND. No course or paper found on choosing music by room, activity and household taste, or on matching music arousal to scent/colour.
+6. Sleep audio — speaker vs headphones — NO RESOURCE FOUND. No course or paper found comparing bedside speakers vs headphones for sleep audio.
+7. Safe volume for sleep sound — 40–60 dB guide — NO RESOURCE FOUND. No source found verifying a 40–60 dB safe-volume guide for sleep sound played in the room. Do NOT conflate with Smith et al. 2022 / WHO 2018 in this file: those give OUTDOOR traffic night limits (40 dB aircraft / 44 dB rail / 45 dB road Lnight), which are a different thing from a safe volume for a sleep sound machine.
+
+================================================================================
+COVERAGE LIST — ALL 41 PHASE 1 SKILLS (each marked covered or NO RESOURCE FOUND)
+================================================================================
+1. Indoor soundscape comfort at home — COVERED (Torresin et al. 2023; Torresin et al. 2020)
+2. Soundscape by room — living, bedroom, work — COVERED (Torresin et al. 2023)
+3. Neighbour noise and sound privacy — COVERED (Torresin et al. 2023 — caveat: paper's evidence is traffic/windows/speech interference; supports the privacy/control framing, not a neighbour-noise dose finding)
+4. Speech privacy between rooms — COVERED (Moeller 2015; StudySmarter Sound Masking; Udemy Building Acoustics and Noise Control)
+5. Noise sensitivity by person and activity — COVERED with caveat (Torresin et al. 2023 — person- and activity-dependent comfort; no dedicated noise-sensitivity-scale resource was found)
+6. Positive and pleasant sound — nature, water, music — COVERED (Torresin et al. 2020; Torresin et al. 2023)
+7. Silence vs background sound preference — COVERED (Torresin et al. 2020; Torresin et al. 2023)
+8. Acoustics for work vs relax vs sleep — COVERED (Torresin et al. 2023; Smith et al. 2022; LSIB Learning Spaces)
+9. Acoustics for conversation and gathering — COVERED (LSIB Learning Spaces; Udemy Building Acoustics and Noise Control)
+10. STC / Rw — airborne sound insulation — COVERED (Udemy Building Acoustics and Noise Control; LSIB Architectural Acoustics; LSBU IOA Diploma; Derby IOA Diploma; CoreConcept Training)
+11. IIC / Ln,w — impact sound insulation — COVERED (Udemy Building Acoustics and Noise Control; LSBU IOA Diploma; Derby IOA Diploma; CoreConcept Training)
+12. Flanking, seals, doors and windows — COVERED with caveat (Udemy Building Acoustics and Noise Control; LSIB Architectural Acoustics; LSBU IOA Diploma; CoreConcept Training — flanking is taught inside sound-insulation teaching; it was named explicitly only in the CoreConcept excerpt, so verify on the other course pages before quizzing it)
+13. RT60 reverberation time — COVERED (Udemy Building Acoustics and Noise Control; LSIB Room Acoustics; LSIB Learning Spaces; LSBU IOA Diploma; Derby IOA Diploma; CoreConcept Training)
+14. NRC and absorption coefficients — COVERED (Udemy Building Acoustics and Noise Control; LSIB Room Acoustics; LSIB Learning Spaces)
+15. Acoustic materials — panels, textiles, wool, cork — COVERED (LSIB Room Acoustics; LSIB Learning Spaces; StudySmarter Sound Masking)
+16. Soundscape design — wanted sound by design — COVERED (Torresin et al. 2020; Torresin et al. 2023)
+17. Background noise — NC/NR curves and STI speech intelligibility — COVERED with caveat (CoreConcept Training — NC/NR/RC named explicitly; LSIB Learning Spaces — speech intelligibility; STI itself was not named in any retrieved excerpt, so do not quiz STI values from these alone)
+18. Indoor soundscape comfort [Prompt 4 kept: 16.1] — COVERED (Torresin et al. 2020)
+19. Wanted vs unwanted sound — COVERED (Torresin et al. 2020; Torresin et al. 2023)
+20. Indoor vs outdoor sound through windows — COVERED (Torresin et al. 2023)
+21. Perceived control & privacy in sound — COVERED (Torresin et al. 2020; Torresin et al. 2023)
+22. Noise / neighbours / privacy [Prompt 4 kept: 16.2] — COVERED (Torresin et al. 2023 — same caveat as skill 3; Udemy Building Acoustics and Noise Control for the insulation side)
+23. Traffic & building services noise — COVERED (CoreConcept Training — HVAC noise and environmental noise intrusion; Smith et al. 2022 — traffic noise; Udemy Building Acoustics and Noise Control — sound outdoors)
+24. Sound insulation basics — see also Cluster B/C — COVERED (Udemy Building Acoustics and Noise Control; LSIB Architectural Acoustics; StudySmarter Sound Masking)
+25. Noise sensitivity [Prompt 4 kept: 16.3] — COVERED with caveat (Torresin et al. 2023 — same caveat as skill 5)
+26. Noise sensitivity by activity — work, rest, sleep — COVERED (Torresin et al. 2023 — appropriateness for work vs relaxation; Smith et al. 2022 — sleep disturbance)
+27. Heightened sensitivity, misophonia & tinnitus — clinical, ask don't diagnose — COVERED (Jastreboff & Jastreboff 2023; Raj-Koziak et al. 2021)
+28. Positive sound / pleasant sound vs silence [Prompt 4 kept: 16.4] — COVERED (Torresin et al. 2020; Torresin et al. 2023)
+29. Natural sounds as positive sound — COVERED (Torresin et al. 2020; Jastreboff & Jastreboff 2023 — nature sounds rarely reported as negative triggers)
+30. Silence as restorative & quiet rooms — COVERED with caveat (Torresin et al. 2020; Torresin et al. 2023 — via the low-Content / high-Comfort quadrant; no direct "silence is restorative" statement in the retrieved text)
+31. Acoustics by activity — work vs relax vs sleep [Prompt 4 kept: 16.5] — COVERED (Torresin et al. 2023; Smith et al. 2022)
+32. Sound for eating & social time — NO RESOURCE FOUND
+33. Sound for exercise & play at home — NO RESOURCE FOUND
+34. Sound for children, babies & homework — NO RESOURCE FOUND
+35. Speaker placement & background music — NO RESOURCE FOUND
+36. Music choice by room & activity — NO RESOURCE FOUND
+37. Sound masking vs soundproofing — masking does NOT remove sound — COVERED (Moeller 2015; StudySmarter Sound Masking)
+38. White / pink / brown noise — type & use — COVERED (Moeller 2015; StudySmarter Sound Masking)
+39. Sleep audio — speaker vs headphones — NO RESOURCE FOUND
+40. Safe volume for sleep sound — 40–60 dB guide — NO RESOURCE FOUND
+41. Sound, stress & wellbeing at home — COVERED (Smith et al. 2022; Torresin et al. 2023; StudySmarter Sound Masking)
+
+TOTALS: 34 of 41 skills covered (7 with a caveat noted above); 7 with NO RESOURCE FOUND.
+
+================================================================================
+ALL LINKS (one per line, 14 unique links)
+================================================================================
+https://www.udemy.com/course/building-acoustics-and-noise-control/
+https://level5.lsib.co.uk/2022/course-details.aspx?id=196592&CourseTitle=Professional+Certificate+in+Room+Acoustics&Subject=&Award=
+https://othm.lsib.co.uk/2022/course-details.aspx?id=3396&CourseTitle=Global+Certificate+Course+in+Architectural+Acoustics&Subject=&Award=
+https://level5.lsib.co.uk/2022/course-details.aspx?id=182317&CourseTitle=Masterclass+Certificate+in+Acoustic+Design+for+Learning+Spaces&Subject=&Award=
+https://www.lsbu.ac.uk/study/course-finder/acoustics-diploma
+https://www.derby.ac.uk/short-courses-cpd/engineering/acoustics-and-noise-control-ioa-diploma/
+https://doi.org/10.1016/j.buildenv.2020.107152
+https://discovery.ucl.ac.uk/id/eprint/10175748/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9272916/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10076672/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7911028/
+https://www.constructionspecifier.com/tuning-into-sound-masking-technology/
+https://www.studysmarter.co.uk/explanations/architecture/interior-design-in-architecture/sound-masking/
+https://en.coreconcept.sa/course/building-acoustics-and-noise-control-training-course
+
+— End of 14 Sound & Acoustics — Phase 2 (Batch 3) —

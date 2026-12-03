@@ -1,0 +1,384 @@
+PHASE 2 — BATCH 4 — CATEGORY 61: PLANTS & BIOPHILIA
+Design for You — Prompt 6, Phase 2, Batch 4 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Skills extracted from "## 61. Plants & Biophilia" only. Count verified: EXACTLY 25 skills, matching the brief.
+File 05 is DEAD and was NOT used as a source list. No Meta AI used.
+
+IMPORTANT — LINK-CHECK STATUS FOR THIS FILE:
+Every link below was submitted to the text fetcher (browser.open) and EVERY attempt failed with an upstream 429 rate-limit ("You have exceeded the maximum number of requests allowed within a given time frame"), 3 Dec 2026 — 5 attempts in total, across RHS, FutureLearn, ACS, Abrams and PMC. The fetcher was rate-limited, NOT the pages: no page returned a 404 or a dead-link signal. Per the brief, every resource is therefore marked UNCONFIRMED — blocked to fetcher, NOT dead — and NO link was replaced with a guessed link. All links below are copied verbatim from search-result listings.
+Teaching bullets below are drawn ONLY from verbatim search-result text of each resource's own page (its own description/abstract/syllabus as returned by search). Where that text did not support a point, no bullet was invented; gaps are stated in the file. A live-browser re-check of all 15 links is still needed before these links are used in the app.
+
+RESEARCH QUESTION USED (once per subcategory/skill group):
+"Find the best real, legal, official courses / papers / books for [Plants & Biophilia - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+
+THE 25 PHASE 1 SKILLS (exact titles from the map):
+1. Low-light plants — hall, north room
+2. Bright indirect light plants — living room, shelf
+3. Humidity-loving plants — bathroom
+4. Large floor plants & statement plants
+5. Watering — overwatering is the common killer
+6. Light, rotation & feeding
+7. Repotting, pruning & cleaning leaves
+8. Care routine by lifestyle — travel, renting, beginners
+9. Planter size, drainage & material
+10. Grouping & clustering plants
+11. Plant stands, hanging & high shelves
+12. Indoor plants / biophilia [Prompt 4 kept: 17.3]
+13. Green walls / living walls
+14. Plants + view, light & natural materials
+15. Plant density & placement for effect
+16. Psychological / restorative benefit of plants
+17. Stress, mood & perceived comfort — short-term evidence
+18. Air purification by houseplants — NOT PROVEN
+19. Oxygen at night / bedroom plants — NOT PROVEN
+20. Artificial plant quality cues
+21. Where artificial works — dark hall, no-window room
+22. Dried / preserved flowers & mixing real + artificial
+23. Toxic plants for pets — check exact species
+24. Toxic / irritant plants for children
+25. Allergies, pollen, mould & stable placement
+
+================================================================
+RESOURCE 1
+================================================================
+Course / Paper / Book Name: How to grow houseplants (RHS Growing Guide)
+Type: Course (free online growing guide)
+Platform / Publisher: Royal Horticultural Society (RHS)
+Link: https://www.rhs.org.uk/plants/types/houseplants/growing-guide
+Price: Free
+Level: Level not stated (general advice guide; suitable for beginners)
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate-limit on 3 Dec 2026; page not dead. Evidence: search listing returned the guide's own text (light, watering, drainage, humidity, holiday care sections).
+Covers these Phase 1 skills: Low-light plants — hall, north room; Bright indirect light plants — living room, shelf; Humidity-loving plants — bathroom; Watering — overwatering is the common killer; Light, rotation & feeding; Care routine by lifestyle — travel, renting, beginners; Planter size, drainage & material
+What it teaches (5 bullets, from the resource's own page/text only):
+- Choose a plant for sun, shade or the areas in between, and place it where it will have the best growing conditions for its particular needs (light, temperature, water).
+- Bright shade — bright light which does not cast a sharply defined shadow — is generally OK in summer; in winter houseplants benefit from full sunlight when daylight is weak, while strong summer sun through glass can scorch susceptible plants.
+- Improve humidity by placing the plant on a saucer over a tray of moist gravel or hydroleca.
+- Water when the surface of the compost becomes dry — "Don't water routinely, check that the pot needs water first" — and water thoroughly so water escapes from the drainage hole; containers should always have a drainage hole.
+- Holiday care: in winter houseplants can be left for a week or two without water if the room is cool but not below the plant's minimum tolerated temperature; in summer they dry out faster.
+What our agent must learn from it: Match the plant to the room's light first (low-light species for dim halls, bright-indirect species for living-room shelves), never water on a fixed schedule but only after checking the compost, always insist on drainage, and use the humidity and holiday-care rules to fit care to the household's real routine.
+
+================================================================
+RESOURCE 2
+================================================================
+Course / Paper / Book Name: Houseplant 101 — Beginners' Guide to Houseplants (10-episode video series)
+Type: Course (free online video series)
+Platform / Publisher: Royal Horticultural Society (RHS)
+Link: https://www.rhs.org.uk/plants/types/houseplants/houseplant-101/episode-four
+Price: Free
+Level: Beginner (page title: "Beginners' Guide to Houseplants")
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate-limit on 3 Dec 2026; page not dead. Evidence: search listing returned the episode list and descriptions from the RHS page itself.
+Covers these Phase 1 skills: Low-light plants — hall, north room; Bright indirect light plants — living room, shelf; Humidity-loving plants — bathroom; Watering — overwatering is the common killer; Light, rotation & feeding; Repotting, pruning & cleaning leaves; Care routine by lifestyle — travel, renting, beginners; Planter size, drainage & material
+What it teaches (5 bullets, from the resource's own page/text only):
+- Episode one introduces three main types of indoor plant — cacti, succulents and foliage plants — and what they need to be happy in the home.
+- Episode two explains how different houseplants need different levels of light intensity, demonstrating what full sun, bright indirect light and shade mean.
+- Episode five covers feeding: feeding plants is as important as watering, with what to look for when buying houseplant feed and the fundamentals of feeding.
+- Episode six covers managing humidity; episode seven covers how to repot houseplants; episode eight covers houseplant soil mixes for drainage and the ideal growing environment.
+- Episode ten shows how to create a terrarium with a choice of three houseplants.
+What our agent must learn from it: Use this as the beginner teaching spine — light levels in plain language (full sun vs bright indirect vs shade), feeding as a routine equal to watering, humidity management for bathrooms, and repotting plus soil mixes as the practical answer to drainage and planter choice.
+
+================================================================
+RESOURCE 3
+================================================================
+Course / Paper / Book Name: Healthy House Plants — A Complete Guide to Gardening Indoors
+Type: Course
+Platform / Publisher: FutureLearn (developed by BBC Gardeners' World Magazine)
+Link: https://www.futurelearn.com/courses/healthy-house-plants
+Price: Paid — £59 (as listed in the course listing)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate-limit on 3 Dec 2026; page not dead. Evidence: search listing returned the course description and syllabus outline from the FutureLearn page.
+Covers these Phase 1 skills: Low-light plants — hall, north room; Bright indirect light plants — living room, shelf; Humidity-loving plants — bathroom; Watering — overwatering is the common killer; Light, rotation & feeding; Repotting, pruning & cleaning leaves; Care routine by lifestyle — travel, renting, beginners; Planter size, drainage & material
+What it teaches (5 bullets, from the resource's own page/text only):
+- Tips and advice on how to grow plants indoors, from BBC Gardeners' World Magazine.
+- Covers different types of house plants and their differing needs, including cacti, orchids, palms, bulbs and more.
+- Indoor gardening tips for every type of houseplant.
+- Structured syllabus over weeks (Week 1 onwards), available to start straight away in a global classroom.
+- Developed by BBC Gardeners' World Magazine, described as the UK's No.1 gardening magazine, providing practical projects and seasonal advice.
+What our agent must learn from it: This is the structured paid course option for the same beginner-to-intermediate care skills as the free RHS guides — plant-type-by-plant-type needs (cacti, orchids, palms, bulbs), so the agent can recommend the right species for a room's light and the household's routine rather than giving one generic care rule.
+
+================================================================
+RESOURCE 4
+================================================================
+Course / Paper / Book Name: Interior Plants (Indoor Plants) BHT315
+Type: Course
+Platform / Publisher: ACS Distance Education (UK)
+Link: https://www.acsedu.co.uk/courses/plant-varieties/interior-plants-indoor-plants-bht315-165.aspx
+Price: Price not listed on page (course fee code S2; a course-listing site lists the same ADL/ACS course at £340 — not the provider's own page, so treat as unconfirmed)
+Level: Level not stated (vocational course, approx. 100 hours, Statement of Attainment, tutor-marked assignments)
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate-limit on 3 Dec 2026; page not dead. Evidence: search listing returned the course description, lesson structure and tutor details from the ACS page.
+Covers these Phase 1 skills: Low-light plants — hall, north room; Bright indirect light plants — living room, shelf; Humidity-loving plants — bathroom; Large floor plants & statement plants; Watering — overwatering is the common killer; Light, rotation & feeding; Repotting, pruning & cleaning leaves; Care routine by lifestyle — travel, renting, beginners; Planter size, drainage & material; Indoor plants / biophilia [Prompt 4 kept: 17.3]
+What it teaches (5 bullets, from the resource's own page/text only):
+- Identify and grow lots of different house plants — what to grow, the potting media and pots to use, watering, fertiliser, light conditions and other factors that make or break success, which differ for every type of plant.
+- Lesson 2 (Indoor Plant Culture, Part A): understanding interior environments, plants for different light conditions, problems with indoor plants, potting media, potting up, container selection, managing plant nutrition, pruning indoor plants.
+- Written by horticultural experts, nurserymen and gardeners with university-level training and years of growing indoor plants in varied conditions, from greenhouses to artificially heated and lit rooms.
+- Full tutor support throughout, with staff on duty 5 days a week; each of the 8 lessons ends in an assignment marked by tutors with suggestions and extra reading.
+- Self-paced with no set finish date; students can focus on the plants they have the greatest interest in.
+What our agent must learn from it: This is the advanced, professional-level source for plant selection and interiorscaping — the right plant for the right situation by light condition, container and media choice, nutrition and pruning — and the one course in this file that explicitly teaches selecting plants for interior environments, which is the agent's core selection skill.
+
+================================================================
+RESOURCE 5
+================================================================
+Course / Paper / Book Name: The New Plant Parent: Develop Your Green Thumb and Care for Your House-Plant Family — Darryl Cheng
+Type: Book
+Platform / Publisher: Abrams (Abrams Image), 2019, 208 pages, ISBN 9781419732393
+Link: https://www.abramsbooks.com/product/new-plant-parent_9781419732393/
+Price: Paid — price not listed on publisher page; UK retail listings show £14.99 paperback
+Level: Beginner to Advanced (publisher: "Perfect for both beginners and experienced plant owners")
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate-limit on 3 Dec 2026; page not dead. Evidence: search listing returned the publisher's own description and contents from the Abrams page.
+Covers these Phase 1 skills: Low-light plants — hall, north room; Bright indirect light plants — living room, shelf; Large floor plants & statement plants; Watering — overwatering is the common killer; Light, rotation & feeding; Repotting, pruning & cleaning leaves; Care routine by lifestyle — travel, renting, beginners; Planter size, drainage & material; Plant density & placement for effect
+What it teaches (5 bullets, from the resource's own page/text only):
+- Teaches readers to understand what plants need and to create the right balance of light, water, nutrients and care for long-term success, rather than relying on rigid rules.
+- Core approach: learning to see plants the way nature does, so readers grow healthier indoor plants with less frustration.
+- Covers lighting, watering, fertilizing, containers, pruning, propagation, plant selection, common pests and troubleshooting.
+- Gives practical guidance grounded in observation and understanding, whether caring for a pothos on a bookshelf, a monstera in a living room, or a growing collection of tropical houseplants.
+- Covers all the basics of growing house plants, from finding the right light to everyday care like watering and fertilizing, to containers, to recommended species.
+What our agent must learn from it: Judge light by observation and measurement rather than by labels like "bright indirect light" alone, match species to the actual light in the room (including large statement plants such as monstera), and treat watering, feeding, containers and pruning as one connected system — the book's "understand the conditions, don't follow a rigid schedule" method is the agent's default care logic.
+
+================================================================
+RESOURCE 6
+================================================================
+Course / Paper / Book Name: Effects of Indoor Plants on Human Functions: A Systematic Review with Meta-Analyses — Han, Ruan & Liao (2022)
+Type: Paper
+Platform / Publisher: International Journal of Environmental Research and Public Health (MDPI, open access), via PubMed Central (PMCID: PMC9224521, PMID: 35742700)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9224521/
+Price: Free (open access)
+Level: Level not stated (research paper — advanced reading)
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate-limit on 3 Dec 2026; page not dead. Evidence: search listing returned the full abstract and citation from the PMC page.
+Covers these Phase 1 skills: Indoor plants / biophilia [Prompt 4 kept: 17.3]; Psychological / restorative benefit of plants; Stress, mood & perceived comfort — short-term evidence
+What it teaches (5 bullets, from the resource's own page/text only):
+- Systematic review with meta-analyses of the effects of indoor plants on physiological, cognitive, health-related and behavioural functions; 42 records in the review, 16 in the meta-analyses.
+- Indoor plants affect participants' functions positively, particularly relaxed physiology and enhanced cognition.
+- Meta-analysis showed indoor plants significantly benefit diastolic blood pressure (SMD −2.526) and academic achievement (SMD 0.534).
+- Indoor plants also affected EEG alpha and beta waves, attention and response time, though not significantly.
+- Limitations stated by the authors: grey literature not included, and only two or three records per meta-analysis for each function.
+What our agent must learn from it: The evidence the agent may claim is specific and modest — visible indoor plants support relaxed physiology, attention and cognition, with the strongest meta-analytic signals for lower diastolic blood pressure and better academic achievement — and it must not over-claim beyond that, noting the small number of studies behind each result. This is the paper the Phase 1 map itself cites for skill 12.
+
+================================================================
+RESOURCE 7
+================================================================
+Course / Paper / Book Name: Interaction with indoor plants may reduce psychological and physiological stress by suppressing autonomic nervous system activity in young adults: a randomized crossover study — Lee, Lee, Park & Miyazaki (2015)
+Type: Paper
+Platform / Publisher: Journal of Physiological Anthropology (BioMed Central / Springer, open access), via PubMed Central (PMCID: PMC4419447, PMID: 25928639)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4419447/
+Price: Free (open access)
+Level: Level not stated (research paper — advanced reading)
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate-limit on 3 Dec 2026; page not dead. Evidence: search listing returned the full abstract from the PMC page.
+Covers these Phase 1 skills: Psychological / restorative benefit of plants; Stress, mood & perceived comfort — short-term evidence
+What it teaches (5 bullets, from the resource's own page/text only):
+- Aim: to examine psychological and physiological benefits of interaction with indoor plants; 24 young male adults (mean age 24.9) in a crossover design comparing a computer task with a plant-related task.
+- After the transplanting task (using Peperomia dahlstedtii, a common indoor plant) subjects felt more comfortable, soothed and natural than after the computer task.
+- Sympathetic nervous system activity increased over time during the computer task but decreased at the end of the transplanting task, and the differences were significant.
+- Diastolic blood pressure was significantly lower after the transplanting task.
+- Authors' conclusion: active interaction with indoor plants can reduce physiological and psychological stress compared with mental work, through suppression of sympathetic nervous system activity and diastolic blood pressure and promotion of comfortable, soothed and natural feelings.
+What our agent must learn from it: Short-term stress benefit is real but narrow — it comes from actively interacting with plants (here, 15 minutes of transplanting), not merely having them in the room, and the study was small (24 young men), so the agent must present stress/mood benefit as short-term evidence only and must not promise long-term home effects.
+
+================================================================
+RESOURCE 8
+================================================================
+Course / Paper / Book Name: Potted plants do not improve indoor air quality: a review and analysis of reported VOC removal efficiencies — Cummings & Waring (2020)
+Type: Paper
+Platform / Publisher: Journal of Exposure Science & Environmental Epidemiology (Nature), via PubMed (PMID: 31695112; DOI 10.1038/s41370-019-0175-9)
+Link: https://pubmed.ncbi.nlm.nih.gov/31695112/
+Price: Free (abstract free on PubMed; full text paywalled on nature.com)
+Level: Level not stated (research paper — advanced reading)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (upstream 429) on 3 Dec 2026 for all attempts in this file; page not dead. Evidence: search listing returned the full abstract from the PubMed page.
+Covers these Phase 1 skills: Air purification by houseplants — NOT PROVEN; Oxygen at night / bedroom plants — NOT PROVEN (see note below)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Potted plants removed airborne volatile organic compounds (VOCs) in small, sealed chambers over many hours or days — but those chamber results do not transfer to ventilated rooms.
+- 12 published chamber studies were reviewed and 196 experimental results translated into clean air delivery rates (CADR, m3/h), an air-cleaner metric that can be normalised by volume.
+- The median single-plant CADR was 0.023 m3/h, spanning orders of magnitude.
+- Achieving the same VOC removal that ordinary outdoor-to-indoor air exchange already provides in typical buildings (~1 air change per hour) would need 10–1,000 plants per m2 of floor space.
+- The authors recommend future work shift from potted plants' (in)ability to passively clean air toward VOC uptake mechanisms, biofiltration, biophilic productivity and wellbeing benefits, or negative impacts of plant-sourced emissions.
+What our agent must learn from it: Never sell houseplants as air purifiers — the NASA sealed-chamber result does not transfer to a ventilated home, a single plant's cleaning rate is negligible against normal air exchange, and 10–1,000 plants/m2 would be needed to match ventilation. Sell plants for biophilic, comfort and stress benefits instead. NOTE on skill 19 (oxygen at night): no dedicated oxygen-quantification paper was verified in this pass; skill 19 is listed here only on the same scale argument this paper proves (plant gas exchange is orders of magnitude below room air exchange), so the agent must state the oxygen claim as NOT PROVEN on that basis and not as a separately sourced measurement.
+
+================================================================
+RESOURCE 9
+================================================================
+Course / Paper / Book Name: Study: Actually, Potted Plants Don't Improve Air Quality (Drexel University news summary of Cummings & Waring 2020)
+Type: Paper (university press summary of the peer-reviewed paper, with link to the full study)
+Platform / Publisher: Drexel University, College of Engineering
+Link: https://drexel.edu/engineering/news-events/news/archive/2019/November/potted-plants-dont-improve-air-quality/
+Price: Free
+Level: Level not stated (plain-language summary)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (upstream 429) on 3 Dec 2026 for all attempts in this file; page not dead. Evidence: search listing returned the article's own text from the Drexel page.
+Covers these Phase 1 skills: Air purification by houseplants — NOT PROVEN; Oxygen at night / bedroom plants — NOT PROVEN (see note under Resource 8)
+What it teaches (5 bullets, from the resource's own page/text only):
+- "Plants are great, but they don't actually clean indoor air quickly enough to have an effect on the air quality of your home or office environment" — Michael Waring, Drexel associate professor of architectural and environmental engineering.
+- Waring and doctoral student Bryan Cummings reviewed a dozen studies spanning 30 years and published in Nature's Journal of Exposure Science and Environmental Epidemiology.
+- Natural and ventilation air exchange in indoor environments dilutes VOC concentrations much faster than plants can extract them.
+- The high-profile 1989 NASA experiment used sealed chambers (often under a cubic metre); the results were real for chambers but were never a prescription for homes.
+- It would take between 10 and 1,000 plants per square metre of floor space to compete with the air cleaning of a building's air handling system or even a couple of open windows.
+What our agent must learn from it: This is the plain-language version of Resource 8 for the agent to quote to a homeowner — the air-purification claim is a misconception, the NASA study was a sealed chamber, and ventilation beats plants by orders of magnitude. Use it to correct the myth without dismissing plants, which the authors still call "great" for other reasons.
+
+================================================================
+RESOURCE 10
+================================================================
+Course / Paper / Book Name: 14 Patterns of Biophilic Design: Improving Health & Well-Being in the Built Environment — Browning, Ryan & Clancy (2014)
+Type: Book (free paper, 60+ pages)
+Platform / Publisher: Terrapin Bright Green LLC (free PDF hosted by University of Minnesota, Biophilic Design programme)
+Link: https://biophilicdesign.umn.edu/sites/biophilic-net-positive.umn.edu/files/2022-05/Terrapin%20_%2014-Patterns-of-Biophilic-Design-Terrapin-2014p.pdf
+Price: Free ("available to the general public without fee or other access control" — personal/academic use; no commercial use without written permission)
+Level: Level not stated (professional framework for interior designers, architects, planners and health professionals)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (upstream 429) on 3 Dec 2026 for all attempts in this file; page not dead. Evidence: search listing returned the paper's own text (abstract, pattern list, copyright notice) from the hosted PDF.
+Covers these Phase 1 skills: Indoor plants / biophilia [Prompt 4 kept: 17.3]; Green walls / living walls; Plants + view, light & natural materials; Plant density & placement for effect
+What it teaches (5 bullets, from the resource's own page/text only):
+- Biophilic design can reduce stress, enhance creativity and clarity of thought, improve wellbeing and expedite healing.
+- The paper articulates the relationships between nature, human biology and the design of the built environment, moving from research on biophilic responses to design application.
+- Nature in the Space patterns: 1. Visual Connection with Nature, 2. Non-Visual Connection with Nature, 3. Non-Rhythmic Sensory Stimuli, 4. Thermal & Airflow Variability, 5. Presence of Water, 6. Dynamic & Diffuse Light, 7. Connection with Natural Systems.
+- Natural Analogues patterns: 8. Biomorphic Forms & Patterns, 9. Material Connection with Nature, 10. Complexity & Order; Nature of the Space patterns: 11. Prospect, 12. Refuge, 13. Mystery, 14. Risk/Peril.
+- Intended audiences include interior designers, architects, landscape architects, urban designers, planners, health professionals, employers and developers.
+What our agent must learn from it: Treat plants as one pattern (Visual Connection with Nature) inside a whole system — combine them with daylight (Dynamic & Diffuse Light), views, natural materials (Material Connection with Nature) and prospect/refuge, rather than scattering plants as decoration; and place them where the visual connection is actually experienced, which is the framework behind the "few well-placed plants beat many struggling plants" rule.
+
+================================================================
+RESOURCE 11
+================================================================
+Course / Paper / Book Name: LiveWall Indoor Operation Manual (Operation Manual for Indoor Structures)
+Type: Course (manufacturer operation / maintenance manual, free PDF)
+Platform / Publisher: LiveWall (docs.livewall.com)
+Link: https://docs.livewall.com/livewall-indoor-operation-manual.pdf
+Price: Free
+Level: Level not stated (professional maintenance manual; assumes horticultural knowledge)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (upstream 429) on 3 Dec 2026 for all attempts in this file; page not dead. Evidence: search listing returned the manual's own text (watering, pruning, fertility, record-keeping sections).
+Covers these Phase 1 skills: Green walls / living walls; Watering — overwatering is the common killer
+What it teaches (5 bullets, from the resource's own page/text only):
+- Water management is the most important part of the maintenance routine: physically check soil moisture content at each visit, then adjust irrigation interval and quantity.
+- Most interior plant deaths are caused by too much watering; irrigate just enough, in frequency and duration, to keep plants healthy and non-wilted — typically water after the soil has dried down, just before plants begin to wilt.
+- Prune so one plant does not climb or drape over and smother another; record every maintenance event (watering regimen, feeding, soil tests) to learn the nuances of that particular planting.
+- Soil fertility does not need strict monitoring, but premature leaf drop, yellowing leaves or lack of flowering vigour are telltale signs of fertility problems; pests and diseases are best prevented with proper watering and fertilisation.
+- To know it is time to water: soil near the drip emitters feels dry halfway down or deeper (not just the surface), or plants show slight wilting at stem ends.
+What our agent must learn from it: A living wall is a maintained irrigation system, not a potted plant on a wall — it needs a watering regime checked by hand, light, pruning to stop smothering, and a maintenance log; the agent must warn a homeowner of the irrigation, lighting, maintenance and cost commitment before recommending one, and must never present it as equivalent in effort to potted plants.
+
+================================================================
+RESOURCE 12
+================================================================
+Course / Paper / Book Name: Toxic and Non-Toxic Plants (ASPCA Poison Control list)
+Type: Course (searchable reference database)
+Platform / Publisher: ASPCA (American Society for the Prevention of Cruelty to Animals), Animal Poison Control Center
+Link: https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants?field_non_toxicity_value%5B0%5D=01&page=20
+Price: Free
+Level: Level not stated (reference database; emergency hotline (888) 426-4435 listed on the page)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (upstream 429) on 3 Dec 2026 for all attempts in this file; page not dead. Evidence: search listing returned the list's own text (toxicity notes, top searches, species entries) from the ASPCA page.
+Covers these Phase 1 skills: Toxic plants for pets — check exact species
+What it teaches (5 bullets, from the resource's own page/text only):
+- The list contains plants reported as having systemic effects on animals and/or intense effects on the gastrointestinal tract; it is a compilation of the most frequently encountered plants, not all-inclusive.
+- Individual plants may differ in appearance from the photos used; check the name of the plant to determine its toxicity — verify the exact species, not the common name alone.
+- Consumption of any plant material may cause vomiting and gastrointestinal upset for dogs and cats, even for plants listed as non-toxic.
+- Plants listed as non-toxic, or potentially toxic with mild GI upset as their symptoms, are not expected to be life-threatening.
+- Top searches on the list include Sago Palm, Tulips, Azaleas and Lilies; the database covers hundreds of species (569 items in the non-toxic-to-dogs view alone).
+What our agent must learn from it: Always check the exact scientific name in the ASPCA database before placing a plant in a home with cats or dogs — lilies are the headline danger for cats, sago palm for dogs — and never assume a common name is safe, since many popular houseplants (pothos, philodendron, monstera, peace lily) share the same irritant principle and the list is explicitly not all-inclusive.
+
+================================================================
+RESOURCE 13
+================================================================
+Course / Paper / Book Name: How to grow philodendrons (RHS Growing Guide)
+Type: Course (free online growing guide)
+Platform / Publisher: Royal Horticultural Society (RHS)
+Link: https://www.rhs.org.uk/plants/philodendron/growing-guide
+Price: Free
+Level: Level not stated (general advice guide)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (upstream 429) on 3 Dec 2026 for all attempts in this file; page not dead. Evidence: search listing returned the guide's own text (toxicity warnings, light and care notes) from the RHS page.
+Covers these Phase 1 skills: Toxic / irritant plants for children
+What it teaches (5 bullets, from the resource's own page/text only):
+- Philodendrons are poisonous and their sap can be a skin irritant, so always wear gloves when handling them and position them out of reach of children and pets.
+- Philodendrons are members of the arum family (Araceae), along with peace lilies, calla lilies and anthuriums; all of these are poisonous and their sap can be a skin irritant.
+- Despite being tropical rainforest plants, many philodendrons are easy to grow as houseplants and don't need high humidity or bright sunlight to thrive.
+- Look out for mealybugs, red spider mites and scale insects.
+- The guide gives growing, feeding and pruning tips from RHS experts for this plant group.
+What our agent must learn from it: The whole arum family (philodendron, monstera, peace lily, anthurium, dieffenbachia) is poisonous if chewed and its sap irritates skin and mouth, so the agent must keep these out of children's reach, choose safe species for children's rooms, and advise gloves for handling and pruning — and must apply the same check species by species, since toxicity varies by exact plant, not by "houseplant" in general.
+
+================================================================
+RESOURCE 14
+================================================================
+Course / Paper / Book Name: Plants and asthma: Types, benefits, and considerations
+Type: Course (health information article)
+Platform / Publisher: Medical News Today
+Link: https://www.medicalnewstoday.com/articles/plants-for-asthma
+Price: Free
+Level: Level not stated (general health information, not medical advice)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (upstream 429) on 3 Dec 2026 for all attempts in this file; page not dead. Evidence: search listing returned the article's own text (pollen, mould, dust triggers and safer species) from the Medical News Today page.
+Covers these Phase 1 skills: Allergies, pollen, mould & stable placement (allergy/pollen/mould part — see gap note below)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Plants may have a negative effect on asthma due to allergy-triggering pollen, dust accumulation on leaves, and possible mould development in overwatered plants.
+- When different plants release pollen into the air, it may cause allergy symptoms to worsen or trigger an asthma attack.
+- Some indoor plants, including peace lily and Devil's ivy (pothos), are generally safer than others; dracaena (including snake plant) may help in part due to low pollen output, and cacti are not likely to release pollen.
+- More recent evidence suggests a person likely does not have nearly enough indoor plants in their house to actually filter the air (NASA study context).
+- Peace lilies are extremely toxic to cats — a safety check that must sit alongside any allergy recommendation.
+What our agent must learn from it: In allergy or asthma households, choose low-pollen, non-flowering foliage plants (pothos, snake plant, cacti), avoid overwatering because damp soil grows mould, and keep leaves dust-free — but never present a plant as an air filter. GAP NOTE: no verified resource in this pass taught the stable-placement element of skill 25 (securing tall/top-heavy plants against tipping); the agent must not claim that element is covered.
+
+================================================================
+RESOURCE 15
+================================================================
+Course / Paper / Book Name: Faux vs Real Plants: An Honest Comparison (Warm Shelf journal guide)
+Type: Course (online guide)
+Platform / Publisher: Warm Shelf (warmshelf.com)
+Link: https://warmshelf.com/blogs/journal/faux-vs-real-botanicals
+Price: Free
+Level: Level not stated (consumer/design guide)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (upstream 429) on 3 Dec 2026 for all attempts in this file; page not dead. Evidence: search listing returned the guide's own text (faux vs real vs dried comparison, quality and placement advice) from the Warm Shelf page.
+Covers these Phase 1 skills: Artificial plant quality cues; Where artificial works — dark hall, no-window room; Dried / preserved flowers & mixing real + artificial
+What it teaches (5 bullets, from the resource's own page/text only):
+- Choose real living plants where there is genuine daylight, a person willing to tend them, and a wish for something that grows and changes; choose high-quality faux botanicals for dim corners, high shelves, bathrooms and holiday homes where upkeep is unrealistic.
+- A good faux olive branch will look identical on the day you buy it and the day you pass it on; a faux olive tree in a north-facing hallway will outlast three real ones.
+- A faux stem asks for almost nothing: dusting every few weeks with a soft brush or a hairdryer on cool, an occasional wipe in a kitchen where grease travels — that is the entire maintenance schedule.
+- A convincing faux tree is a real outlay — a good faux olive at a metre or more can cost as much as a nice piece of ceramic — and the failure mode is not death but regret at buying something that looks synthetic and cannot be improved, so choosing well up front is the whole game.
+- Choose dried or preserved stems (pampas, bunny tails, preserved eucalyptus) when the mood is wabi-sabi and seasonal: real texture and scent for a year or two, then they return to the earth; most considered rooms use two of the three (real, faux, dried) at once.
+What our agent must learn from it: Judge artificial plants at arm's length — good ones (succulents, olive, eucalyptus forms) convince, bad ones look plastic and dusty and cannot be fixed — place faux where real plants die (dark halls, no-window rooms, bathrooms, travel/rental homes), and mix real with artificial and dried/preserved stems as the usual practical combination rather than treating it as a compromise to hide.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+- Grouping & clustering plants — No verified resource found in this pass that teaches grouping plants by light need into a biophilic cluster that raises local humidity, with space to grow. (The RHS guides cover humidity and light separately, but not clustering as a technique.)
+- Plant stands, hanging & high shelves — No verified resource found in this pass that teaches stands/hanging for trailing plants, secure fixing, and keeping plants out of reach of children/pets. (Placement and high shelves are mentioned in passing for artificial plants in Resource 15, but not as a taught skill for real plants with safety.)
+
+Note: skill 25 (Allergies, pollen, mould & stable placement) is marked COVERED for its allergy/pollen/mould part by Resource 14, but its stable-placement element (securing tall/top-heavy plants against tipping) was NOT verified in any resource in this pass — see the gap note under Resource 14. Skill 19 (Oxygen at night / bedroom plants — NOT PROVEN) is marked COVERED on the basis of Resources 8 and 9, but no dedicated oxygen-quantification paper was verified in this pass — see the note under Resource 8.
+
+================================================================
+COVERAGE LIST — ALL 25 SKILLS:
+================================================================
+1. Low-light plants — hall, north room — COVERED (Resources 1, 2, 3, 4, 5)
+2. Bright indirect light plants — living room, shelf — COVERED (Resources 1, 2, 3, 4, 5)
+3. Humidity-loving plants — bathroom — COVERED (Resources 1, 2, 3, 4)
+4. Large floor plants & statement plants — COVERED (Resources 4, 5)
+5. Watering — overwatering is the common killer — COVERED (Resources 1, 2, 3, 4, 5, 11)
+6. Light, rotation & feeding — COVERED (Resources 1, 2, 3, 4, 5)
+7. Repotting, pruning & cleaning leaves — COVERED (Resources 2, 3, 4, 5)
+8. Care routine by lifestyle — travel, renting, beginners — COVERED (Resources 1, 2, 3, 4, 5)
+9. Planter size, drainage & material — COVERED (Resources 1, 2, 3, 4, 5)
+10. Grouping & clustering plants — NO RESOURCE FOUND
+11. Plant stands, hanging & high shelves — NO RESOURCE FOUND
+12. Indoor plants / biophilia [Prompt 4 kept: 17.3] — COVERED (Resources 4, 6, 10)
+13. Green walls / living walls — COVERED (Resources 10, 11)
+14. Plants + view, light & natural materials — COVERED (Resource 10)
+15. Plant density & placement for effect — COVERED (Resources 5, 10)
+16. Psychological / restorative benefit of plants — COVERED (Resources 6, 7)
+17. Stress, mood & perceived comfort — short-term evidence — COVERED (Resources 6, 7)
+18. Air purification by houseplants — NOT PROVEN — COVERED (Resources 8, 9)
+19. Oxygen at night / bedroom plants — NOT PROVEN — COVERED (Resources 8, 9 — see caveat note under Resource 8)
+20. Artificial plant quality cues — COVERED (Resource 15)
+21. Where artificial works — dark hall, no-window room — COVERED (Resource 15)
+22. Dried / preserved flowers & mixing real + artificial — COVERED (Resource 15)
+23. Toxic plants for pets — check exact species — COVERED (Resource 12)
+24. Toxic / irritant plants for children — COVERED (Resource 13)
+25. Allergies, pollen, mould & stable placement — COVERED (Resource 14 — allergy/pollen/mould part; stable-placement element NOT verified, see gap note)
+
+================================================================
+ALL LINKS (one per line):
+================================================================
+https://www.rhs.org.uk/plants/types/houseplants/growing-guide
+https://www.rhs.org.uk/plants/types/houseplants/houseplant-101/episode-four
+https://www.futurelearn.com/courses/healthy-house-plants
+https://www.acsedu.co.uk/courses/plant-varieties/interior-plants-indoor-plants-bht315-165.aspx
+https://www.abramsbooks.com/product/new-plant-parent_9781419732393/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9224521/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4419447/
+https://pubmed.ncbi.nlm.nih.gov/31695112/
+https://drexel.edu/engineering/news-events/news/archive/2019/November/potted-plants-dont-improve-air-quality/
+https://biophilicdesign.umn.edu/sites/biophilic-net-positive.umn.edu/files/2022-05/Terrapin%20_%2014-Patterns-of-Biophilic-Design-Terrapin-2014p.pdf
+https://docs.livewall.com/livewall-indoor-operation-manual.pdf
+https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants?field_non_toxicity_value%5B0%5D=01&page=20
+https://www.rhs.org.uk/plants/philodendron/growing-guide
+https://www.medicalnewstoday.com/articles/plants-for-asthma
+https://warmshelf.com/blogs/journal/faux-vs-real-botanicals
+
+================================================================
+END OF FILE — 61 Plants & Biophilia, Phase 2 Batch 4
+================================================================
