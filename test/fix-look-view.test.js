@@ -284,7 +284,7 @@ test('F3: panels scroll inside themselves: the details panel, the strip, the pag
 });
 
 test('F0: every page file carries the cache tag fix-look-2, and no page file still carries the old tag', () => {
-  assert.match(html, /theme\.css\?v=fix-look-2/);
+  assert.match(html, /tokens\.css\?v=fix-look-2/);
   assert.match(html, /styles\.css\?v=fix-look-2/);
   assert.match(html, /viewer\.js\?v=fix-look-2/);
   assert.match(html, /intake\/screens\.js\?v=fix-look-2/);

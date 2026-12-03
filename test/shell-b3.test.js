@@ -5,10 +5,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync } from 'node:fs';
 import { readDoc } from '../test-helpers/fake-page.js';
-import { CONFIG } from '../docs/app/config.js?v=B4';
-import { createState, dispatch } from '../docs/app/workspace-state.js?v=B4';
-import { workspaceHtml } from '../docs/app/views.js?v=B4';
-import { createChat, sendMessage, startMic, ANSWER_LATER, MIC_MISSING, MIC_MESSAGES, MIC_LISTENING } from '../docs/app/chat.js?v=B4';
+import { CONFIG } from '../docs/app/config.js?v=design-tokens-only';
+import { createState, dispatch } from '../docs/app/workspace-state.js?v=design-tokens-only';
+import { workspaceHtml } from '../docs/app/views.js?v=design-tokens-only';
+import { createChat, sendMessage, startMic, ANSWER_LATER, MIC_MISSING, MIC_MESSAGES, MIC_LISTENING } from '../docs/app/chat.js?v=design-tokens-only';
 
 const BANNER = 'Demo mode: live AI generation is built but switched off to avoid API charges during judging. These samples are real outputs from the same engine, and every change you make here runs live in your browser.';
 const count = (html, re) => (html.match(re) || []).length;

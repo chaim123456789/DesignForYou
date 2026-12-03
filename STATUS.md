@@ -6,6 +6,13 @@ Demo: the shell (`docs/app.html`) is the app. "Try the sample" on the landing pa
 Mic: heard words go into the chat text box (editable, not sent). A status line shows "Listening...", "Mic not available, please type", or a plain reason. Not checked with a real microphone.
 Skills Brain (Category B, branch `cat-b/skills-brain`, cache tag DFY-B-K2): `Knowledge/INDEX.md` lists the six knowledge areas with their real paths. `agents/skills-brain.md` and `src/agents/skillsBrain.js` give the Interior Design, Architecture and Reviewer agents one shared, read-only knowledge layer (local files only, no building rules or numbers, never reads a `rules` folder). One quiz template and 9 static quizzes (1 general, 6 category, 2 particular: living, bedroom) are in `Knowledge/3-quizzes/`, 6 questions each, every question citing its source file. One new steering file, `.kiro/steering/designforyou-knowledge.md`. Tests: 1121 of 1121 pass. Not checked: whether the questions read well to a real user, and the quizzes are not shown in any screen yet.
 Open (not locked): ribbon tabs, project steps, agent placement, approval styles (to be designed in Category C), skills, brands, Ready Prompts wording.
+Design tokens done. Next: Category B Structure / Layout. C-G not started.
+Done: PR 38 merged. PR 36 closed (ignore). Category B merged: PRs 40 to 46. Design tokens (look and feel only): branch `design/design-tokens-only`, pending merge.
+Look: one token file `docs/tokens.css` (was `theme.css`). Dark: warm charcoal, soft warm white text, muted bronze accent. Light: cream, warm brown-black text, wood and stone accents. Calm wide headings, slow fade-and-rise on load, gentle hover, smooth scroll, all off for "reduce motion". Layout unchanged (checked in a headless browser against main). Spacing that would move boxes is listed in `KIRO_LOG.md` under "For Category B (layout)".
+Demo: the shell (`docs/app.html`) is the app. "Try the sample" on the landing page opens it at Projects (Apartment + Villa), Living + Bedroom only. "Start my own project" shows "Roadmap — not in this demo" and opens nothing. The old sample flow is kept as `docs/old-flow.html` (its tests still run) but is not linked from the landing page. Live AI stays off; the honest banner is unchanged.
+Mic: heard words go into the chat text box (editable, not sent). A status line shows "Listening...", "Mic not available, please type", or a plain reason. Not checked with a real microphone.
+Open (not locked): layout (Category B), ribbon tabs, project steps, agent placement, approval styles (to be designed in Category C), skills, brands, Ready Prompts wording.
+Not checked by the owner: the new look in a real browser (see the checklist in the pull request).
 
 ---
 

@@ -32,7 +32,7 @@ let LAYERS;
 let layerOf;
 let ownersAt;
 let softShapes;
-// Colours come from the theme (docs/theme.css) through theme-colours.js. No colour is written in this file.
+// Colours come from the theme (docs/tokens.css) through theme-colours.js. No colour is written in this file.
 let readThreeColours;
 let readColour;
 let AGENT_INFO;

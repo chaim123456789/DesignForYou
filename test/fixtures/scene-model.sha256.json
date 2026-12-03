@@ -1,0 +1,7 @@
+{
+  "note": "SHA-256 of the scene model files on main (pull request 46, commit ba46e67). The design-tokens task must not change them.",
+  "files": {
+    "docs/sample-run.json": "54865192667fdaf1954ac7d77a883e4217e6631030f54130c8adbd2c4147e8d7",
+    "docs/scene-data.js": "4eb9e0034c2054070d6fc072571167a9b94d9739f329bc01c1c1f237129fa9e1"
+  }
+}

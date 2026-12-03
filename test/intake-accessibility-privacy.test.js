@@ -159,7 +159,7 @@ test('Task 12 accessibility: the sample result shows the fixed sentence once, as
 });
 
 // ==== Contrast, computed from the colour values in the theme ====================================
-// Look-and-feel L1: every colour is written once, in docs/theme.css, for the dark and the light theme. The pairs below are the colours the
+// Look-and-feel L1: every colour is written once, in docs/tokens.css, for the dark and the light theme. The pairs below are the colours the
 // stylesheet puts on top of each other (a text colour on its background, a border on its surface). Both themes are checked.
 
 const channels = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
@@ -233,7 +233,7 @@ function checkContrast(theme, variables = themeVariables(theme)) {
 test('Task 12 accessibility: every text colour pair reaches 4.5 to 1 and every border and focus colour reaches 3 to 1, in the dark and the light theme (numbers printed)', () => {
   for (const theme of ['dark', 'light']) {
     const { rows, failures } = checkContrast(theme);
-    console.log(`Contrast in the ${theme} theme, computed from the colour values in docs/theme.css (needs: text 4.5, parts 3.0):`);
+    console.log(`Contrast in the ${theme} theme, computed from the colour values in docs/tokens.css (needs: text 4.5, parts 3.0):`);
     for (const r of rows) console.log(`  ${r.ratio.toFixed(2).padStart(5)} to 1  (needs ${r.min})  ${r.fg} on ${r.bg}  ${r.name}${r.ratio < r.min ? '   <-- BELOW' : ''}`);
     assert.ok(rows.length >= 55, 'the table is not empty');
     assert.deepEqual(failures.map((f) => f.name), [], `${theme}: no pair is below its limit; anything below is a new problem`);

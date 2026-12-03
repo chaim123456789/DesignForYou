@@ -6,7 +6,7 @@
 // security enforcement. Those are "pending owner check" until someone looks at a real browser.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createFakePage, installFakePage, waitFor, readDoc, readStyles } from '../test-helpers/fake-page.js';
+import { createFakePage, installFakePage, waitFor, readDoc, readStyles, themeVariables } from '../test-helpers/fake-page.js';
 import { DRAFT_STATEMENT } from '../src/label.js';
 import { FIXED_SENTENCE } from '../docs/intake/report.js';
 
@@ -272,7 +272,7 @@ test('Task 6: the page files carry the cache tag build-intake-1, and the grey st
   assert.match(html, /styles\.css\?v=fix-look-2/);
   assert.match(html, /viewer\.js\?v=fix-look-2/);
   assert.match(html, /intake\/screens\.js\?v=fix-look-2/);
-  assert.match(html, /theme\.css\?v=fix-look-2/);
+  assert.match(html, /tokens\.css\?v=fix-look-2/);
   assert.match(html, /id="script-status" class="status-line">Page script: not started yet/);
   assert.match(html, /id="intake-script-status" class="status-line">Screens script: not started yet/);
   for (const text of [html, readDoc('viewer.js'), readDoc('intake/screens.js')]) assert.doesNotMatch(text, /build-viewer-3/);
@@ -293,7 +293,7 @@ test('Task 6: the new styles use text of at least 16 px, controls of at least 44
     assert.ok(px >= 16, `font-size ${m[0]} is under 16 px`);
   }
   assert.match(part, /\.choice-button, \.nav-button, \.action-button, [^{]*\{[^}]*min-height: 2\.75rem;[^}]*min-width: 2\.75rem;/);
-  assert.match(part, /:focus-visible \{ outline: 3px solid #ffffff;/);
+  assert.match(part, new RegExp(`:focus-visible \\{ outline: 3px solid ${themeVariables('dark')['--focus']};`));
   assert.doesNotMatch(part.replace(/max-width: [\d.]+(rem|px)/g, ''), /(?<![-\w])width: \d+px/);
   assert.match(part, /\[hidden\] \{ display: none !important; \}/);
   assert.doesNotMatch(/\.status-line \{[^}]*\}/.exec(css)[0], /font-size/, 'the status lines keep the page text size (1rem)');

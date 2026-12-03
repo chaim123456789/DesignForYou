@@ -1,4 +1,4 @@
-// Reads the 3D view's colours from the theme (docs/theme.css), so no colour is written in any script. When the page cannot say
+// Reads the 3D view's colours from the theme (docs/tokens.css), so no colour is written in any script. When the page cannot say
 // (a test page with no stylesheet), the neutral grey below is used for every colour.
 const NEUTRAL = '#888888';
 
@@ -13,7 +13,7 @@ export function readColour(name) {
   }
 }
 
-// The names the 3D view uses. The values live in theme.css.
+// The names the 3D view uses. The values live in tokens.css.
 export const THREE_NAMES = Object.freeze({
   background: '--three-background',
   slab: '--three-slab',

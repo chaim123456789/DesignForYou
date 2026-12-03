@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { readStyles } from '../test-helpers/fake-page.js';
 
 const read = (name) => readFileSync(new URL(`../docs/${name}`, import.meta.url), 'utf8');
-// Look-and-feel L1: the sizes and colours live in docs/theme.css, so the stylesheet is read with every var(--name) replaced by its theme value.
+// Look-and-feel L1: the sizes and colours live in docs/tokens.css, so the stylesheet is read with every var(--name) replaced by its theme value.
 const css = readStyles();
 const viewer = read('viewer.js');
 const html = read('old-flow.html');
@@ -90,8 +90,8 @@ function labelSizes(cssText, viewerSrc) {
 test('Polish 2: every block name in the 3D view (item, room, clash and floor labels) is at least 16 px', () => {
   // Workspace fixes F5: the text size choice sets the root size through the theme's --root-size, which is 100% (the browser's own size) unless the visitor chooses.
   assert.doesNotMatch(css.replace(/\/\*[\s\S]*?\*\//g, ''), /html\s*\{[^}]*font-size:\s*(?!100%|\s)/, 'the page root size is the browser default');
-  assert.match(read('theme.css'), /--root-size: 100%;/);
-  assert.match(read('theme.css'), /:root\[data-text-size="medium"\] \{ --root-size: 100%; \}/);
+  assert.match(read('tokens.css'), /--root-size: 100%;/);
+  assert.match(read('tokens.css'), /:root\[data-text-size="medium"\] \{ --root-size: 100%; \}/);
   assert.match(css, /body\s*\{[^}]*font-size:\s*1rem/);
   assert.deepEqual(labelSizes(css, viewer), []);
   assert.equal(sizeInPx(/font-size:\s*([^;]+);/.exec(ruleBody(css, '.scene-label'))[1]), 16);

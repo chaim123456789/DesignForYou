@@ -227,7 +227,7 @@ test('Task 7b step 6: the page has a "Reset view" button, wired to the starting 
 // font sizes come from the theme (at least 1rem). The label bars are still the page's top and bottom siblings of <main>.
 test('Task 7b step 7: the page has margins, a 1400 px maximum width and readable fonts, and the two label bars stay outside the scrolling area', () => {
   const css = read('styles.css');
-  const theme = read('theme.css');
+  const theme = read('tokens.css');
   const rule = (selector) => {
     const m = css.match(new RegExp(`(?:^|\\n)${selector.replace(/[#.]/g, "\\$&")} \\{([^}]*)\\}`));
     assert.ok(m, `no css rule for ${selector}`);

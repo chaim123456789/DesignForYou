@@ -3,8 +3,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readDoc } from '../test-helpers/fake-page.js';
-import { parseHash, toHash, parentRoute, breadcrumb } from '../docs/app/routes.js?v=B4';
-import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=B4';
+import { parseHash, toHash, parentRoute, breadcrumb } from '../docs/app/routes.js?v=design-tokens-only';
+import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=design-tokens-only';
 
 const count = (html, re) => (html.match(re) || []).length;
 
@@ -82,7 +82,7 @@ test('B1: the page uses one cache tag on every local script and style link, and 
   const links = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(links.length, 3);
   // One shared cache tag (B1, B2, B3 ...) on every link, so a later category can bump it without editing this test.
-  for (const l of links) assert.match(l, /\?v=B\d+$/, l);
+  for (const l of links) assert.match(l, /\?v=[\w-]+$/, l);
   assert.equal(new Set(links.map((l) => l.split('?v=')[1])).size, 1);
   assert.doesNotMatch(html, /https?:\/\//);
   assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)/);

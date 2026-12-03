@@ -5,11 +5,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync } from 'node:fs';
 import { readDoc } from '../test-helpers/fake-page.js';
-import { CONFIG } from '../docs/app/config.js?v=B4';
-import { parseHash } from '../docs/app/routes.js?v=B4';
-import { createState, dispatch } from '../docs/app/workspace-state.js?v=B4';
-import { screenHtml, workspaceHtml } from '../docs/app/views.js?v=B4';
-import { startMic, micMessage, MIC_MESSAGES, MIC_MISSING, MIC_LISTENING } from '../docs/app/chat.js?v=B4';
+import { CONFIG } from '../docs/app/config.js?v=design-tokens-only';
+import { parseHash } from '../docs/app/routes.js?v=design-tokens-only';
+import { createState, dispatch } from '../docs/app/workspace-state.js?v=design-tokens-only';
+import { screenHtml, workspaceHtml } from '../docs/app/views.js?v=design-tokens-only';
+import { startMic, micMessage, MIC_MESSAGES, MIC_MISSING, MIC_LISTENING } from '../docs/app/chat.js?v=design-tokens-only';
 
 const landing = readDoc('index.html');
 const chatInput = (html) => /<input type="text" id="chat-input"[^>]*>/.exec(html)[0];
@@ -29,14 +29,14 @@ async function loadLanding() {
   const out = { textContent: '' };
   const had = Object.getOwnPropertyDescriptor(globalThis, 'document');
   Object.defineProperty(globalThis, 'document', { configurable: true, value: { getElementById: (id) => ({ 'start-own': button, 'landing-note': out })[id] || null } });
-  try { await import(`../docs/app/landing.js?v=B4&t=${Math.random()}`); } finally { if (had) Object.defineProperty(globalThis, 'document', had); else delete globalThis.document; }
+  try { await import(`../docs/app/landing.js?v=design-tokens-only&t=${Math.random()}`); } finally { if (had) Object.defineProperty(globalThis, 'document', had); else delete globalThis.document; }
   return { listeners, out };
 }
 
 test('try_sample_opens_shell_projects', () => {
   const link = /<a class="app-button" id="try-sample" href="([^"]*)">Open sample Living project<\/a>/.exec(landing);
   assert.ok(link, 'the sample entry is a link');
-  assert.equal(link[1], 'app.html?v=B4#/workspace/apartment/living');
+  assert.equal(link[1], 'app.html?v=design-tokens-only#/workspace/apartment/living');
   const [file, hash] = link[1].split('#');
   assert.equal(file.split('?')[0], 'app.html');
   assert.ok(readdirSync(new URL('../docs/', import.meta.url)).includes('app.html'));
@@ -159,9 +159,9 @@ test('typing_works_when_mic_fails', () => {
 });
 
 test('old_flow_not_reachable_from_landing', () => {
-  assert.deepEqual([...landing.matchAll(/<script[^>]*>/g)].map((m) => m[0]), ['<script type="module" src="app/landing.js?v=B4">']);
+  assert.deepEqual([...landing.matchAll(/<script[^>]*>/g)].map((m) => m[0]), ['<script type="module" src="app/landing.js?v=design-tokens-only">']);
   assert.doesNotMatch(landing, /old-flow|intake\/|viewer\.js|scene-data|sample-run|styles\.css|screen-start|choose-sample|choose-own/);
-  assert.deepEqual([...landing.matchAll(/(?:href|src)="([^"]*)"/g)].map((m) => m[1]).sort(), ['app.html?v=B4#/workspace/apartment/living', 'app/app.css?v=B4', 'app/landing.js?v=B4', 'theme.css?v=B4']);
+  assert.deepEqual([...landing.matchAll(/(?:href|src)="([^"]*)"/g)].map((m) => m[1]).sort(), ['app.html?v=design-tokens-only#/workspace/apartment/living', 'app/app.css?v=design-tokens-only', 'app/landing.js?v=design-tokens-only', 'tokens.css?v=design-tokens-only']);
   // Nothing in the shell or the landing script points back to the old page or its scripts.
   for (const f of ['app.html', ...readdirSync(new URL('../docs/app/', import.meta.url)).filter((n) => n.endsWith('.js')).map((n) => `app/${n}`)]) {
     assert.doesNotMatch(readDoc(f), /old-flow|intake\/screens|viewer\.js|index\.html/, f);
