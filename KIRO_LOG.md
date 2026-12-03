@@ -511,3 +511,16 @@ One entry per session.
 - **How it was verified:** `npm test`: 1113 tests, 1113 passed, 0 failed (1106 before). `node --check` on the app scripts. Not checked: the landing page and shell in a real browser, a real microphone, real browser error codes.
 - **Credits used:** ___
 - **Next step:** The owner checks in a browser and merges, then Category C.
+
+## 2026-12-03, Session 46
+- **Kiro app used:** Web
+- **Kiro feature used:** Steering (one new file, `.kiro/steering/designforyou-knowledge.md`, linking `Knowledge/INDEX.md` with `#[[file:...]]`). Otherwise plain code and tests.
+- **Result:** Category B, Skills Brain, branch `cat-b/skills-brain`, cache tag DFY-B-K2. Added: `Knowledge/INDEX.md` (the six areas, real paths, no folder renamed); `agents/skills-brain.md`; `src/agents/skillsBrain.js` (`loadKnowledge(area)`, `listQuizzes()`, `loadQuiz(id)`; a missing or unknown area, a `rules` folder, or a missing quiz returns `{status:'not_loaded'}`); `Knowledge/3-quizzes/quiz-template.json` and 9 static quizzes made once from the knowledge files (not at run time); `test/skills-brain.test.js` with the 8 named tests. No existing file was edited except `STATUS.md` and `KIRO_LOG.md`, and no existing steering file was touched.
+  - **Quizzes (questions each):** general 6, category-colours 6, category-lighting 6, category-walls 6, category-layout 6, category-furniture 6, category-decor 6, particular-living 6, particular-bedroom 6. Every question names its source file. No category had too little material, so none has fewer than 6 questions.
+  - **Where the questions come from:** the subject table `Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md` (the same file is in Part-2 and Part-3, identical) and the course summaries in `Knowledge/6-courses/` (Furniture, Decor, Living room, Bedroom). The PDFs were not read, so no question is cited to a PDF.
+  - **Honest limits:** the subject table says there is no verified research source for a living-room-only preference (row 12.1) and none for panelling, wall use, ceiling or wall lighting, furniture arrangement or comfort (rows 4.4, 4.6, 3.3, 3.4, 8.5, 8.6). Those questions only use the idea as named in the knowledge files; they do not claim research support. Living-room questions come from the Living Room course summary, so they have course support, not a paper.
+  - **Folder name:** the repo folder is `Knowledge/` (capital K); the prompt wrote `knowledge/`. I used the real name so nothing is duplicated on a case-insensitive disk. There is no `Knowledge/rules/` folder.
+  - **Test fix:** one comment in `skillsBrain.js` first failed the existing test `R7.6` (it flags the words "live AI" in source files). I reworded the comment. No test was edited.
+- **How it was verified:** `npm test`: 1121 tests, 1121 passed, 0 failed (1113 before, plus 8). The 8 new tests pass by name. Checked by hand: every path in `INDEX.md` exists; for the living and walls quizzes, each question's idea was found in its source file by text search. Not checked: how the questions read in a real screen (none uses them yet).
+- **Credits used:** ___
+- **Next step:** The owner reads the quiz wording, then merges.

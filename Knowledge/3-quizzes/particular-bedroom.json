@@ -1,0 +1,136 @@
+{
+  "id": "particular-bedroom",
+  "scope": "particular",
+  "category": "bedroom",
+  "title": "Bedroom",
+  "questions": [
+    {
+      "id": "particular-bedroom-q1",
+      "prompt": "Sleeping temperature. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sleeping warm"
+        },
+        {
+          "id": "b",
+          "label": "Sleeping cool"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "particular-bedroom-q2",
+      "prompt": "Darkness. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Complete darkness at night"
+        },
+        {
+          "id": "b",
+          "label": "Some light at night"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-2/36-Bedroom-Phase-2.txt"
+    },
+    {
+      "id": "particular-bedroom-q3",
+      "prompt": "Evening light. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft, dim light in the evening"
+        },
+        {
+          "id": "b",
+          "label": "Bright light in the evening"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-2/36-Bedroom-Phase-2.txt"
+    },
+    {
+      "id": "particular-bedroom-q4",
+      "prompt": "How a bed feels. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A soft bed"
+        },
+        {
+          "id": "b",
+          "label": "A firm bed"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "particular-bedroom-q5",
+      "prompt": "Bedroom storage. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Built-in wardrobes"
+        },
+        {
+          "id": "b",
+          "label": "Under-bed storage"
+        },
+        {
+          "id": "c",
+          "label": "Vertical storage"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-2/36-Bedroom-Phase-2.txt"
+    },
+    {
+      "id": "particular-bedroom-q6",
+      "prompt": "What the bedroom should feel like. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm"
+        },
+        {
+          "id": "b",
+          "label": "Like home"
+        },
+        {
+          "id": "c",
+          "label": "Private"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-2/36-Bedroom-Phase-2.txt"
+    }
+  ]
+}

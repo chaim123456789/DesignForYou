@@ -1,0 +1,148 @@
+{
+  "id": "category-layout",
+  "scope": "category",
+  "category": "layout",
+  "title": "Layout",
+  "questions": [
+    {
+      "id": "category-layout-q1",
+      "prompt": "Open or separate. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Open plan"
+        },
+        {
+          "id": "b",
+          "label": "Separate rooms"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-layout-q2",
+      "prompt": "Splitting up a space. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Walls"
+        },
+        {
+          "id": "b",
+          "label": "Furniture"
+        },
+        {
+          "id": "c",
+          "label": "A change of level"
+        },
+        {
+          "id": "d",
+          "label": "A change of light"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-layout-q3",
+      "prompt": "Moving through a space. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A direct route"
+        },
+        {
+          "id": "b",
+          "label": "A wandering route"
+        },
+        {
+          "id": "c",
+          "label": "A clear route"
+        },
+        {
+          "id": "d",
+          "label": "A layered route"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-layout-q4",
+      "prompt": "Privacy. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Enclosed and private"
+        },
+        {
+          "id": "b",
+          "label": "Open and visible"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-layout-q5",
+      "prompt": "A layout that can change. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A layout that stays the same"
+        },
+        {
+          "id": "b",
+          "label": "A layout that can change over time"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-layout-q6",
+      "prompt": "Room shape. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A long room"
+        },
+        {
+          "id": "b",
+          "label": "A square room"
+        },
+        {
+          "id": "c",
+          "label": "An L-shaped room"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    }
+  ]
+}

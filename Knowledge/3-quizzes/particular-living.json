@@ -1,0 +1,148 @@
+{
+  "id": "particular-living",
+  "scope": "particular",
+  "category": "living",
+  "title": "Living room",
+  "questions": [
+    {
+      "id": "particular-living-q1",
+      "prompt": "Seating. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Seats close together for conversation"
+        },
+        {
+          "id": "b",
+          "label": "Seats facing a television"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-2/35-Living-Room-Phase-2.txt"
+    },
+    {
+      "id": "particular-living-q2",
+      "prompt": "What the seating looks towards. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A fireplace"
+        },
+        {
+          "id": "b",
+          "label": "A view"
+        },
+        {
+          "id": "c",
+          "label": "Large art"
+        },
+        {
+          "id": "d",
+          "label": "A bookcase wall"
+        },
+        {
+          "id": "e",
+          "label": "A television"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-2/35-Living-Room-Phase-2.txt"
+    },
+    {
+      "id": "particular-living-q3",
+      "prompt": "Living-room light. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Light in layers at different heights"
+        },
+        {
+          "id": "b",
+          "label": "Dimmable warm light"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-2/35-Living-Room-Phase-2.txt"
+    },
+    {
+      "id": "particular-living-q4",
+      "prompt": "Softening sound. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Curtains"
+        },
+        {
+          "id": "b",
+          "label": "Upholstered furniture"
+        },
+        {
+          "id": "c",
+          "label": "Bookshelves"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-2/35-Living-Room-Phase-2.txt"
+    },
+    {
+      "id": "particular-living-q5",
+      "prompt": "Living-room storage. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Open storage on display"
+        },
+        {
+          "id": "b",
+          "label": "Closed storage out of view"
+        },
+        {
+          "id": "c",
+          "label": "A mix of both"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-2/35-Living-Room-Phase-2.txt"
+    },
+    {
+      "id": "particular-living-q6",
+      "prompt": "Cosy or spacious. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cosy and intimate"
+        },
+        {
+          "id": "b",
+          "label": "Spacious and open"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    }
+  ]
+}
