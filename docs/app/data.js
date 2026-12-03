@@ -10,6 +10,25 @@ export const ROOMS = [
   { id: 'bedroom', name: 'Bedroom' },
 ];
 
+// C1: the sample entry on Home. The sample is the Apartment project, Living room only. It is a local static entry; nothing is fetched.
+export const SAMPLE = { id: 'apartment', room: 'living', label: 'Open sample Living project' };
+
+// C1: the top nav on Home and the two Home cards. Profile and Settings are placeholder pages with a title only.
+export const NAV = [
+  { id: 'profile', label: 'Profile' },
+  { id: 'projects', label: 'Projects' },
+  { id: 'settings', label: 'Settings' },
+];
+export const CARD_TEXT = {
+  profile: 'Start your profile',
+  createFirst: 'Create your first project',
+  create: 'Create a project',
+  yourProjects: 'Your projects',
+};
+
+// One line for an empty step frame. The step name comes from docs/config/steps.json.
+export const stepNote = (label) => `${label}: placeholder, built later`;
+
 export const PLACEHOLDER_TEXT = 'Placeholder — built later';
 
 export const WORKSPACE_BOXES = [

@@ -1,5 +1,5 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT } from './data.js?v=B4';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote } from './data.js?v=B4';
 import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=B4';
 import { ANSWER_LATER } from './chat.js?v=B4';
 import { CONFIG } from './config.js?v=B4';
@@ -14,12 +14,28 @@ export function breadcrumbHtml(route) {
   return `<ol>${items.join('')}</ol>`;
 }
 
+// C1 Home: top nav, two cards, the sample entry. savedProjects is a list of { id, name }; empty or missing means the first-time state.
+// Nothing saves a project yet, so for now the list is always empty; the returning state is drawn only when a list is given.
+function homeHtml(savedProjects) {
+  const saved = Array.isArray(savedProjects) ? savedProjects.filter((p) => p && typeof p.id === 'string' && typeof p.name === 'string') : [];
+  const nav = NAV.map((n) => `<li><a href="${esc(toHash({ name: n.id }))}">${esc(n.label)}</a></li>`).join('');
+  const createTitle = saved.length ? CARD_TEXT.create : CARD_TEXT.createFirst;
+  const cards = `<ul class="app-cards home-cards" id="home-cards">`
+    + `<li><a class="app-card" id="card-profile" href="${toHash({ name: 'profile' })}"><strong>${esc(CARD_TEXT.profile)}</strong></a></li>`
+    + `<li><a class="app-card" id="card-create" href="${toHash({ name: 'projects' })}"><strong>${esc(createTitle)}</strong></a></li></ul>`;
+  const list = saved.length
+    ? `<section id="your-projects" aria-label="${esc(CARD_TEXT.yourProjects)}"><h2>${esc(CARD_TEXT.yourProjects)}</h2><ul class="app-cards">${saved.map((p) => `<li><a class="app-card" href="${esc(toHash({ name: 'project', project: p.id }))}"><strong>${esc(p.name)}</strong></a></li>`).join('')}</ul></section>`
+    : '';
+  const sample = `<a class="app-button" id="open-sample" href="${toHash({ name: 'workspace', project: SAMPLE.id, room: SAMPLE.room })}">${esc(SAMPLE.label)}</a>`;
+  return `<nav id="top-nav" aria-label="Main"><ul class="top-nav">${nav}</ul></nav><h1 id="screen-heading" tabindex="-1">DesignForYou</h1>\n<p class="lead">Picture the room. We build it.</p>${cards}${list}<p>${sample}</p>`;
+}
+
 // For the workspace, ctx is { state, config }. Without it the workspace is drawn in its starting state.
 export function screenHtml(route, ctx = {}) {
-  if (route.name === 'home') {
-    return `<h1 id="screen-heading" tabindex="-1">DesignForYou</h1>
-<p class="lead">Picture the room. We build it.</p>
-<a class="app-button" id="open-projects" href="${toHash({ name: 'projects' })}">Open projects</a>`;
+  if (route.name === 'home') return homeHtml(ctx.savedProjects);
+  if (route.name === 'profile' || route.name === 'settings') {
+    const title = NAV.find((n) => n.id === route.name).label;
+    return `<h1 id="screen-heading" tabindex="-1">${esc(title)}</h1><p>${esc(PLACEHOLDER_TEXT)}</p>`;
   }
   if (route.name === 'projects') {
     const cards = PROJECTS.map((p) => `<li><a class="app-card" data-project="${esc(p.id)}" href="${toHash({ name: 'project', project: p.id })}"><strong>${esc(p.name)}</strong><span>${esc(p.style)}</span></a></li>`);
@@ -67,10 +83,16 @@ function chatBody(chat) {
     + '<button type="submit" class="chat-send">Send</button><button type="button" class="chat-mic" data-action="mic" aria-label="Speak a message">Mic</button></form>';
 }
 
-function viewBody(state) {
+// C1: one empty frame per step, built from the step list. Only the current step's frame is shown; the others carry the hidden attribute.
+function stepFrames(state, config) {
+  return config.steps.map((s) => `<div class="step-frame" data-step="${esc(s.id)}"${s.id === state.currentStep ? '' : ' hidden'}><h3>${esc(s.label)}</h3><p class="step-note">${esc(stepNote(s.label))}</p></div>`).join('');
+}
+
+function viewBody(state, config) {
+  const frames = stepFrames(state, config);
   return state.expanded
-    ? `${placeholder}<button type="button" class="view-close" data-action="collapse" aria-label="Close the expanded view">X</button>`
-    : `${placeholder}<button type="button" class="view-expand" data-action="expand">Expand</button>`;
+    ? `${placeholder}${frames}<button type="button" class="view-close" data-action="collapse" aria-label="Close the expanded view">X</button>`
+    : `${placeholder}${frames}<button type="button" class="view-expand" data-action="expand">Expand</button>`;
 }
 
 // The six boxes keep their labels. Ribbon, Steps bar and Chat are real; the other three say "Placeholder — built later".
@@ -80,10 +102,11 @@ export function workspaceHtml(state, config) {
   const boxes = WORKSPACE_BOXES.map((b) => {
     if (b.id === 'ribbon') return box(b.id, b.label, ribbonBody(state, config), state.ribbonShown ? lock : ' hidden');
     if (b.id === 'steps') return box(b.id, b.label, stepsBody(state, config), lock);
-    if (b.id === 'view') return box(b.id, b.label, viewBody(state), state.expanded ? ' data-expanded="true"' : '');
-    if (b.id === 'chat') return box(b.id, b.label, chatBody(state.chat), '');
+    if (b.id === 'view') return box(b.id, b.label, viewBody(state, config), state.expanded ? ' data-expanded="true"' : '');
+    if (b.id === 'chat') return box(b.id, b.label, chatBody(state.chat), ` id="chat-dock" data-dock="${state.chatOpen ? 'open' : 'closed'}"`);
     return box(b.id, b.label, placeholder, lock);
   });
   const toggle = `<button type="button" class="ribbon-toggle" data-action="toggle-ribbon" aria-expanded="${state.ribbonShown}">${state.ribbonShown ? 'Hide ribbon' : 'Show ribbon'}</button>`;
-  return `<div class="workspace-wrap" id="workspace-wrap" data-expanded="${state.expanded}"><div class="ws-tools"${lock}>${toggle}</div><div class="workspace-grid" id="workspace-grid" data-ribbon="${state.ribbonShown ? 'shown' : 'hidden'}">${boxes.join('')}</div></div>`;
+  const dock = `<button type="button" class="chat-dock-toggle" data-action="toggle-chat" aria-expanded="${state.chatOpen}" aria-controls="chat-dock">${state.chatOpen ? 'Close chat' : 'Chat'}</button>`;
+  return `<div class="workspace-wrap" id="workspace-wrap" data-expanded="${state.expanded}" data-chat="${state.chatOpen ? 'open' : 'closed'}"><div class="ws-tools"${lock}>${toggle}</div><div class="workspace-grid" id="workspace-grid" data-ribbon="${state.ribbonShown ? 'shown' : 'hidden'}">${boxes.join('')}</div>${dock}</div>`;
 }

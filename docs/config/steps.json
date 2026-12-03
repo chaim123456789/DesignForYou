@@ -1,7 +1,5 @@
 [
-  { "id": "step-1", "label": "Step 1" },
-  { "id": "step-2", "label": "Step 2" },
-  { "id": "step-3", "label": "Step 3" },
-  { "id": "step-4", "label": "Step 4" },
-  { "id": "step-5", "label": "Step 5" }
+  { "id": "plan", "label": "Plan" },
+  { "id": "build", "label": "Build" },
+  { "id": "materials", "label": "Materials" }
 ]

@@ -1,4 +1,4 @@
-// B2 workspace state: ribbon shown or hidden, the open ribbon tab, the current step, and the expanded 3D area.
+// B2 workspace state: ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
 import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=B4';
 import { loadPrefs, savePrefs } from '../workspace/store.js?v=B4';
@@ -9,6 +9,7 @@ export function createState(config) {
     activeTab: config.ribbon.length ? config.ribbon[0].id : '',
     currentStep: config.steps.length ? config.steps[0].id : '',
     expanded: false,
+    chatOpen: false,
     chat: createChat(),
   };
 }
@@ -27,6 +28,9 @@ export function dispatch(state, action, config) {
     case 'select-step':
       if (!config.steps.some((s) => s.id === action.id) || state.currentStep === action.id) return false;
       state.currentStep = action.id;
+      return true;
+    case 'toggle-chat':
+      state.chatOpen = !state.chatOpen;
       return true;
     case 'expand':
       if (state.expanded) return false;

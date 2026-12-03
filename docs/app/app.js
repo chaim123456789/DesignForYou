@@ -25,7 +25,7 @@ function drawWorkspace() {
 }
 
 function focusAfter(action, id) {
-  const next = { send: '#chat-input', 'mic-text': '#chat-input', 'mic-failed': '#chat-input', 'mic-listening': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]' }[action]
+  const next = { send: '#chat-input', 'mic-text': '#chat-input', 'mic-failed': '#chat-input', 'mic-listening': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]', 'toggle-chat': '[data-action="toggle-chat"]' }[action]
     || `[data-action="${action}"][data-id="${id}"]`;
   const el = document.querySelector(next);
   if (el) el.focus({ preventScroll: true });
@@ -36,7 +36,7 @@ function render() {
   route = parseHash(location.hash);
   state = route.name === 'workspace' ? createState(CONFIG) : null;
   show(crumbs, breadcrumbHtml(route));
-  show(screen, screenHtml(route, { state, config: CONFIG }));
+  show(screen, screenHtml(route, { state, config: CONFIG, savedProjects: [] }));
   screen.classList.remove('fade');
   void screen.offsetWidth;
   screen.classList.add('fade');
