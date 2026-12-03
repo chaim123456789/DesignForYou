@@ -511,3 +511,24 @@ One entry per session.
 - **How it was verified:** `npm test`: 1113 tests, 1113 passed, 0 failed (1106 before). `node --check` on the app scripts. Not checked: the landing page and shell in a real browser, a real microphone, real browser error codes.
 - **Credits used:** ___
 - **Next step:** The owner checks in a browser and merges, then Category C.
+
+## 2026-12-03, Session 46
+- **Kiro app used:** Web
+- **Kiro feature used:** None (plain code and tests).
+- **Result:** Category B, scope A (Living + Bedroom), branch `cat-b/construction-tools`, cache tag DFY-B-K1. Step 1 audit, then new pure JavaScript functions in `src/construction/` (metres, no AI, no random, no dates). Nothing existing was changed or overwritten; no Language app or Maths app files touched.
+
+  | Function | Exists before this session | File path |
+  |---|---|---|
+  | createFloor | NO | none (now `src/construction/construction.js`) |
+  | createRoom | NO | none (now `src/construction/construction.js`) |
+  | createWall | NO | none (now `src/construction/construction.js`) |
+  | createFloorSurface | NO | none (now `src/construction/construction.js`) |
+  | createStairs | NO | none (now `src/construction/construction.js`) |
+  | updateRoom | NO | none (now `src/construction/construction.js`) |
+  | Local "Material Store" MCP | NO | none (not modified) |
+  | "3D converter" MCP | NO | none (not modified) |
+
+  The only MCP mentions in the repo are planned SketchUp/Revit connections in steering and specs, not code.
+- **How it was verified:** `npm test`: 1122 tests, 1122 passed, 0 failed (1113 before). The 9 new tests in `test/construction.test.js` pass: createFloor_adds_level, createRoom_without_size_returns_waiting_for_size, createRoom_with_size_builds_four_walls, createFloorSurface_undefined_without_size, createStairs_straight_links_floors, createStairs_circle_links_floors, createStairs_without_size_waiting_for_size, updateRoom_adding_size_builds_room, same_input_same_output. Not checked: use from the browser app (not wired in).
+- **Credits used:** ___
+- **Next step:** The owner reviews and merges.

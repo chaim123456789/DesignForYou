@@ -3,6 +3,7 @@ Done: PR 38 merged. PR 36 closed (ignore). Category B merged: PRs 40, 41, 42, 43
 Now: Category B fix (flow and mic) done, pending merge (branch `cat-b-fix-flow-mic`). Categories C, D, E, F, G: not started.
 Demo: the shell (`docs/app.html`) is the app. "Try the sample" on the landing page opens it at Projects (Apartment + Villa), Living + Bedroom only. "Start my own project" shows "Roadmap — not in this demo" and opens nothing. The old sample flow is kept as `docs/old-flow.html` (its tests still run) but is not linked from the landing page.
 Mic: heard words go into the chat text box (editable, not sent). A status line shows "Listening...", "Mic not available, please type", or a plain reason. Not checked with a real microphone.
+Construction tools (Category B, scope A, branch `cat-b/construction-tools`): pure functions createFloor, createRoom, createWall, createFloorSurface, createStairs, updateRoom in `src/construction/`, 9 tests pass (1122 of 1122 overall). Not wired into the app yet. No Material Store or 3D converter MCP exists.
 Open (not locked): ribbon tabs, project steps, agent placement, approval styles (to be designed in Category C), skills, brands, Ready Prompts wording.
 
 ---
