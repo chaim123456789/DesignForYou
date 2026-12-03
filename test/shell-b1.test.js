@@ -22,7 +22,7 @@ test('routes_resolve_home_projects_folder_workspace', () => {
   }
   // C1: the old "Open projects" button is replaced by the top nav and two cards; Projects is still one click away.
   assert.match(screenHtml({ name: 'home' }), /<a href="#\/projects">Projects<\/a>/);
-  assert.match(screenHtml({ name: 'home' }), /id="card-create" href="#\/projects"/);
+  assert.match(screenHtml({ name: 'home' }), /id="card-create" href="#\/projects\?new"/);
 });
 
 test('breadcrumb_goes_back_one_level', () => {
@@ -43,10 +43,10 @@ test('breadcrumb_goes_back_one_level', () => {
 });
 
 test('projects_list_has_exactly_two_samples', () => {
+  // C2: Projects lists stored projects only. With an empty store there are no cards, and the static samples (Apartment, Villa) are not listed.
   const html = screenHtml({ name: 'projects' });
-  assert.equal(count(html, /class="app-card"/g), 2);
-  assert.match(html, /data-project="apartment" href="#\/project\/apartment"><strong>Apartment<\/strong><span>warm timeless<\/span>/);
-  assert.match(html, /data-project="villa" href="#\/project\/villa"><strong>Villa<\/strong><span>dark luxury<\/span>/);
+  assert.equal(count(html, /class="app-card"/g), 0);
+  assert.doesNotMatch(html, /Apartment|Villa/);
 });
 
 test('folder_shows_living_and_bedroom_only', () => {

@@ -1,7 +1,7 @@
 // B2 workspace state: ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
-import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=design-tokens-only';
-import { loadPrefs, savePrefs } from '../workspace/store.js?v=design-tokens-only';
+import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=C2';
+import { loadPrefs, savePrefs } from '../workspace/store.js?v=C2';
 
 export function createState(config) {
   return {

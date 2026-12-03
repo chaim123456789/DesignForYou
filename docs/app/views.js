@@ -1,9 +1,10 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote } from './data.js?v=design-tokens-only';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=design-tokens-only';
-import { ANSWER_LATER } from './chat.js?v=design-tokens-only';
-import { CONFIG } from './config.js?v=design-tokens-only';
-import { createState } from './workspace-state.js?v=design-tokens-only';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote } from './data.js?v=C2';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C2';
+import { ANSWER_LATER } from './chat.js?v=C2';
+import { CONFIG } from './config.js?v=C2';
+import { createState } from './workspace-state.js?v=C2';
+import { list as storedProjects } from './project-store.js?v=C2';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -14,15 +15,16 @@ export function breadcrumbHtml(route) {
   return `<ol>${items.join('')}</ol>`;
 }
 
-// C1 Home: top nav, two cards, the sample entry. savedProjects is a list of { id, name }; empty or missing means the first-time state.
-// Nothing saves a project yet, so for now the list is always empty; the returning state is drawn only when a list is given.
+// C2 Home: top nav, two cards, the sample entry. The saved projects come from the store; a test may pass its own list of { id, name } as savedProjects.
+// Empty means the first-time state ("Create your first project"); one or more means the returning state ("Create a project" and the "Your projects" list).
 function homeHtml(savedProjects) {
-  const saved = Array.isArray(savedProjects) ? savedProjects.filter((p) => p && typeof p.id === 'string' && typeof p.name === 'string') : [];
+  const given = Array.isArray(savedProjects) ? savedProjects : (savedProjects === undefined ? storedProjects() : []);
+  const saved = given.filter((p) => p && typeof p.id === 'string' && typeof p.name === 'string');
   const nav = NAV.map((n) => `<li><a href="${esc(toHash({ name: n.id }))}">${esc(n.label)}</a></li>`).join('');
   const createTitle = saved.length ? CARD_TEXT.create : CARD_TEXT.createFirst;
   const cards = `<ul class="app-cards home-cards" id="home-cards">`
     + `<li><a class="app-card" id="card-profile" href="${toHash({ name: 'profile' })}"><strong>${esc(CARD_TEXT.profile)}</strong></a></li>`
-    + `<li><a class="app-card" id="card-create" href="${toHash({ name: 'projects' })}"><strong>${esc(createTitle)}</strong></a></li></ul>`;
+    + `<li><a class="app-card" id="card-create" href="${toHash({ name: 'projects', create: true })}"><strong>${esc(createTitle)}</strong></a></li></ul>`;
   const list = saved.length
     ? `<section id="your-projects" aria-label="${esc(CARD_TEXT.yourProjects)}"><h2>${esc(CARD_TEXT.yourProjects)}</h2><ul class="app-cards">${saved.map((p) => `<li><a class="app-card" href="${esc(toHash({ name: 'project', project: p.id }))}"><strong>${esc(p.name)}</strong></a></li>`).join('')}</ul></section>`
     : '';
@@ -37,13 +39,10 @@ export function screenHtml(route, ctx = {}) {
     const title = NAV.find((n) => n.id === route.name).label;
     return `<h1 id="screen-heading" tabindex="-1">${esc(title)}</h1><p>${esc(PLACEHOLDER_TEXT)}</p>`;
   }
-  if (route.name === 'projects') {
-    const cards = PROJECTS.map((p) => `<li><a class="app-card" data-project="${esc(p.id)}" href="${toHash({ name: 'project', project: p.id })}"><strong>${esc(p.name)}</strong><span>${esc(p.style)}</span></a></li>`);
-    return `<h1 id="screen-heading" tabindex="-1">Projects</h1><ul class="app-cards" id="project-list">${cards.join('')}</ul>`;
-  }
+  if (route.name === 'projects') return projectsHtml(route, ctx);
   if (route.name === 'project') {
     const project = projectById(route.project);
-    const cards = ROOMS.map((r) => `<li><a class="app-card" data-room="${esc(r.id)}" href="${toHash({ name: 'workspace', project: project.id, room: r.id })}"><strong>${esc(r.name)}</strong></a></li>`);
+    const cards = ROOMS.filter((r) => project.rooms.includes(r.id)).map((r) => `<li><a class="app-card" data-room="${esc(r.id)}" href="${toHash({ name: 'workspace', project: project.id, room: r.id })}"><strong>${esc(r.name)}</strong></a></li>`);
     return `<h1 id="screen-heading" tabindex="-1">${esc(project.name)}</h1><ul class="app-cards" id="room-list">${cards.join('')}</ul>`;
   }
   if (route.name === 'workspace') {
@@ -53,7 +52,37 @@ export function screenHtml(route, ctx = {}) {
     const room = roomById(route.room);
     return `<h1 id="screen-heading" tabindex="-1">${esc(project.name)}: ${esc(room.name)}</h1>${workspaceHtml(state, config)}`;
   }
-  return `<h1 id="screen-heading" tabindex="-1">Page not found</h1><a class="app-button" href="#/home">Go to Home</a>`;
+  const title = route.what === 'project' ? 'Project not found' : 'Page not found';
+  return `<h1 id="screen-heading" tabindex="-1">${title}</h1><a class="app-button" href="#/home">Go to Home</a>`;
+}
+
+// C2 Projects page: the saved projects, each linking to its folder, each with Delete (asks "Delete? Yes / No" in place), and a Create button.
+// ctx.confirmDelete is the id waiting for an answer. ctx.form is { name, rooms, errors } for the create form, shown when the route is #/projects?new.
+function projectsHtml(route, ctx) {
+  const saved = storedProjects();
+  const items = saved.map((p) => {
+    const link = `<a class="app-card" data-project="${esc(p.id)}" href="${esc(toHash({ name: 'project', project: p.id }))}"><strong>${esc(p.name)}</strong><span>${esc(p.rooms.map((r) => roomById(r).name).join(', '))}</span></a>`;
+    const ask = ctx.confirmDelete === p.id
+      ? `<span class="delete-confirm" role="group" aria-label="Delete ${esc(p.name)}?">Delete? <button type="button" data-act="delete-yes" data-id="${esc(p.id)}">Yes</button> <button type="button" data-act="delete-no" data-id="${esc(p.id)}">No</button></span>`
+      : `<button type="button" data-act="delete" data-id="${esc(p.id)}" aria-label="Delete ${esc(p.name)}">Delete</button>`;
+    return `<li>${link}${ask}</li>`;
+  });
+  const listHtml = saved.length ? `<ul class="app-cards" id="project-list">${items.join('')}</ul>` : '<p id="no-projects">No projects yet.</p>';
+  const create = `<p><a class="app-button" id="create-project" href="${toHash({ name: 'projects', create: true })}">Create</a></p>`;
+  return `<h1 id="screen-heading" tabindex="-1">Projects</h1>${create}${route.create ? createFormHtml(ctx.form) : ''}${listHtml}`;
+}
+
+function createFormHtml(form) {
+  const f = form || {};
+  const errors = f.errors || {};
+  const picked = Array.isArray(f.rooms) ? f.rooms : [];
+  const nameError = errors.name ? `<p class="form-error" id="name-error" role="alert">${esc(errors.name)}</p>` : '<p class="form-error" id="name-error" role="alert"></p>';
+  const roomsError = errors.rooms ? `<p class="form-error" id="rooms-error" role="alert">${esc(errors.rooms)}</p>` : '<p class="form-error" id="rooms-error" role="alert"></p>';
+  const boxes = ROOMS.map((r) => `<label><input type="checkbox" name="rooms" value="${esc(r.id)}"${picked.includes(r.id) ? ' checked' : ''}> ${esc(r.name)}</label>`).join(' ');
+  return `<form id="create-form" novalidate aria-label="Create a project"><p><label for="project-name">Project name</label> `
+    + `<input type="text" id="project-name" name="name" autocomplete="off" value="${esc(f.name || '')}" aria-describedby="name-error"${errors.name ? ' aria-invalid="true"' : ''}></p>${nameError}`
+    + `<fieldset><legend>Rooms</legend>${boxes}</fieldset>${roomsError}`
+    + `<p><button type="submit" class="app-button" id="create-submit">Create project</button> <a id="create-cancel" href="#/projects">Cancel</a></p></form>`;
 }
 
 const placeholder = `<p>${esc(PLACEHOLDER_TEXT)}</p>`;
