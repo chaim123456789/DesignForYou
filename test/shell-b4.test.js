@@ -161,7 +161,7 @@ test('typing_works_when_mic_fails', () => {
 test('old_flow_not_reachable_from_landing', () => {
   assert.deepEqual([...landing.matchAll(/<script[^>]*>/g)].map((m) => m[0]), ['<script type="module" src="app/landing.js?v=design-tokens-only">']);
   assert.doesNotMatch(landing, /old-flow|intake\/|viewer\.js|scene-data|sample-run|styles\.css|screen-start|choose-sample|choose-own/);
-  assert.deepEqual([...landing.matchAll(/(?:href|src)="([^"]*)"/g)].map((m) => m[1]).sort(), ['app.html?v=design-tokens-only#/workspace/apartment/living', 'app/app.css?v=design-tokens-only', 'app/landing.js?v=design-tokens-only', 'theme.css?v=design-tokens-only']);
+  assert.deepEqual([...landing.matchAll(/(?:href|src)="([^"]*)"/g)].map((m) => m[1]).sort(), ['app.html?v=design-tokens-only#/workspace/apartment/living', 'app/app.css?v=design-tokens-only', 'app/landing.js?v=design-tokens-only', 'tokens.css?v=design-tokens-only']);
   // Nothing in the shell or the landing script points back to the old page or its scripts.
   for (const f of ['app.html', ...readdirSync(new URL('../docs/app/', import.meta.url)).filter((n) => n.endsWith('.js')).map((n) => `app/${n}`)]) {
     assert.doesNotMatch(readDoc(f), /old-flow|intake\/screens|viewer\.js|index\.html/, f);
