@@ -1,0 +1,140 @@
+{
+  "id": "category-lighting",
+  "scope": "category",
+  "category": "lighting",
+  "title": "Lighting",
+  "questions": [
+    {
+      "id": "category-lighting-q1",
+      "prompt": "Daylight. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bright natural light"
+        },
+        {
+          "id": "b",
+          "label": "Soft natural light"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-lighting-q2",
+      "prompt": "Colour of artificial light. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Warm white light"
+        },
+        {
+          "id": "b",
+          "label": "Cool white light"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-lighting-q3",
+      "prompt": "Task light for reading, cooking or working. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Focused light for the task"
+        },
+        {
+          "id": "b",
+          "label": "General light only"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-lighting-q4",
+      "prompt": "Overhead light. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bright overhead light"
+        },
+        {
+          "id": "b",
+          "label": "Dim overhead light"
+        },
+        {
+          "id": "c",
+          "label": "Layered light"
+        },
+        {
+          "id": "d",
+          "label": "Light spread across the ceiling"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-lighting-q5",
+      "prompt": "Light on walls. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Warm pools of light"
+        },
+        {
+          "id": "b",
+          "label": "An even wash of light"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-lighting-q6",
+      "prompt": "What light does to you. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Light that wakes you up"
+        },
+        {
+          "id": "b",
+          "label": "Light that calms you down"
+        },
+        {
+          "id": "c",
+          "label": "Light that helps you sleep"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    }
+  ]
+}
