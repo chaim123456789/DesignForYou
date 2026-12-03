@@ -21,6 +21,14 @@ a:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offse
 :root { --view-width: 65%; --app-chrome: 17rem; --chat-width: 22rem; --chat-height: 18rem; }
 [hidden] { display: none !important; }
 .workspace-wrap { position: relative; }
+/* C1: the chat dock. Closed at the start; the button stays bottom-right of the workspace on every step. */
+.workspace-wrap { padding-bottom: 3.5rem; }
+.chat-dock-toggle { position: absolute; right: 0.5rem; bottom: 0.5rem; z-index: 7; min-height: var(--control-height); padding: 0 1rem; border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-ink); font: inherit; font-weight: var(--weight-strong); cursor: pointer; }
+.workspace-wrap[data-chat="closed"] .ws-chat { display: none; }
+.step-frame { margin-top: 0.5rem; padding: 0.75rem; border: var(--line-width) dashed var(--line-control); border-radius: var(--radius-sm); }
+.step-frame h3 { margin: 0; font-size: var(--text-base); }
+.top-nav { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+.home-cards .app-card { min-height: 8rem; }
 .ws-tools { margin-bottom: 0.5rem; }
 .workspace-grid { display: grid; gap: 0.75rem; grid-template-columns: 1fr; grid-template-areas: "ribbon" "steps" "view" "agents" "chat" "libraries"; }
 .ws-box { position: relative; border: var(--line-width-strong) dashed var(--line-control); border-radius: var(--radius-sm); padding: 0.75rem; background: var(--surface); min-height: 4rem; }
@@ -61,7 +69,11 @@ input:focus-visible { outline: var(--focus-width) solid var(--accent); outline-o
   .ws-chat { min-height: 0; }
   .workspace-wrap[data-expanded="true"] .ws-view[data-expanded="true"] { bottom: 0; right: var(--chat-width); }
   .workspace-wrap[data-expanded="true"] .ws-chat { top: 0; left: auto; width: var(--chat-width); height: auto; }
+  .workspace-wrap[data-expanded="true"][data-chat="closed"] .ws-view[data-expanded="true"] { right: 0; }
 }
+
+/* Closed chat dock: the expanded view does not leave room for a hidden panel. */
+.workspace-wrap[data-expanded="true"][data-chat="closed"] .ws-view[data-expanded="true"] { bottom: 0; }
 
 /* Landing page */
 #landing { max-width: 40rem; margin: 0 auto; padding: 3rem 1rem; }

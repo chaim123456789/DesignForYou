@@ -73,22 +73,22 @@ test('ribbon_hide_show_toggles_and_persists', () => {
 
 test('steps_load_from_config_and_highlight', () => {
   const steps = JSON.parse(readDoc('config/steps.json'));
-  assert.deepEqual(steps.map((s) => s.label), ['Step 1', 'Step 2', 'Step 3', 'Step 4', 'Step 5']);
+  assert.deepEqual(steps.map((s) => s.label), ['Plan', 'Build', 'Materials']);
   withStorage(() => {
     const state = createState(CONFIG);
     const html = workspaceHtml(state, CONFIG);
-    assert.equal(count(html, /class="step( current)?"/g), 5);
+    assert.equal(count(html, /class="step( current)?"/g), 3);
     assert.equal(count(html, /aria-current="step"/g), 1);
-    assert.match(html, /class="step current" data-action="select-step" data-id="step-1" aria-current="step">Step 1</);
+    assert.match(html, /class="step current" data-action="select-step" data-id="plan" aria-current="step">Plan</);
     // A click only moves the highlight: nothing else in the state changes.
     const before = { ...state };
-    assert.equal(dispatch(state, { type: 'select-step', id: 'step-4' }, CONFIG), true);
+    assert.equal(dispatch(state, { type: 'select-step', id: 'materials' }, CONFIG), true);
     assert.deepEqual({ ...state, currentStep: before.currentStep }, before);
     const after = workspaceHtml(state, CONFIG);
-    assert.match(after, /class="step current"[^>]*data-id="step-4" aria-current="step">Step 4</);
+    assert.match(after, /class="step current"[^>]*data-id="materials" aria-current="step">Materials</);
     assert.equal(count(after, /aria-current="step"/g), 1);
     assert.equal(dispatch(state, { type: 'select-step', id: 'step-9' }, CONFIG), false);
-    assert.equal(state.currentStep, 'step-4');
+    assert.equal(state.currentStep, 'materials');
   });
   const css = readDoc('app/app.css');
   assert.match(css, /\.step\.current/);

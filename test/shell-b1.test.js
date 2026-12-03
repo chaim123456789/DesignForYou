@@ -20,7 +20,9 @@ test('routes_resolve_home_projects_folder_workspace', () => {
   for (const hash of ['#/home', '#/projects', '#/project/apartment', '#/workspace/villa/living']) {
     assert.equal(toHash(parseHash(hash)), hash);
   }
-  assert.match(screenHtml({ name: 'home' }), /<a class="app-button" id="open-projects" href="#\/projects">Open projects<\/a>/);
+  // C1: the old "Open projects" button is replaced by the top nav and two cards; Projects is still one click away.
+  assert.match(screenHtml({ name: 'home' }), /<a href="#\/projects">Projects<\/a>/);
+  assert.match(screenHtml({ name: 'home' }), /id="card-create" href="#\/projects"/);
 });
 
 test('breadcrumb_goes_back_one_level', () => {
