@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import * as store from '../docs/app/project-store.js?v=C2';
-import { screenHtml } from '../docs/app/views.js?v=C2';
+import * as store from '../docs/app/project-store.js?v=C4';
+import { screenHtml } from '../docs/app/views.js?v=C4';
 
 test('empty_store_shows_no_list_and_a_create_button', () => {
   const html = screenHtml({ name: 'projects' });
@@ -11,7 +11,8 @@ test('empty_store_shows_no_list_and_a_create_button', () => {
   assert.match(html, /<a class="app-button" id="create-project" href="#\/projects\?new">Create<\/a>/);
   assert.doesNotMatch(html, /data-project=/);
   assert.match(html, /No projects yet\./);
-  assert.doesNotMatch(html, /Apartment|Villa|Sample/, 'the static samples are not listed');
+  const mine = /<section id="your-projects"[\s\S]*?<\/section>/.exec(html)[0];
+  assert.doesNotMatch(mine, /Apartment|Villa|Sample/, 'M2: the samples are in their own section, not under Your projects');
 });
 
 test('stored_projects_are_listed_with_links_and_delete', () => {

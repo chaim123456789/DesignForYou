@@ -1,7 +1,7 @@
 // C2: the project store creates and lists projects with the agreed shape.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore, RESERVED_IDS } from '../docs/app/project-store.js?v=C2';
+import { createStore, RESERVED_IDS } from '../docs/app/project-store.js?v=C4';
 
 const fake = () => { const data = new Map(); return { getItem: (k) => (data.has(k) ? data.get(k) : null), setItem: (k, v) => { data.set(k, String(v)); }, data }; };
 
@@ -11,7 +11,7 @@ test('create_returns_the_agreed_shape_and_list_returns_it', () => {
   const made = store.create({ name: '  My flat  ', rooms: ['bedroom', 'living'] });
   assert.equal(made.ok, true);
   const p = made.project;
-  assert.deepEqual(Object.keys(p).sort(), ['createdAt', 'id', 'name', 'rooms', 'scenes']);
+  assert.deepEqual(Object.keys(p).sort(), ['createdAt', 'id', 'name', 'roomSizes', 'rooms', 'scenes']);
   assert.equal(p.name, 'My flat', 'the name is trimmed');
   assert.deepEqual(p.rooms, ['living', 'bedroom'], 'rooms come back in a fixed order');
   assert.equal(p.createdAt, '2026-12-03T10:00:00.000Z');

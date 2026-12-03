@@ -1,7 +1,7 @@
 // B2 config. The ribbon tabs and the steps come from two plain JSON files (docs/config/ribbon.json and steps.json), read as JSON modules,
 // not as web requests. Rename or add entries there; no name is written anywhere else (rule 7).
-import ribbonRaw from '../config/ribbon.json?v=C2' with { type: 'json' };
-import stepsRaw from '../config/steps.json?v=C2' with { type: 'json' };
+import ribbonRaw from '../config/ribbon.json?v=C4' with { type: 'json' };
+import stepsRaw from '../config/steps.json?v=C4' with { type: 'json' };
 
 const clean = (list) => (Array.isArray(list) ? list : []).filter((e) => e && typeof e.id === 'string' && e.id && typeof e.label === 'string');
 

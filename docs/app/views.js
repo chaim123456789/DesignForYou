@@ -1,10 +1,11 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote } from './data.js?v=C2';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C2';
-import { ANSWER_LATER } from './chat.js?v=C2';
-import { CONFIG } from './config.js?v=C2';
-import { createState } from './workspace-state.js?v=C2';
-import { list as storedProjects } from './project-store.js?v=C2';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote, isSampleId } from './data.js?v=C4';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C4';
+import { ANSWER_LATER } from './chat.js?v=C4';
+import { CONFIG } from './config.js?v=C4';
+import { createState } from './workspace-state.js?v=C4';
+import { list as storedProjects, getRoomSize } from './project-store.js?v=C4';
+import { FIELDS, sizeLabel } from './room-size.js?v=C4';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -50,13 +51,15 @@ export function screenHtml(route, ctx = {}) {
     const state = ctx.state || createState(config);
     const project = projectById(route.project);
     const room = roomById(route.room);
-    return `<h1 id="screen-heading" tabindex="-1">${esc(project.name)}: ${esc(room.name)}</h1>${workspaceHtml(state, config)}`;
+    const sampleNote = isSampleId(project.id) ? '<p id="sample-note" class="sample-label">Sample project</p>' : '';
+    return `<h1 id="screen-heading" tabindex="-1">${esc(project.name)}: ${esc(room.name)}</h1>${sampleNote}${workspaceHtml(state, config, { project, room: route.room })}`;
   }
   const title = route.what === 'project' ? 'Project not found' : 'Page not found';
   return `<h1 id="screen-heading" tabindex="-1">${title}</h1><a class="app-button" href="#/home">Go to Home</a>`;
 }
 
-// C2 Projects page: the saved projects, each linking to its folder, each with Delete (asks "Delete? Yes / No" in place), and a Create button.
+// C2 Projects page, M2 sections. "Your projects" holds the stored projects (each with a link and Delete that asks "Delete? Yes / No" in place) and the Create button.
+// "Sample projects" holds the two fixed samples: a "Sample" label, Open, and "Make my own copy". A sample has no Delete and is never in the store.
 // ctx.confirmDelete is the id waiting for an answer. ctx.form is { name, rooms, errors } for the create form, shown when the route is #/projects?new.
 function projectsHtml(route, ctx) {
   const saved = storedProjects();
@@ -69,7 +72,12 @@ function projectsHtml(route, ctx) {
   });
   const listHtml = saved.length ? `<ul class="app-cards" id="project-list">${items.join('')}</ul>` : '<p id="no-projects">No projects yet.</p>';
   const create = `<p><a class="app-button" id="create-project" href="${toHash({ name: 'projects', create: true })}">Create</a></p>`;
-  return `<h1 id="screen-heading" tabindex="-1">Projects</h1>${create}${route.create ? createFormHtml(ctx.form) : ''}${listHtml}`;
+  const mine = `<section id="your-projects" aria-label="Your projects"><h2>Your projects</h2>${listHtml}${create}${route.create ? createFormHtml(ctx.form) : ''}</section>`;
+  const samples = PROJECTS.map((p) => `<li data-sample="${esc(p.id)}"><div class="sample-card"><strong>${esc(p.name)}</strong><span>${esc(p.style)}</span> <span class="sample-label">Sample</span></div>`
+    + `<a class="app-button" data-act="open-sample" href="${esc(toHash({ name: 'project', project: p.id }))}" aria-label="Open ${esc(p.name)}">Open</a> `
+    + `<button type="button" data-act="copy-sample" data-id="${esc(p.id)}" aria-label="Make my own copy of ${esc(p.name)}">Make my own copy</button></li>`).join('');
+  const sampleSection = `<section id="sample-projects" aria-label="Sample projects"><h2>Sample projects</h2><ul class="app-cards" id="sample-list">${samples}</ul></section>`;
+  return `<h1 id="screen-heading" tabindex="-1">Projects</h1>${mine}${sampleSection}`;
 }
 
 function createFormHtml(form) {
@@ -113,25 +121,70 @@ function chatBody(chat) {
 }
 
 // C1: one empty frame per step, built from the step list. Only the current step's frame is shown; the others carry the hidden attribute.
-function stepFrames(state, config) {
-  return config.steps.map((s) => `<div class="step-frame" data-step="${esc(s.id)}"${s.id === state.currentStep ? '' : ' hidden'}><h3>${esc(s.label)}</h3><p class="step-note">${esc(stepNote(s.label))}</p></div>`).join('');
+// M2: the Plan step holds the three regions when the room is known. Build and Materials stay empty frames.
+function stepFrames(state, config, plan) {
+  return config.steps.map((s) => {
+    const inner = s.id === 'plan' && plan ? planHtml(state, plan) : `<p class="step-note">${esc(stepNote(s.label))}</p>`;
+    return `<div class="step-frame" data-step="${esc(s.id)}"${s.id === state.currentStep ? '' : ' hidden'}><h3>${esc(s.label)}</h3>${inner}</div>`;
+  }).join('');
 }
 
-function viewBody(state, config) {
-  const frames = stepFrames(state, config);
+// M2 Plan frame: a room switch (the project's own rooms), then stickers | plan2d | properties side by side.
+function planHtml(state, plan) {
+  const { project, room } = plan;
+  const sample = isSampleId(project.id);
+  const size = getRoomSize(project.id, room);
+  const form = state.sizeForm && state.sizeForm.room === room ? state.sizeForm : null;
+  const errors = form ? form.errors : {};
+  const status = sample ? 'Sample size (fixed)' : (size ? 'Size saved' : 'Waiting for size');
+  const switchItems = ROOMS.filter((r) => project.rooms.includes(r.id)).map((r) => `<li><a data-room-switch="${esc(r.id)}" href="${esc(toHash({ name: 'workspace', project: project.id, room: r.id }))}"${r.id === room ? ' aria-current="page"' : ''}>${esc(r.name)}</a></li>`).join('');
+  const roomSwitch = `<nav class="room-switch" id="room-switch" aria-label="Rooms"><ul>${switchItems}</ul></nav>`;
+  const panel = (id, region, title, body) => {
+    const open = state.panels[id];
+    return `<section data-region="${region}" aria-label="${esc(title)}"><h4>${esc(title)}</h4>`
+      + `<button type="button" data-action="toggle-panel" data-id="${id}" aria-expanded="${open}" aria-controls="${region}-body">${open ? 'Collapse' : 'Expand'}</button>`
+      + `<div id="${region}-body"${open ? '' : ' hidden'}>${body}</div></section>`;
+  };
+  const fields = FIELDS.map((f) => {
+    const value = form ? form.values[f.key] : (size ? String(size[f.key]) : '');
+    const err = errors[f.key] ? `<p class="form-error" id="err-${f.key}" role="alert">${esc(errors[f.key])}</p>` : `<p class="form-error" id="err-${f.key}" role="alert"></p>`;
+    return `<p><label for="size-${f.key}">${esc(f.label)}</label> <input type="text" inputmode="decimal" id="size-${f.key}" name="${f.key}" autocomplete="off" value="${esc(value)}" aria-describedby="err-${f.key}"${errors[f.key] ? ' aria-invalid="true"' : ''}${sample ? ' disabled' : ''}></p>${err}`;
+  }).join('');
+  const formError = errors.project ? `<p class="form-error" id="err-form" role="alert">${esc(errors.project)}</p>` : '';
+  const sampleText = sample ? '<p id="sample-size-note">Sample sizes are fixed. Make your own copy to edit.</p>' : '';
+  const props = `<form id="room-form" novalidate aria-label="Room size">${fields}${formError}<p><button type="submit" id="size-save"${sample ? ' disabled' : ''}>Save size</button></p></form>${sampleText}<p id="size-status" role="status">${esc(status)}</p>`;
+  let area = '<p id="plan-waiting">Waiting for size</p>';
+  if (size) {
+    const k = 40;
+    const r2 = (n) => Math.round(n * 100) / 100;
+    const W = r2(size.w * k); const L = r2(size.l * k);
+    area = `<svg id="plan-svg" viewBox="0 0 ${W + 20} ${L + 50}" width="100%" role="img" aria-label="Room plan ${esc(sizeLabel(size))}">`
+      + `<rect id="plan-rect" x="10" y="10" width="${W}" height="${L}" fill="none" stroke="currentColor" stroke-width="2"/>`
+      + `<text id="plan-label" x="${r2((W + 20) / 2)}" y="${r2(L + 35)}" text-anchor="middle" fill="currentColor">${esc(sizeLabel(size))}</text></svg>`;
+  }
+  return `${roomSwitch}<div class="plan-regions" id="plan-regions">`
+    + panel('left', 'stickers', 'Stickers', '<div id="stickers-empty" data-placeholder="empty"></div>')
+    + `<section data-region="plan2d" aria-label="2D plan"><div id="plan2d-body">${area}</div></section>`
+    + panel('right', 'properties', 'Room properties', props)
+    + '</div>';
+}
+
+function viewBody(state, config, plan) {
+  const frames = stepFrames(state, config, plan);
   return state.expanded
     ? `${placeholder}${frames}<button type="button" class="view-close" data-action="collapse" aria-label="Close the expanded view">X</button>`
     : `${placeholder}${frames}<button type="button" class="view-expand" data-action="expand">Expand</button>`;
 }
 
 // The six boxes keep their labels. Ribbon, Steps bar and Chat are real; the other three say "Placeholder — built later".
-export function workspaceHtml(state, config) {
+// plan (optional) is { project, room }: with it the Plan step shows the room switch and the three regions.
+export function workspaceHtml(state, config, plan) {
   const lock = state.expanded ? ' inert' : '';
   const box = (id, label, body, extra = '') => `<section class="ws-box ws-${esc(id)}" data-box="${esc(id)}" aria-label="${esc(label)}"${extra}><h2>${esc(label)}</h2>${body}</section>`;
   const boxes = WORKSPACE_BOXES.map((b) => {
     if (b.id === 'ribbon') return box(b.id, b.label, ribbonBody(state, config), state.ribbonShown ? lock : ' hidden');
     if (b.id === 'steps') return box(b.id, b.label, stepsBody(state, config), lock);
-    if (b.id === 'view') return box(b.id, b.label, viewBody(state, config), state.expanded ? ' data-expanded="true"' : '');
+    if (b.id === 'view') return box(b.id, b.label, viewBody(state, config, plan), state.expanded ? ' data-expanded="true"' : '');
     if (b.id === 'chat') return box(b.id, b.label, chatBody(state.chat), ` id="chat-dock" data-dock="${state.chatOpen ? 'open' : 'closed'}"`);
     return box(b.id, b.label, placeholder, lock);
   });

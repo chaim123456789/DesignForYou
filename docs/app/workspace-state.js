@@ -1,7 +1,7 @@
-// B2 workspace state: ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
+// B2 workspace state (M2 adds the two Plan side panels, open or closed, and the room size form draft; neither is remembered): ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
-import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=C2';
-import { loadPrefs, savePrefs } from '../workspace/store.js?v=C2';
+import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=C4';
+import { loadPrefs, savePrefs } from '../workspace/store.js?v=C4';
 
 export function createState(config) {
   return {
@@ -11,6 +11,8 @@ export function createState(config) {
     expanded: false,
     chatOpen: false,
     chat: createChat(),
+    panels: { left: true, right: true },
+    sizeForm: null,
   };
 }
 
@@ -31,6 +33,10 @@ export function dispatch(state, action, config) {
       return true;
     case 'toggle-chat':
       state.chatOpen = !state.chatOpen;
+      return true;
+    case 'toggle-panel':
+      if (action.id !== 'left' && action.id !== 'right') return false;
+      state.panels[action.id] = !state.panels[action.id];
       return true;
     case 'expand':
       if (state.expanded) return false;

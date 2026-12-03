@@ -1,0 +1,5 @@
+{
+  "width": { "min": 1.5, "max": 20 },
+  "length": { "min": 1.5, "max": 20 },
+  "height": { "min": 2.0, "max": 4.5 }
+}

@@ -120,3 +120,8 @@ html { scroll-behavior: smooth; }
 }
 :root[data-reduce-motion="yes"] *, :root[data-reduce-motion="yes"] *::before, :root[data-reduce-motion="yes"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 :root[data-reduce-motion="yes"] .app-card:hover { transform: none; }
+
+/* M2: the three Plan regions sit side by side. Layout only; no look. */
+.plan-regions { display: flex; gap: var(--space-3); align-items: flex-start; }
+.plan-regions > [data-region] { flex: 0 1 auto; min-width: 0; }
+.plan-regions > [data-region="plan2d"] { flex: 1 1 auto; }
