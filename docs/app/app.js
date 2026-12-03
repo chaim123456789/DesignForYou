@@ -1,11 +1,11 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C2';
-import { breadcrumbHtml, screenHtml } from './views.js?v=C2';
-import { CONFIG } from './config.js?v=C2';
-import { startMic } from './chat.js?v=C2';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C2';
-import * as projects from './project-store.js?v=C2';
-import { loadTheme } from '../workspace/store.js?v=C2';
+import { parseHash, toHash } from './routes.js?v=C4';
+import { breadcrumbHtml, screenHtml } from './views.js?v=C4';
+import { CONFIG } from './config.js?v=C4';
+import { startMic } from './chat.js?v=C4';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C4';
+import * as projects from './project-store.js?v=C4';
+import { loadTheme } from '../workspace/store.js?v=C4';
 
 // The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
 document.documentElement.setAttribute('data-theme', loadTheme());
@@ -74,7 +74,26 @@ function projectsClick(event) {
   const id = el.dataset.id;
   if (el.dataset.act === 'delete') { ui.confirmDelete = id; redraw(`[data-act="delete-yes"][data-id="${id}"]`); }
   if (el.dataset.act === 'delete-no') { ui.confirmDelete = null; redraw(`[data-act="delete"][data-id="${id}"]`); }
+  if (el.dataset.act === 'copy-sample') copySample(id);
   if (el.dataset.act === 'delete-yes') { projects.remove(id); ui.confirmDelete = null; redraw('#screen-heading'); }
+}
+
+// M2: "Make my own copy" makes a stored project from a sample and opens it.
+function copySample(id) {
+  const made = projects.copySample(id);
+  if (made.ok) location.hash = toHash({ name: 'project', project: made.project.id });
+}
+
+// M2: Save size. Reads the three boxes, saves through the store, and draws the workspace again with the status or the inline errors.
+function submitSize() {
+  const read = (key) => { const el = document.getElementById(`size-${key}`); return el ? el.value : ''; };
+  const values = { w: read('w'), l: read('l'), h: read('h') };
+  const made = projects.setRoomSize(route.project, route.room, values);
+  state.sizeForm = made.ok ? null : { room: route.room, values, errors: made.errors };
+  drawWorkspace();
+  const first = ['w', 'l', 'h'].find((k) => !made.ok && made.errors[k]);
+  const target = made.ok ? document.getElementById('size-status') : document.getElementById(first ? `size-${first}` : 'size-save');
+  if (target) target.focus({ preventScroll: true });
 }
 
 function act(action) {
@@ -84,11 +103,17 @@ function act(action) {
 // Typing is remembered as it happens, so the words survive a redraw (for example when Expand is pressed).
 screen.addEventListener('input', (event) => {
   if (state && event.target.id === 'chat-input') state.chat.draft = event.target.value;
+  // M2: typed size values are remembered, so they survive a redraw (for example when a side panel is collapsed).
+  if (state && route.name === 'workspace' && event.target.closest && event.target.closest('#room-form')) {
+    const prior = state.sizeForm && state.sizeForm.room === route.room ? state.sizeForm : { room: route.room, values: { w: '', l: '', h: '' }, errors: {} };
+    state.sizeForm = { ...prior, values: { ...prior.values, [event.target.name]: event.target.value } };
+  }
 });
 
 screen.addEventListener('submit', (event) => {
   event.preventDefault();
   if (route.name === 'projects' && event.target.id === 'create-form') { submitCreate(); return; }
+  if (state && route.name === 'workspace' && event.target.id === 'room-form') { submitSize(); return; }
   if (state && event.target.id === 'chat-form') act({ type: 'send', text: document.getElementById('chat-input').value });
 });
 

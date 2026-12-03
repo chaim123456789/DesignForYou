@@ -1,10 +1,10 @@
 // C2: "Open sample Living project" is a static sample under the reserved id sample-living. It is never written to the store and cannot be deleted.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore, create, list, get, remove, RESERVED_IDS } from '../docs/app/project-store.js?v=C2';
-import { SAMPLE } from '../docs/app/data.js?v=C2';
-import { parseHash } from '../docs/app/routes.js?v=C2';
-import { screenHtml } from '../docs/app/views.js?v=C2';
+import { createStore, create, list, get, remove, RESERVED_IDS } from '../docs/app/project-store.js?v=C4';
+import { SAMPLE } from '../docs/app/data.js?v=C4';
+import { parseHash } from '../docs/app/routes.js?v=C4';
+import { screenHtml } from '../docs/app/views.js?v=C4';
 
 test('the_sample_has_the_reserved_id_and_opens', () => {
   assert.equal(SAMPLE.id, 'sample-living');
@@ -27,7 +27,8 @@ test('looking_at_the_sample_writes_nothing', () => {
 test('the_sample_is_not_listed_and_has_no_delete', () => {
   const p = create({ name: 'Mine', rooms: ['living'] }).project;
   const projects = screenHtml({ name: 'projects' });
-  assert.doesNotMatch(projects, /sample-living|Sample/);
+  assert.doesNotMatch(/<section id="your-projects"[\s\S]*?<\/section>/.exec(projects)[0], /sample-living|Sample/, 'M2: the samples have their own section');
+  assert.doesNotMatch(projects, /sample-living/);
   assert.equal((projects.match(/data-act="delete"/g) || []).length, 1, 'Delete only for the stored project');
   assert.doesNotMatch(screenHtml({ name: 'home' }, {}).match(/<section id="your-projects"[\s\S]*?<\/section>/)[0], /sample/i);
   assert.equal(remove('sample-living'), false);

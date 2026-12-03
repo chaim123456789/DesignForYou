@@ -582,3 +582,22 @@ One entry per session.
 - **How it was verified:** `npm test`: 1190 tests, 1190 passed, 0 failed (1148 before, plus 42). Not checked: any page in a real browser (the form, the inline errors, focus after a failed submit or a delete question, the redirect after create). `app.js` event wiring has no test of its own; the views and the store are tested as text and data.
 - **Credits used:** ___
 - **Next step:** The owner checks the flow in a browser and merges; polish phase: nav alignment, the "Home" label, styling of the form, removing `apartment` and `villa`.
+
+## 2026-12-03, Session 49
+- **Kiro app used:** Web
+- **Kiro feature used:** Repo editing and test runs.
+- **Result:** M2 (C3 + C4), branch `track-c/m2-plan-frame`, cache tag `?v=C4` ([REPO ONLY]). Scope A only (Living and Bedroom).
+  - **Samples fix:** `#/projects` has "Your projects" (stored only, "No projects yet" and Create when empty) and "Sample projects" (Apartment, Villa; "Sample" label, Open, Make my own copy; no Delete). `copySample` in `project-store.js` makes a stored "Copy of <name>" with the same rooms and sizes and empty scenes; `app.js` then opens `#/project/<id>`. Samples are never written to the store and never counted by Home. Workspace shows "Sample project" under the heading for `apartment`, `villa` and `sample-living`.
+  - **Plan frame:** `views.js` draws, inside the Plan step frame, a room switch and three regions (`data-region` stickers, plan2d, properties). `workspace-state.js` has `panels` and the `toggle-panel` action. Build and Materials frames are unchanged. Layout CSS: three small rules at the end of `app.css`.
+  - **Room form:** `docs/app/room-size.js` (rules) reads `docs/config/room-limits.json`. `setRoomSize` and `getRoomSize` in the store; `roomSizes` is `{ living: {w,l,h}, bedroom: {...} }` and saved sizes that fail the rules are dropped on load. Sample sizes are in `data.js` (Apartment 5.0 x 4.0 x 2.6 and 4.0 x 3.5 x 2.6; Villa 7.5 x 5.5 x 3.0 and 5.0 x 4.5 x 2.8). Assumption: the Home sample `sample-living` uses the Apartment living size.
+  - **Old tests edited, every change:**
+    - Cache tag: every `?v=C2` in `test/c2-*.test.js` and `shell-b4` is now `?v=C4` (module imports and the asserted strings). `c2-cache-tag.test.js` renamed to `cache-tag.test.js` and now expects C4 (test names `_C4`).
+    - Store shape: `c2-store-create-list` `create_returns_the_agreed_shape_and_list_returns_it`: the key list now includes `roomSizes`.
+    - Old Projects page: `c2-projects-page` (`empty_store_shows_no_list_and_a_create_button`), `c2-sample-not-stored` (`the_sample_is_not_listed_and_has_no_delete`), `shell-b1` (`projects_list_has_exactly_two_samples`), `shell-b4` (`try_sample_opens_shell_projects`): "no Apartment, Villa or Sample" now applies to the "Your projects" section only.
+    - Layout snapshot `test/fixtures/layout-main.json`: the `projects` screen, the four `workspace/apartment|villa/...` screens, and the `docs/app/app.css` rule list (the three new rules). Nothing else in the file changed. This goes beyond the "old Projects page or cache tag" rule, but the Sample project text and the Plan frame cannot exist without it. Owner to confirm.
+    - No test was deleted.
+  - **Cache tag exception:** `old-flow.html` keeps `?v=fix-look-2` (other tests pin it, and `viewer.js` and `intake/screens.js` are outside `docs/app/` and `docs/config/`).
+  - **New tests (16 files, 67 tests):** `m2-projects-sections`, `m2-projects-empty-state`, `m2-sample-no-delete`, `m2-sample-copy`, `m2-samples-not-in-store`, `m2-plan-regions`, `m2-plan-room-switch`, `m2-plan-panels-collapse`, `m2-room-form-validation`, `m2-room-waiting-for-size`, `m2-room-size-save-persist`, `m2-room-size-per-room`, `m2-sample-size-fixed`, `m2-plan-rect-proportion`, `m2-no-network`, `m2-no-forbidden-areas`.
+- **How it was verified:** `npm test`: 1257 tests, 1257 passed, 0 failed (1190 before, plus 67). Not checked: any page in a real browser (event wiring in `app.js` has no test of its own: Save size, panel buttons, Make my own copy; focus after save; how the three regions sit at narrow widths).
+- **Credits used:** ___
+- **Next step:** The owner checks the flow in a browser and merges. The scene schema, stickers and styling are later prompts.

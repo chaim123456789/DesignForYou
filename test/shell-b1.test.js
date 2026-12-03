@@ -46,7 +46,7 @@ test('projects_list_has_exactly_two_samples', () => {
   // C2: Projects lists stored projects only. With an empty store there are no cards, and the static samples (Apartment, Villa) are not listed.
   const html = screenHtml({ name: 'projects' });
   assert.equal(count(html, /class="app-card"/g), 0);
-  assert.doesNotMatch(html, /Apartment|Villa/);
+  assert.doesNotMatch(/<section id="your-projects"[\s\S]*?<\/section>/.exec(html)[0], /Apartment|Villa/, 'M2: Apartment and Villa are under Sample projects, not Your projects');
 });
 
 test('folder_shows_living_and_bedroom_only', () => {

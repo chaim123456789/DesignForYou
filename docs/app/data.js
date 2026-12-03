@@ -1,8 +1,8 @@
 // B1 shell data. Plain lists, so later categories can change them without touching the screens (rule 7).
 // Workspace boxes are region names only. No ribbon tab, step or agent is named here.
 export const PROJECTS = [
-  { id: 'apartment', name: 'Apartment', style: 'warm timeless', rooms: ['living', 'bedroom'] },
-  { id: 'villa', name: 'Villa', style: 'dark luxury', rooms: ['living', 'bedroom'] },
+  { id: 'apartment', name: 'Apartment', style: 'warm timeless', rooms: ['living', 'bedroom'], roomSizes: { living: { w: 5.0, l: 4.0, h: 2.6 }, bedroom: { w: 4.0, l: 3.5, h: 2.6 } } },
+  { id: 'villa', name: 'Villa', style: 'dark luxury', rooms: ['living', 'bedroom'], roomSizes: { living: { w: 7.5, l: 5.5, h: 3.0 }, bedroom: { w: 5.0, l: 4.5, h: 2.8 } } },
 ];
 
 export const ROOMS = [
@@ -12,7 +12,15 @@ export const ROOMS = [
 
 // C2: PROJECTS above are the fixed B1 entries. They stay routable but are never listed and never stored. Saved projects come from project-store.js.
 // The sample entry on Home is static under the reserved id sample-living, Living only. It is never written to the store and cannot be deleted.
-export const SAMPLE = { id: 'sample-living', name: 'Sample Living project', rooms: ['living'], room: 'living', label: 'Open sample Living project' };
+export const SAMPLE = { id: 'sample-living', name: 'Sample Living project', rooms: ['living'], room: 'living', label: 'Open sample Living project', roomSizes: { living: { w: 5.0, l: 4.0, h: 2.6 } } };
+
+// M2: Apartment, Villa and the Home sample are samples: fixed demo sizes, never stored, never edited. A stored project can never use these ids.
+export const isSampleId = (id) => PROJECTS.some((p) => p.id === id) || id === SAMPLE.id;
+export const sampleSize = (id, room) => {
+  const entry = PROJECTS.find((p) => p.id === id) || (id === SAMPLE.id ? SAMPLE : null);
+  const size = entry && entry.roomSizes ? entry.roomSizes[room] : null;
+  return size ? { ...size } : null;
+};
 
 // C1: the top nav on Home and the two Home cards. Profile and Settings are placeholder pages with a title only.
 export const NAV = [
