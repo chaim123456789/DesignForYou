@@ -36,16 +36,16 @@ async function loadLanding() {
 test('try_sample_opens_shell_projects', () => {
   const link = /<a class="app-button" id="try-sample" href="([^"]*)">Open sample Living project<\/a>/.exec(landing);
   assert.ok(link, 'the sample entry is a link');
-  assert.equal(link[1], 'app.html?v=design-tokens-only#/workspace/apartment/living');
+  assert.equal(link[1], 'app.html?v=C2#/workspace/sample-living/living');
   const [file, hash] = link[1].split('#');
   assert.equal(file.split('?')[0], 'app.html');
   assert.ok(readdirSync(new URL('../docs/', import.meta.url)).includes('app.html'));
-  assert.deepEqual(parseHash(`#${hash}`), { name: 'workspace', project: 'apartment', room: 'living' });
+  assert.deepEqual(parseHash(`#${hash}`), { name: 'workspace', project: 'sample-living', room: 'living' });
   const html = screenHtml({ name: 'projects' });
   assert.match(html, /<h1[^>]*>Projects<\/h1>/);
-  assert.match(html, /data-project="apartment"[^>]*><strong>Apartment<\/strong>/);
-  assert.match(html, /data-project="villa"[^>]*><strong>Villa<\/strong>/);
-  assert.equal((html.match(/data-project=/g) || []).length, 2);
+  // C2: Projects lists stored projects only; the static samples are not listed.
+  assert.doesNotMatch(html, /Apartment|Villa/);
+  assert.equal((html.match(/data-project=/g) || []).length, 0);
 });
 
 test('landing_has_no_app_shell_link', () => {
@@ -159,9 +159,9 @@ test('typing_works_when_mic_fails', () => {
 });
 
 test('old_flow_not_reachable_from_landing', () => {
-  assert.deepEqual([...landing.matchAll(/<script[^>]*>/g)].map((m) => m[0]), ['<script type="module" src="app/landing.js?v=design-tokens-only">']);
+  assert.deepEqual([...landing.matchAll(/<script[^>]*>/g)].map((m) => m[0]), ['<script type="module" src="app/landing.js?v=C2">']);
   assert.doesNotMatch(landing, /old-flow|intake\/|viewer\.js|scene-data|sample-run|styles\.css|screen-start|choose-sample|choose-own/);
-  assert.deepEqual([...landing.matchAll(/(?:href|src)="([^"]*)"/g)].map((m) => m[1]).sort(), ['app.html?v=design-tokens-only#/workspace/apartment/living', 'app/app.css?v=design-tokens-only', 'app/landing.js?v=design-tokens-only', 'tokens.css?v=design-tokens-only']);
+  assert.deepEqual([...landing.matchAll(/(?:href|src)="([^"]*)"/g)].map((m) => m[1]).sort(), ['app.html?v=C2#/workspace/sample-living/living', 'app/app.css?v=C2', 'app/landing.js?v=C2', 'tokens.css?v=C2']);
   // Nothing in the shell or the landing script points back to the old page or its scripts.
   for (const f of ['app.html', ...readdirSync(new URL('../docs/app/', import.meta.url)).filter((n) => n.endsWith('.js')).map((n) => `app/${n}`)]) {
     assert.doesNotMatch(readDoc(f), /old-flow|intake\/screens|viewer\.js|index\.html/, f);

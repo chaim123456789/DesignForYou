@@ -485,13 +485,15 @@ const PRIVACY_RULES = [
 // Look-and-feel L5: browser storage is allowed in ONE file, docs/workspace/store.js, for the agent settings and the theme and nothing else.
 // A web request is allowed in one place only: docs/viewer.js asks for sample-run.json.
 const STORAGE_FILE = 'workspace/store.js';
+// C2: a second file may use browser storage: docs/app/project-store.js, for the saved projects only (key dfy.projects.v1, one write call).
+const PROJECT_STORE_FILE = 'app/project-store.js';
 function privacyProblems(files) {
   const problems = [];
   for (const { name, text } of files) {
     const noComments = name.endsWith('.js') ? text.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1') : text;
     for (const [what, pattern] of PRIVACY_RULES) {
       // In the storage file only the word localStorage is allowed; sessionStorage, indexedDB, cookies and the rest are still searched for.
-      const searched = what === 'browser storage' && name === STORAGE_FILE ? noComments.replace(/\blocalStorage\b/g, '') : noComments;
+      const searched = what === 'browser storage' && (name === STORAGE_FILE || name === PROJECT_STORE_FILE) ? noComments.replace(/\blocalStorage\b/g, '') : noComments;
       if (pattern.test(searched)) problems.push(`${name}: ${what}`);
     }
     if (name.endsWith('.js')) {
@@ -521,6 +523,12 @@ test('Task 12 privacy: no page file stores anything, sends anything, holds a web
   assert.deepEqual([...store.matchAll(/export const (\w+_KEY) = '([^']+)'/g)].map((m) => m[2]), ['designforyou.agent-settings', 'designforyou.theme', 'designforyou.preferences']);
   assert.equal((store.match(/\.setItem\(/g) || []).length, 3, 'three places write: the settings, the theme and the preferences');
   assert.doesNotMatch(store, /getState|appState|\.items\b|\.floors\b|\.brief\b|\.images\b/, 'nothing of the project is read in the storage file');
+  // C2: the project store file keeps one key and one write call, and the word localStorage is the only storage word it may hold.
+  assert.ok(names.includes(PROJECT_STORE_FILE), 'the project store file is searched too');
+  const projectStore = plainJs(readDoc(PROJECT_STORE_FILE));
+  assert.deepEqual([...projectStore.matchAll(/export const (\w+_KEY) = '([^']+)'/g)].map((m) => m[2]), ['dfy.projects.v1']);
+  assert.equal((projectStore.match(/\.setItem\(/g) || []).length, 1, 'one place writes: the saved projects');
+  assert.doesNotMatch(projectStore.replace(/\blocalStorage\b/g, ''), /sessionStorage|indexedDB|openDatabase|caches\.|cookieStore|\.cookie\b/);
   const viewer = files.find((f) => f.name === 'viewer.js').text;
   assert.match(viewer, /const SAMPLE_RUN_FILE = 'sample-run\.json'/);
   assert.equal((viewer.match(/\bfetch\(/g) || []).length, 1);

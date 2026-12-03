@@ -1,10 +1,11 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=design-tokens-only';
-import { breadcrumbHtml, screenHtml } from './views.js?v=design-tokens-only';
-import { CONFIG } from './config.js?v=design-tokens-only';
-import { startMic } from './chat.js?v=design-tokens-only';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=design-tokens-only';
-import { loadTheme } from '../workspace/store.js?v=design-tokens-only';
+import { parseHash, toHash } from './routes.js?v=C2';
+import { breadcrumbHtml, screenHtml } from './views.js?v=C2';
+import { CONFIG } from './config.js?v=C2';
+import { startMic } from './chat.js?v=C2';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C2';
+import * as projects from './project-store.js?v=C2';
+import { loadTheme } from '../workspace/store.js?v=C2';
 
 // The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
 document.documentElement.setAttribute('data-theme', loadTheme());
@@ -13,6 +14,7 @@ const crumbs = document.getElementById('breadcrumb');
 const screen = document.getElementById('app-screen');
 let route = { name: 'home' };
 let state = null;
+let ui = {};
 
 // The markup comes from views.js: fixed lists and the config files, escaped. The page rules ban innerHTML, so it is parsed and adopted here.
 function show(target, markup) {
@@ -38,15 +40,41 @@ function focusAfter(action, id) {
 function render() {
   if (!location.hash) { location.replace(toHash({ name: 'home' })); return; }
   route = parseHash(location.hash);
+  ui = {};
   state = route.name === 'workspace' ? createState(CONFIG) : null;
   show(crumbs, breadcrumbHtml(route));
-  show(screen, screenHtml(route, { state, config: CONFIG, savedProjects: [] }));
+  show(screen, screenHtml(route, { state, config: CONFIG, ...ui }));
   screen.classList.remove('fade');
   void screen.offsetWidth;
   screen.classList.add('fade');
   document.title = `${route.name === 'home' ? 'Home' : 'DesignForYou'} - DesignForYou`;
   const heading = document.getElementById('screen-heading');
   if (heading) heading.focus({ preventScroll: true });
+}
+
+// C2: redraw the screen after a change in the Projects page (delete question, form errors) without moving the page or replaying the fade.
+function redraw(focusSelector) {
+  show(screen, screenHtml(route, { state, config: CONFIG, ...ui }));
+  const el = focusSelector ? document.querySelector(focusSelector) : null;
+  if (el) el.focus({ preventScroll: true });
+}
+
+function submitCreate() {
+  const name = document.getElementById('project-name').value;
+  const rooms = Array.from(document.querySelectorAll('#create-form input[name="rooms"]')).filter((box) => box.checked).map((box) => box.value);
+  const made = projects.create({ name, rooms });
+  if (made.ok) { location.hash = toHash({ name: 'project', project: made.project.id }); return; }
+  ui.form = { name, rooms, errors: made.errors };
+  redraw(made.errors.name ? '#project-name' : '#rooms-error');
+}
+
+function projectsClick(event) {
+  const el = event.target.closest ? event.target.closest('[data-act]') : null;
+  if (!el || route.name !== 'projects') return;
+  const id = el.dataset.id;
+  if (el.dataset.act === 'delete') { ui.confirmDelete = id; redraw(`[data-act="delete-yes"][data-id="${id}"]`); }
+  if (el.dataset.act === 'delete-no') { ui.confirmDelete = null; redraw(`[data-act="delete"][data-id="${id}"]`); }
+  if (el.dataset.act === 'delete-yes') { projects.remove(id); ui.confirmDelete = null; redraw('#screen-heading'); }
 }
 
 function act(action) {
@@ -60,10 +88,12 @@ screen.addEventListener('input', (event) => {
 
 screen.addEventListener('submit', (event) => {
   event.preventDefault();
+  if (route.name === 'projects' && event.target.id === 'create-form') { submitCreate(); return; }
   if (state && event.target.id === 'chat-form') act({ type: 'send', text: document.getElementById('chat-input').value });
 });
 
 screen.addEventListener('click', (event) => {
+  projectsClick(event);
   const el = state && event.target.closest ? event.target.closest('[data-action]') : null;
   if (!el) return;
   const action = el.dataset.action;
