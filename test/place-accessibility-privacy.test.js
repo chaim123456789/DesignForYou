@@ -147,7 +147,7 @@ test('Place Task 13: the plan text is at least 16 px at 320 px wide, for small a
 
 // ==== Contrast of the plan's own colours ==============================================================
 
-// Look-and-feel L1: the plan's colours moved from place-plan.js into theme.css (--plan-*), for the dark and the light theme. Both are checked.
+// Look-and-feel L1: the plan's colours moved from place-plan.js into tokens.css (--plan-*), for the dark and the light theme. Both are checked.
 test('Place Task 13: the plan colours reach the contrast limits in both themes, and Locked and Unsure differ by line style and words, not colour alone', () => {
   const { Locked, Unsure } = PLAN_STYLES;
   for (const theme of ['dark', 'light']) {
@@ -173,9 +173,9 @@ test('Place Task 13: the plan colours reach the contrast limits in both themes, 
     }
   }
   // The stylesheet's .plan border is the control-line colour tested above.
-  assert.match(placeCss, /\.plan \{[^}]*border: 1px solid #606a76;/);
+  assert.ok(placeCss.includes(`border: 1px solid ${themeVariables('dark')['--line-control']};`) && /\.plan \{[^}]*border: 1px solid #[0-9a-f]{6};/.test(placeCss));
   // The plan's own parts take their colours from classes in the stylesheet, not from attributes in the drawing.
-  assert.match(placeCss, /\.plan-locked \{ fill: #1d2b45; stroke: #9bb7da; \}/);
+  assert.ok(placeCss.includes(`.plan-locked { fill: ${themeVariables('dark')['--plan-locked-fill']}; stroke: ${themeVariables('dark')['--plan-locked-line']}; }`));
   // Not by colour alone: different dash, different thickness.
   assert.equal(Locked.dash, 'none');
   assert.notEqual(Unsure.dash, 'none');

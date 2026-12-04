@@ -1,0 +1,121 @@
+49 Attic / Loft — PHASE 2 BATCH 2
+Design for You — Prompt 6, Phase 2, Batch 2 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section verified: "## 49. Attic / Loft" — exactly 3 skills found, as expected. No count discrepancy.
+
+PHASE 1 SKILLS (exact titles):
+1. Attic head height and usable floor area
+   Subcategory: Head Height & Access
+   Agent must know: sloping ceilings limit standing and furniture zones; place bed / storage under eaves, circulation where height allows
+2. Attic access, stairs and safety
+   Subcategory: Head Height & Access
+   Agent must know: safe, compliant stairs and balustrade; storage access must not require unsafe climbing
+3. Attic light and ventilation (roof windows)
+   Subcategory: Light & Ventilation
+   Agent must know: roof windows for daylight and ventilation, blackout blinds for sleep, insulation for summer heat / winter cold
+
+RESEARCH QUESTION USED (once per skill group): "Find the best real, legal, official courses / papers / books for [Attic / Loft - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+File 05 was NOT used as a source list. No Meta AI. No Sci-Hub, LibGen, z-library, torrents or pirated PDFs.
+
+IMPORTANT NOTE ON LINK CHECKS: browser.open (text fetcher) returned HTTP 429 rate-limit on all six links in this task and the request was not repeated. Every link below is therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. Do NOT treat any of them as dead. A live-browser pass is still needed, as in Batch 1. Search results did return each page's title and text snippets, which is the only evidence cited below; no teaching bullets have been invented from those snippets — where the page itself could not be read by the fetcher, the file says so, per the task rules.
+
+================================================================
+
+Course / Paper / Book Name: Loft Conversion Guide: How to Add Space with a Loft Extension
+Type: Guide (online guide, not a formal course)
+Platform / Publisher: Self Build (self-build.co.uk)
+Link: https://www.self-build.co.uk/how-convert-loft/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429), page not read; search result returned the live page title and text, including head-height measurement (at least 2.3 m ridge-to-joist for a comfortable room, 2.1 m workable) and usable-floor-space / roof-pitch discussion. NOT dead.
+Covers these Phase 1 skills: Attic head height and usable floor area; Attic access, stairs and safety
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: [Not stated — page could not be read by the text fetcher, so no grounded teaching summary can be given yet; live-browser pass to confirm the head-height, usable-area and staircase sections before use.]
+
+Course / Paper / Book Name: Is My Loft Suitable for Conversion? Feasibility Checklist
+Type: Guide (online guide / feasibility checklist)
+Platform / Publisher: Renovation Notes (renovationnotes.com)
+Link: https://renovationnotes.com/articles/is-my-loft-suitable-for-conversion-head-height-feasibility-checklist/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429), page not read; search result returned the live page title and text, including minimum head height 2.2 m, usable floor area counted where head height exceeds 1.8 m, and the three measurements (ridge height, eaves height, floor area). NOT dead.
+Covers these Phase 1 skills: Attic head height and usable floor area
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: [Not stated — page could not be read by the text fetcher, so no grounded teaching summary can be given yet; live-browser pass to confirm the head-height / usable-area checklist before use.]
+
+Course / Paper / Book Name: Approved Document K — Protection from falling, collision and impact (2013 edition, Building Regulations 2010)
+Type: Book / Official guidance document (PDF)
+Platform / Publisher: GOV.UK / HM Government (assets.publishing.service.gov.uk)
+Link: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/996860/Approved_Document_K.pdf
+Price: Free
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429), page not read; search result returned the official PDF text, including reduced headroom for loft conversions (1.9 m at centre, 1.8 m at side), alternating-tread stair rules and fixed-ladder limits for loft conversions. NOT dead.
+Covers these Phase 1 skills: Attic access, stairs and safety
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: [Not stated — page could not be read by the text fetcher, so no grounded teaching summary can be given yet; live-browser pass to confirm the Part K stair, headroom, guarding and balustrade rules before use. This is the official source for this skill, so it should be confirmed first in the live pass.]
+
+Course / Paper / Book Name: Loft Conversion Building Regulations: 2026 Guide
+Type: Guide (online guide)
+Platform / Publisher: City Lofts London (cityloftslondon.com)
+Link: https://cityloftslondon.com/loft-conversion-building-regulations/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429), page not read; search result returned the live page title and text, including protected escape route / fire doors (Part B), fire-resisting stair enclosure, and building-control inspection stages. NOT dead.
+Covers these Phase 1 skills: Attic access, stairs and safety
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: [Not stated — page could not be read by the text fetcher, so no grounded teaching summary can be given yet; live-browser pass to confirm the fire-safety / protected-stairway and staircase sections before use.]
+
+Course / Paper / Book Name: Loft conversion ideas – how to transform your attic space with daylight
+Type: Guide (online guide)
+Platform / Publisher: VELUX UK (velux.co.uk)
+Link: https://www.velux.co.uk/magazine/loft-conversion-ideas-to-transform-your-loft-with-daylight
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429), page not read; search result returned the live page title and text, including roof-window placement by room, centre-pivot windows with blackout energy blinds for bedrooms, and electric/solar roof windows for ventilation. NOT dead.
+Covers these Phase 1 skills: Attic light and ventilation (roof windows)
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: [Not stated — page could not be read by the text fetcher, so no grounded teaching summary can be given yet; live-browser pass to confirm the room-by-room roof-window, blackout-blind and ventilation guidance before use.]
+
+Course / Paper / Book Name: Influence of Roof Windows Area Changes on the Classroom Indoor Climate in the Attic Space: A Case Study
+Type: Paper
+Platform / Publisher: MDPI, Sustainability (mdpi.com) — open-access journal article
+Link: https://www.mdpi.com/2071-1050/12/12/5046
+Price: Free
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429), page not read; search result returned the live article page, including the abstract on daylight factor, roof-window variants, overheating vs daylight trade-off, and shading/cooling in summer. NOT dead.
+Covers these Phase 1 skills: Attic light and ventilation (roof windows)
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: [Not stated — page could not be read by the text fetcher, so no grounded teaching summary can be given yet; live-browser pass to confirm the daylight-factor, roof-window-area and summer-overheating findings before use.]
+
+================================================================
+
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 3 skills have at least one resource listed above)
+
+COVERAGE — ALL 3 SKILLS:
+- Attic head height and usable floor area — COVERED (2 resources: Self Build Loft Conversion Guide; Renovation Notes Feasibility Checklist)
+- Attic access, stairs and safety — COVERED (2 resources: Approved Document K; City Lofts London Building Regulations 2026 Guide)
+- Attic light and ventilation (roof windows) — COVERED (2 resources: VELUX Loft conversion ideas; MDPI roof-windows attic indoor-climate paper)
+
+TALLY:
+- Skills covered: 3 / 3
+- Resources found: 6
+- Unique links: 6
+- Link check (text fetcher): FOUND 0 / NOT FOUND 0 / UNCONFIRMED 6
+- Skills with no resource: 0 (none)
+
+ALL LINKS (one per line):
+https://www.self-build.co.uk/how-convert-loft/
+https://renovationnotes.com/articles/is-my-loft-suitable-for-conversion-head-height-feasibility-checklist/
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/996860/Approved_Document_K.pdf
+https://cityloftslondon.com/loft-conversion-building-regulations/
+https://www.velux.co.uk/magazine/loft-conversion-ideas-to-transform-your-loft-with-daylight
+https://www.mdpi.com/2071-1050/12/12/5046
+
+CAVEAT FOR PARENT / LIVE-BROWSER PASS: All 6 links are UNCONFIRMED only because the text fetcher returned HTTP 429 (rate limit) and was not retried. None was found dead. Search results returned live titles/snippets for all 6, which supports them being live, but teaching bullets and "what our agent must learn" were deliberately left as "Could not verify" rather than invented from snippets. A live-browser pass is needed to confirm each page, fill in the 5 bullets and the 2–3 sentence learning summary, and confirm price/level where stated.

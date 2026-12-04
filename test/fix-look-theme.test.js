@@ -1,4 +1,4 @@
-// Workspace fixes F7: the premium dark look. What these tests CANNOT show: how it looks. They check the numbers in docs/theme.css and the rules in
+// Workspace fixes F7: the premium dark look. What these tests CANNOT show: how it looks. They check the numbers in docs/tokens.css and the rules in
 // docs/styles.css that make the look: a near-black page, hairline lines, one restrained accent, a clear type scale, generous spacing and soft depth.
 // Whether it feels premium is on the owner's list.
 import test from 'node:test';
@@ -55,13 +55,14 @@ test('F7: lines are hairlines: one pixel wide in the theme, and every box (panel
   assert.ok(rem(dark['--line-width-edge']) <= 3);
 });
 
-test('F7: one restrained accent colour: the accent is a soft, low-saturation blue, and everything that stands out as "chosen" uses it', () => {
+test('F7: one restrained accent colour: the accent is a muted bronze / champagne (warm, never blue), and everything that stands out as "chosen" uses it', () => {
   for (const [name, theme] of [['dark', dark], ['light', light]]) {
     assert.ok(saturation(theme['--accent']) < 0.55, `${name}: the accent is restrained (saturation ${saturation(theme['--accent']).toFixed(2)})`);
   }
   assert.equal(dark['--note-line'], dark['--accent']);
   assert.equal(dark['--plan-locked-line'], dark['--accent']);
-  // The accent soft colour is the accent at low strength: the same blue-ish hue, much darker than the accent.
+  // The accent soft colour is the accent at low strength: the same warm hue, much darker than the accent. The accent is warm: red at least as strong as blue.
+  for (const theme of [dark, light]) assert.ok(Number.parseInt(theme['--accent'].slice(1, 3), 16) > Number.parseInt(theme['--accent'].slice(5, 7), 16), 'the accent is warm');
   assert.ok(luminance(dark['--accent-soft']) < luminance(dark['--accent']) / 5);
   // The styles use the accent for the current page, the current agent and auto-confirmed marks, and no other highlight colour.
   const used = new Set([...styles.matchAll(/var\(--([\w-]+)\)/g)].map((m) => m[1]));
@@ -107,7 +108,7 @@ test('F7: depth is subtle and in the theme: soft shadows for panels, cards, the 
   assert.match(rulesFor('.ribbon'), /box-shadow: var\(--shadow-1\)/);
   assert.match(rulesFor('#col-side'), /box-shadow: var\(--shadow-2\)/);
   // Every shadow in the stylesheet comes from the theme (or is switched off).
-  for (const m of styles.matchAll(/box-shadow:\s*([^;]+);/g)) assert.match(m[1].trim(), /^var\(--shadow-[12]\)$|^none$/, m[1]);
+  for (const m of styles.matchAll(/box-shadow:\s*([^;]+);/g)) assert.match(m[1].trim(), /^var\(--(shadow-[12]|img-shadow)\)$|^none$/, m[1]);
 });
 
 test('F7: every value of the look is in the theme file: the stylesheet has no colour, no shadow, no size and no time of its own', () => {
@@ -117,7 +118,7 @@ test('F7: every value of the look is in the theme file: the stylesheet has no co
   }
 });
 
-test('F7: the light mode stays good: it has the same names as the dark mode, its text reaches the contrast limits, and its accent is a darker blue', () => {
+test('F7: the light mode stays good: it has the same names as the dark mode, its text reaches the contrast limits, and its accent is a darker wood tone', () => {
   assert.deepEqual(Object.keys(light).filter((k) => !Object.hasOwn(dark, k)), []);
   const contrast = (a, b) => { const [hi, lo] = [luminance(a), luminance(b)].sort((x, y) => y - x); return (hi + 0.05) / (lo + 0.05); };
   assert.ok(contrast(light['--text'], light['--bg']) >= 7, 'body text on the page is AAA');

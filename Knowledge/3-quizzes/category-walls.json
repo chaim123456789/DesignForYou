@@ -1,0 +1,136 @@
+{
+  "id": "category-walls",
+  "scope": "category",
+  "category": "walls",
+  "title": "Walls",
+  "questions": [
+    {
+      "id": "category-walls-q1",
+      "prompt": "Feature wall. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "One feature wall"
+        },
+        {
+          "id": "b",
+          "label": "All walls the same"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-walls-q2",
+      "prompt": "Wall finish. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Smooth walls"
+        },
+        {
+          "id": "b",
+          "label": "Textured walls"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-walls-q3",
+      "prompt": "Wallpaper pattern. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Large, bold pattern"
+        },
+        {
+          "id": "b",
+          "label": "Fine, small pattern"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-walls-q4",
+      "prompt": "Panelling. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Panelled walls"
+        },
+        {
+          "id": "b",
+          "label": "Plain walls"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-walls-q5",
+      "prompt": "What walls are for. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Art on the walls"
+        },
+        {
+          "id": "b",
+          "label": "Shelves on the walls"
+        },
+        {
+          "id": "c",
+          "label": "Bare walls"
+        },
+        {
+          "id": "d",
+          "label": "Storage on the walls"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-walls-q6",
+      "prompt": "Wall colour room by room. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "The same wall colour through the home"
+        },
+        {
+          "id": "b",
+          "label": "A different wall colour in each room"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    }
+  ]
+}

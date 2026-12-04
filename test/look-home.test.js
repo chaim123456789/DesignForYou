@@ -69,7 +69,7 @@ test('L2: the headline is large and light, from the theme: the hero size, the di
   assert.match(h1, /line-height: var\(--leading-display\)/);
   assert.match(rule('h1, h2, h3'), /font-weight: var\(--weight-display\)/);
   assert.match(rule('h1, h2, h3'), /font-family: var\(--font-display\)/);
-  const theme = readDoc('theme.css');
+  const theme = readDoc('tokens.css');
   assert.match(theme, /--text-hero: clamp\(2\.75rem, 7\.5vw, 6\.25rem\);/);
   assert.match(theme, /--weight-display: 300;/);
   // Thin fine lines and generous spacing, from the theme.

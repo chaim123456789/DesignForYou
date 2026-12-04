@@ -1,0 +1,221 @@
+DESIGN FOR YOU — PROMPT 6, PHASE 2, BATCH 3
+Category: 23 Civil Engineering
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Skills in map for this category: 9 (verified — count matches the task brief exactly)
+
+PHASE 1 SKILLS (exact titles from the map):
+1. Foundations — strip, raft, piled
+2. Ground investigation, soil and ground conditions
+3. Groundworks and site levels
+4. Retaining walls and earthworks
+5. Drainage — surface water, foul, SuDS
+6. Damp, ground gas and site preparation — Part C
+7. Site levels, falls and access routes
+8. External drainage and soakaways
+9. Boundaries, retaining and landscaping structure
+
+RESEARCH QUESTION USED (once per subcategory/skill group): "Find the best real, legal, official courses / papers / books for [Civil Engineering - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+File 05 was NOT used as a source list (File 05 is dead). No Meta AI was used.
+Note: two follow-up web searches (gov.uk Approved Document C direct link; gov.uk party wall / boundary guidance) failed with a provider 429 rate limit and were not retried. No gov.uk direct link is listed because no exact gov.uk URL was returned by any tool — no URL was guessed.
+
+================================================================================
+RESOURCE 1
+================================================================================
+Course / Paper / Book Name: What lies beneath: Structural Design of Foundations (MOOC)
+Type: Course
+Platform / Publisher: Luleå University of Technology (LTU), Sweden
+Link: https://www.ltu.se/en/education/skills-development-for-professionals/search-moocs/mooc-what-lies-beneath-structural-design-of-foundations
+Price: Free
+Level: Level not stated (aimed at early-career civil and structural engineers, final-year students, and allied professionals; some familiarity with basic structural analysis helpful)
+Link check (text fetcher): FOUND — page read in full; states free of charge, 10 hours, 4 modules, and lists strip, raft, pile and retaining-wall content.
+Covers these Phase 1 skills: Foundations — strip, raft, piled; Retaining walls and earthworks
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to choose appropriate foundation systems (strip, isolated/combined, raft, piles, caissons, retaining walls) from project constraints and geotechnical inputs.
+- A repeatable design workflow: load combinations, sizing, global checks (bearing, sliding, overturning), member checks (bending, shear, punching), then detailing and durability.
+- How to design shallow foundations, including cases with eccentricity.
+- How deep foundations behave (end-bearing vs shaft friction), including pile groups and caps, and caisson staging and stability.
+- How to design reinforced-concrete cantilever retaining walls.
+What our agent must learn from it: Foundation type follows ground conditions, loads and trees, and a structural engineer sizes type and depth — the agent must not size foundations. It must also know that retaining walls are structural work needing drainage behind them, not garden work, and that the choice between strip, raft and piled systems turns on the geotechnical inputs from a site report.
+
+================================================================================
+RESOURCE 2
+================================================================================
+Course / Paper / Book Name: Site Investigation
+Type: Course
+Platform / Publisher: Coursera / L&T EduTech (part of the Geotechnical Foundation Design Specialization)
+Link: https://www.coursera.org/organizations/ljuniversity/learn/site-investigation?specialization=geotechnical-foundation-design
+Price: Free to enrol (provider listing: "Enroll for free"; certificate pricing not shown on the fetched page text)
+Level: Level not stated (described as a fundamentals course: "Gain insight into a topic and learn the fundamentals"; 4 modules, about 1 week at 10 hours a week)
+Link check (text fetcher): FOUND — page read; confirms 4 modules, L&T EduTech as provider, and the module topics below.
+Covers these Phase 1 skills: Ground investigation, soil and ground conditions
+What it teaches (5 bullets, from the resource's own page/text only):
+- Diverse site investigation types, methods and codal provisions, and how to select drilling and sampling approaches tailored to specific soil conditions.
+- Field tests including SPT, SCPT, DCPT and Plate Load Tests, plus alternative methods such as Vane Shear Test and Pressuremeter Tests.
+- How to read and analyse site investigation reports, including liquefaction susceptibility and mitigation methods.
+- Hands-on virtual laboratory soil testing: liquid limit, plastic limit, compaction, shear strength, consolidation and permeability.
+- How ground investigation data is turned into engineering parameters for foundation decisions.
+What our agent must learn from it: Soil type — especially clay — plus groundwater and made ground change foundation depth and movement risk, so the agent must treat the ground investigation report as the starting point for any foundation discussion and must never assume ground conditions. It must know which tests (SPT, CPT, plate load, lab tests) produce the parameters a structural engineer uses.
+
+================================================================================
+RESOURCE 3
+================================================================================
+Course / Paper / Book Name: Groundworks Before Building a House: Complete Guide
+Type: Course (free online guide — no formal course; used here as an official-provider-style teaching resource from a construction specialist publisher)
+Platform / Publisher: SHS Cumbria (shscumbria.co.uk)
+Link: https://www.shscumbria.co.uk/knowledge/groundworks-before-building-a-house-complete-guide
+Price: Free
+Level: Level not stated (written for self-builders, homeowners and developers; contractor's perspective, no prior knowledge assumed)
+Link check (text fetcher): FOUND — page read in full; confirms the full groundworks sequence, foundation-type table, datum/setting-out, drainage falls, DPC and external-level content below.
+Covers these Phase 1 skills: Groundworks and site levels; Site levels, falls and access routes; Foundations — strip, raft, piled; Drainage — surface water, foul, SuDS; Boundaries, retaining and landscaping structure (partial — party wall matters and external structures noted; see note at end of this entry)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The groundworks sequence in order: pre-construction checks, surveys, access, site strip, setting out, excavation, foundation concrete, substructure blockwork to DPC, drainage and services, floor build-up.
+- How to choose a foundation type from ground conditions and loads: strip for straightforward ground, trench fill for unstable trenches, raft for variable or lower-bearing ground, piled where ground is poor or loads concentrated — confirmed by a structural engineer using ground investigation results.
+- How setting out works: a fixed datum is established, the building is set out from drawings with profiles and pegs, and every later level (foundation depth, drainage falls, floor level) is referenced back to that datum.
+- How foul and surface water drainage runs and service ducts are installed at substructure level, laid to the correct falls and depths, inspected before backfill and tested before the slab goes in.
+- How external ground levels are graded to fall away from the building, tying into the DPC height set at setting-out stage, and that party wall matters must be resolved before work starts.
+What our agent must learn from it: Groundworks set levels, falls and access, and wrong levels cause drainage, access and damp failures; external levels must fall away from the building and give step-free access where required without ponding at thresholds. It must also know that boundaries and party wall matters have structural, drainage and planning implications, not only visual ones — but this guide only notes party wall matters in a checklist, so it is partial cover for the boundaries skill and no dedicated boundary-law resource was verified.
+
+================================================================================
+RESOURCE 4
+================================================================================
+Course / Paper / Book Name: An introduction to Sustainable Drainage Systems for planners
+Type: Course
+Platform / Publisher: Town and Country Planning Association (TCPA) — learning.tcpa.org.uk
+Link: https://learning.tcpa.org.uk/courses/intro-suds-for-planners
+Price: Free
+Level: Level not stated (aimed at planners; 22 lessons, no video content, last updated November 2026)
+Link check (text fetcher): FOUND — page read; confirms free, 22 lessons, and the curriculum below.
+Covers these Phase 1 skills: Drainage — surface water, foul, SuDS
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to understand surface water flood risk, where to find information on it, and how development changes surface water flood risk.
+- What Sustainable Drainage Systems (SuDS) are, their importance and impact, and their multifunctional benefits.
+- The national standards for sustainable drainage systems, the common types of SuDS, the drainage hierarchy, and runoff rates and volumes.
+- The roles and responsibilities for surface water flood risk, getting SuDS right from the start, and securing SuDS through development plans and development management.
+- Real case studies (Lamb Drove, Cambourne; Climate Innovation District, Leeds) and how SuDS are secured and managed/maintained.
+What our agent must learn from it: Foul and surface water are separate systems, and SuDS slow and treat surface water rather than piping it away quickly; the agent must know the drainage hierarchy and that SuDS choice, runoff rates and maintenance responsibilities are planning matters as well as engineering ones. Note: this course is planner-facing and does not teach foul drainage design in depth — foul coverage comes from Resource 3 (SHS guide) and Resource 5 (CIRIA manual).
+
+================================================================================
+RESOURCE 5
+================================================================================
+Course / Paper / Book Name: The SuDS Manual (C753)
+Type: Book
+Platform / Publisher: CIRIA (Construction Industry Research and Information Association)
+Link: https://www.ciria.org/ItemDetail?iProductCode=C753&Category=BOOK&WebsiteKey=3f18c87a-d62b-4eca-8ef4-9b09309c1c91
+Price: Free as PDF to CIRIA members (free registration required); printed copy £395.00 ex. VAT on the page (local authorities £250 + £16.50 p&p)
+Level: Level not stated (professional design guide; 964 pages, December 2015, Version 6 with minor amendments to 2019)
+Link check (text fetcher): FOUND — page read; confirms title, publisher, ISBN 978-0-86017-759-3, 964 pages, free-to-members PDF, and the scope below.
+Covers these Phase 1 skills: Drainage — surface water, foul, SuDS; External drainage and soakaways
+What it teaches (5 bullets, from the resource's own page/text only):
+- Best-practice guidance on the planning, design, construction and maintenance of Sustainable Drainage Systems (SuDS) for new and existing developments.
+- How to maximise amenity and biodiversity benefits while delivering the key objectives of managing flood risk and water quality.
+- Supporting information on materials, landscape design, maintenance, community engagement, and the costs and benefits of SuDS.
+- A framework for designing SuDS with confidence, relevant to a wide range of professions and roles, integrating SuDS into urban areas through engagement and collaboration.
+- CIRIA also offers companion CPD training (SuDS Foundation, SuDS Design Principles, SuDS Evaluation, Constructing and Inspecting SuDS) linked from the same page.
+What our agent must learn from it: SuDS are a whole-system discipline — planning, design, construction, operation and maintenance — not a single product, and infiltration/soakaway design sits inside that system; the agent must know surface water should be slowed, stored and treated, and that design must follow the SuDS Manual framework and national standards rather than ad-hoc soakaway sizing.
+
+================================================================================
+RESOURCE 6
+================================================================================
+Course / Paper / Book Name: Surface water soakaways — Developer's guidance note
+Type: Book (official guidance document / PDF)
+Platform / Publisher: Wiltshire Council (wiltshire.gov.uk)
+Link: https://www.wiltshire.gov.uk/media/208/Developers-Guidance-Notes-Surface-water-soakaways/pdf/Developers-guidance-note-surface-water-soakaways-2.pdf?m=1572623585190
+Price: Free
+Level: Level not stated (guidance for developers; sets the standard for planning approval and adoption)
+Link check (text fetcher): FOUND — PDF read; confirms the soakaway definition, design rules, BRE Digest 365 / Part H references, and the setbacks below.
+Covers these Phase 1 skills: External drainage and soakaways; Boundaries, retaining and landscaping structure (minor — setback distances only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- What a soakaway is: an excavation filled with void-forming material that temporarily stores water before it soaks into the ground, and a form of SuDS.
+- How soakaway performance depends on shape and size, the surrounding soil's infiltration characteristics, and depth to groundwater, with geotextile wrapping to prevent soil ingress.
+- Design rules: single-dwelling soakaways follow BRE Digest 365 and Building Regulations Part H; they must discharge from full to half-volume within 24 hours and be sized for the 1 in 10 year rainfall event.
+- Siting rules: minimum 1 m clearance between the soakaway base and maximum groundwater level, at least 5 m from any building, road or structure foundations (10 m in chalk or fill prone to instability), and not under a carriageway.
+- When infiltration is inappropriate: high groundwater, flood-risk areas and drinking water source protection zones, plus the surface water discharge hierarchy (infiltration first, then watercourses, then surface water sewer, then combined sewer).
+What our agent must learn from it: Soakaways, drains and outfalls need falls, access for maintenance and water-authority agreement where they connect to public sewers; the agent must know the 5 m setback from buildings and foundations, the 1 m clearance above groundwater, the 24-hour half-empty rule, and that site investigation must confirm infiltration rate and groundwater depth before a soakaway is assumed to work.
+
+================================================================================
+RESOURCE 7
+================================================================================
+Course / Paper / Book Name: Setting Out — Working Lines and Levels
+Type: Course (free online guide)
+Platform / Publisher: PavingExpert (pavingexpert.com)
+Link: https://www.pavingexpert.com/setout02
+Price: Free (free online guide; no price listed on the page as returned in search)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (provider 429 rate limit at time of checking); NOT dead. Search results returned the page's own text on setting string lines to level, falls and gradients, but the page itself could not be read to verify.
+Covers these Phase 1 skills: Site levels, falls and access routes
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify — no teaching points confirmed. (Search snippets indicate it teaches setting out lines and levels, calculating falls/gradients — e.g. a minimum 1:80 gradient for block paving — and the 150 mm DPC rule, but this was not verified by reading the page, so it is not stated as fact here.)
+
+================================================================================
+RESOURCE 8
+================================================================================
+Course / Paper / Book Name: Geotechnical Engineering Series — Earth Retaining Structures (Course C541)
+Type: Course
+Platform / Publisher: PDHonline (pdhonline.com) — course material is Chapter 10, "Earth Retaining Structures", from FHWA Reference Manual Volume II, "Soils and Foundations" (Publication No. FHWA NHI-06-089), U.S. Federal Highway Administration
+Link: https://pdhonline.com/courses/c541/c541_new.htm
+Price: Price not listed on page (not verified — fetcher blocked; PDHonline normally charges per course, but no price was confirmed, so none is stated)
+Level: Level not stated (intended for geotechnical, civil, mining, structural and environmental engineers and design/construction personnel)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (provider 429 rate limit at time of checking); NOT dead. Search results returned the course outline, but the page itself could not be read to verify.
+Covers these Phase 1 skills: Retaining walls and earthworks
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify — no teaching points confirmed. (Search snippets indicate it covers the general approach to retaining structure design, classification of earth retaining structures, temporary and permanent applications, selection considerations, design procedures and steps, and soil/rock/water interaction — but this was not verified by reading the page, so it is not stated as fact here.)
+
+================================================================================
+RESOURCE 9
+================================================================================
+Course / Paper / Book Name: Approved Document C: Moisture, Radon and DPCs (guide to Approved Document C — Site preparation and resistance to contaminants and moisture, 2004 edition incorporating 2010 and 2013 amendments)
+Type: Book (free online guide to the official Approved Document; the Approved Document itself is free on GOV.UK per this page's own text as returned in search)
+Platform / Publisher: Pirros (pirros.com)
+Link: https://www.pirros.com/building-regulations/approved-document-c
+Price: Free (free online guide)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (provider 429 rate limit at time of checking); NOT dead. Search results returned the page's own text on Part C requirements, but the page itself could not be read to verify. No direct GOV.UK link is listed because no exact gov.uk URL was returned by any tool and no URL was guessed.
+Covers these Phase 1 skills: Damp, ground gas and site preparation — Part C
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify — no teaching points confirmed. (Search snippets indicate it covers Requirement C1 site preparation and contaminants, Requirement C2 resistance to moisture, DPC 150 mm minimum above adjoining ground, DPM/DPC continuity, sub-floor voids and vents, radon and methane ground-gas protection, and contaminated-land assessment — but this was not verified by reading the page, so it is not stated as fact here.)
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================================
+None. All 9 skills have at least one resource.
+Caveats:
+- "Boundaries, retaining and landscaping structure" is covered only PARTIALLY: the SHS groundworks guide (Resource 3, verified) notes party wall matters and external structures, the Wiltshire soakaway note (Resource 6, verified) gives boundary setbacks, and the PDHonline retaining-structures course (Resource 8, UNCONFIRMED) covers retaining. No dedicated, verified boundary / party-wall resource was found — a gov.uk party-wall guidance search failed on a provider 429 and was not retried, so this remains a gap for a follow-up live-browser pass.
+- "Damp, ground gas and site preparation — Part C" has a resource (Resource 9) but its link is UNCONFIRMED (fetcher blocked), so its teaching points are not verified — a follow-up live-browser pass should confirm it and the direct GOV.UK Approved Document C link.
+
+================================================================================
+COVERAGE — ALL 9 SKILLS:
+================================================================================
+1. Foundations — strip, raft, piled — COVERED (Resources 1, 3)
+2. Ground investigation, soil and ground conditions — COVERED (Resource 2)
+3. Groundworks and site levels — COVERED (Resource 3)
+4. Retaining walls and earthworks — COVERED (Resources 1, 8)
+5. Drainage — surface water, foul, SuDS — COVERED (Resources 3, 4, 5)
+6. Damp, ground gas and site preparation — Part C — COVERED, link UNCONFIRMED (Resource 9)
+7. Site levels, falls and access routes — COVERED (Resources 3, 7)
+8. External drainage and soakaways — COVERED (Resources 5, 6)
+9. Boundaries, retaining and landscaping structure — COVERED (PARTIAL — Resources 3, 6, 8; no dedicated verified boundary resource)
+
+================================================================================
+ALL LINKS (one per line):
+================================================================================
+https://www.ltu.se/en/education/skills-development-for-professionals/search-moocs/mooc-what-lies-beneath-structural-design-of-foundations
+https://www.coursera.org/organizations/ljuniversity/learn/site-investigation?specialization=geotechnical-foundation-design
+https://www.shscumbria.co.uk/knowledge/groundworks-before-building-a-house-complete-guide
+https://learning.tcpa.org.uk/courses/intro-suds-for-planners
+https://www.ciria.org/ItemDetail?iProductCode=C753&Category=BOOK&WebsiteKey=3f18c87a-d62b-4eca-8ef4-9b09309c1c91
+https://www.wiltshire.gov.uk/media/208/Developers-Guidance-Notes-Surface-water-soakaways/pdf/Developers-guidance-note-surface-water-soakaways-2.pdf?m=1572623585190
+https://www.pavingexpert.com/setout02
+https://pdhonline.com/courses/c541/c541_new.htm
+https://www.pirros.com/building-regulations/approved-document-c
+
+================================================================================
+TALLY:
+================================================================================
+Skills covered: 9 / 9 (8 fully, 1 partial — Boundaries, retaining and landscaping structure)
+Resources found: 9
+Unique links: 9
+Link check tally: FOUND 6 / NOT FOUND 0 / UNCONFIRMED 3
+Skills with no resource: none

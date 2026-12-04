@@ -1,0 +1,172 @@
+37. Hallway / Entrance — PHASE 2 (Batch 2)
+Design for You — Prompt 6, Phase 2, Batch 2 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 37. Hallway / Entrance"
+Skills extracted from the map: exactly 7 — count VERIFIED, matches the task (7 skills, 4 subcategories).
+File 05 is DEAD — not used as a source list. No Meta AI used. No pirated sources used.
+
+THE 7 PHASE 1 SKILLS (exact titles from the map):
+1. First impression and arrival sequence — Subcategory: Arrival & First Impression — Agent must know: entry sets tone in moments; one anchor (mirror, art, pendant or console) and a clear view into the home, not clutter
+2. Hallway circulation and door swings — Subcategory: Circulation — Agent must know: keep the walking line clear of furniture and door arcs; narrow halls need shallow furniture only
+3. Coat, shoe and everyday storage — Subcategory: Storage — Agent must know: coats, shoes, bags, keys and weather gear need a planned home at entry; built-in or narrow units beat piles by the door
+4. Mudroom / boot-room function — Subcategory: Storage — Agent must know: dirty / wet zone at side or back entrance with wipeable floor, bench and hooks so dirt does not cross the house
+5. Hallway lighting (often windowless) — Subcategory: Lighting & Materials — Agent must know: layered ambient + wall light, mirror to bounce light, pale / reflective finishes in dark halls; check pendant height vs door/head clearance
+6. Hallway materials and durability — Subcategory: Lighting & Materials — Agent must know: hard-wearing, easy-clean floor and lower walls; runner to soften sound and catch dirt, with non-slip backing
+7. Hallway zoning in open-plan homes — Subcategory: Arrival & First Impression — Agent must know: use rug, lighting, shelving or level change to mark arrival without a wall
+
+NOTE ON RESOURCE TYPES: No dedicated academic paper or book on hallway/entrance design alone was found that teaches these 7 practical skills better than the resources below. The best resources are one dedicated paid course (Resource 1), one designer-led course lesson (Resource 2), and five free expert guides (Resources 3-7). Where the required format says "Course / Paper / Book", guides are labelled honestly as "Guide (article)" instead of being mislabelled as a course. Summaries only; no full course downloaded.
+
+================================================================================
+
+Course / Paper / Book Name: The Entry: Entrance & Hallway Design Course
+Type: Course
+Platform / Publisher: Craft & Build (craftnbuild.com)
+Link: https://craftnbuild.com/courses/the-entry
+Price: Paid — $67.64 on the page (shown as $89 crossed out, Christmas -24%). Note: the page's metadata block separately lists "Price: 111.25 USD", which conflicts with the $67.64 shown in the main page body; the $67.64 sale price is what the course page itself displays.
+Level: Level not stated (self-paced online, 6 modules, 34 lessons, lifetime access; counts towards the Interior Design Master Programme diploma)
+Link check (text fetcher): FOUND — page read in full; course description, "What you will learn" list, price, module count and reviews all visible.
+Covers these Phase 1 skills: First impression and arrival sequence; Coat, shoe and everyday storage; Hallway materials and durability
+What it teaches (5 bullets, from the resource's own page/text only):
+- Map how a household arrives and leaves
+- Design the transition from outdoors to indoors
+- Plan storage for coats, shoes, bags and deliveries
+- Specify hard-wearing surfaces for heavy traffic
+- Document the entry design for a contractor, from a grand hall to a single apartment hallway
+What our agent must learn from it: Treat the entry as a threshold, not leftover space: read the arrival/leaving sequence first, then plan storage for everything a person wears and carries, then specify surfaces that survive the home's busiest traffic. The agent should produce a documented entry design with one clear anchor and a clear view into the home.
+
+================================================================================
+
+Course / Paper / Book Name: The hall — How to Be A Successful Interior Designer (Lesson 6 of 44, with Emma Sims Hilditch)
+Type: Course (single lesson within a course; full video/workbook behind subscription)
+Platform / Publisher: Create Academy
+Link: https://www.createacademy.com/online-courses/interior-design/emma-sims-hilditch/how-to-be-a-successful-interior-designer/lessons/the-school-house-the-hall
+Price: Price not listed on page — full workbook and video lessons require a Create Academy subscription; no subscription price is shown on this lesson page.
+Level: Level not stated
+Link check (text fetcher): FOUND — lesson page read; workbook extracts for "The Hall" visible, including boot-room, flooring, zoning and doorway points.
+Covers these Phase 1 skills: First impression and arrival sequence; Mudroom / boot-room function; Hallway materials and durability; Hallway zoning in open-plan homes
+What it teaches (5 bullets, from the resource's own page/text only):
+- Set the tone and atmosphere at the entrance, since first impressions are always important
+- Treat the hallway as the hub/centre of a wheel, with other rooms as spokes flowing off it
+- Use an initial hall space as a boot room (with downstairs cloakroom) opening through an archway to the main central hall
+- Choose flooring materials that fit the local design vernacular, e.g. French limestone with exposed stone walls; set a coir doormat flush in a well in the flooring
+- Celebrate level changes as a way to zone spaces and signal a change in feeling, and use extra-wide (120 cm) doorways for a welcoming feel and good flow
+What our agent must learn from it: The hall is the hub of the home, not a corridor to ignore: set its tone deliberately, allow a bolder atmosphere than elsewhere, give the boot-room function its own initial space, and use level changes, doorway width and a flush doormat well to zone and welcome. The agent should also remember practical storage for keys and a console with welcoming lamps as the anchor.
+
+================================================================================
+
+Course / Paper / Book Name: How to light a hallway without natural daylight
+Type: Guide (article)
+Platform / Publisher: Zigzag Lighting (zigzag-lighting.co.uk)
+Link: https://www.zigzag-lighting.co.uk/post-how-to-light-a-hallway-without-natural-daylight.html
+Price: Free
+Level: Level not stated (practical guide; no level given)
+Link check (text fetcher): FOUND — full article read; layering, ceiling, wall-light, mirror and checklist sections all visible.
+Covers these Phase 1 skills: Hallway lighting (often windowless)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Layer three things in a windowless hall: a gentle ambient wash from above, warmer vertical light on the walls, and a low-level glow for late-night trips
+- Use flush or semi-flush fittings in halls under about 2.4 m high or narrower than 1.2 m; a pendant needs roughly 2.1 m clearance from floor to the bottom of the shade
+- Mount wall lights with the centre about 1.7-1.8 m from the floor, spaced 1.5-2 m apart, with projection under about 15 cm in a hall under 1.2 m wide; use 2700K-3000K warm white
+- Use a mirror to multiply light — place it to catch a wall light or ceiling fitting — and keep ceilings a shade lighter than walls with pale/reflective, wipeable finishes
+- Split lighting into two or three circuits (ceiling, wall lights, low level) with dimmers and two-way switching, plus PIR/motion-sensor low-level light for night use
+What our agent must learn from it: A windowless hall is not fixed by more brightness but by layering ambient + wall light + low-level light, with warm 2700-3000K colour, mirrors to bounce light, and pendant height checked against head clearance (about 2.1 m). The agent should specify fittings, spacing, switching and reflective finishes together, not a single central pendant.
+
+================================================================================
+
+Course / Paper / Book Name: Plan an Entry Station for a Narrow Hallway: Measure, Compare, Sketch
+Type: Guide (article)
+Platform / Publisher: Lofts on Main (loftsonmainpa.com)
+Link: https://loftsonmainpa.com/articles/how-to-plan-an-entry-station-for-a-narrow-hallway/
+Price: Free
+Level: Level not stated (practical guide; no level given)
+Link check (text fetcher): FOUND — full article read; measuring, clearance, door-swing and furniture-depth sections all visible.
+Covers these Phase 1 skills: Hallway circulation and door swings; Coat, shoe and everyday storage
+What it teaches (5 bullets, from the resource's own page/text only):
+- Measure clear width, usable wall length, ceiling height, every door swing (leaf width is roughly the radius of the arc it sweeps), and fixed features before choosing anything
+- Keep about 90 cm (36 in) of walkway clearance for comfortable movement (about 80 cm / 32 in still workable for a single person); available storage depth = clear hallway width minus the walkway clearance to keep
+- Map circulation by sketching arrows from the front door to each room/staircase, marking where people pause (shoes, keys, shopping)
+- Keep furniture out of door-swing arcs: the wall behind the front door takes only flat hooks or thin key storage; the latch side is usually the best drop-zone spot
+- Compare furniture by depth, not width — coat hooks about 5-10 cm, wall shelf 10-20 cm, tilt-out shoe cabinet 17-25 cm closed, slim console 20-35 cm, bench with shoe storage 30-40 cm or more — and test layouts full-size with painter's tape before buying
+What our agent must learn from it: In a narrow hall, depth is the budget: reserve the walking line first (about 90 cm), subtract it from the clear width, and spend only the remaining depth on shallow, preferably wall-mounted storage, keeping every door arc clear. The agent should measure, map circulation, and test with tape at full scale rather than guessing furniture sizes.
+
+================================================================================
+
+Course / Paper / Book Name: Expert-Crafted Tips on How to Design the Perfect Mudroom
+Type: Guide (article, expert interview)
+Platform / Publisher: BUILDER (builderonline.com) — interior designer Joanna Branzell and project manager Robbie Jamison of Mark Tanner Construction
+Link: https://www.builderonline.com/design/details/expert-crafted-tips-on-how-to-design-the-perfect-mudroom_o/
+Price: Free
+Level: Level not stated (professional expert advice; no level given)
+Link check (text fetcher): FOUND — full article read; must-haves, overlooked details, location and materials sections all visible.
+Covers these Phase 1 skills: Mudroom / boot-room function; Coat, shoe and everyday storage; Hallway materials and durability
+What it teaches (5 bullets, from the resource's own page/text only):
+- Ask first what the homeowner wants to keep in the mudroom seasonally and daily, and how they intend to use it; storage and functionality is the top request
+- Include cubbies (open or closed), hooks for coats/bags/hats, a bench (attached or off-the-shelf, with an upholstered seat cushion), and larger cabinet space — with mesh/metal doors so wet jackets can dry and air can escape
+- Do not miss bench seat depth, the "global" basket size for open cubbies, and the size of each locker / individual storage compartment, measured against real items such as ski boots
+- Place the mudroom at the side/back entrance, typically off the garage as the main access point, near the laundry room so wet clothing can go straight to cleaning
+- Choose durable, high-grade paint and prefinished products for long-lasting wear, since mudrooms get high traffic and scratches from boots and heavy gear should not show damage easily
+What our agent must learn from it: A mudroom is a dirty/wet transition zone, not a hallway cupboard: give it cubbies, hooks, a bench and ventilated (mesh-door) storage sized to the household's real gear, place it at the secondary entrance near the garage/laundry, and specify hard-wearing, easy-clean finishes so dirt and moisture never cross into the house.
+
+================================================================================
+
+Course / Paper / Book Name: How to make an entryway when your home doesn't have one
+Type: Guide (article, expert advice)
+Platform / Publisher: Homes & Gardens (homesandgardens.com)
+Link: https://www.homesandgardens.com/interior-design/how-to-make-an-entryway-when-your-home-doesnt-have-one
+Price: Free
+Level: Level not stated (expert advice article; no level given)
+Link check (text fetcher): FOUND — full article read; all six expert solutions visible.
+Covers these Phase 1 skills: Hallway zoning in open-plan homes; First impression and arrival sequence; Coat, shoe and everyday storage
+What it teaches (5 bullets, from the resource's own page/text only):
+- Define the entry space first — a stretch of wall, corner, nook or alcove near the main entrance — so it reads as if it was designed as an entryway
+- Define a visual boundary with paint, wallpaper, light fixtures, furniture or rugs to zone the entry without a wall
+- Use a strategically placed table or bench as the stopping point for keys on arrival, with lighting, artwork or ornaments to welcome people in
+- Zone the space with a rug or runner: a well-chosen rug makes the area feel like a unified, separate zone and guides people in
+- Add practical pieces — doormat, coat hooks, entry bench or console, and custom cabinetry for coats, bags and shoes (with seating to put shoes on) — keeping scale slim and less-is-more in small spaces
+What our agent must learn from it: In an open-plan home the entry must be created, not found: mark arrival with a rug/runner, lighting, shelving or a level/wall change on one defined stretch of wall, anchored by a console/bench, mirror and hooks, so the first impression and the drop zone exist without building a wall. The agent should also use a statement mirror and art as the anchor that sets the tone for the rest of the home.
+
+================================================================================
+
+Course / Paper / Book Name: Flooring Ideas for Hallways | The Complete Guide
+Type: Guide (article)
+Platform / Publisher: Harrogate Flooring Store (harrogateflooringstore.co.uk)
+Link: https://www.harrogateflooringstore.co.uk/blog/flooring-ideas-for-hallway/
+Price: Free (guide itself free; it quotes product prices, e.g. vinyl from around £18.99 per sq m, premium embossed up to £27.99)
+Level: Level not stated (practical guide; no level given)
+Link check (text fetcher): FOUND — article read (lines 0-260 of 382); traffic, material, pattern and runner sections all visible.
+Covers these Phase 1 skills: Hallway materials and durability
+What it teaches (5 bullets, from the resource's own page/text only):
+- Choose heavy-duty ratings for intensive foot traffic: AC4-AC5 for laminate or PEI Class 4-5 for tiles
+- Use non-porous, easy-clean surfaces at the entrance — porcelain tiles absorb less than 0.5% water and wipe clean; luxury vinyl is waterproof, scratch-resistant and lasts 20-25 years
+- Use runners to soften sound and catch dirt: leave 5-15 cm of exposed floor on either side of a runner, and use stripes/runners to elongate or widen a narrow hall visually
+- Pick textured / matt finishes for slip resistance near external doors where wet footwear creates hazards, and patterns/mid-tones that disguise everyday dirt
+- Match flooring to light: pale tiles or whitewashed wood bounce light in windowless corridors, while dark floors absorb light; sample planks in the actual hallway lighting before choosing
+What our agent must learn from it: Hallway floors must survive the highest traffic and the most moisture in the house: specify rated, hard-wearing, easy-clean materials (porcelain, LVT, hard-wearing wood), a runner with non-slip backing that softens sound and catches dirt, and slip-resistant textured finishes — and check the choice in the hall's real (often windowless) light.
+
+================================================================================
+
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 7 skills have at least one resource above)
+
+COVERAGE — ALL 7 PHASE 1 SKILLS:
+1. First impression and arrival sequence — COVERED (Resources 1, 2, 6)
+2. Hallway circulation and door swings — COVERED (Resource 4)
+3. Coat, shoe and everyday storage — COVERED (Resources 1, 4, 5, 6)
+4. Mudroom / boot-room function — COVERED (Resources 2, 5)
+5. Hallway lighting (often windowless) — COVERED (Resource 3)
+6. Hallway materials and durability — COVERED (Resources 1, 2, 5, 7)
+7. Hallway zoning in open-plan homes — COVERED (Resources 2, 6)
+
+TALLY:
+- Skills covered: 7 / 7
+- Resources found: 7 (1 paid course, 1 course lesson behind subscription, 5 free guides)
+- Unique links: 7
+- Link check (text fetcher): FOUND 7 / NOT FOUND 0 / UNCONFIRMED 0
+- Skills with no resource: none
+
+ALL LINKS (one per line):
+https://craftnbuild.com/courses/the-entry
+https://www.createacademy.com/online-courses/interior-design/emma-sims-hilditch/how-to-be-a-successful-interior-designer/lessons/the-school-house-the-hall
+https://www.zigzag-lighting.co.uk/post-how-to-light-a-hallway-without-natural-daylight.html
+https://loftsonmainpa.com/articles/how-to-plan-an-entry-station-for-a-narrow-hallway/
+https://www.builderonline.com/design/details/expert-crafted-tips-on-how-to-design-the-perfect-mudroom_o/
+https://www.homesandgardens.com/interior-design/how-to-make-an-entryway-when-your-home-doesnt-have-one
+https://www.harrogateflooringstore.co.uk/blog/flooring-ideas-for-hallway/

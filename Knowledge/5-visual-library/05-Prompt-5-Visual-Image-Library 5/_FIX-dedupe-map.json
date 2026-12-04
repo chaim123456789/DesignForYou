@@ -1,0 +1,540 @@
+[
+  {
+    "url": "https://www.pexels.com/photo/interior-of-light-elegant-bedroom-6207819/",
+    "count": 3,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 410,
+      "set": "C-12",
+      "url": "https://www.pexels.com/photo/interior-of-light-elegant-bedroom-6207819/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Lighting",
+        "file": "02-Lighting-50-sets.md",
+        "line": 469,
+        "set": "L-16",
+        "url": "https://www.pexels.com/photo/interior-of-light-elegant-bedroom-6207819/",
+        "licence": "Pexels Licence (free to use)"
+      },
+      {
+        "category": "Walls",
+        "file": "04-Walls-50-sets.md",
+        "line": 102,
+        "set": "W-06",
+        "url": "https://www.pexels.com/photo/interior-of-light-elegant-bedroom-6207819/",
+        "licence": ""
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/sofa-and-armchairs-in-modern-room-6758357/",
+    "count": 3,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 791,
+      "set": "C-23",
+      "url": "https://www.pexels.com/photo/sofa-and-armchairs-in-modern-room-6758357/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Layout",
+        "file": "03-Layout-50-sets.md",
+        "line": 307,
+        "set": "LA-08",
+        "url": "https://www.pexels.com/photo/sofa-and-armchairs-in-modern-room-6758357/",
+        "licence": "Pexels Licence"
+      },
+      {
+        "category": "Decor",
+        "file": "06-Decor-50-sets.md",
+        "line": 931,
+        "set": "D-47",
+        "url": "https://www.pexels.com/photo/sofa-and-armchairs-in-modern-room-6758357/",
+        "licence": "Pexels Licence (shown as 'License: Free' on the photo page) (https://www.pexels.com/license/)"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/a-cozy-living-room-with-glass-wall-12441656/",
+    "count": 3,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 1367,
+      "set": "C-41",
+      "url": "https://www.pexels.com/photo/a-cozy-living-room-with-glass-wall-12441656/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Layout",
+        "file": "03-Layout-50-sets.md",
+        "line": 444,
+        "set": "LA-22",
+        "url": "https://www.pexels.com/photo/a-cozy-living-room-with-glass-wall-12441656/",
+        "licence": "Pexels Licence"
+      },
+      {
+        "category": "Walls",
+        "file": "04-Walls-50-sets.md",
+        "line": 226,
+        "set": "W-18",
+        "url": "https://www.pexels.com/photo/a-cozy-living-room-with-glass-wall-12441656/",
+        "licence": ""
+      }
+    ]
+  },
+  {
+    "url": "https://www.flickr.com/photos/71401718@N00/465852851",
+    "count": 3,
+    "keep": {
+      "category": "Lighting",
+      "file": "02-Lighting-50-sets.md",
+      "line": 421,
+      "set": "L-14",
+      "url": "https://www.flickr.com/photos/71401718@N00/465852851",
+      "licence": "CC BY 2.0"
+    },
+    "replace": [
+      {
+        "category": "Furniture",
+        "file": "05-Furniture-50-sets.md",
+        "line": 239,
+        "set": "F-11",
+        "url": "https://www.flickr.com/photos/71401718@N00/465852851",
+        "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)"
+      },
+      {
+        "category": "Mood",
+        "file": "07-Mood-50-sets.md",
+        "line": 463,
+        "set": "M-13",
+        "url": "https://www.flickr.com/photos/71401718@N00/465852851",
+        "licence": "CC BY 2.0"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/stylish-bedroom-with-pink-furniture-and-walls-7545783/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 113,
+      "set": "C-03",
+      "url": "https://www.pexels.com/photo/stylish-bedroom-with-pink-furniture-and-walls-7545783/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Walls",
+        "file": "04-Walls-50-sets.md",
+        "line": 66,
+        "set": "W-02",
+        "url": "https://www.pexels.com/photo/stylish-bedroom-with-pink-furniture-and-walls-7545783/",
+        "licence": ""
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/modern-bedroom-interior-with-green-accent-wall-36025792/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 122,
+      "set": "C-03",
+      "url": "https://www.pexels.com/photo/modern-bedroom-interior-with-green-accent-wall-36025792/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Walls",
+        "file": "04-Walls-50-sets.md",
+        "line": 408,
+        "set": "W-35",
+        "url": "https://www.pexels.com/photo/modern-bedroom-interior-with-green-accent-wall-36025792/",
+        "licence": ""
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/contemporary-living-room-interior-design-7546557/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 278,
+      "set": "C-08",
+      "url": "https://www.pexels.com/photo/contemporary-living-room-interior-design-7546557/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Walls",
+        "file": "04-Walls-50-sets.md",
+        "line": 482,
+        "set": "W-42",
+        "url": "https://www.pexels.com/photo/contemporary-living-room-interior-design-7546557/",
+        "licence": ""
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/luxurious-traditional-moroccan-living-room-interior-36218794/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 344,
+      "set": "C-10",
+      "url": "https://www.pexels.com/photo/luxurious-traditional-moroccan-living-room-interior-36218794/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Decor",
+        "file": "06-Decor-50-sets.md",
+        "line": 703,
+        "set": "D-35",
+        "url": "https://www.pexels.com/photo/luxurious-traditional-moroccan-living-room-interior-36218794/",
+        "licence": "Pexels Licence (shown as 'License: Free' on the photo page) (https://www.pexels.com/license/)"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/light-beige-and-pink-bedroom-7045834/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 428,
+      "set": "C-12",
+      "url": "https://www.pexels.com/photo/light-beige-and-pink-bedroom-7045834/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Walls",
+        "file": "04-Walls-50-sets.md",
+        "line": 250,
+        "set": "W-20",
+        "url": "https://www.pexels.com/photo/light-beige-and-pink-bedroom-7045834/",
+        "licence": ""
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/minimalist-beige-living-room-with-flowers-32922278/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 509,
+      "set": "C-15",
+      "url": "https://www.pexels.com/photo/minimalist-beige-living-room-with-flowers-32922278/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Decor",
+        "file": "06-Decor-50-sets.md",
+        "line": 817,
+        "set": "D-41",
+        "url": "https://www.pexels.com/photo/minimalist-beige-living-room-with-flowers-32922278/",
+        "licence": "Pexels Licence (shown as 'License: Free' on the photo page) (https://www.pexels.com/license/)"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/open-plan-living-interior-6492403/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 707,
+      "set": "C-21",
+      "url": "https://www.pexels.com/photo/open-plan-living-interior-6492403/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Layout",
+        "file": "03-Layout-50-sets.md",
+        "line": 65,
+        "set": "LA-02",
+        "url": "https://www.pexels.com/photo/open-plan-living-interior-6492403/",
+        "licence": "Pexels Licence"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/candles-on-table-in-dark-room-with-retro-interior-design-6715111/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 716,
+      "set": "C-21",
+      "url": "https://www.pexels.com/photo/candles-on-table-in-dark-room-with-retro-interior-design-6715111/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Lighting",
+        "file": "02-Lighting-50-sets.md",
+        "line": 1277,
+        "set": "L-46",
+        "url": "https://www.pexels.com/photo/candles-on-table-in-dark-room-with-retro-interior-design-6715111/",
+        "licence": "Pexels Licence (free to use)"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/interior-of-modern-studio-apartment-furnished-with-sofa-and-counter-7018831/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 938,
+      "set": "C-28",
+      "url": "https://www.pexels.com/photo/interior-of-modern-studio-apartment-furnished-with-sofa-and-counter-7018831/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Layout",
+        "file": "03-Layout-50-sets.md",
+        "line": 917,
+        "set": "LA-48",
+        "url": "https://www.pexels.com/photo/interior-of-modern-studio-apartment-furnished-with-sofa-and-counter-7018831/",
+        "licence": "Pexels Licence"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/cozy-bed-and-wooden-wardrobe-in-contemporary-bedroom-6585606/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 1037,
+      "set": "C-31",
+      "url": "https://www.pexels.com/photo/cozy-bed-and-wooden-wardrobe-in-contemporary-bedroom-6585606/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Walls",
+        "file": "04-Walls-50-sets.md",
+        "line": 56,
+        "set": "W-01",
+        "url": "https://www.pexels.com/photo/cozy-bed-and-wooden-wardrobe-in-contemporary-bedroom-6585606/",
+        "licence": ""
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/bright-modern-living-room-with-neutral-tones-37184169/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 1193,
+      "set": "C-36",
+      "url": "https://www.pexels.com/photo/bright-modern-living-room-with-neutral-tones-37184169/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Lighting",
+        "file": "02-Lighting-50-sets.md",
+        "line": 189,
+        "set": "L-06",
+        "url": "https://www.pexels.com/photo/bright-modern-living-room-with-neutral-tones-37184169/",
+        "licence": "Pexels Licence (free to use)"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/small-living-room-in-the-apartment-18470969/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 1424,
+      "set": "C-43",
+      "url": "https://www.pexels.com/photo/small-living-room-in-the-apartment-18470969/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Layout",
+        "file": "03-Layout-50-sets.md",
+        "line": 834,
+        "set": "LA-43",
+        "url": "https://www.pexels.com/photo/small-living-room-in-the-apartment-18470969/",
+        "licence": "Pexels Licence"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/throw-pillows-on-a-couch-6721079/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 1481,
+      "set": "C-45",
+      "url": "https://www.pexels.com/photo/throw-pillows-on-a-couch-6721079/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Decor",
+        "file": "06-Decor-50-sets.md",
+        "line": 589,
+        "set": "D-29",
+        "url": "https://www.pexels.com/photo/throw-pillows-on-a-couch-6721079/",
+        "licence": "Pexels Licence (shown as 'License: Free' on the photo page) (https://www.pexels.com/license/)"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/armchairs-a-sofa-and-a-rug-in-a-vintage-living-room-14949637/",
+    "count": 2,
+    "keep": {
+      "category": "Colours",
+      "file": "01-Colours-50-sets.md",
+      "line": 1523,
+      "set": "C-46",
+      "url": "https://www.pexels.com/photo/armchairs-a-sofa-and-a-rug-in-a-vintage-living-room-14949637/",
+      "licence": "Pexels Licence (Free, as shown on the source page)"
+    },
+    "replace": [
+      {
+        "category": "Layout",
+        "file": "03-Layout-50-sets.md",
+        "line": 325,
+        "set": "LA-09",
+        "url": "https://www.pexels.com/photo/armchairs-a-sofa-and-a-rug-in-a-vintage-living-room-14949637/",
+        "licence": "Pexels Licence"
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/contemporary-apartment-with-cozy-sofa-and-minimalist-furniture-6585764/",
+    "count": 2,
+    "keep": {
+      "category": "Layout",
+      "file": "03-Layout-50-sets.md",
+      "line": 812,
+      "set": "LA-42",
+      "url": "https://www.pexels.com/photo/contemporary-apartment-with-cozy-sofa-and-minimalist-furniture-6585764/",
+      "licence": "Pexels Licence"
+    },
+    "replace": [
+      {
+        "category": "Walls",
+        "file": "04-Walls-50-sets.md",
+        "line": 324,
+        "set": "W-27",
+        "url": "https://www.pexels.com/photo/contemporary-apartment-with-cozy-sofa-and-minimalist-furniture-6585764/",
+        "licence": ""
+      }
+    ]
+  },
+  {
+    "url": "https://www.pexels.com/photo/gray-couch-with-white-accent-beside-white-wall-3965509/",
+    "count": 2,
+    "keep": {
+      "category": "Walls",
+      "file": "04-Walls-50-sets.md",
+      "line": 230,
+      "set": "W-18",
+      "url": "https://www.pexels.com/photo/gray-couch-with-white-accent-beside-white-wall-3965509/",
+      "licence": ""
+    },
+    "replace": [
+      {
+        "category": "Decor",
+        "file": "06-Decor-50-sets.md",
+        "line": 996,
+        "set": "D-50",
+        "url": "https://www.pexels.com/photo/gray-couch-with-white-accent-beside-white-wall-3965509/",
+        "licence": "Pexels Licence (shown as 'License: Free' on the photo page) (https://www.pexels.com/license/)"
+      }
+    ]
+  },
+  {
+    "url": "https://www.flickr.com/photos/60849758@N05/14045945657",
+    "count": 2,
+    "keep": {
+      "category": "Furniture",
+      "file": "05-Furniture-50-sets.md",
+      "line": 258,
+      "set": "F-12",
+      "url": "https://www.flickr.com/photos/60849758@N05/14045945657",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)"
+    },
+    "replace": [
+      {
+        "category": "Mood",
+        "file": "07-Mood-50-sets.md",
+        "line": 303,
+        "set": "M-08",
+        "url": "https://www.flickr.com/photos/60849758@N05/14045945657",
+        "licence": "CC BY 2.0"
+      }
+    ]
+  },
+  {
+    "url": "https://www.flickr.com/photos/62274237@N06/5663134589",
+    "count": 2,
+    "keep": {
+      "category": "Furniture",
+      "file": "05-Furniture-50-sets.md",
+      "line": 543,
+      "set": "F-27",
+      "url": "https://www.flickr.com/photos/62274237@N06/5663134589",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)"
+    },
+    "replace": [
+      {
+        "category": "Mood",
+        "file": "07-Mood-50-sets.md",
+        "line": 1085,
+        "set": "M-33",
+        "url": "https://www.flickr.com/photos/62274237@N06/5663134589",
+        "licence": "CC BY 2.0"
+      }
+    ]
+  },
+  {
+    "url": "https://www.flickr.com/photos/51876732@N00/331728294",
+    "count": 2,
+    "keep": {
+      "category": "Furniture",
+      "file": "05-Furniture-50-sets.md",
+      "line": 778,
+      "set": "F-39",
+      "url": "https://www.flickr.com/photos/51876732@N00/331728294",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)"
+    },
+    "replace": [
+      {
+        "category": "Mood",
+        "file": "07-Mood-50-sets.md",
+        "line": 1053,
+        "set": "M-32",
+        "url": "https://www.flickr.com/photos/51876732@N00/331728294",
+        "licence": "CC BY 2.0"
+      }
+    ]
+  }
+]

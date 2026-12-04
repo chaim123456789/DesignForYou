@@ -1,0 +1,156 @@
+{
+  "id": "category-furniture",
+  "scope": "category",
+  "category": "furniture",
+  "title": "Furniture",
+  "questions": [
+    {
+      "id": "category-furniture-q1",
+      "prompt": "Furniture shape. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Curved furniture"
+        },
+        {
+          "id": "b",
+          "label": "Straight furniture"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-furniture-q2",
+      "prompt": "Furniture style. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nordic style"
+        },
+        {
+          "id": "b",
+          "label": "Modern style"
+        },
+        {
+          "id": "c",
+          "label": "Classic style"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-furniture-q3",
+      "prompt": "How furniture feels to sit on. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft seating"
+        },
+        {
+          "id": "b",
+          "label": "Firm seating"
+        },
+        {
+          "id": "c",
+          "label": "Deep seating"
+        },
+        {
+          "id": "d",
+          "label": "Upright seating"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-furniture-q4",
+      "prompt": "How furniture is arranged. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Facing each other"
+        },
+        {
+          "id": "b",
+          "label": "Grouped together"
+        },
+        {
+          "id": "c",
+          "label": "Against the walls"
+        },
+        {
+          "id": "d",
+          "label": "Floating in the room"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-furniture-q5",
+      "prompt": "What furniture does. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Multifunctional furniture"
+        },
+        {
+          "id": "b",
+          "label": "Single-use furniture"
+        },
+        {
+          "id": "c",
+          "label": "Storage built into furniture"
+        },
+        {
+          "id": "d",
+          "label": "Storage as separate pieces"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-furniture-q6",
+      "prompt": "Built in or free standing. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Built-in furniture"
+        },
+        {
+          "id": "b",
+          "label": "Freestanding furniture"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-1/08-Furniture-Phase-2.txt"
+    }
+  ]
+}

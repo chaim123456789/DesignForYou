@@ -1,0 +1,361 @@
+22. ARCHITECTURE — PHASE 2 BATCH 3
+Design for You — Prompt 6, PHASE 2 BATCH 3 ONLY
+Date: 2026-12-03
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Category: 22 Architecture — 41 skills — VERIFIED COUNT: 41 skills extracted from "## 22. Architecture" in the source map. Count matches the task (41). No File 05 used. No Meta AI used.
+Sub-Agent: 2 Architecture
+
+RESEARCH QUESTION USED (once per subcategory/skill group): "Find the best real, legal, official courses / papers / books for [Architecture - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+LINK-CHECK NOTE — READ FIRST:
+- Every link in this file was checked with browser.open where possible.
+- 4 links returned FOUND (page text read successfully).
+- 9 links are marked UNCONFIRMED — the text fetcher returned HTTP 429 (rate limit) during this session, after the first successful checks. UNCONFIRMED means blocked / rate-limited to the fetcher, NOT dead, NOT replaced, NOT guessed. Do NOT call these dead.
+- No link in this file was invented or guessed. Every link is copied verbatim from a search result or a successful browser.open in this session.
+- For UNCONFIRMED resources, the "What it teaches" bullets below are taken ONLY from the search-result excerpts of that resource's own page/text. Where a search excerpt did not state a teaching point, no bullet was invented for it.
+- For FOUND resources, bullets are from the page text read by browser.open.
+- Prices and levels are as listed on the resource page / search excerpt only. Where not listed, this file says so.
+
+================================================================================
+RESOURCES
+================================================================================
+
+Course / Paper / Book Name: Introduction to Architecture & Environmental Design (4.111, Spring 2014)
+Type: Course
+Platform / Publisher: MIT OpenCourseWare (Massachusetts Institute of Technology)
+Link: https://ocw.mit.edu/courses/4-111-introduction-to-architecture-environmental-design-spring-2014/
+Price: Free
+Level: Undergraduate (as listed)
+Link check (text fetcher): FOUND — page text read by browser.open 2026-12-03; course description and course info (Architectural Design, Environmental Design; Image Gallery; Written Assignments with Examples) confirmed on the page.
+Covers these Phase 1 skills:
+- Structural form and spatial perception
+- Human-body proportion canons
+- Site analysis
+- Concept design
+- Massing
+- Human scale and ergonomics of proportion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Provides a foundation to the design of the environment from the scale of the object, to the building to the larger territory.
+- Examines architecture as well as urbanism and landscape in context of the larger influence of the arts and sciences.
+- Develops skills in thinking and analysis, spatial representation, and design methodologies.
+- Gives an introduction to design fundamentals and the design process through lectures and design exercises.
+- Includes assignments on human scale, including "Assignment 1.1 Human Scale: Measurement, Drawing, Wire" and "Assignment 1.2 Human Scale: Projection, Tracing, Shadow" (as listed in the course download page excerpt).
+What our agent must learn from it: How form, scale and the design process work from object to building to territory, and how human scale is measured and drawn — the foundation for judging spatial perception, proportion, site and concept skills in Architecture, not decoration alone.
+
+Course / Paper / Book Name: Introduction to the History and Theory of Architecture (4.605, Spring 2012) — A Global History of Architecture
+Type: Course
+Platform / Publisher: MIT OpenCourseWare (Massachusetts Institute of Technology)
+Link: https://ocw.mit.edu/courses/4-605-introduction-to-the-history-and-theory-of-architecture-spring-2012/
+Price: Free
+Level: Undergraduate (as listed)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this session), NOT dead. Search-result excerpt confirms the course page, syllabus and textbook on ocw.mit.edu.
+Covers these Phase 1 skills:
+- Historic vs new-build preference — see also History
+- Architectural styles and periods
+- Vernacular and regional architecture
+What it teaches (5 bullets, from the resource's own page/text only):
+- Provides an outline of the history of architecture and urbanism, from the first societies to the present.
+- Considers both western and eastern traditions, and spans from the prehistoric to the sixteenth century.
+- Treats buildings and environments, including cities, in the context of cultural and civilizational history.
+- Offers an introduction to design principles and analysis.
+- Uses as textbook: Ching, Jarzombek and Prakash, A Global History of Architecture, 2nd ed., John Wiley & Sons, 2010 (as listed on the syllabus excerpt).
+What our agent must learn from it: How to recognise period and style by form, proportion, materials, windows and ornament in a global (not only Western) frame, and why a client valuing period character versus a fresh start changes later choices. Note: this is a global survey to the 16th century; it is not a dedicated vernacular-architecture course, so vernacular coverage here is contextual only.
+
+Course / Paper / Book Name: Introduction to Building Technology (4.401, Spring 2006)
+Type: Course
+Platform / Publisher: MIT OpenCourseWare (Massachusetts Institute of Technology)
+Link: https://ocw.mit.edu/courses/architecture/4-401-introduction-to-building-technology-spring-2006
+Price: Free
+Level: Undergraduate (as listed)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this session), NOT dead. Search-result excerpt confirms the course page and syllabus on ocw.mit.edu.
+Covers these Phase 1 skills:
+- Architectural material preference — see also Materials
+- Sustainable architecture preference — see also Sustainability
+- Architectural acoustics — see also Acoustics
+- Construction types — masonry, timber frame, steel, concrete
+- Building envelope — walls, roof, floor, junctions
+- Windows and doors in the envelope — placement and orientation
+- Architectural materials — natural vs manufactured (Prompt 4: 13.5)
+- Sustainable architecture — daylight, ventilation, low carbon (Prompt 4: 13.6)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Provides a fundamental understanding of the physics related to buildings.
+- Proposes an overview of the various issues that have to be adequately combined to offer occupants physical, functional and psychological well-being.
+- Guides students through the different components, constraints and systems of a work of architecture, examined independently and in how they interact.
+- Serves as an introduction to the physical processes behind a building's envelope, interior and equipment, and as an initiation for proper integration of technology in architecture.
+- Includes a design project with thermal, lighting and acoustic assessments of an existing building as well as an analysis of its construction method (as listed in the syllabus excerpt).
+What our agent must learn from it: That material, envelope, construction type, daylight, ventilation and acoustics are one integrated technical system — not separate preferences — and how to judge a building's components by how they interact for occupant well-being.
+
+Course / Paper / Book Name: Architecture: Form, Space, and Order (4th edition, 2014/2015)
+Type: Book
+Platform / Publisher: John Wiley & Sons (Google Books page)
+Link: https://books.google.com/books?id=XkfJBQAAQBAJ&source=gbs_book_other_versions_r&cad=3
+Price: Price not listed on page
+Level: Level not stated (described as the classic introduction to the basic vocabulary of architectural design)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this session), NOT dead. Search-result excerpt confirms the Google Books page, author, publisher and edition.
+Covers these Phase 1 skills:
+- Curved vs straight architectural contour
+- Structural form and spatial perception
+- Human-body proportion canons
+- Golden ratio and numerical proportion systems
+- Form and contour — curved vs straight (Prompt 4: 13.1)
+- Proportions and scale / golden ratio (Prompt 4: 13.2)
+- Human scale and ergonomics of proportion
+What it teaches (5 bullets, from the resource's own page/text only):
+- The classic introduction to the basic vocabulary of architectural design, for more than forty years.
+- Distils complex concepts of design into a clear focus and brings difficult abstractions to life (as described on the Google Books page).
+- Covers form, space and order — the fundamental vocabulary of every designer.
+- Updated with contemporary examples and interactive resources / 3D models in the 4th edition (as described on the Google Books page).
+- Written and illustrated by Francis D. K. Ching, author also of A Global History of Architecture, Architectural Graphics, A Visual Dictionary of Architecture, Interior Design Illustrated, and Building Construction Illustrated.
+What our agent must learn from it: The core vocabulary of form, space, proportion and scale — including curved vs straight contour and proportion systems — and the Phase 1 caution that golden-ratio / modular proportion systems are historical design systems, not a verified universal beauty rule. Do not present the golden ratio as a verified rule.
+
+Course / Paper / Book Name: Building Construction Illustrated (7th edition, 2025)
+Type: Book
+Platform / Publisher: John Wiley & Sons (Google Books page)
+Link: https://books.google.com/books?id=H4o0EQAAQBAJ&newbks=0
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this session), NOT dead. Search-result excerpt confirms the Google Books page, author, publisher, 7th edition, 544 pages, ISBN 9781394279272.
+Covers these Phase 1 skills:
+- Architectural material preference — see also Materials
+- Site analysis
+- Construction types — masonry, timber frame, steel, concrete
+- Building envelope — walls, roof, floor, junctions
+- Roof form and structure
+- Architectural materials — natural vs manufactured (Prompt 4: 13.5)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The leading introduction to the principles and processes of building construction, covering the entire process from planning to execution.
+- Covers residential, commercial and industrial structures.
+- Contents include: 1 the Building Site, 2 the Building, 3 Foundation Systems, 4 Floor Systems, 5 Wall Systems, 6 Roof Systems (as listed in the contents excerpt).
+- Has served for over four decades as the leading introduction to building construction for architects, interior designers and other building professionals.
+- Ideal for students in architecture, civil and structural engineering, construction management and interior design, as well as practising professionals (as described on the publisher / retailer excerpt).
+What our agent must learn from it: How a building is actually put together — site, foundations, floors, walls and roofs — so the agent can judge construction type, envelope, roof form and material choices by their structural logic and behaviour, not by appearance alone.
+
+Course / Paper / Book Name: RIBA Stages: The 8 Stages of the RIBA Plan of Work (explainer of the RIBA Plan of Work 2020)
+Type: Course / Guide (web guide — NOT the official RIBA page; see note below)
+Platform / Publisher: Onplana
+Link: https://onplana.com/learn/riba-stages
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this session), NOT dead. Search-result excerpt confirms the page and its stage table on onplana.com.
+Covers these Phase 1 skills:
+- RIBA Plan of Work Stages 0–7
+- Brief and feasibility
+- Spatial coordination
+- Technical design, handover and use
+- Concept design
+What it teaches (5 bullets, from the resource's own page/text only):
+- The RIBA Plan of Work 2020 divides a building project into eight stages, numbered 0 to 7, from Strategic Definition before any design to Use after handover.
+- Stage 0 Strategic Definition: whether a building is the right answer to the client's need; Stage 1 Preparation and Briefing: the brief, budget, programme and team.
+- Stage 2 Concept Design: the concept — massing, layout and look; Stage 3 Spatial Coordination: a design every discipline has coordinated, usually the planning application.
+- Stage 4 Technical Design: everything needed to build it; Stage 5 Manufacturing and Construction: the building is built; Stage 6 Handover: the building is handed over and defects put right; Stage 7 Use: how the building performs in use.
+- The Plan of Work is published by the Royal Institute of British Architects as the UK model for briefing, designing, building and running a building, and each stage ends with a client sign-off and an information exchange (as described in the search excerpts for the RIBA Plan of Work 2020).
+What our agent must learn from it: The 8-stage sequence and what is decided, signed off and handed over at each stage — especially that Stage 1 is briefing/feasibility, not design; planning is normally submitted at the end of Stage 3; Stage 4 produces buildable information and the Building Regulations application; Stage 6 is handover/snagging and Stage 7 feeds lessons back into use. NOTE: no direct official RIBA Plan of Work page URL was returned or verified in this session, so this explainer is used instead — do not present Onplana as RIBA itself. The official RIBA Plan of Work 2020 should be re-checked on architecture.com before use in the app.
+
+Course / Paper / Book Name: Permitted development rights for householders: technical guidance
+Type: Guide (official government guidance)
+Platform / Publisher: GOV.UK — Ministry of Housing, Communities and Local Government
+Link: https://www.gov.uk/government/publications/permitted-development-rights-for-householders-technical-guidance/permitted-development-rights-for-householders-technical-guidance
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read by browser.open 2026-12-03; introduction, general issues, Article 4 directions, and Classes A–H confirmed on the page.
+Covers these Phase 1 skills:
+- Planning permission and permitted development
+- Building control vs planning — difference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Permitted development rights allow householders to improve and extend their homes without applying for planning permission where that would be out of proportion with the impact of the works.
+- Householder permitted development rights are set out in the Town and Country Planning (General Permitted Development) (England) Order 2015, as amended; Part 1 of Schedule 2 covers enlargements, improvements and alterations to a house.
+- Class A covers enlargement/improvement/alteration; Class B additions to roofs; Class C other roof alterations; Class D porches; Class E buildings in the curtilage; Classes F–H hard surfaces, chimneys/flues and microwave antenna.
+- A local planning authority may remove permitted development rights by an Article 4 Direction, or rights may have been removed by a planning condition; checks should be made with the local planning authority before undertaking development.
+- Permitted development rights do not remove requirements for permissions or consents under other regimes such as the building regulations and the Party Wall Act.
+What our agent must learn from it: What needs planning permission, what is permitted development (and its limits, e.g. Class A/B/C rules and the 50% curtilage limit), that Article 4 directions can remove rights locally, and that planning and Building Control are separate consents — permitted development does not remove building regulations requirements.
+
+Course / Paper / Book Name: Conservation Principles, Policies and Guidance
+Type: Guide (official guidance)
+Platform / Publisher: Historic England
+Link: https://historicengland.org.uk/advice/constructive-conservation/conservation-principles
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this session), NOT dead. Search-result excerpt confirms the Historic England page, its six high-level principles and its four heritage values.
+Covers these Phase 1 skills:
+- Heritage significance and listing (Prompt 4: 13.4)
+- Conservation principles — minimal intervention
+- Listed building consent and conservation areas
+What it teaches (5 bullets, from the resource's own page/text only):
+- Sets out six high-level principles: the historic environment is a shared resource; everyone should be able to participate in sustaining it; understanding significance is vital; significant places should be managed to sustain their values; decisions about change must be reasonable, transparent and consistent; documenting and learning from decisions is essential.
+- Significance is the sum of all heritage values attached to a place, grouped into four categories: evidential value, historical value, aesthetic value and communal value.
+- Gives a method for thinking systematically and consistently about the heritage values that can be ascribed to a place.
+- Includes a recommended approach to assessing significance, advice on applying the principles in practice, and detailed interpretation of policies on repair, intervention for research, restoration, new work and alteration, and enabling development.
+- Historic England notes it is reviewing this document and expects to publish a revised version — check the current edition before citing it in the app.
+What our agent must learn from it: That conservation is managing change to sustain significance, assessed first through evidential, historical, aesthetic and communal values — and that listing protects special architectural or historic interest, so significance must be understood before any change is proposed.
+
+Course / Paper / Book Name: Architectural design and the brain: Effects of ceiling height and perceived enclosure on beauty judgments and approach-avoidance decisions (Vartanian et al., 2015)
+Type: Paper
+Platform / Publisher: Journal of Environmental Psychology, 41, 10–18 (APA PsycNet record)
+Link: https://psycnet.apa.org/record/2015-06497-003
+Price: Price not listed on page (abstract page; full journal text is paywalled — do not present the full paper as free)
+Level: Advanced (academic paper)
+Link check (text fetcher): FOUND — page text read by browser.open 2026-12-03; citation, DOI 10.1016/j.jenvp.2014.11.006 and abstract confirmed on the page.
+Covers these Phase 1 skills:
+- Ceiling height, openness and beauty
+- Enclosure vs openness by room and activity
+- Ceiling height and openness / enclosure (Prompt 4: 13.3)
+- Structural form and spatial perception
+What it teaches (5 bullets, from the resource's own page/text only):
+- Examined the effects of ceiling height and perceived enclosure — defined as perceived visual and locomotive permeability — on aesthetic judgments and approach-avoidance decisions in architectural design.
+- Used functional magnetic resonance imaging (fMRI) to explore the neural correlates of those effects.
+- Rooms with higher ceilings were more likely to be judged as beautiful, and activated structures involved in visuospatial exploration and attention in the dorsal stream.
+- Open rooms were more likely to be judged as beautiful, and activated structures underlying perceived visual motion.
+- Enclosed rooms were more likely to elicit exit decisions and activated the anterior midcingulate cortex (aMCC) — the region within the cingulate gyrus with direct projections from the amygdala.
+What our agent must learn from it: Higher ceilings and openness raise perceived beauty and approach, while enclosure raises exit decisions — with a neural basis in spatial attention and emotion — so ceiling height and enclosure must be judged by room and activity, not as a single "higher is always better" rule.
+
+Course / Paper / Book Name: Psychological and neural responses to architectural interiors (Coburn et al., 2020)
+Type: Paper
+Platform / Publisher: Cortex (accepted manuscript PDF hosted on University of Pennsylvania, Penn Center for Neuroaesthetics)
+Link: https://neuroaesthetics.med.upenn.edu/assets/user-content/documents/publications/coburn-vartanian-kenett-nadal-hartung-hayn-leichsenring-navarrete-gonzalez-mora-chatterjee-2020-01.pdf
+Price: Free (PDF hosted free on the university site, as returned in search)
+Level: Advanced (academic paper)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this session), NOT dead. Search-result excerpt confirms the paper, authors, DOI 10.1016/j.cortex.2020.01.009 and abstract on the UPenn site.
+Covers these Phase 1 skills:
+- Ceiling height, openness and beauty
+- Enclosure vs openness by room and activity
+- Ceiling height and openness / enclosure (Prompt 4: 13.3)
+- Structural form and spatial perception
+What it teaches (5 bullets, from the resource's own page/text only):
+- Tested two hypotheses about the relationship between people and built environments: aesthetic responses to architectural interiors reduce to a few key psychological dimensions sensitive to design features, and those dimensions evoke specific neural signatures.
+- In Experiment 1 (n = 798), participants rated 200 images of architectural interiors on 16 aesthetic response measures.
+- Using Psychometric Network Analysis and Principal Components Analysis, identified three components explaining 90% of the variance: coherence (ease of organising and comprehending a scene), fascination (informational richness and generated interest), and hominess (extent to which a scene reflects a personal space).
+- In Experiment 2 (n = 614), the PCA results were replicated in an independent sample.
+- In Experiment 3, reanalysed fMRI data in which participants made beauty judgments and approach-avoidance decisions when viewing the same images.
+What our agent must learn from it: That interior beauty judgments reduce largely to coherence, fascination and hominess — so the agent should judge ceiling height, enclosure and form by whether a room is comprehensible, interesting and home-like, not by a single feature alone.
+
+Course / Paper / Book Name: Passivhaus design addresses summer comfort (Passivhaus Trust news / guidance)
+Type: Guide (official guidance article)
+Platform / Publisher: Passivhaus Trust
+Link: https://www.passivhaustrust.org.uk/news/detail/?nId=1563
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read by browser.open 2026-12-03; overheating criterion, orientation/glazing, shading and ventilation strategies confirmed on the page.
+Covers these Phase 1 skills:
+- Orientation
+- Sustainable architecture preference — see also Sustainability
+- Sustainable architecture — daylight, ventilation, low carbon (Prompt 4: 13.6)
+- Passive design — shading, thermal mass, orientation
+- Windows and doors in the envelope — placement and orientation
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Passivhaus standard includes a summer overheating criterion requiring internal temperatures not to exceed 25°C for more than 10% of the year; many designers aim for 5% or less.
+- Building orientation should be optimised to benefit from solar gains in winter without too much gain in summer; ideal is a north–south orientation for primary facades, with daylight-optimised glazing on the north facade and 15–25% glazing on the south facade.
+- External shading systems are highly effective: fixed systems such as brise soleil and overhangs, or deployable systems such as shutters, blinds or awnings; external shading can reduce solar gain by 80–100%, while even the most effective internal shading reduces it by at most 40%.
+- A lower glazing g-value reduces solar gain but also reduces winter gains and daylighting, so the reduction in overheating risk must be balanced against lower winter gains.
+- Passive cooling is maximised by cross-ventilation and overnight ventilation (moving cooler outside air through the building, particularly at night), and by MVHR summer bypass mode.
+What our agent must learn from it: Passive design is decided before mechanical systems — orientation, glazing ratio, external shading and ventilation control solar gain and overheating — and that shading outside the glass works far better than shading inside it.
+
+Course / Paper / Book Name: Passivhaus Design — Easi Guide (medium density housing projects)
+Type: Guide (PDF)
+Platform / Publisher: Housing LIN (Passivhaus Easi Guide, endorsed)
+Link: https://www.Housinglin.Org.Uk/_assets/Resources/Housing/OtherOrganisation/passivhaus-easi-guide_screen_portrait.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this session), NOT dead. Search-result excerpt confirms the PDF and its form/orientation content.
+Covers these Phase 1 skills:
+- Massing
+- Orientation
+- Building envelope — walls, roof, floor, junctions
+- Passive design — shading, thermal mass, orientation
+What it teaches (5 bullets, from the resource's own page/text only):
+- The thermal envelope of the building should be as simple as possible, reducing exposed surface area for heat loss and simplifying construction junctions.
+- The thermal envelope is defined by a continuous insulation line enclosing all warm spaces, and is often different from the visual massing.
+- Orientation and massing should be optimised to allow solar gains and prevent significant overshadowing in winter.
+- Prioritise dual-aspect, south-facing dwellings; avoid overshadowing, which reduces heat gain from the sun in winter.
+- Compact building massing lowers heat loss: decreasing surface area results in reduced heat loss and less energy consumption for space heating, quantified by the form factor.
+What our agent must learn from it: That massing, orientation and envelope are one decision — a compact form with a simple, continuous insulation line, oriented to the sun, loses less heat and gains useful winter sun — before any heating system is sized.
+
+Course / Paper / Book Name: How to Specify Work to Listed Buildings (How to Specify Work to Listed and Conservation Buildings)
+Type: Guide (web field guide)
+Platform / Publisher: Avoice
+Link: https://www.avoice.co/guides/specifying-listed-and-conservation-buildings
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit in this session), NOT dead. Search-result excerpt confirms the guide and its conservation-principles section on avoice.co.
+Covers these Phase 1 skills:
+- Conservation principles — minimal intervention
+- Listed building consent and conservation areas
+What it teaches (5 bullets, from the resource's own page/text only):
+- Conservation principles give a specification its logic: understand the fabric first, intervene as little as needed, repair before replacing, use like-for-like materials and methods, and make new work honest and reversible where practicable.
+- Historic England's Conservation Principles, Policies and Guidance (2008) sets out the values by which significance is assessed: evidential, historical, aesthetic and communal; change should be managed so that significance is sustained.
+- Practical guidance on making changes is in Historic England Advice Note 2: Making Changes to Heritage Assets, and the process for consent is in Advice Note 16: Listed Building Consent.
+- Minimum intervention: do as little as is needed to secure the building and its significance; repair in preference to replacement.
+- In England, listed building consent is needed for works that would affect the character of a listed building as a building of special architectural or historic interest, and carrying out such works without consent is a criminal offence.
+What our agent must learn from it: The practical consent workflow — understand significance first, intervene minimally, repair before replacing, use like-for-like materials, make new work reversible — and that listed building consent is a legal requirement, not a design preference. NOTE: Avoice is a practitioner guide, not Historic England itself; use it alongside the Historic England resource above, and check the current edition of each Historic England Advice Note before citing it.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================================
+- Accessible and inclusive architecture — see also Ergonomics
+- Contemporary vs traditional — mixing
+- Adaptive reuse and change of use
+- Pre-application and planning policy
+- Material ageing, weathering and maintenance
+
+Note on near-misses (not counted as covered): Historic England Conservation Principles covers managing change and new work in general, but no dedicated adaptive-reuse resource was verified; GOV.UK permitted development covers planning permission vs permitted development, but no verified resource on pre-application advice or NPPF policy was found with a direct official link in this session; MIT History covers styles globally, but no dedicated resource on deliberately mixing contemporary and traditional was verified.
+
+================================================================================
+COVERAGE LIST — ALL 41 SKILLS (covered / NO RESOURCE FOUND)
+================================================================================
+1. Curved vs straight architectural contour — COVERED
+2. Structural form and spatial perception — COVERED
+3. Human-body proportion canons — COVERED
+4. Golden ratio and numerical proportion systems — COVERED
+5. Ceiling height, openness and beauty — COVERED
+6. Enclosure vs openness by room and activity — COVERED
+7. Historic vs new-build preference — see also History — COVERED
+8. Architectural material preference — see also Materials — COVERED
+9. Sustainable architecture preference — see also Sustainability — COVERED
+10. Architectural acoustics — see also Acoustics — COVERED
+11. Accessible and inclusive architecture — see also Ergonomics — NO RESOURCE FOUND
+12. RIBA Plan of Work Stages 0–7 — COVERED
+13. Brief and feasibility — COVERED
+14. Spatial coordination — COVERED
+15. Technical design, handover and use — COVERED
+16. Site analysis — COVERED
+17. Concept design — COVERED
+18. Massing — COVERED
+19. Orientation — COVERED
+20. Form and contour — curved vs straight (Prompt 4: 13.1) — COVERED
+21. Proportions and scale / golden ratio (Prompt 4: 13.2) — COVERED
+22. Human scale and ergonomics of proportion — COVERED
+23. Ceiling height and openness / enclosure (Prompt 4: 13.3) — COVERED
+24. Architectural styles and periods — COVERED
+25. Vernacular and regional architecture — COVERED (partial — via MIT global history survey; no dedicated vernacular-only resource verified)
+26. Contemporary vs traditional — mixing — NO RESOURCE FOUND
+27. Heritage significance and listing (Prompt 4: 13.4) — COVERED
+28. Conservation principles — minimal intervention — COVERED
+29. Adaptive reuse and change of use — NO RESOURCE FOUND
+30. Listed building consent and conservation areas — COVERED
+31. Planning permission and permitted development — COVERED
+32. Pre-application and planning policy — NO RESOURCE FOUND
+33. Building control vs planning — difference — COVERED
+34. Construction types — masonry, timber frame, steel, concrete — COVERED
+35. Building envelope — walls, roof, floor, junctions — COVERED
+36. Windows and doors in the envelope — placement and orientation — COVERED
+37. Roof form and structure — COVERED
+38. Architectural materials — natural vs manufactured (Prompt 4: 13.5) — COVERED
+39. Material ageing, weathering and maintenance — NO RESOURCE FOUND
+40. Sustainable architecture — daylight, ventilation, low carbon (Prompt 4: 13.6) — COVERED
+41. Passive design — shading, thermal mass, orientation — COVERED
+
+================================================================================
+ALL LINKS (one per line)
+================================================================================
+https://ocw.mit.edu/courses/4-111-introduction-to-architecture-environmental-design-spring-2014/
+https://ocw.mit.edu/courses/4-605-introduction-to-the-history-and-theory-of-architecture-spring-2012/
+https://ocw.mit.edu/courses/architecture/4-401-introduction-to-building-technology-spring-2006
+https://books.google.com/books?id=XkfJBQAAQBAJ&source=gbs_book_other_versions_r&cad=3
+https://books.google.com/books?id=H4o0EQAAQBAJ&newbks=0
+https://onplana.com/learn/riba-stages
+https://www.gov.uk/government/publications/permitted-development-rights-for-householders-technical-guidance/permitted-development-rights-for-householders-technical-guidance
+https://historicengland.org.uk/advice/constructive-conservation/conservation-principles
+https://psycnet.apa.org/record/2015-06497-003
+https://neuroaesthetics.med.upenn.edu/assets/user-content/documents/publications/coburn-vartanian-kenett-nadal-hartung-hayn-leichsenring-navarrete-gonzalez-mora-chatterjee-2020-01.pdf
+https://www.passivhaustrust.org.uk/news/detail/?nId=1563
+https://www.Housinglin.Org.Uk/_assets/Resources/Housing/OtherOrganisation/passivhaus-easi-guide_screen_portrait.pdf
+https://www.avoice.co/guides/specifying-listed-and-conservation-buildings

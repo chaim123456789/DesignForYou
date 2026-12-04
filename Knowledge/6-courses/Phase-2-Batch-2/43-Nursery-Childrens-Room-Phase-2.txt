@@ -1,0 +1,206 @@
+PHASE 2 — BATCH 2 — CATEGORY 43: Nursery / Children's Room
+Design for You — Prompt 6
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 43. Nursery / Children's Room"
+File 05 is DEAD and was NOT used as a source list. No Meta AI used.
+
+PHASE 1 SKILLS VERIFIED: exactly 6 skills found under Category 43 in the map (count matches the task brief).
+1. Nursery and children's safety (Subcategory: Safety)
+2. Cot, bed and sleep safety (Subcategory: Safety)
+3. Nursery sleep and lighting (Subcategory: Sleep & Lighting)
+4. Nursery zones (sleep, change, feed, play) (Subcategory: Zones & Storage)
+5. Children's zones that grow (sleep / play / study) (Subcategory: Zones & Storage)
+6. Children's storage at child height (Subcategory: Zones & Storage)
+
+IMPORTANT — LINK-CHECK LIMITATION (read before using this file):
+Every link below was submitted to browser.open for a direct text-fetcher check. ALL attempts failed with HTTP 429 (upstream rate limit on the fetcher service), not with a page error. No link was therefore opened directly, and NO link is marked FOUND or NOT FOUND. Every resource below is marked UNCONFIRMED — blocked to fetcher, NOT dead. A live-browser re-check of all 9 links is still needed before these are treated as verified.
+Teaching bullets below are drawn ONLY from the search-index excerpts of each resource's own official page (the page text returned by web search), never invented. No price or level is stated unless it appeared in that indexed page text.
+
+RESEARCH QUESTION USED (once per subcategory/skill group):
+"Find the best real, legal, official courses / papers / books for [Nursery / Children's Room - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+
+================================================================
+RESOURCE 1
+================================================================
+Course / Paper / Book Name: Creating Children's Room
+Type: Course
+Platform / Publisher: NextGen Learning
+Link: https://nextgenlearning.org.uk/course/creating-childrens-room/
+Price: Paid — £6.58/month subscription (course plus 3000+ others), as listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (fetcher rate-limited); page not opened, link NOT dead. Search index returns the page's own text, confirming the URL resolves in search.
+Covers these Phase 1 skills: Nursery and children's safety; Nursery sleep and lighting; Nursery zones (sleep, change, feed, play); Children's zones that grow (sleep / play / study); Children's storage at child height
+What it teaches (5 bullets, from the resource's own page/text only):
+- Plan room layouts, choose colours and furniture, and maximise storage in children's rooms
+- Create play and study areas and design safe environments that support children's growth and creativity
+- Explore lighting design, decor, safety standards and room organisation for children's spaces
+- Apply colour psychology and age-appropriate design to children's bedrooms and nurseries
+- Plan furniture layouts and storage solutions that balance creativity, safety and functionality
+What our agent must learn from it: This is the broadest single course for this category — it teaches the full nursery/children's-room workflow (layout, storage, lighting, safety, play/study areas) in one place. The agent should take from it the habit of planning a room as a set of child-sized, age-appropriate zones rather than as adult furniture scaled down.
+
+================================================================
+RESOURCE 2
+================================================================
+Course / Paper / Book Name: Certified Specialist Programme in Child-Friendly Home Decor
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://level3.lsib.co.uk/2022/course-details.aspx?id=196665&CourseTitle=Certified+Specialist+Programme+in+Child-Friendly+Home+Decor&Subject&Award
+Price: Paid — £140 (1-month fast-track mode) / £90 (2-month standard mode), as listed on page
+Level: Level not stated (open enrolment, no specific entry requirements, as listed)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (fetcher rate-limited); page not opened, link NOT dead. Search index returns the page's own text, confirming the URL resolves in search.
+Covers these Phase 1 skills: Nursery and children's safety; Nursery sleep and lighting; Nursery zones (sleep, change, feed, play); Children's zones that grow (sleep / play / study); Children's storage at child height
+What it teaches (5 bullets, from the resource's own page/text only):
+- Child safety and childproofing techniques, including hazard assessment and prevention
+- Age-appropriate furniture selection and arrangement for children's spaces
+- Colour psychology and its impact on children
+- Incorporating play and learning zones in home decor
+- Creating a calming and soothing sleep environment for children
+What our agent must learn from it: This course ties safety directly to design decisions — hazard assessment first, then furniture, colour and zones. The agent should learn its sequence: childproof the space (hazards, non-toxic durable materials, ergonomic furniture) before styling it, and treat the sleep environment as a separate calm zone.
+
+================================================================
+RESOURCE 3
+================================================================
+Course / Paper / Book Name: Graduate Certificate in Minimalist Interior Design for Nurseries
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://level6.lsib.co.uk/2022/course-details.aspx?id=16740&CourseTitle=Graduate+Certificate+in+Minimalist+Interior+Design+for+Nurseries&Subject=&Award=
+Price: Paid — £140 (1-month fast-track mode) / £90 (2-month standard mode), as listed on page
+Level: Level not stated (open enrolment, no specific entry requirements, as listed)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (fetcher rate-limited); page not opened, link NOT dead. Search index returns the page's own text, confirming the URL resolves in search.
+Covers these Phase 1 skills: Nursery and children's safety; Nursery sleep and lighting; Nursery zones (sleep, change, feed, play)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Minimalist nursery design principles and theory for calm, functional spaces
+- Space planning and functionality in small nurseries
+- Colour psychology and palette selection for calming nurseries
+- Sustainable and eco-friendly materials for minimalist nurseries
+- Child safety and development considerations in minimalist design
+What our agent must learn from it: The agent should learn how to keep a nursery calm and uncluttered without losing function — small-room space planning, calming palettes, non-toxic sustainable materials, and safety checked against the child's development stage. Note the page states this programme is not accredited by a recognised awarding body; use it for design method, not as a regulated qualification.
+
+================================================================
+RESOURCE 4
+================================================================
+Course / Paper / Book Name: Safer Sleep & SIDS Awareness Training for Early Years
+Type: Course
+Platform / Publisher: National Nursery Training
+Link: https://nationalnurserytraining.com/courses/safer-sleep-and-sids-awareness/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (fetcher rate-limited); page not opened, link NOT dead. Search index returns the page's own text, confirming the URL resolves in search.
+Covers these Phase 1 skills: Cot, bed and sleep safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- What SIDS is and is not, when babies are most at risk, and the factors that raise or lower it
+- Safe sleep positions: back to sleep for every sleep, feet-to-foot, head uncovered, and what to do once babies start rolling
+- A safe sleep environment: firm, flat, waterproof mattress, a clear cot, the right bedding or sleeping bag, and room temperature
+- Monitoring and recording sleep: physical checks at the cot side, what to look for, how often, and records that satisfy parents and Ofsted
+- Recognising and challenging unsafe sleep practice, putting it right, and responding in an emergency
+What our agent must learn from it: This is the authoritative skill source for cot safety: a clear cot, firm flat mattress, back-to-sleep, feet-to-foot, 16–20°C room, and nothing loose in the cot. The agent must treat these as hard rules when placing a cot, not as styling preferences — and must never design a cot with bumpers, pillows, duvets, toys or trailing decorations.
+
+================================================================
+RESOURCE 5
+================================================================
+Course / Paper / Book Name: Certificate in Safe Sleep & Sudden Infant Death Syndrome
+Type: Course
+Platform / Publisher: The National College
+Link: https://nationalcollege.com/courses/safe-sleep-sudden-infant-death-syndrome
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (fetcher rate-limited); page not opened, link NOT dead. Search index returns the page's own text, confirming the URL resolves in search.
+Covers these Phase 1 skills: Cot, bed and sleep safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- What sudden infant death syndrome (SIDS) is and the factors that increase a baby's risk
+- Current safe sleep guidance from the DfE, NHS and The Lullaby Trust
+- Creating and maintaining safe sleep environments in line with EYFS requirements
+- Safe sleep environments, supervision requirements and temperature management
+- Recognising unsafe sleep practices and taking appropriate action to safeguard children
+What our agent must learn from it: A second, independent source confirming the same cot-safety rules, grounded in DfE/NHS/Lullaby Trust guidance and EYFS requirements. The agent should use it to cross-check Resource 4: the rules agree, so the agent can state them with confidence when advising on cot placement, bedding and room temperature.
+
+================================================================
+RESOURCE 6
+================================================================
+Course / Paper / Book Name: Interior Lighting Design Online Short Course
+Type: Course
+Platform / Publisher: University of the Arts London (UAL)
+Link: https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-design/lighting-for-residential-interiors-chelsea
+Price: Price not listed on page
+Level: Level not stated (described as an introduction for aspiring lighting designers, interior designers, or those with a personal domestic interest)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (fetcher rate-limited); page not opened, link NOT dead. Search index returns the page's own text, confirming the URL resolves in search.
+Covers these Phase 1 skills: Nursery sleep and lighting
+What it teaches (5 bullets, from the resource's own page/text only):
+- What to consider when planning a lighting scheme: lighting levels, fitting positions and the mood of a space
+- How to work with natural light and a range of artificial lighting solutions in residential interiors
+- How to create ambience and different functional spaces with light
+- How to draw up a lighting plan featuring types of lighting, fittings, dimensions and a professional key
+- Working with regulations and electrical codes when specifying a lighting scheme
+What our agent must learn from it: This is a general residential lighting course, not nursery-specific — the agent must apply its method (layered light, lighting levels, a drawn lighting plan) to the nursery brief: warm dimmable light, a soft night light, blackout for naps, and a well-lit changing area that does not shine into the baby's eyes. It does not by itself teach nursery sleep lighting; pair it with Resources 1–3 for the nursery-specific part.
+
+================================================================
+RESOURCE 7
+================================================================
+Course / Paper / Book Name: Your Perfect Nursery: A Step-By-Step Approach to Creating the Nursery of Your Dreams
+Type: Book
+Platform / Publisher: Simon Element (Simon & Schuster); author Naomi Coe, founder of Little Crown Interiors
+Link: https://tertulia.com/book/your-perfect-nursery-a-step-by-step-approach-to-creating-the-nursery-of-your-dreams-naomi-coe/9781982152444
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (fetcher rate-limited); page not opened, link NOT dead. Search index returns the page's own text, confirming the URL resolves in search.
+Covers these Phase 1 skills: Nursery and children's safety; Nursery sleep and lighting; Nursery zones (sleep, change, feed, play)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Identifying personal style and personalising decor for the nursery
+- Creating a functional floor plan for the nursery
+- Budgeting and project management for the nursery
+- Ensuring safety is the number one priority throughout the design
+- Using checklists, a floor plan guide and budget tips, with more than 150 photographs
+What our agent must learn from it: The agent should learn the nursery as a planned workflow — style first, then a functional floor plan (sleep, change, feed, play in one room), then budget and project management — with safety as the number-one priority at every step, not an afterthought. It is the best book-length source found for the nursery-zones skill.
+
+================================================================
+RESOURCE 8
+================================================================
+Course / Paper / Book Name: Diseno de Interiores para Ninos (Interior Design for Children)
+Type: Course
+Platform / Publisher: Udemy; instructor Architect Alvaro Garcia
+Link: https://www.udemy.com/course/interiores-ninos/
+Price: Price not listed on page
+Level: Level not stated (described as suitable for beginners and seasoned professionals)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (fetcher rate-limited); page not opened, link NOT dead. Search index returns the page's own text, confirming the URL resolves in search.
+Covers these Phase 1 skills: Nursery zones (sleep, change, feed, play); Children's zones that grow (sleep / play / study); Children's storage at child height
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fundamentals of interior design for children's rooms
+- Blending aesthetics with functionality in children's spaces
+- Exploring different styles and themes for children's rooms
+- A step-by-step design approach, accessible to beginners and seasoned professionals
+- Current trends and techniques in children's interior design (content updated July 2023)
+What our agent must learn from it: A dedicated children's-room design course that teaches rooms as functional, themed spaces that change as the child grows. NOTE: the course is taught in Spanish ("Diseno de Interiores para Ninos") — use it only if Spanish-language material is acceptable, or as a secondary source; Resources 1 and 2 cover the same skills in English.
+
+================================================================
+NOTES / GAPS
+================================================================
+- No formal course, paper or book was found that teaches the exact Phase 1 safety numbers as a design rule — e.g. the RoSPA rule of cordless blinds or cleats at least 1.5 m from the floor, anchoring tall furniture, outlet covers and window guards. Resources 1–3 teach child safety and childproofing generally (hazard assessment, anchoring is covered in general terms), but the 1.5 m cleat figure itself comes from RoSPA guidance, not from a course found here. The agent should source that specific rule from RoSPA, not from these courses.
+- No dedicated course was found for "children's zones that grow" as a standalone topic; the skill is covered inside the broader children's-room courses (Resources 1, 2 and 8), which teach adaptable layouts and storage for growing children.
+- The UAL lighting course (Resource 6) is general residential lighting, not nursery-specific; it is included only for lighting method (levels, planning, layering).
+- LSIB Resource 3 states on its own page that the programme is not accredited by a recognised awarding body and is not a formal degree/diploma equivalent.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+(none — all 6 skills have at least one resource)
+
+================================================================
+COVERAGE — ALL 6 PHASE 1 SKILLS
+================================================================
+1. Nursery and children's safety — COVERED (Resources 1, 2, 3, 7)
+2. Cot, bed and sleep safety — COVERED (Resources 4, 5)
+3. Nursery sleep and lighting — COVERED (Resources 1, 2, 3, 6, 7)
+4. Nursery zones (sleep, change, feed, play) — COVERED (Resources 1, 2, 3, 7, 8)
+5. Children's zones that grow (sleep / play / study) — COVERED (Resources 1, 2, 8)
+6. Children's storage at child height — COVERED (Resources 1, 2, 8)
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://nextgenlearning.org.uk/course/creating-childrens-room/
+https://level3.lsib.co.uk/2022/course-details.aspx?id=196665&CourseTitle=Certified+Specialist+Programme+in+Child-Friendly+Home+Decor&Subject&Award
+https://level6.lsib.co.uk/2022/course-details.aspx?id=16740&CourseTitle=Graduate+Certificate+in+Minimalist+Interior+Design+for+Nurseries&Subject=&Award=
+https://nationalnurserytraining.com/courses/safer-sleep-and-sids-awareness/
+https://nationalcollege.com/courses/safe-sleep-sudden-infant-death-syndrome
+https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-design/lighting-for-residential-interiors-chelsea
+https://tertulia.com/book/your-perfect-nursery-a-step-by-step-approach-to-creating-the-nursery-of-your-dreams-naomi-coe/9781982152444
+https://www.udemy.com/course/interiores-ninos/

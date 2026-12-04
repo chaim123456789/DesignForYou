@@ -1,6 +1,6 @@
 // What the page shows about each of the eight agents: a letter, a shape, a colour name and a plain sentence about what it owns.
 // The agent names and their order come from the design team's registry (docs/team/data.js). This file only adds how an agent looks.
-// The colours themselves are not here: they are the --agent-* names in docs/theme.css. The letter and the shape are the signals that do not
+// The colours themselves are not here: they are the --agent-* names in docs/tokens.css. The letter and the shape are the signals that do not
 // depend on colour. Pure data and small functions: no page code.
 
 export const AGENT_INFO = Object.freeze([
@@ -21,7 +21,7 @@ export function infoFor(name) {
   return BY_NAME.get(name);
 }
 
-// The CSS colour name (from theme.css) for an agent, or the neutral colour for an unknown owner.
+// The CSS colour name (from tokens.css) for an agent, or the neutral colour for an unknown owner.
 export function colourVar(name) {
   const info = infoFor(name);
   return info ? `var(--agent-${info.key})` : 'var(--agent-neutral)';

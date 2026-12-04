@@ -201,10 +201,10 @@ export function createFakePage({ sampleRunText = readDoc('sample-run.json') } = 
 
 const KEYS = ['document', 'window', 'fetch', 'ResizeObserver', '__fakePage', 'getComputedStyle'];
 
-// The theme's variables (docs/theme.css) for a theme, so the page's colours in the tests are the real ones. The dark block comes first and
+// The theme's variables (docs/tokens.css) for a theme, so the page's colours in the tests are the real ones. The dark block comes first and
 // is the default; the light block overrides it when documentElement says data-theme="light".
 export function themeVariables(theme = 'dark') {
-  const css = readDoc('theme.css').replace(/\/\*[\s\S]*?\*\//g, '');
+  const css = readDoc('tokens.css').replace(/\/\*[\s\S]*?\*\//g, '');
   const read = (selectorPattern) => {
     const m = new RegExp(`${selectorPattern}\\s*\\{([^}]*)\\}`).exec(css);
     return Object.fromEntries([...(m ? m[1] : '').matchAll(/(--[\w-]+)\s*:\s*([^;]+);/g)].map((x) => [x[1], x[2].trim()]));
@@ -223,7 +223,7 @@ export function installFakePage(page) {
   Object.defineProperty(globalThis, 'window', { value: page.window, configurable: true, writable: true });
   Object.defineProperty(globalThis, 'fetch', { value: page.fetch, configurable: true, writable: true });
   Object.defineProperty(globalThis, '__fakePage', { value: page, configurable: true, writable: true });
-  // The page reads its 3D colours from the theme. The stand-in answers with the real values from docs/theme.css.
+  // The page reads its 3D colours from the theme. The stand-in answers with the real values from docs/tokens.css.
   Object.defineProperty(globalThis, 'getComputedStyle', {
     configurable: true,
     writable: true,
@@ -271,8 +271,8 @@ export function switchOnAllLayers(page) {
 // How many meshes the viewer draws for one box: a plain block is one; a typed piece is one per part (a round table has a top and one pedestal).
 export const drawnPartCount = (box) => Math.max(1, softShapes(box, shapeParts(box)).length);
 
-// docs/styles.css with every var(--name) replaced by its value in docs/theme.css (the dark theme, the default). The page's colours, fonts and
-// sizes live in theme.css, so the tests that read a size or a colour read the value the page really gets.
+// docs/styles.css with every var(--name) replaced by its value in docs/tokens.css (the dark theme, the default). The page's colours, fonts and
+// sizes live in tokens.css, so the tests that read a size or a colour read the value the page really gets.
 export function resolveVariables(css, theme = 'dark') {
   const vars = themeVariables(theme);
   return css.replace(/var\((--[\w-]+)\)/g, (whole, name) => (Object.hasOwn(vars, name) ? vars[name] : whole));

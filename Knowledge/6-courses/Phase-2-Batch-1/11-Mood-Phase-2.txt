@@ -1,0 +1,389 @@
+PHASE 2 — BATCH 1 — MOOD / VIBE / FEEL
+============================================================
+Category: 11. Mood / Vibe / Feel
+Skill count: 18
+Resource count: 20
+Link tally (text fetcher, checked 2026-12-03): FOUND 14 / NOT FOUND 0 / UNCONFIRMED 6
+Notes:
+- File 05 is DEAD and was NOT used as a source list. No resource below comes from File 05.
+- No Meta AI used. No Phase 3 downloads.
+- UNCONFIRMED means the text fetcher could not read the page at the time of checking (upstream 429 rate limit, or a bot-challenge page) — it does NOT mean the link is dead. Those 6 links still need a live-browser check.
+- For UNCONFIRMED resources, teaching bullets are NOT given, per the brief ("Could not verify — no teaching points confirmed"). Titles, authors, journals and abstracts for those 6 were verified in search results from the official sources (PubMed / Springer / JSTOR record).
+- Prices and levels are only as listed on the page that was read; where the page showed no price or level, that is stated, not guessed. Domestika and Udemy prices change with promotions — re-check before buying.
+
+LINKS TO CHECK LIVE:
+https://www.google.co.il/books/edition/_/EthOAAAAMAAJ?sa=X&ved=2ahUKEwj01KeDqbCXAxWOvokEHXBCMr0Q8fIDegQIDRAJ
+https://pubmed.ncbi.nlm.nih.gov/32092492/
+https://pubmed.ncbi.nlm.nih.gov/7962581/
+https://pubmed.ncbi.nlm.nih.gov/7996122/
+https://books.google.com/books/about/The_Experience_of_Nature.html?id=TaaTzQEACAAJ
+https://www.jstor.org/stable/40064866
+https://pubmed.ncbi.nlm.nih.gov/6143402/
+https://www.terrapinbrightgreen.com/reports/14-patterns/
+https://link.springer.com/article/10.1186/s40410-016-0033-1
+https://www.domestika.org/en/courses/2798-mood-board-creation-communicate-concepts-effectively/course?exp_set=1
+https://www.domestika.org/en/courses/1878-designing-unique-luxury-spaces
+https://www.udemy.com/course/interior-design-for-mental-health/
+https://www.udemy.com/course/designing-with-colour/
+https://www.studiomatrx.org/students/psychology-of-interiors/colour-light-and-mood
+https://www.studiomatrx.org/students/neuroarchitecture-and-design-for-the-brain/restorative-environments
+https://www.studiomatrx.org/students/neuroarchitecture-and-design-for-the-brain/scale-proportion-and-enclosure
+https://www.mdpi.com/2075-5309/15/8/1393
+https://repository.tudelft.nl/file/File_8887fc1d-4614-458e-8200-8a64e275ccc9?preview=1
+https://www.openlearningcollege.ac/courses/biophilic-interior-design-wellbeing-diploma
+https://blackwells.co.uk/bookshop/product/Atmospheres-by-Peter-Zumthor/9783764374952
+
+============================================================
+RESOURCES
+============================================================
+
+------------------------------------------------------------
+Course / Paper / Book Name: An Approach to Environmental Psychology — Albert Mehrabian and James A. Russell (1974)
+Type: Book
+Platform / Publisher: MIT Press (via Google Books)
+Link: https://www.google.co.il/books/edition/_/EthOAAAAMAAJ?sa=X&ved=2ahUKEwj01KeDqbCXAxWOvokEHXBCMr0Q8fIDegQIDRAJ
+Price: Price not listed on page (Google Books shows buy/borrow options only, no price)
+Level: Level not stated (academic research book, 266 pages)
+Link check (text fetcher): FOUND — Google Books page loads, title, authors, MIT Press, 1974, 266 pages and ISBN 9780262130905 all confirmed on the page.
+Covers these Phase 1 skills: PAD model as a whole; Pleasure / liking — PAD Pleasure; Arousal — calm vs energising — PAD Arousal; Dominance / control — PAD Dominance
+What it teaches (5 bullets, from the resource's own page/text only):
+- Behavioural responses to environments work through the three primary emotional responses of arousal, pleasure and dominance, which are affected by environmental stimuli.
+- The book sets out approach-avoidance behaviour as the response to an environment — approaching, staying and exploring, or avoiding it.
+- It covers arousal level and arousal-seeking tendency — how much stimulation a person wants from a place.
+- It covers affiliative tendency: the desire to affiliate, to explore, to solve and to stay in a place.
+- It measures emotional impact with adjective-pair ratings and statistical testing (the page lists "adjective pairs" and t-test based analysis among its terms).
+What our agent must learn from it: The agent must treat every room as a stimulus that first creates a PAD emotional state — how pleasant, how stimulating, how in-control the person feels — and only then drives behaviour such as staying, exploring or leaving. It must never jump from a design feature straight to a behaviour claim without passing through pleasure, arousal and dominance.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Psychological and neural responses to architectural interiors — Alexander Coburn, Oshin Vartanian, Yoed N. Kenett, Marcos Nadal, Franziska Hartung, Gregor Hayn-Leichsenring, Gorka Navarrete, Jose Luis Gonzalez Mora and Anjan Chatterjee (2020), Cortex 126, 217-241
+Type: Paper
+Platform / Publisher: Cortex / Elsevier, via PubMed (PMID 32092492); author manuscript also hosted by Penn Center for Neuroaesthetics
+Link: https://pubmed.ncbi.nlm.nih.gov/32092492/
+Price: Price not listed on page
+Level: Level not stated (peer-reviewed research paper)
+Link check (live browser): FOUND — live browser 2026-12-03: 'Psychological and neural responses to architectural interiors' (Coburn et al., Cortex, 2020)
+Covers these Phase 1 skills: Coherence; Fascination; Hominess
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: As verified in the published abstract, aesthetic responses to interiors reduce to three dimensions — coherence (ease of organising and comprehending a scene), fascination (informational richness and generated interest) and hominess (extent to which a scene reflects a personal space) — which together explained 90% of the variance in ratings. The agent must score rooms on these three dimensions rather than on a single "beautiful or not" judgement. (Full page not read by the fetcher — confirm details live before relying on it.)
+
+------------------------------------------------------------
+Course / Paper / Book Name: Measuring emotion: the Self-Assessment Manikin and the Semantic Differential — Margaret M. Bradley and Peter J. Lang (1994), Journal of Behavior Therapy and Experimental Psychiatry 25(1), 49-59
+Type: Paper
+Platform / Publisher: Elsevier journal, via PubMed (PMID 7962581)
+Link: https://pubmed.ncbi.nlm.nih.gov/7962581/
+Price: Price not listed on page
+Level: Level not stated (peer-reviewed research paper)
+Link check (live browser): FOUND — live browser 2026-12-03: 'Measuring emotion: the Self-Assessment Manikin and the Semantic Differential' (Bradley & Lang, 1994)
+Covers these Phase 1 skills: Measuring emotional response; PAD model as a whole; Pleasure / liking — PAD Pleasure; Arousal — calm vs energising — PAD Arousal; Dominance / control — PAD Dominance
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: As verified in the published abstract, the Self-Assessment Manikin (SAM) is a non-verbal pictorial technique that directly measures the pleasure, arousal and dominance of a person's affective reaction, using only three simple judgements instead of the 18 ratings of the Mehrabian and Russell Semantic Differential. The agent must use SAM-style pictorial ratings (smiling-frowning, excited-sleepy, large-small figure) when asking homeowners how a room feels, because it is quick, non-verbal and easy. (Full page not read by the fetcher — confirm details live before relying on it.)
+
+------------------------------------------------------------
+Course / Paper / Book Name: Effects of color on emotions — Patricia Valdez and Albert Mehrabian (1994), Journal of Experimental Psychology: General 123(4), 394-409
+Type: Paper
+Platform / Publisher: American Psychological Association journal, via PubMed (PMID 7996122)
+Link: https://pubmed.ncbi.nlm.nih.gov/7996122/
+Price: Price not listed on page
+Level: Level not stated (peer-reviewed research paper)
+Link check (live browser): FOUND — live browser 2026-12-03: 'Effects of color on emotions' (Valdez & Mehrabian, 1994)
+Covers these Phase 1 skills: Pleasure / liking — PAD Pleasure; Arousal — calm vs energising — PAD Arousal; Dominance / control — PAD Dominance; Mood and light/colour interaction
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: As verified in the published abstract, emotional reactions to colour were investigated with the PAD model, and saturation and brightness had strong, consistent effects on emotions — pleasure rose with brightness, arousal rose with saturation, and dominance fell with brightness. The agent must adjust saturation and brightness first to set a room's arousal and pleasantness, and treat hue as secondary, never using fixed hue-emotion charts. (Full page not read by the fetcher — confirm details live before relying on it.)
+
+------------------------------------------------------------
+Course / Paper / Book Name: The Experience of Nature: A Psychological Perspective — Rachel Kaplan and Stephen Kaplan (1989)
+Type: Book
+Platform / Publisher: Cambridge University Press (via Google Books)
+Link: https://books.google.com/books/about/The_Experience_of_Nature.html?id=TaaTzQEACAAJ
+Price: Price not listed on page
+Level: Level not stated (research book, 352 pages)
+Link check (text fetcher): FOUND — Google Books page loads, title, authors, Cambridge University Press, 1989 and 352 pages confirmed, with the publisher's description of the book.
+Covers these Phase 1 skills: Restorative environments; Fascination; Coherence
+What it teaches (5 bullets, from the resource's own page/text only):
+- The book offers the first research-based analysis of the vital psychological role that nature plays in people's lives, built over twenty years of study.
+- It examines how people perceive nature and what types of natural environments they prefer.
+- It covers the psychological benefits people derive from wilderness experiences, and why backyard gardens are especially important to some people.
+- It asks whether and how natural settings restore bodily health, and whether some natural patterns are more effective than others.
+- It asks whether there are ways to design, manage and interpret natural environments so as to enhance their beneficial influences.
+What our agent must learn from it: The agent must understand that nature contact is restorative, not merely decorative, and that even small, everyday natural settings such as a garden or a window view can foster tranquillity and wellbeing. It must use this book as the source of Attention Restoration Theory when designing restorative pockets in a home.
+
+------------------------------------------------------------
+Course / Paper / Book Name: The Cognitive Benefits of Interacting With Nature — Marc G. Berman, John Jonides and Stephen Kaplan (2008), Psychological Science 19(12), 1207-1212
+Type: Paper
+Platform / Publisher: Psychological Science (SAGE / Association for Psychological Science), via JSTOR
+Link: https://www.jstor.org/stable/40064866
+Price: Price not listed on page
+Level: Level not stated (peer-reviewed research paper)
+Link check (live browser): FOUND — live browser 2026-12-03: 'The Cognitive Benefits of Interacting with Nature' (Berman, Jonides & Kaplan, Psychological Science, 2008); full-text download needs library login, abstract/preview visible
+Covers these Phase 1 skills: Restorative environments; Biophilic mood effects
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: As verified in the published abstract, the study compared natural versus urban environments and found that walking in nature, or even viewing pictures of nature, improved directed-attention abilities as measured by backwards digit-span and the Attention Network Task, validating Attention Restoration Theory. The agent must know that even a picture or a window view of nature can partly restore attention, so it should not treat real outdoor access as the only option. (Full page not read by the fetcher — confirm details live before relying on it.)
+
+------------------------------------------------------------
+Course / Paper / Book Name: View through a window may influence recovery from surgery — Roger S. Ulrich (1984), Science 224(4647), 420-421
+Type: Paper
+Platform / Publisher: Science (AAAS), via PubMed (PMID 6143402)
+Link: https://pubmed.ncbi.nlm.nih.gov/6143402/
+Price: Price not listed on page
+Level: Level not stated (peer-reviewed research paper)
+Link check (live browser): FOUND — live browser 2026-12-03: 'View through a window may influence recovery from surgery' (Ulrich, Science, 1984)
+Covers these Phase 1 skills: Restorative environments; Biophilic mood effects
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: As verified in the published abstract, 23 surgical patients with a window view of a natural scene had shorter postoperative hospital stays, fewer negative evaluative comments in nurses' notes and took fewer potent analgesics than 23 matched patients facing a brick wall. The agent must treat a view of nature from a room as a real wellbeing factor, not decoration, and prioritise window views of greenery where possible. (Full page not read by the fetcher — confirm details live before relying on it.)
+
+------------------------------------------------------------
+Course / Paper / Book Name: 14 Patterns of Biophilic Design — William Browning, Catherine Ryan and Joseph Clancy (Terrapin Bright Green, 2014)
+Type: Paper / Report
+Platform / Publisher: Terrapin Bright Green
+Link: https://www.terrapinbrightgreen.com/reports/14-patterns/
+Price: Free (full report text published openly on the page, no paywall shown)
+Level: Level not stated (professional reference report)
+Link check (text fetcher): FOUND — full report page loads, abstract, authors, the 14 patterns and their groupings all confirmed on the page.
+Covers these Phase 1 skills: Biophilic mood effects; Prospect–refuge; Restorative environments; Sensory congruence; Mood and light/colour interaction
+What it teaches (5 bullets, from the resource's own page/text only):
+- Biophilic design can reduce stress, enhance creativity and clarity of thought, improve wellbeing and expedite healing.
+- The 14 patterns fall into three groups: Nature in the Space (visual and non-visual connection with nature, non-rhythmic sensory stimuli, thermal and airflow variability, presence of water, dynamic and diffuse light, connection with natural systems); Natural Analogues (biomorphic forms and patterns, material connection with nature, complexity and order); and Nature of the Space (prospect, refuge, mystery, risk/peril).
+- Each pattern sets out the roots of the science behind it, then metrics, strategies and considerations for how to use it.
+- Design considerations such as scale, climate and user demographics affect why some interventions are replicable and others are not.
+- The intended audience is interior designers, architects, landscape architects, urban designers, planners, health professionals, employers and developers, and anyone wanting to better understand the patterns of biophilia.
+What our agent must learn from it: The agent must use the 14 patterns as a practical checklist for bringing nature into a home — direct nature contact, natural analogues such as wood and biomorphic pattern, and spatial patterns such as prospect and refuge — and must link each choice to a documented effect on stress, cognition or mood rather than adding plants as decoration. It must also weigh scale, climate and who uses the room before recommending a pattern.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Evidence for prospect-refuge theory: a meta-analysis of the findings of environmental preference research (Journal article, City, Territory and Architecture, Springer, 2016) — authors not verified in this pass; confirm live before citing them.
+Type: Paper
+Platform / Publisher: Springer Nature (City, Territory and Architecture)
+Link: https://link.springer.com/article/10.1186/s40410-016-0033-1
+Price: Price not listed on page
+Level: Level not stated (peer-reviewed research paper)
+Link check (live browser): FOUND — live browser 2026-12-03: 'Evidence for prospect-refuge theory: a meta-analysis' (City, Territory and Architecture, Springer)
+Covers these Phase 1 skills: Prospect–refuge
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: As verified in the Springer search result, prospect-refuge theory is described as probably the most known theory for explaining environmental preference in architectural, interior and urban design, combining Appleton (1975) with Berlyne's arousal theory and Kaplan and Kaplan's information model, and the paper revisits the quantitative evidence for it. The agent must know prospect-refuge as a preference theory with mixed quantitative support, not a proven law, and must use it as a design heuristic. (Full page not read by the fetcher — confirm details, including authors, live before relying on it.)
+
+------------------------------------------------------------
+Course / Paper / Book Name: Mood Board Creation: Communicate Concepts Effectively — Gudy Herder
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/2798-mood-board-creation-communicate-concepts-effectively/course?exp_set=1
+Price: Paid — $24.99 USD regular price as listed on the page (17% off $29.99 USD); a Plus offer of $0.59 was also shown at the time of checking, so re-check the price before buying
+Level: Beginner (stated on the page)
+Link check (text fetcher): FOUND — course page loads, 16 lessons (2h 44m), lesson list, teacher, level and prices all confirmed on the page.
+Covers these Phase 1 skills: Vision boards / mood boards
+What it teaches (5 bullets, from the resource's own page/text only):
+- The purpose of a mood board and the elements of a mood board, and breaking the myth around mood boards.
+- Haptic (physical, tactile) mood boards in a digital-driven world.
+- Defining your intention and message before starting, including the three most common mistakes.
+- Five composition techniques: overlapping, text, negative space, focus and colour.
+- A complete mood board project from start to finish: from idea, vision and intention through two worked mood-boarding processes and results.
+What our agent must learn from it: The agent must build every mood board from a stated intention and message first, not from a pile of pretty images, and must compose it deliberately with overlap, text, negative space, focus and colour. It must also know how to make a tactile, physical board as well as a digital one, since touch is part of how a homeowner judges a scheme.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Designing Unique Luxury Spaces — Ciszak Dalmas Ferrari (Matteo and Andrea)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/1878-designing-unique-luxury-spaces
+Price: Paid — $0.70 USD shown as the current offer price in the page metadata at the time of checking; regular price not stated in the fetched text, so re-check before buying
+Level: Beginner / Intermediate — page states it is for entry-level and intermediate designers
+Link check (text fetcher): FOUND — course page loads, 15 lessons, lesson list, course description, audience and price metadata all confirmed on the page.
+Covers these Phase 1 skills: Luxurious vs simple / calm vs stimulating; Vision boards / mood boards; Atmosphere and sense of place
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to compile a design brief that brings together the functional and aesthetic requirements of a space, including analysing the project's needs and getting to know the client (Client DNA).
+- How to use all five senses to define a preliminary concept and craft it into a tangible mood board with unique images, colours, materials, textures and finishes.
+- How to choose unique materials and bespoke solutions for a singular space.
+- How to map out the journey a guest will follow when they visit the space, and develop the proposal with simple 3D views.
+- How to make impactful images of mood boards and develop a persuasive final pitch to sell or win a project.
+What our agent must learn from it: The agent must learn that luxury is made by a clear brief, deep knowledge of the client and unique materials, not by expense alone, and that a mood board must carry the whole sensory concept — images, colour, material, texture and finish. It must also design the guest's journey through a space as part of its atmosphere, and present the concept persuasively.
+
+------------------------------------------------------------
+Course / Paper / Book Name: How to Use Interior Design for Mental Health
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/interior-design-for-mental-health/
+Price: Price not listed on page (no price shown in the fetched text)
+Level: Level not stated — described as for anyone who wants a wellbeing-supporting home, regardless of design experience
+Link check (text fetcher): FOUND — course page loads, title, full description, publication date 2025-02-27 and rating 3.9/5 (56 reviews) confirmed on the page.
+Covers these Phase 1 skills: Mood by room and activity; Arousal — calm vs energising — PAD Arousal; Pleasure / liking — PAD Pleasure; Biophilic mood effects; Mood and light/colour interaction
+What it teaches (5 bullets, from the resource's own page/text only):
+- Emotional design: understanding the profound impact of surroundings on mental and emotional wellbeing, not just aesthetics.
+- The key principles of colour psychology, lighting design, ergonomics and biophilic design.
+- How those elements interact to create spaces that influence mood, energy levels and cognitive function.
+- Optimising sleep and improving air quality in the home.
+- Creating personalised spaces that reflect the homeowner's unique personality and promote emotional balance.
+What our agent must learn from it: The agent must design for wellbeing outcomes — mood, energy, sleep and emotional balance — and must combine colour, light, ergonomics and biophilia together rather than treating each as a separate trick. It must ask what each room is for and how the person should feel in it, then choose the design levers that serve that feeling.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Colour and Interior Design: Mastering Colour Confidence — Bernay Laity
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/designing-with-colour/
+Price: Price not listed on page (no price shown in the fetched text)
+Level: Level not stated — suitable for interior designers/decorators, design students and anyone learning colour for their own home
+Link check (text fetcher): FOUND — course page loads, full module list (Modules 01-11), what-you-will-gain list and publication date 2026-03-23 confirmed on the page.
+Covers these Phase 1 skills: Mood and light/colour interaction; Pleasure / liking — PAD Pleasure; Arousal — calm vs energising — PAD Arousal; Mood by room and activity
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour theory: colour terms, colour models and the colour wheel; cool vs warm colours and clear vs muted colours.
+- The four harmonising colour groups, and how to classify colours into them to build harmonious palettes.
+- Colour psychology and interior design: how the four colour groups relate to personality preferences for colour, shape, form and style, and the effects of colour on mood and behaviour.
+- Evaluating the room before designing: which practical features to consider, how light affects colour choices, and how colour affects the perception of space.
+- Planning a colour scheme step by step, and applying colour psychology to commercial interiors.
+What our agent must learn from it: The agent must classify colours by their characteristics (warm/cool, clear/muted) and build palettes from harmonising groups, and must always evaluate the room and its light before choosing a colour. It must use colour to shape mood and emotional response deliberately, and explain each colour choice with a clear rationale to the homeowner.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Colour, Light & Mood — Psychology of Interiors (Studio Matrx Academy)
+Type: Course (free lesson)
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/psychology-of-interiors/colour-light-and-mood
+Price: Free (the Academy states on the lesson page that it is written and taught in memory of its founder and is "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — lesson page loads, learning objectives, colour/light sections, key terms, studio task and references all confirmed on the page.
+Covers these Phase 1 skills: Mood and light/colour interaction; Arousal — calm vs energising — PAD Arousal; Pleasure / liking — PAD Pleasure; Restorative environments; Biophilic mood effects
+What it teaches (5 bullets, from the resource's own page/text only):
+- Saturation and brightness drive arousal and hue drives pleasantness — not a fixed hue-emotion chart (Valdez & Mehrabian, 1994).
+- Colour meaning is cultural: white signifies mourning across much of India and East Asia while red is auspicious and bridal.
+- Daylight is strongly beneficial for mood, satisfaction, alertness and health; ipRGC cells containing melanopsin (peak sensitivity about 480 nm, blue) mediate non-visual responses such as melatonin suppression, alertness and circadian entrainment.
+- Correlated colour temperature runs from warm 2700K to cool 6500K; cool white light is a weak proxy for alertness and blue-rich evening light harms sleep.
+- Biophilia and restoration (Ulrich's Stress Reduction Theory, the Kaplans' Attention Restoration Theory) are the field's best-evidenced area — design with nature, daylight and natural materials.
+What our agent must learn from it: The agent must separate solid colour science from folklore: use saturation and brightness to set arousal and hue for pleasantness, never quote a fixed hue-emotion chart, and never repeat myths such as Baker-Miller pink. It must treat daylight, circadian light and nature contact as the strongest evidence-based levers for mood in a room.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Restorative Environments — Neuroarchitecture & Design for the Brain (Studio Matrx Academy)
+Type: Course (free lesson)
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/neuroarchitecture-and-design-for-the-brain/restorative-environments
+Price: Free (same Academy — "free, forever" as stated on its lesson pages)
+Level: Level not stated
+Link check (text fetcher): FOUND — lesson page loads, theory, four qualities, design guidance, limits and self-assessment all confirmed on the page.
+Covers these Phase 1 skills: Restorative environments; Fascination
+What it teaches (5 bullets, from the resource's own page/text only):
+- Directed attention is effortful, voluntary and limited; it fatigues into a scattered, irritable, error-prone state.
+- Soft fascination — leaves moving, water, clouds, fire, dappled light — lets the tired directed-attention system rest and recover.
+- Four qualities make a place restorative: being away, fascination, extent and compatibility.
+- Build restorative pockets into ordinary buildings, near and daily: a courtyard, garden, quiet room, shaded verandah, rooftop or well-placed window seat, genuinely usable and different in character from the demanding spaces around it.
+- The honest limits: Attention Restoration Theory is a theory, not a proven law; people and tasks differ; and this is design education, not medicine — no therapeutic or clinical claims.
+What our agent must learn from it: The agent must design for recovery, not just for calm: a restorative pocket needs soft fascination in a coherent, low-demand, purpose-fitting place, and a blank empty room or a busy exciting room will not restore. It must place restorative pockets close at hand and usable every day, and must never promise a medical or therapeutic effect.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Scale, Proportion & Enclosure — Neuroarchitecture & Design for the Brain (Studio Matrx Academy)
+Type: Course (free lesson)
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/neuroarchitecture-and-design-for-the-brain/scale-proportion-and-enclosure
+Price: Free (same Academy — "free, forever" as stated on its lesson pages)
+Level: Level not stated
+Link check (text fetcher): FOUND — lesson page loads, scale/enclosure sections, prospect-refuge, ceiling-height and proportion sections, limits and self-assessment all confirmed on the page.
+Covers these Phase 1 skills: Cosy vs spacious / intimate vs open; Prospect–refuge; Atmosphere and sense of place
+What it teaches (5 bullets, from the resource's own page/text only):
+- A space scaled tightly around the body, with a low ceiling and close walls, reads as shelter and intimacy; scaled generously, with height and openness, it reads as freedom, grandeur or awe.
+- Scale must match felt human purpose: a low enclosing ceiling perfect over an intimate dining table would be crushing over a large office, and a soaring volume that ennobles a hall would make a bedroom feel like a station concourse.
+- Prospect-refuge theory: people feel most at ease with both prospect (an open outlook) and refuge (a protected position, something solid at the back) — but it is a hypothesis and design heuristic, not a proven law of the brain.
+- Ceiling height has a real but modest "cathedral effect": higher ceilings are linked to freer, more abstract thinking and lower ceilings to more focused, detail-oriented thinking, from lab studies — averages, not guarantees for any individual.
+- The compress-then-release sequence (low, tight threshold, then release into a generous volume) creates awe, while the claim that the golden ratio is "hard-wired" into the brain is not well supported.
+What our agent must learn from it: The agent must design scale from a felt brief — what should a body feel on entering: protected, focused, welcomed, uplifted, free — and must offer both sheltered pockets and open outlooks in larger spaces so people have a choice. It must present scale and proportion as reasoned design judgement, honestly separating what is evidenced from what is craft and intuition.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Research on the Multi-Sensory Experience Design of Interior Spaces from the Perspective of Spatial Perception: A Case Study of Suzhou Coffee Roasting Factory (2025), Buildings 15(8), 1393
+Type: Paper
+Platform / Publisher: MDPI (Buildings journal, Open Access)
+Link: https://www.mdpi.com/2075-5309/15/8/1393
+Price: Free (Open Access, marked on the page)
+Level: Level not stated (peer-reviewed research paper)
+Link check (text fetcher): FOUND — full article page loads, abstract, introduction and literature review all confirmed on the page.
+Covers these Phase 1 skills: Sensory congruence; Atmosphere and sense of place
+What it teaches (5 bullets, from the resource's own page/text only):
+- Spatial design has shifted from functionality to perceptual experience and atmospheric creation.
+- Lighting, colour, spatial form, sound, material and scent all shape spatial experience and together build a space's emotional ambience and perceptual character.
+- Visual perception: modifying colour and lighting to establish emotional ambience and enhance spatial depth.
+- Auditory perception: crafting soundscapes that deepen immersion; tactile perception: designing both direct and indirect tactile experiences.
+- Olfactory and gustatory perception: incorporating scent design to evoke memory and forge emotional connections; the paper demonstrates the strategies in a conceptual design case of a coffee roasting factory in Suzhou.
+What our agent must learn from it: The agent must design all the senses together as one fused atmosphere, not as separate features, so that light, colour, sound, material, scent and touch all tell the same emotional story. It must check congruence explicitly: if one sense says "calm" and another says "energising", the room will feel wrong even if each element is pleasant on its own.
+
+------------------------------------------------------------
+Course / Paper / Book Name: The use of questionnaires in colour research in real-life settings: In search of validity and methodological pitfalls — Iris Bakker, Theo van der Voordt, Peter Vink and Jan de Boon (2014), Theoretical Issues in Ergonomics Science 15(5), 464-478
+Type: Paper
+Platform / Publisher: TU Delft Repository (accepted author manuscript, DOI 10.1080/1463922X.2013.815287)
+Link: https://repository.tudelft.nl/file/File_8887fc1d-4614-458e-8200-8a64e275ccc9?preview=1
+Price: Free (accepted author manuscript openly available on the TU Delft repository)
+Level: Level not stated (peer-reviewed research paper)
+Link check (text fetcher): FOUND — repository page loads, title, authors, DOI, citation, abstract and full manuscript text confirmed on the page.
+Covers these Phase 1 skills: Measuring emotional response; Mood and light/colour interaction
+What it teaches (5 bullets, from the resource's own page/text only):
+- Conclusions in colour research about human performance and wellbeing are often conflicting, partly because most studies use artificial lab settings and student subjects.
+- Questionnaires alone are not a fully appropriate tool to establish colour influences: questionnaire responses showed discrepancies when compared with observations of behaviour and additional interviews.
+- Triangulation by observations, additional interviews and sampling techniques can improve the validity of measuring the influence of different colours.
+- Colour effects depend on physical context variables such as daylight, space, dimensions and textures, and on social context variables such as the meeting situation.
+- In the study itself, colour was tested in a real working situation — red and blue meeting rooms against a standard reference room, 7 regular meeting teams, 52 government employees, 49 test sessions — with questionnaires compared against observed behaviour.
+What our agent must learn from it: The agent must never trust a questionnaire score about colour or mood on its own: it must triangulate with observation and conversation, because people are often unconscious of their environment and answer questionnaires with social-desirability bias. It must also test colour in the real room, under its real daylight, rather than trusting lab results or colour chips.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Biophilic Interior Design & Wellbeing Diploma — Open Learning College
+Type: Course
+Platform / Publisher: Open Learning College (OLC)
+Link: https://www.openlearningcollege.ac/courses/biophilic-interior-design-wellbeing-diploma
+Price: Price not listed on page (no price shown in the fetched text)
+Level: Level not stated
+Link check (text fetcher): FOUND — course page loads, overview, all 12 module descriptions and learning outcomes confirmed on the page.
+Covers these Phase 1 skills: Biophilic mood effects; Restorative environments; Sensory congruence; Mood and light/colour interaction
+What it teaches (5 bullets, from the resource's own page/text only):
+- Foundations of biophilic design and wellbeing: core principles of biophilia, historical context, scientific evidence and impact on human health and psychological wellbeing (Module 1).
+- Psychological and physiological impacts of nature: stress reduction, cognitive function enhancement and emotional regulation, as the scientific basis for design decisions (Module 2).
+- Biophilic design patterns and principles: categorising and applying direct and indirect nature connections and various design strategies in diverse interior settings (Module 3).
+- Natural light and air quality: daylighting strategies, circadian rhythm considerations and natural ventilation for optimal air quality and visual comfort (Module 4).
+- Sensory design (Module 7): creating multi-sensory environments through natural soundscapes, therapeutic scents and tactile materials; and measuring and evaluating biophilic impact (Module 10): post-occupancy evaluation, wellbeing metrics and tools for quantifying benefits.
+What our agent must learn from it: The agent must work through biophilia as a system — foundations and evidence, nature's psychological and physiological effects, the established patterns, daylight and air, sensory design and measurement — rather than as a single "add plants" step. It must also evaluate its own schemes after completion, using wellbeing metrics and post-occupancy checks, instead of assuming a biophilic choice worked.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Atmospheres: Architectural Environments, Surrounding Objects — Peter Zumthor (2006), Birkhauser
+Type: Book
+Platform / Publisher: Birkhauser, via Blackwell's
+Link: https://blackwells.co.uk/bookshop/product/Atmospheres-by-Peter-Zumthor/9783764374952
+Price: Paid — $35.72 USD as listed on Blackwell's (RRP $40.39 USD)
+Level: Level not stated (short reflective book, 75 pages)
+Link check (text fetcher): FOUND — Blackwell's page loads, title, author, publisher Birkhauser, 5th printing, hardback 17 Mar 2006, 75 pages, ISBN 9783764374952 and price all confirmed on the page. Note: the Blackwell's fetched page carried no synopsis, so the teaching bullets below are from the publisher's synopsis as returned in search (Stanford SearchWorks / publisher's summary), not from the Blackwell's page text.
+Covers these Phase 1 skills: Atmosphere and sense of place; Sensory congruence; Cosy vs spacious / intimate vs open
+What it teaches (5 bullets, from the resource's own page/text only):
+- Architectural atmosphere is "this singular density and mood, this feeling of presence, well-being, harmony, beauty ... under whose spell I experience what I otherwise would not experience in precisely this way."
+- In nine short, illustrated chapters framed as a process of self-observation, Zumthor describes what he has on his mind as he sets about creating the atmosphere of his houses.
+- The qualities that make a space are the body of the building, the compatibility of its materials, the sound of the space, its temperature and the objects that surround us in it.
+- Atmosphere also comes from the tension between inside and outside, the levels of intimacy in a space, and the light on things.
+- Atmosphere is perceived through emotional sensibility — an immediate, spontaneous emotional response on entering a building, in a fraction of a second.
+What our agent must learn from it: The agent must judge a room first by how it feels on entry — its density, mood, presence and wellbeing — before analysing its parts, and must work with the whole sensory set at once: material compatibility, sound, temperature, objects, inside-outside tension, intimacy and light. It must aim for atmosphere as the quality that makes a building move a person, not as a style label.
+
+============================================================
+SKILLS WITH NO RESOURCE FOUND:
+------------------------------------------------------------
+None. All 18 skills have at least one resource above.
+
+Caveats on coverage (honest notes, not gaps):
+- Mood by room and activity is covered by general room/activity teaching (Udemy "How to Use Interior Design for Mental Health" — sleep, personalised spaces, wellbeing by use; Udemy "Colour and Interior Design" — evaluating the room before designing). No dedicated room-by-room mood guide was found and verified in this pass; a live-browser pass may find one.
+- Dominance / control is covered only as one PAD dimension inside the Mehrabian & Russell book, the Valdez & Mehrabian paper and the Bradley & Lang SAM paper. No standalone course on "feeling in control vs overwhelmed" in interiors was found.
+- Prospect–refuge's best dedicated source (Springer meta-analysis) is UNCONFIRMED by the text fetcher and needs a live check; it is backed up by Terrapin Patterns P11/P12 and the Studio Matrx scale lesson, both FOUND.
+
+============================================================
+SKILL COVERAGE:
+------------------------------------------------------------
+1. Pleasure / liking — PAD Pleasure — Covered (Mehrabian & Russell 1974; Valdez & Mehrabian 1994; Bradley & Lang 1994; Udemy Interior Design for Mental Health; Udemy Colour and Interior Design; Studio Matrx Colour, Light & Mood)
+2. Arousal — calm vs energising — PAD Arousal — Covered (Mehrabian & Russell 1974; Valdez & Mehrabian 1994; Bradley & Lang 1994; Udemy Interior Design for Mental Health; Udemy Colour and Interior Design; Studio Matrx Colour, Light & Mood)
+3. Dominance / control — PAD Dominance — Covered (Mehrabian & Russell 1974; Valdez & Mehrabian 1994; Bradley & Lang 1994)
+4. Coherence — Covered (Coburn et al. 2020; Kaplan & Kaplan 1989)
+5. Fascination — Covered (Coburn et al. 2020; Kaplan & Kaplan 1989; Studio Matrx Restorative Environments)
+6. Hominess — Covered (Coburn et al. 2020)
+7. Cosy vs spacious / intimate vs open — Covered (Studio Matrx Scale, Proportion & Enclosure; Zumthor Atmospheres)
+8. Luxurious vs simple / calm vs stimulating — Covered (Domestika Designing Unique Luxury Spaces)
+9. PAD model as a whole — Covered (Mehrabian & Russell 1974; Bradley & Lang 1994)
+10. Atmosphere and sense of place — Covered (Zumthor Atmospheres; Domestika Designing Unique Luxury Spaces; MDPI Multi-Sensory Experience Design 2025; Studio Matrx Scale, Proportion & Enclosure)
+11. Prospect–refuge — Covered (Springer prospect-refuge meta-analysis 2016; Terrapin 14 Patterns P11/P12; Studio Matrx Scale, Proportion & Enclosure)
+12. Restorative environments — Covered (Kaplan & Kaplan 1989; Berman et al. 2008; Ulrich 1984; Terrapin 14 Patterns; Studio Matrx Restorative Environments; OLC Biophilic Diploma; Studio Matrx Colour, Light & Mood)
+13. Mood by room and activity — Covered (Udemy Interior Design for Mental Health; Udemy Colour and Interior Design — see caveat above)
+14. Sensory congruence — Covered (MDPI Multi-Sensory Experience Design 2025; Terrapin 14 Patterns; OLC Biophilic Diploma Module 7)
+15. Measuring emotional response — Covered (Bradley & Lang 1994; Bakker et al. 2014)
+16. Biophilic mood effects — Covered (Terrapin 14 Patterns; Ulrich 1984; Berman et al. 2008; OLC Biophilic Diploma; Udemy Interior Design for Mental Health; Studio Matrx Colour, Light & Mood)
+17. Vision boards / mood boards — Covered (Domestika Mood Board Creation; Domestika Designing Unique Luxury Spaces)
+18. Mood and light/colour interaction — Covered (Valdez & Mehrabian 1994; Studio Matrx Colour, Light & Mood; Udemy Colour and Interior Design; OLC Biophilic Diploma Module 8; Terrapin 14 Patterns P6; Bakker et al. 2014)
+
+============================================================
+END OF FILE

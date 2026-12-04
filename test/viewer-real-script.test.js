@@ -303,7 +303,7 @@ test('fix-viewer-1: the page says which script version ran, so a stale cached co
     assert.match(page.el('script-status').textContent, /Page script fix-look-2: finished/);
   });
   assert.match(html, /styles\.css\?v=fix-look-2/);
-  assert.match(html, /theme\.css\?v=fix-look-2/);
+  assert.match(html, /tokens\.css\?v=fix-look-2/);
   assert.match(html, /viewer\.js\?v=fix-look-2/);
   assert.match(js, /scene-data\.js\?v=\$\{PAGE_VERSION\}/);
 });

@@ -1,0 +1,434 @@
+15 SUSTAINABILITY — PHASE 2 BATCH 3
+Design for You — Prompt 6, Phase 2 Batch 3 ONLY
+Category: 15 Sustainability — 26 skills
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Source-map count check: EXACTLY 26 skills found under "## 15. Sustainability" (map lines 528-553). Count verified. No discrepancy.
+File 05 is DEAD — not used as a source list. No Meta AI used.
+Research question used once per subcategory/skill group: "Find the best real, legal, official courses / papers / books for [Sustainability - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+Date of research: 2026-12-03.
+Link-check note: 8 links were checked with the text fetcher (browser.open) and returned FOUND. The remaining 13 links could NOT be checked with the text fetcher in this run because the fetcher returned a 429 rate-limit error after the first batch; per the task rules they are marked UNCONFIRMED — blocked to fetcher, NOT dead — and were NOT replaced with guessed links. Their descriptions below come only from the search-result text of the official/provider page itself. A live-browser pass is still needed for those 13 before relying on them in the app.
+
+THE 26 PHASE 1 SKILLS (exact titles from the map)
+1. Biophilic design and wellbeing
+2. Nature views, daylight and planting for health
+3. Ventilation and indoor air quality
+4. Low-emitting and healthy materials
+5. Moisture, mould and damp control
+6. Daylight for circadian alignment, sleep and mental health
+7. Daylight quantity, timing and view to sky
+8. Thermal comfort — temperature, humidity, draughts
+9. Responsible sourcing — FSC / PEFC timber and certified products
+10. EPDs and HPDs — Environmental and Health Product Declarations
+11. Health, ageing and accessibility — see also Ergonomics
+12. Life-cycle assessment — LCA, ISO 14040/44, stages A–D
+13. Embodied vs operational carbon
+14. Whole-life carbon assessment
+15. Design for disassembly, reuse and adaptability
+16. Circular economy and cradle-to-cradle
+17. Fabric-first — insulation, airtightness, thermal bridging
+18. Passivhaus principles — airtightness, insulation, heat recovery
+19. Energy and water efficiency in interiors
+20. BREEAM — UK environmental assessment
+21. LEED — Leadership in Energy and Environmental Design
+22. WELL and SKA — health and fit-out ratings
+23. Biophilic design and wellbeing (Prompt 4: 18.1)
+24. Indoor air quality, ventilation and healthy materials (Prompt 4: 18.2)
+25. Daylight and health / circadian / sleep (Prompt 4: 18.3)
+26. Sustainable materials, reuse and low-impact (Prompt 4: 18.5)
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: 14 Patterns of Biophilic Design — Improving Health & Well-Being in the Built Environment (Browning, Ryan & Clancy, 2014, revised 2015; 10th anniversary edition 2024)
+Type: Paper
+Platform / Publisher: Terrapin Bright Green (official publisher page)
+Link: https://www.terrapinbrightgreen.com/reports/14-patterns/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened and read in full; abstract, contents and all 14 patterns (P1–P14) visible.
+Covers these Phase 1 skills: Biophilic design and wellbeing; Nature views, daylight and planting for health; Biophilic design and wellbeing (Prompt 4: 18.1)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Biophilic design can reduce stress, enhance creativity and clarity of thought, improve well-being and expedite healing.
+- The 14 patterns are grouped as Nature in the Space (P1–P7), Natural Analogues (P8–P10) and Nature of the Space (P11–P14).
+- Each pattern is presented with the roots of the science behind it, then metrics, strategies and considerations for how to use it.
+- Visual Connection with Nature, Dynamic & Diffuse Light, Thermal & Airflow Variability and Presence of Water are among the Nature in the Space patterns.
+- The intended audiences include interior designers, architects, landscape architects, planners and health professionals.
+What our agent must learn from it: The agent must learn the 14-pattern framework as its working vocabulary for biophilic choices, so it can justify a plant, a view, daylight or a natural material by the health response it supports, not by taste alone. It must place nature where people spend time and match the pattern to the user, using the paper's metrics and strategies rather than inventing benefits.
+
+Course / Paper / Book Name: Sustainable Architecture: Energy Efficiency and Quality
+Type: Course
+Platform / Publisher: Alison, published by NPTEL
+Link: https://alison.com/course/sustainable-architecture-energy-efficiency-and-quality?show_modal=true
+Price: Free (0 EUR as listed)
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened; learning outcomes and course description read.
+Covers these Phase 1 skills: Ventilation and indoor air quality; Low-emitting and healthy materials; Thermal comfort — temperature, humidity, draughts; Fabric-first — insulation, airtightness, thermal bridging; Energy and water efficiency in interiors; Indoor air quality, ventilation and healthy materials (Prompt 4: 18.2)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Design strategies for energy conservation and energy efficiency, and measures to improve the energy performance of a building.
+- The role of the building envelope in increasing or decreasing the EPI (Energy Performance Index) of the building.
+- The concept of a Net Zero Energy Building and the different types of Net Zero buildings.
+- The types and sources of indoor pollutants, and the role of ventilation in reducing indoor air pollution, including unhealthy volatile organic compounds released by indoor-surface materials.
+- The available compliance approaches for indoor thermal, visual and acoustic comfort, and interior design considerations for the health and well-being of occupants.
+What our agent must learn from it: The agent must learn to treat energy, envelope, ventilation and indoor pollutants as one linked decision — a tight, well-insulated envelope only works with planned ventilation, and material choice directly affects indoor air. It must be able to explain net-zero and comfort compliance in plain terms when recommending a specification.
+
+Course / Paper / Book Name: Introduction to Indoor Air Quality
+Type: Course
+Platform / Publisher: Coursera / The Hong Kong University of Science and Technology (HKUST)
+Link: https://www.coursera.org/learn/intro-indoor-air-quality
+Price: Free (enrolment free; verified certificate paid, per course listing)
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the course listing text from search results.
+Covers these Phase 1 skills: Ventilation and indoor air quality; Low-emitting and healthy materials; Indoor air quality, ventilation and healthy materials (Prompt 4: 18.2)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Basic knowledge of indoor air quality (IAQ) in buildings and why maintaining proper IAQ matters.
+- Characteristics of indoor air contaminants including particulate matter (PM2.5, PM10), radon, volatile organic compounds (VOCs), asbestos and bio-aerosols.
+- Safe exposure levels, resulting health effects, measurement techniques, and mitigation and control measures for these contaminants.
+- Building ventilation systems, indoor flow characteristics, sick building syndrome and thermal comfort.
+- Ventilation concepts, methodologies and measurement techniques, and the use of air cleaners to improve IAQ.
+What our agent must learn from it: The agent must learn the named indoor pollutants, their sources and health effects, and that ventilation rate, filtration and fresh-air supply — not air freshener or a single purifier — decide indoor air quality. It must match ventilation and material advice to occupancy and pollution, and flag VOC-emitting materials.
+
+Course / Paper / Book Name: Access to Daylight at Home Improves Circadian Alignment, Sleep, and Mental Health in Healthy Adults: A Crossover Study (Nagare et al., 2021)
+Type: Paper
+Platform / Publisher: PubMed Central (PMC8507741), International Journal of Environmental Research and Public Health 18(19), 9980 — open access (CC BY)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8507741/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full paper opened; abstract, introduction and methods read.
+Covers these Phase 1 skills: Daylight for circadian alignment, sleep and mental health; Daylight quantity, timing and view to sky; Nature views, daylight and planting for health; Daylight and health / circadian / sleep (Prompt 4: 18.3)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Light–dark patterns are the primary environmental cue for the body's master biological clock, and are fundamental to sleep and mental health.
+- Daylight provides the proper qualities of light for circadian alignment because of its natural 24-hour cycle, high light levels and spectral power distribution.
+- In the crossover study, 20 residents spent one week with electrochromic glass windows and one week with standard windows with blinds; higher daytime circadian-effective light gave consistent melatonin onset and 22-minute earlier sleep onset.
+- In the blinds condition, participants showed a 15-minute delay in dim-light melatonin onset, delayed subjective vitality and lower positive affect.
+- Optimising light for circadian alignment involves proper levels, timing, duration and spectra through the day while minimising evening exposure before bedtime.
+What our agent must learn from it: The agent must learn that daylight is a health intervention with timing and quantity, not just window size — morning daylight matters, blinds left drawn defeat it, and glare/overheating must be balanced against it. It must recommend daylight where people spend mornings and days, and never promise a medical outcome beyond what this study shows.
+
+Course / Paper / Book Name: Whole Life Carbon Assessment (WLCA) Foundation Training
+Type: Course
+Platform / Publisher: CIBSE (Chartered Institution of Building Services Engineers), with Construction Carbon
+Link: https://www.cibse.org/training/search-courses/whole-life-carbon-assessment-foundation-training/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full course page opened; breakdown, key topics and booking steps read.
+Covers these Phase 1 skills: Life-cycle assessment — LCA, ISO 14040/44, stages A–D; Embodied vs operational carbon; Whole-life carbon assessment; EPDs and HPDs — Environmental and Health Product Declarations
+What it teaches (5 bullets, from the resource's own page/text only):
+- What embodied carbon is and why it is important in sustainable construction, and what carbon-efficient construction is.
+- Life Cycle Assessment (LCA) core concepts, including building life-cycle stages, environmental impact assessment and the data types required for performing LCAs.
+- Environmental Product Declarations (EPD) — what they are, why they are so important and how they are managed.
+- Materials — the key contributors to embodied carbon, how building techniques impact embodied carbon, decarbonisation and where to focus attention.
+- International standards overview including standards, policy, legislation and guidance, and the wider context of sustainable construction.
+What our agent must learn from it: The agent must learn the LCA method and its stages, the difference between embodied carbon (locked in before occupation) and operational carbon (accruing in use), and how EPDs and the RICS whole-life carbon method are used to compare materials honestly. It must defer binding whole-life carbon numbers to a qualified LCA specialist and verified data.
+
+Course / Paper / Book Name: Embodied Carbon & Life-Cycle Design — A Free Deep-Dive Academy Course
+Type: Course
+Platform / Publisher: Studio Matrx Academy (course by Amogh N P, architect & interior designer)
+Link: https://www.studiomatrx.org/students/embodied-carbon-and-life-cycle-design
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full course page opened; all 11 modules and 44 lessons listed.
+Covers these Phase 1 skills: Life-cycle assessment — LCA, ISO 14040/44, stages A–D; Embodied vs operational carbon; Whole-life carbon assessment; Design for disassembly, reuse and adaptability; Sustainable materials, reuse and low-impact (Prompt 4: 18.5); EPDs and HPDs — Environmental and Health Product Declarations
+What it teaches (5 bullets, from the resource's own page/text only):
+- Carbon fundamentals: greenhouse gases and global warming potential, the life-cycle stages of a building, where building carbon actually comes from, and carbon, cost and the trade-offs.
+- Life-cycle assessment: what LCA is, boundaries, stages and the functional unit, EPDs and carbon data, and whole-life carbon assessment.
+- Measuring embodied carbon: doing an embodied carbon assessment, carbon tools and calculators, data quality and uncertainty, and benchmarks and targets.
+- Low-carbon materials and choices, including timber and bio-based materials, lower-carbon concrete and steel, and reused and recycled materials.
+- Reuse, retrofit and the existing building, including design for disassembly and reuse, circular carbon thinking, and the operational-carbon / whole-life balance.
+What our agent must learn from it: The agent must learn that embodied carbon is emitted up front and can never be taken back, while operational carbon can fall as the grid greens — so early material and reuse decisions matter most. It must use LCA stages A–D and EPDs correctly, treat benchmarks and offsets honestly, and prefer reuse, retrofit and disassembly over demolition where the carbon case supports it.
+
+Course / Paper / Book Name: Holcim Sustainable Construction Academy
+Type: Course
+Platform / Publisher: Holcim, curriculum with University of Cambridge, MIT, ETH Zurich, ARUP, Ramboll, Zaha Hadid Architects and others
+Link: https://www.holcim.com/sustainable-construction-academy
+Price: Free (100% free online training, as listed)
+Level: Level not stated
+Link check (text fetcher): FOUND — full page opened; all 10 learning modules listed.
+Covers these Phase 1 skills: Life-cycle assessment — LCA, ISO 14040/44, stages A–D; Whole-life carbon assessment; Circular economy and cradle-to-cradle; Design for disassembly, reuse and adaptability; Sustainable materials, reuse and low-impact (Prompt 4: 18.5); Energy and water efficiency in interiors
+What it teaches (5 bullets, from the resource's own page/text only):
+- Key concepts of sustainable construction.
+- Whole life cycle assessment of construction projects and products.
+- Efficiency and material optimisation through structural design, and technologies reducing the carbon footprint of cement and concrete.
+- Principles of and solutions for circular construction.
+- Reducing operational emissions by optimising materials' thermal properties, and comparison of whole-life carbon footprints of different materials.
+What our agent must learn from it: The agent must learn to compare materials on whole-life carbon, not on a single claim, and to see circular construction and thermal performance of materials as part of the same early design decision. It must make informed decisions early, when they cost least and save most carbon.
+
+Course / Paper / Book Name: Circular Economy: An Introduction (DelftX CircularX)
+Type: Course
+Platform / Publisher: edX / Delft University of Technology (TU Delft), co-created with the Ellen MacArthur Foundation and the Leiden-Delft-Erasmus Centre for Sustainability
+Link: https://proxy.edx.org/learn/circular-economy/delft-university-of-technology-circular-economy-an-introduction?index=product&objectID=course-02d007b2-609c-4526-af7e-f9962458aaa8&webview=false&campaign=Circular+Economy%3A+An+Introduction&source=edX&product_category=course&placement_url=https%3A%2F%2Fproxy.edx.org%2Flearn%2Fecosystems
+Price: Free (free to audit; verified certificate $139 USD as listed)
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the edX course listing text from search results.
+Covers these Phase 1 skills: Circular economy and cradle-to-cradle; Design for disassembly, reuse and adaptability; Sustainable materials, reuse and low-impact (Prompt 4: 18.5)
+What it teaches (5 bullets, from the resource's own page/text only):
+- What the circular economy is and how it can provide solutions to the challenges of the current linear economy, exploring its roots with experts in industrial ecology, cradle to cradle and biomimicry.
+- How businesses can create value by reusing and recycling products, through closed-loop supply chains and reversed logistics.
+- How designers can come up with clever solutions, and how to create products that are easy to repair, remanufacture or recycle.
+- Product life extension, including looking at longer-lasting products through the eyes of designers and entrepreneurs.
+- How to re-think the economic system, develop a general overview of circular-economy principles, and analyse barriers and opportunities for transitioning to circular business models.
+What our agent must learn from it: The agent must learn the circular-economy loops — reuse, repair, remanufacture, recycle — and the cradle-to-cradle idea that materials are technical or biological nutrients, not waste. It must design for long life, repair and disassembly from the start, and explain why keeping materials in use beats demolition and replacement.
+
+Course / Paper / Book Name: Circular Design Guide — Resources
+Type: Course (workshop resources / guide)
+Platform / Publisher: Ellen MacArthur Foundation (with IDEO)
+Link: https://www.ellenmacarthurfoundation.org/circular-design-guide/resources
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — full resources page opened; workshops and glossary read.
+Covers these Phase 1 skills: Circular economy and cradle-to-cradle; Design for disassembly, reuse and adaptability
+What it teaches (5 bullets, from the resource's own page/text only):
+- Circular Strategies: redesigning an everyday product by reflecting on the functional and emotional needs it serves and using circular strategy cards to brainstorm better solutions.
+- Circular Ventures: finding circular opportunities between organisations and designing a joint venture from the organisations' combined strengths.
+- Circular design brief for students: mapping the system around an everyday object, identifying intervention points to make it more circular, and framing a design challenge.
+- Safe & Circular Product Redesign: the implications of integrating safe and circular material choices, and strategies for replacing and designing out chemicals of concern.
+- Glossary definitions including cradle to cradle (materials as technical or biological nutrients), biological cycle, technical cycle, cascading, regenerative and restorative design.
+What our agent must learn from it: The agent must learn to apply circular strategies practically — redesign around real needs, choose safe circular materials, and design out chemicals of concern — rather than just naming circularity. It must use the technical/biological nutrient distinction when recommending reuse, recycling or compostable materials.
+
+Course / Paper / Book Name: Passivhaus for Universities
+Type: Course
+Platform / Publisher: Coaction Training CIC, developed with the Passivhaus Trust, RIBA and SCOSA
+Link: https://coaction.org.uk/courses/universities
+Price: Free ex. VAT for students and tutors at UK RIBA-accredited Schools of Architecture; non-eligible learners use the paid Bitesize Low Energy Design Course (price not listed on this page)
+Level: Introductory
+Link check (text fetcher): FOUND — full course page opened; learning outcomes and all 4 modules read.
+Covers these Phase 1 skills: Passivhaus principles — airtightness, insulation, heat recovery; Fabric-first — insulation, airtightness, thermal bridging; Thermal comfort — temperature, humidity, draughts; Energy and water efficiency in interiors
+What it teaches (5 bullets, from the resource's own page/text only):
+- How architectural design impacts energy performance and comfort, and how early-stage design choices around shape and form factor, insulation and glazing affect energy in use.
+- Why airtightness is important and how to consider the right construction choices to achieve it.
+- The role of effective ventilation and the best strategies for efficient heating and cooling.
+- Climate-responsible construction: construction and material strategies that ensure energy efficiency, comfort and sustainability.
+- Climate-responsible building services: integrating heating, cooling, hot water and ventilation in high-performance buildings.
+What our agent must learn from it: The agent must learn the fabric-first order — insulation, airtightness and thermal-bridge-free detailing before adding systems — and that Passivhaus uses very high insulation, airtightness and heat-recovery ventilation to cut heating demand drastically. It must apply those principles to any building, not only certified Passivhaus projects, and flag that the free route is limited to eligible RIBA-school students/tutors.
+
+Course / Paper / Book Name: How to Build a Passivhaus (second edition, June 2023) — Chapter 7: Building fabric
+Type: Book (guide chapter, PDF)
+Platform / Publisher: Passivhaus Trust
+Link: https://www.passivhaustrust.org.uk/UserFiles/File/Technical%20Papers/How%20to%20Build%202023/HowToBuild-Ch7.pdf
+Price: Free (PDF as published)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the Passivhaus Trust PDF text from search results.
+Covers these Phase 1 skills: Fabric-first — insulation, airtightness, thermal bridging; Passivhaus principles — airtightness, insulation, heat recovery
+What it teaches (5 bullets, from the resource's own page/text only):
+- The fabric (envelope) of a Passivhaus needs high thermal and airtight performance while providing structural stability and weather protection.
+- The essential elements of the thermal envelope include rainscreen, windtight vapour-open layer, super insulation, airtight layer, structural zone and service zone.
+- The essential principles of fabric include airtightness and minimising thermal bridging and bypass.
+- Good design of details to minimise thermal loss is crucial both to keep heating demand down and to prevent interstitial condensation forming within the structure.
+- Compactness of building form makes Passivhaus standards easier to achieve, because heat-loss area is minimised in relation to building volume.
+What our agent must learn from it: The agent must learn the thermal-envelope layers in order and why each matters, that thermal bridging and air leakage undo insulation, and that form, detailing and condensation control are part of fabric-first design — not add-ons after the look is chosen.
+
+Course / Paper / Book Name: Sustainable Building with Timber (free online course on edX)
+Type: Course
+Platform / Publisher: edX / TU Delft, developed with FSC Netherlands and partners (HOME for the Future, EU LIFE programme)
+Link: https://www.homeforthefuture.org/free-online-course
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the HOME for the Future / FSC course text from search results.
+Covers these Phase 1 skills: Responsible sourcing — FSC / PEFC timber and certified products; Life-cycle assessment — LCA, ISO 14040/44, stages A–D; Sustainable materials, reuse and low-impact (Prompt 4: 18.5)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The environmental case for timber, and the importance of shifting to more timber and bio-based construction within circularity, sustainability and a low-carbon building sector.
+- How to read and interpret a Life Cycle Assessment, and what the numbers mean when comparing timber to concrete, steel or aluminium, including carbon footprints and end-of-life scenarios.
+- Biogenic carbon storage and the importance of prolonging product lifespans.
+- The course covers lifecycle assessment, structural systems, fire performance, facade design and prefabrication across six modules.
+- The project also produces life cycle analyses (LCAs) and environmental product declarations (EPDs) for the National Environmental Database.
+What our agent must learn from it: The agent must learn that FSC and PEFC certification verifies responsible forest management, and that a certified claim is only trustworthy with chain of custody — the specific wood must be traceable to a certified forest. It must compare timber honestly by LCA, including end of life and lifespan, not by a generic "wood is green" claim.
+
+Course / Paper / Book Name: Damp, Mould & Condensation Awareness (Foundation, free)
+Type: Course
+Platform / Publisher: Institute of Building and Environmental Science (IBES)
+Link: https://ibes.uk.com/education
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the IBES education page text from search results.
+Covers these Phase 1 skills: Moisture, mould and damp control; Ventilation and indoor air quality
+What it teaches (5 bullets, from the resource's own page/text only):
+- An introduction to the causes, health risks and basic prevention of damp and mould in buildings.
+- Suitable for housing officers, tenants, landlords and anyone working in or around residential properties.
+- Self-paced and online, 3–4 hours.
+- The Institute's programmes are evidence-based, practically focused and aligned to current regulation, including Awaab's Law timescales for social landlords to investigate and address damp and mould.
+- Practitioner-level follow-on training covers safe mould remediation, PPE, containment, moisture mapping and the PCA Code of Practice.
+What our agent must learn from it: The agent must learn that moisture control, ventilation and material choice prevent mould and protect health, especially in wet rooms — and that mould is a moisture problem first. It must recommend ventilation, heating and drying actions, and direct real damp/mould diagnosis to a qualified surveyor rather than guessing a cause.
+
+Course / Paper / Book Name: Thermal Comfort and ASHRAE 55 (course, in the VentiFlux Learning Center)
+Type: Course
+Platform / Publisher: VentiFlux Learning Center
+Link: https://ventiflux.com/courses/
+Price: Free
+Level: Beginner to Intermediate
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the VentiFlux Learning Center text from search results.
+Covers these Phase 1 skills: Thermal comfort — temperature, humidity, draughts; Ventilation and indoor air quality
+What it teaches (5 bullets, from the resource's own page/text only):
+- How comfort is quantified: human heat balance, PMV and PPD, the adaptive model, local discomfort factors, and a full worked comfort assessment.
+- Comfort science, simulation best practice, and squeezing more efficiency out of every cubic metre of ventilation air.
+- The Learning Center also covers Indoor Air Quality and ASHRAE 62.1, and Heat Recovery and Energy-Efficient Ventilation.
+- The Thermal Comfort and ASHRAE 55 course is 7 sessions, 5 hours.
+- Related courses cover psychrometrics and moist air, and buoyancy-driven ventilation in buildings.
+What our agent must learn from it: The agent must learn that thermal comfort depends on temperature, humidity, air movement and personal control — not a single thermostat setting — and that draughts, radiant asymmetry and vertical temperature differences cause local discomfort even when the average temperature looks right. It must allow for personal control and adaptive comfort, not a fixed number for everyone.
+
+Course / Paper / Book Name: Creating Accessible Homes and Workplaces through Universal Design (5 online modules)
+Type: Course
+Platform / Publisher: University of Iowa, Center for Disabilities and Development (Living Well Iowa), funded by the Centers for Disease Control and Prevention
+Link: https://cdd.center.uiowa.edu/creating-accessible-homes-and-workplaces-through-universal-design
+Price: Free (available to the public at no cost, as listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the University of Iowa course text from search results.
+Covers these Phase 1 skills: Health, ageing and accessibility — see also Ergonomics
+What it teaches (5 bullets, from the resource's own page/text only):
+- Universal Design and Home Modifications.
+- Aging and Disability: Implications for Home Modifications and Independence.
+- Ramping Up for Independence: Design and Construction of Safe and Useable Ramps.
+- Bathroom Modifications.
+- Workplace Modifications.
+What our agent must learn from it: The agent must learn that mobility, safety and smart tech for ageing must be planned early — level entry, lever handles, good light, non-slip floors and future-proofed bathrooms — and that universal design is about equitable, flexible, simple use for all, not a bolt-on for one user. It must ask about ageing and access needs before fixing a layout, not after.
+
+Course / Paper / Book Name: LEED v5 Product Page (official USGBC page)
+Type: Course (official rating-system page; links to the USGBC course catalog)
+Platform / Publisher: U.S. Green Building Council (USGBC)
+Link: https://www.usgbc.org/leed/v5
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the USGBC LEED v5 page text from search results.
+Covers these Phase 1 skills: LEED — Leadership in Energy and Environmental Design
+What it teaches (5 bullets, from the resource's own page/text only):
+- LEED v5 is the latest version of the world's leading green building standard, designed for high-performance buildings that deliver measurable climate, health and equity outcomes.
+- LEED v5 targets reductions in operational, embodied, refrigerant and transportation emissions across the full life of the building (decarbonization).
+- LEED v5 aims to improve health, well-being, resilience and equity for building occupants and their communities (quality of life).
+- LEED v5 is designed for all building types and project phases, including new construction, core and shell, interior fit-outs, operations and maintenance, and cities.
+- The path to certification has seven steps from choosing a rating system to sharing the achievement, in the Arc platform; LEED v5 covers Interior Design and Construction (ID+C) for interior fit-outs.
+What our agent must learn from it: The agent must learn that LEED (USGBC, since 1998) awards points across sustainable sites, water, energy, materials and indoor environmental quality, from Certified to Platinum, and that LEED v5 ID+C is the fit-out route most relevant to interiors. It must know LEED is a whole-project rating, not a single-product badge, and must not claim a design is LEED-certified unless it is.
+
+Course / Paper / Book Name: Free LEED Green Associate v5 Guide
+Type: Course
+Platform / Publisher: Udemy (instructor course; Archiroots, a USGBC Education Partner, is named for the complete training)
+Link: https://www.udemy.com/course/introduction-to-leed-and-green-buildings-2020/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the Udemy course text from search results.
+Covers these Phase 1 skills: LEED — Leadership in Energy and Environmental Design
+What it teaches (5 bullets, from the resource's own page/text only):
+- Why sustainable architecture, and the core concepts and principles of green building design and engineering.
+- What LEED is, and how USGBC, GBCI and LEED are connected.
+- Green building standards.
+- It is an introductory course and, as the listing states, will not by itself be sufficient to earn the LEED title, but is a strong foundation for earning it.
+- It supports architects, designers and engineers seeking to learn more about sustainable design / green buildings, including designing wellness interiors.
+What our agent must learn from it: The agent must learn the LEED structure — who runs it (USGBC/GBCI), the rating systems and certification levels — at foundation level, so it can explain LEED options to a homeowner without overstating what a short intro course proves. Exam preparation needs the complete training, not this intro alone.
+
+Course / Paper / Book Name: The WELL Educational Series
+Type: Course
+Platform / Publisher: International WELL Building Institute (IWBI) / WELL Certified
+Link: https://www.wellcertified.com/educationalseries
+Price: First two videos free; full 10-part series paid — price not listed on page (20% saving offered on pre-purchase of the full series, as listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the IWBI educational-series text from search results.
+Covers these Phase 1 skills: WELL and SKA — health and fit-out ratings (WELL part only; SKA is covered by the separate SKA resource below)
+What it teaches (5 bullets, from the resource's own page/text only):
+- What the WELL Building Standard is and how it was developed to address human health and well-being holistically.
+- The differences between engaging in WELL for a single location and pursuing WELL at scale, and how to choose the best programme for an organisation's health goals.
+- How WELL extends to organisations' broader goals by aligning with leading ESG frameworks.
+- The series dives into the details of the WELL Standard and demonstrates the value of applying WELL at scale; up to 6 WELL-specific CE credits are available.
+- This series is not intended to be WELL AP exam prep; separate free and paid study resources are offered for the WELL AP journey.
+What our agent must learn from it: The agent must learn that WELL rates occupant health across air, water, nourishment, light, fitness/movement, comfort, sound, materials, mind and community, and that it is a health standard to pursue alongside — not instead of — an environmental rating such as LEED or BREEAM. It must not claim WELL certification for a project that has not been through IWBI/GBCI assessment.
+
+Course / Paper / Book Name: About SKArating
+Type: Paper (official scheme page)
+Platform / Publisher: SKA Rating (SKArating, independent not-for-profit; incubated at RICS from 2008, independent since 2023)
+Link: https://skarating.org/about/
+Price: Price not listed on page (the free online SKA tool is described in scheme sources; formal certification is paid via an assessor)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the SKA Rating About page text from search results.
+Covers these Phase 1 skills: WELL and SKA — health and fit-out ratings (SKA part only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- SKArating is an assessment methodology that leads, strengthens and improves the sustainability of interior fit-outs and refurbishments across offices, retail, restaurant, higher education and life-science spaces.
+- It provides a consistent system of measurement and benchmarking against good industry practice, covering environmental, social and economic pillars.
+- It is not a regulated certification but a voluntary label; it is not a one-off design certificate — assessments run through design, construction/handover and occupancy.
+- It is specifically built for interior fit-out and refurbishment projects, a segment often overlooked by broader building certification schemes.
+- SKArating was incubated at RICS from 2008 and became an independent not-for-profit organisation in 2023.
+What our agent must learn from it: The agent must learn that SKA (originally RICS) rates office and other fit-outs only — not whole buildings — against good-practice sustainability criteria, with Bronze/Silver/Gold labels, and that it is the fit-out rating to use when BREEAM/LEED whole-building routes do not fit. It must keep SKA distinct from WELL: SKA is a fit-out sustainability rating, WELL is a health rating.
+
+Course / Paper / Book Name: BREEAM In-Use Client Training (training slides/PDF)
+Type: Course (official training document)
+Platform / Publisher: BRE / BREEAM (tools.breeam.com file library)
+Link: https://tools.breeam.com/filelibrary/BREEAM%20In%20Use/BREEAM_In-use_Client_Training.pdf
+Price: Free (PDF as published)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the BREEAM training PDF text from search results.
+Covers these Phase 1 skills: BREEAM — UK environmental assessment
+What it teaches (5 bullets, from the resource's own page/text only):
+- What BREEAM is: Building Research Establishment Environmental Assessment Method, the world's longest-established and most widely used environmental assessment method for buildings, created in 1988 and launched in 1990.
+- BREEAM covers energy, water, waste, pollution, land use and ecology, health and wellbeing, transport, materials and management.
+- The BREEAM In-Use scheme, its structure, and the assessment and certification process.
+- The three roles in BREEAM In-Use and the training and online examination required before full access to the BREEAM In-Use online system is granted.
+- The exam contains 25 multiple-choice questions with a 60% pass mark.
+What our agent must learn from it: The agent must learn that BREEAM (BRE, since 1990) rates management, health, energy, transport, water, materials, waste, ecology, pollution and innovation, with ratings from Pass to Outstanding, and that it is a whole-building assessment — so for a fit-out-only project it must consider SKA or LEED ID+C instead. Note: this is an older In-Use training document, so current BREEAM scheme details must be checked on the current BRE/BREEAM site before the agent relies on it.
+
+Course / Paper / Book Name: EPD vs. HPD: What's the Difference and When Do You Need Each?
+Type: Paper (guide article)
+Platform / Publisher: Green Badger
+Link: https://getgreenbadger.com/epd-vs-hpd-whats-the-difference-and-when-do-you-need-each/
+Price: Free (guide article)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) before this link could be opened; NOT dead. Evidence is the Green Badger guide text from search results.
+Covers these Phase 1 skills: EPDs and HPDs — Environmental and Health Product Declarations; Low-emitting and healthy materials
+What it teaches (5 bullets, from the resource's own page/text only):
+- An EPD (Environmental Product Declaration) provides information about a product's environmental footprint, especially its carbon impact — a product's climate report card.
+- An HPD (Health Product Declaration) tells you about a product's chemical ingredients and their potential health effects — a product's health report card.
+- EPDs follow strict international rules, specifically ISO 14025 and EN 15804, and are verified by a third party; they report impacts across raw material extraction, manufacturing, transportation, use and end of life.
+- HPDs follow the Health Product Declaration Open Standard and focus on chemical ingredients and health hazards, helping teams avoid products with chemicals linked to respiratory issues and other health risks.
+- Under LEED v4/4.1, EPDs and HPDs both live in the Materials and Resources category under Building Product Disclosure and Optimization credits; LEED v5 restructures Materials and Resources with embodied carbon at the centre.
+What our agent must learn from it: The agent must learn to ask for the right declaration for the right question — EPD for environmental/carbon impact, HPD for chemical/health disclosure — and to use both, with low-VOC evidence, when choosing healthy materials. It must not treat either declaration as a certificate that a product is "sustainable" or "safe" on its own.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 26 skills have at least one resource above)
+
+================================================================
+COVERAGE — ALL 26 SKILLS
+1. Biophilic design and wellbeing — COVERED (14 Patterns of Biophilic Design)
+2. Nature views, daylight and planting for health — COVERED (14 Patterns of Biophilic Design; Nagare et al. 2021)
+3. Ventilation and indoor air quality — COVERED (Sustainable Architecture: Energy Efficiency and Quality; Introduction to Indoor Air Quality; Damp, Mould & Condensation Awareness; Thermal Comfort and ASHRAE 55)
+4. Low-emitting and healthy materials — COVERED (Sustainable Architecture: Energy Efficiency and Quality; Introduction to Indoor Air Quality; EPD vs. HPD)
+5. Moisture, mould and damp control — COVERED (Damp, Mould & Condensation Awareness)
+6. Daylight for circadian alignment, sleep and mental health — COVERED (Nagare et al. 2021)
+7. Daylight quantity, timing and view to sky — COVERED (Nagare et al. 2021)
+8. Thermal comfort — temperature, humidity, draughts — COVERED (Sustainable Architecture: Energy Efficiency and Quality; Passivhaus for Universities; Thermal Comfort and ASHRAE 55)
+9. Responsible sourcing — FSC / PEFC timber and certified products — COVERED (Sustainable Building with Timber)
+10. EPDs and HPDs — Environmental and Health Product Declarations — COVERED (WLCA Foundation Training; Embodied Carbon & Life-Cycle Design; EPD vs. HPD)
+11. Health, ageing and accessibility — see also Ergonomics — COVERED (Creating Accessible Homes and Workplaces through Universal Design)
+12. Life-cycle assessment — LCA, ISO 14040/44, stages A–D — COVERED (WLCA Foundation Training; Embodied Carbon & Life-Cycle Design; Holcim Sustainable Construction Academy; Sustainable Building with Timber)
+13. Embodied vs operational carbon — COVERED (WLCA Foundation Training; Embodied Carbon & Life-Cycle Design)
+14. Whole-life carbon assessment — COVERED (WLCA Foundation Training; Embodied Carbon & Life-Cycle Design; Holcim Sustainable Construction Academy)
+15. Design for disassembly, reuse and adaptability — COVERED (Embodied Carbon & Life-Cycle Design; Circular Economy: An Introduction; Circular Design Guide — Resources; Holcim Sustainable Construction Academy)
+16. Circular economy and cradle-to-cradle — COVERED (Circular Economy: An Introduction; Circular Design Guide — Resources; Holcim Sustainable Construction Academy)
+17. Fabric-first — insulation, airtightness, thermal bridging — COVERED (Sustainable Architecture: Energy Efficiency and Quality; Passivhaus for Universities; How to Build a Passivhaus Ch. 7)
+18. Passivhaus principles — airtightness, insulation, heat recovery — COVERED (Passivhaus for Universities; How to Build a Passivhaus Ch. 7)
+19. Energy and water efficiency in interiors — COVERED (Sustainable Architecture: Energy Efficiency and Quality; Passivhaus for Universities; Holcim Sustainable Construction Academy)
+20. BREEAM — UK environmental assessment — COVERED (BREEAM In-Use Client Training)
+21. LEED — Leadership in Energy and Environmental Design — COVERED (LEED v5 Product Page; Free LEED Green Associate v5 Guide)
+22. WELL and SKA — health and fit-out ratings — COVERED (The WELL Educational Series for WELL; About SKArating for SKA)
+23. Biophilic design and wellbeing (Prompt 4: 18.1) — COVERED (14 Patterns of Biophilic Design)
+24. Indoor air quality, ventilation and healthy materials (Prompt 4: 18.2) — COVERED (Sustainable Architecture: Energy Efficiency and Quality; Introduction to Indoor Air Quality)
+25. Daylight and health / circadian / sleep (Prompt 4: 18.3) — COVERED (Nagare et al. 2021)
+26. Sustainable materials, reuse and low-impact (Prompt 4: 18.5) — COVERED (Sustainable Building with Timber; Embodied Carbon & Life-Cycle Design; Circular Economy: An Introduction; Holcim Sustainable Construction Academy)
+
+================================================================
+ALL LINKS (one per line)
+https://www.terrapinbrightgreen.com/reports/14-patterns/
+https://alison.com/course/sustainable-architecture-energy-efficiency-and-quality?show_modal=true
+https://www.coursera.org/learn/intro-indoor-air-quality
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8507741/
+https://www.cibse.org/training/search-courses/whole-life-carbon-assessment-foundation-training/
+https://www.studiomatrx.org/students/embodied-carbon-and-life-cycle-design
+https://www.holcim.com/sustainable-construction-academy
+https://proxy.edx.org/learn/circular-economy/delft-university-of-technology-circular-economy-an-introduction?index=product&objectID=course-02d007b2-609c-4526-af7e-f9962458aaa8&webview=false&campaign=Circular+Economy%3A+An+Introduction&source=edX&product_category=course&placement_url=https%3A%2F%2Fproxy.edx.org%2Flearn%2Fecosystems
+https://www.ellenmacarthurfoundation.org/circular-design-guide/resources
+https://coaction.org.uk/courses/universities
+https://www.passivhaustrust.org.uk/UserFiles/File/Technical%20Papers/How%20to%20Build%202023/HowToBuild-Ch7.pdf
+https://www.homeforthefuture.org/free-online-course
+https://ibes.uk.com/education
+https://ventiflux.com/courses/
+https://cdd.center.uiowa.edu/creating-accessible-homes-and-workplaces-through-universal-design
+https://www.usgbc.org/leed/v5
+https://www.udemy.com/course/introduction-to-leed-and-green-buildings-2020/
+https://www.wellcertified.com/educationalseries
+https://skarating.org/about/
+https://tools.breeam.com/filelibrary/BREEAM%20In%20Use/BREEAM_In-use_Client_Training.pdf
+https://getgreenbadger.com/epd-vs-hpd-whats-the-difference-and-when-do-you-need-each/

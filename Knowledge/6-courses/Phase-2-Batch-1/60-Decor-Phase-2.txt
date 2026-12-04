@@ -1,0 +1,470 @@
+PHASE 2 — BATCH 1 — DECOR
+========================
+
+Category: Decor
+Skills in this category (Phase 1): 34
+Resources found: 20
+Link check tally (text fetcher, browser.open, 3 Dec 2026): FOUND 20 / NOT FOUND 0 / UNCONFIRMED 0
+
+Notes on method
+- File 05 is DEAD and was NOT used as a source list. Every resource below was found by independent search and its link checked with the text fetcher on 3 Dec 2026.
+- No Meta AI was used. No Phase 3 downloads. Decor only; no other Batch 1 category.
+- Two candidate resources were checked and EXCLUDED, so they are not counted above: (a) LSIB "Professional Certificate in Staging Your Home for Sale" — its link resolved to a generic LSIB course-finder page, not the course page, so it was not used; (b) Skillshare "The Art of Styling Your Room" (Angela Belt) — only an aggregator (Class Central) page could be verified, not the Skillshare provider page, so it was not used.
+- "Odd numbers & rule of three" is a PRACTICE CONVENTION ONLY. It is covered below only by resources that describe it as a styling practice/convention, never as a verified rule.
+- Prices are as listed on the fetched page on 3 Dec 2026. Where the fetched page showed no price, that is stated, not guessed. Domestika's fetched pages showed a $0.70 promotional price in page metadata; the regular price was not shown on the fetched page and is not stated here.
+
+LINKS TO CHECK LIVE:
+https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-design/styling-for-interiors-short-course-chelsea
+https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-styling/interior-styling-for-corporate-and-residential-short-course-chelsea
+https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-design/interior-styling-for-editorial-and-pr-short-course-chelsea
+https://www.domestika.org/en/courses/4183-composition-and-styling-for-interior-design
+https://www.domestika.org/en/courses/2862-interior-styling-design-personalized-spaces
+https://www.udemy.com/course/design-is-in-the-details/
+https://www.udemy.com/course/getting-started-with-interior-decorating-an-a-z-system/
+https://www.udemy.com/course/home-staging-interior-design/
+https://www.createacademy.com/online-courses/interior-design/gabby-deeming/how-to-style-with-pattern-colour
+https://programs.cademix.org/programs/home-decor-for-seasonal-changes/
+https://harpercollins.co.uk/products/masterclass-abigail-ahern?variant=39873105821774
+http://harpercollins.co.uk/9781911663669
+https://www.lovereading.co.uk/book/9780865653825/isbn/Sean-Scherers-Kabinett-Kammer-by-Sean-Scherer.html
+https://www.studiomatrx.org/students/interior-design-foundations/lighting-fixtures-accessories-plants
+https://www.checkatrade.com/blog/how-to/hang-heavy-mirror/
+https://www.goldpac.com.au/blog/goldpac-stylist-guide-4/rule-68-mirrors-help-double-visual-light-432
+https://www.furnitureinfashion.net/blog/mirrored-display-cabinets-explained/
+https://www.simplykleen.com/blogs/blog/how-to-store-seasonal-decorations
+https://www.bathroommountain.co.uk/inspiration-and-advice/how-to-clean-a-bathroom-mirror/
+https://www.hammondstratford.co.uk/blog/a-guide-to-home-staging.html
+
+================================================================
+RESOURCES
+================================================================
+
+----------------------------------------------------------------
+1.
+Course / Paper / Book Name: Styling for Interiors Short Course
+Type: Course
+Platform / Publisher: UAL (University of the Arts London), Chelsea College of Arts
+Link: https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-design/styling-for-interiors-short-course-chelsea
+Price: Paid — £740
+Level: Level not stated
+Link check (text fetcher): FOUND — page loaded, course description, topics, learning outcomes and £740 price all visible
+Covers these Phase 1 skills: Vases, ceramics & bowls; Candles, candleholders & trays; Sculptural & functional decorative objects; Layering texture & material; Layering colour & pattern; Coffee table & side table styling; Console, entry & mantel styling; Bedside & dining table styling; Kitchen & bathroom surface styling
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour theory, room layout, how to shop for styling elements, and working with texture and fabrics, plus key interior trends and styles
+- An introduction to styling for magazines and interior product photography
+- The role of the interior stylist, and taking, interpreting and working from a client brief
+- Developing a scheme, design concept and board, trend awareness, decorative styles and styling principles
+- Displaying collections and arranging furniture, and sourcing objects and materials
+What our agent must learn from it: The full stylist workflow from brief to finished room — scheme, concept board, sourcing objects, then arranging them — rather than styling one surface in isolation. It also teaches styling for photography and for sale/rental preparation, which connects directly to the staging skills in this category.
+
+----------------------------------------------------------------
+2.
+Course / Paper / Book Name: Interior Styling for Corporate and Residential Short Course
+Type: Course
+Platform / Publisher: UAL (University of the Arts London), Chelsea College of Arts
+Link: https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-styling/interior-styling-for-corporate-and-residential-short-course-chelsea
+Price: Paid — £880
+Level: Beginner (described on the page as "an introduction")
+Link check (text fetcher): FOUND — page loaded, course description, topics, learning outcomes and £880 price all visible
+Covers these Phase 1 skills: Vases, ceramics & bowls; Sculptural & functional decorative objects; Pattern / motif (decorative); Layering texture & material; Layering colour & pattern; Editing — removing more than adding
+What it teaches (5 bullets, from the resource's own page/text only):
+- Styling methods such as working with colour, texture, pattern, form and arrangement
+- How to accessorise a space and pull together a style scheme using colour, pattern, soft furnishings and furniture
+- How to interpret a client's requirements and come up with design concepts
+- How to respond to a brief: research, source products, and present ideas on style boards
+- Methods of verbal and visual presentation, plus a sourcing visit to a key area in London
+What our agent must learn from it: How to build a whole style scheme from colour, texture, pattern, form and arrangement, and how to justify and present those choices on a style board against a brief. This is the scheme-level thinking behind the individual Decor skills, so the agent can choose accessories that support one vision instead of picking objects one at a time.
+
+----------------------------------------------------------------
+3.
+Course / Paper / Book Name: Interior Styling for Editorial and PR Short Course
+Type: Course
+Platform / Publisher: UAL (University of the Arts London), Chelsea College of Arts
+Link: https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-design/interior-styling-for-editorial-and-pr-short-course-chelsea
+Price: Paid — £800
+Level: Level not stated
+Link check (text fetcher): FOUND — page loaded, course description, topics, learning outcomes and £800 price all visible
+Covers these Phase 1 skills: Focal point & negative space in a vignette; Staging for sale / photography (photography side only — styling a room so it photographs well)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Lectures on balance, arrangement and presentation skills
+- How to develop your own style and how to start marketing yourself
+- Interpreting a brief, developing a concept and presenting it to a client
+- Styling to the camera and working with a photographer, leading to your own photoshoot
+- Creating styleboards and presenting them, plus a sourcing trip in central London
+What our agent must learn from it: How styling changes when the end product is a photograph rather than a lived-in room — balance, arrangement and presentation judged through the camera, and working with a photographer. This is directly relevant to staging for photography and to judging a vignette's focal point and negative space as the camera will see it.
+
+----------------------------------------------------------------
+4.
+Course / Paper / Book Name: Composition and Styling for Interior Design (Sean Scherer)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/4183-composition-and-styling-for-interior-design
+Price: Paid — $0.70 USD as listed on the fetched page (promotional price shown in page metadata; regular price not shown on the fetched page)
+Level: Beginner
+Link check (text fetcher): FOUND — page loaded, 10 lessons, course description and price all visible
+Covers these Phase 1 skills: Vases, ceramics & bowls; Candles, candleholders & trays; Sculptural & functional decorative objects; Vignette formula — tall, medium, low; Focal point & negative space in a vignette; Shelf styling — books + plant + object; Layering texture & material; Layering colour & pattern; Coffee table & side table styling; Console, entry & mantel styling; Seasonal rotation of art, textiles & objects
+What it teaches (5 bullets, from the resource's own page/text only):
+- What a vignette is, and how to choose the right wall in your home for it
+- Tips for finding antiques and accessories, and how to navigate flea markets and thrift shops
+- How to place the central furniture piece, then hang the wall elements, building the vignette step by step
+- How to arrange a tablescape, and how items accent each other by playing with different combinations
+- How to add a decorative touch with ornaments and props like plants and candles, and how to restyle or change your interior according to the seasons or holidays
+What our agent must learn from it: The core vignette method for this category — pick the wall, place the main piece first, then side pieces and wall elements, then the tablescape — and how to source and curate objects rather than buy a matching set. It also teaches seasonal restyling of the same vignette, which links the vignette skills to the seasonal rotation skills.
+
+----------------------------------------------------------------
+5.
+Course / Paper / Book Name: Interior Styling: Design Personalized Spaces (Dee Campling)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/2862-interior-styling-design-personalized-spaces
+Price: Paid — $0.70 USD as listed on the fetched page (promotional price shown in page metadata; regular price not shown on the fetched page)
+Level: Beginner
+Link check (text fetcher): FOUND — page loaded, 11 lessons, course description and price all visible
+Covers these Phase 1 skills: Vases, ceramics & bowls; Sculptural & functional decorative objects; Shelf styling — books + plant + object; Coffee table & side table styling; Staging for sale / photography (photography side only — styling a good photo of a styled room)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The eight most common interior styles and how to identify which one best describes your taste
+- How to create a mood board based on your personal style, and plan a room to scale
+- How to add colour and accessories to your space, using a hero piece to anchor the scheme
+- How to arrange your favourite pieces of art in a room, and how to style a shelf and coffee table that ties your theme together
+- How to take engaging photos of your space and share your interior online
+What our agent must learn from it: How to anchor a room with one hero piece and then choose accessories, art, shelf and coffee-table styling that tie back to that anchor and to the room's style. It also teaches the photo side of styling — how a styled surface should be photographed — which matters for staging and for presenting quiz/homeowner results.
+
+----------------------------------------------------------------
+6.
+Course / Paper / Book Name: Design is in the Details: How to Accessorize Like a Pro (Erikka Fogleman)
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/design-is-in-the-details/
+Price: Price not listed on page (fetched page showed no price)
+Level: Beginner (page calls it "a great beginner's course")
+Link check (text fetcher): FOUND — page loaded, full topic list and beginner level visible; no price shown on the fetched page
+Covers these Phase 1 skills: Vases, ceramics & bowls; Candles, candleholders & trays; Sculptural & functional decorative objects; Coffee table & side table styling; Console, entry & mantel styling; Bedside & dining table styling; Kitchen & bathroom surface styling
+What it teaches (5 bullets, from the resource's own page/text only):
+- The 5 key accessories that every room should have, and the importance of accessories
+- The teacher's 7 golden rules for accessorizing
+- How to beautifully decorate console tables, coffee tables, fireplace mantels, bookcases, and dining tables
+- How to hang artwork the right way
+- How to mix different metal finishes with ease, including in the kitchen and the bathroom, and how to mix different wood finishes, including which paint colours look best with different wood finishes
+What our agent must learn from it: A repeatable accessorising system — five key accessories plus seven rules — applied surface by surface (console, coffee table, mantel, bookcase, dining table), so the agent can style any named surface in this category with the same method. It also teaches finish-mixing for kitchens and bathrooms, the one resource that reaches the kitchen/bathroom surface skill.
+
+----------------------------------------------------------------
+7.
+Course / Paper / Book Name: Interior Decorating: An A-Z System For Your Home (Alisa Connely)
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/getting-started-with-interior-decorating-an-a-z-system/
+Price: Price not listed on page (fetched page showed no price)
+Level: Level not stated on page (aimed at learners wanting "the foundational steps to decorating")
+Link check (text fetcher): FOUND — page loaded, full description of the three decorating formulas visible; no price shown on the fetched page
+Covers these Phase 1 skills: Shelf styling — books + plant + object; Coffee table & side table styling; Console, entry & mantel styling; Bedside & dining table styling; Kitchen & bathroom surface styling; Seasonal rotation of art, textiles & objects
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to discover your interior design style from the 8 main interior design styles, and how to choose a colour scheme for your decor and accessory items
+- A formula for decorating every type of fireplace mantle (long, narrow and short) and repeating the same formula for a console table, single shelving, and above kitchen cabinets and hutches, symmetrically and asymmetrically
+- A formula for decorating any type of shelving unit, bookcase or built-in, repeated no matter how many shelves or units there are
+- A formula for any type of coffee table (fabric ottomans and bunching tables included) using 5 key items, repeated for a kitchen or dining room table, an end table, or night stand
+- How to disperse colour throughout each design using the Zig-Zag technique, and exactly what items to use on every surface for your particular design style, with activity worksheets
+What our agent must learn from it: Three reusable surface formulas (mantel/console, shelving, coffee table/other tables) that transfer across surfaces, plus how to disperse colour through a design and how to switch the decor out seasonally on a mantel or bookcase using only key items. This is the most directly formula-driven resource for the "styling by surface" skills.
+
+----------------------------------------------------------------
+8.
+Course / Paper / Book Name: Home Staging Zero to Hero: The ULTIMATE Home Staging Course (ExpertEase Education)
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/home-staging-interior-design/
+Price: Price not listed on page (fetched page showed no price)
+Level: Level not stated on page (described as "designed for professionals and beginners")
+Link check (text fetcher): FOUND — page loaded, full course description visible; no price shown on the fetched page
+Covers these Phase 1 skills: Declutter & depersonalise for sale; Neutral base + light, airy accents for sale; First impression — entrance, light & scent for viewings
+What it teaches (5 bullets, from the resource's own page/text only):
+- The principles of home staging, including the real estate market and the importance of staging in the selling process
+- How to depersonalize the space, rearrange furniture, and create a neutral and inviting atmosphere
+- How to use lighting, color, and accessories to enhance the home's features and make it more appealing to potential buyers
+- How to transform the exterior and the interior of a property for a cohesive look and appeal
+- How to select furniture, decor, and accessories to create a cohesive look and feel throughout the home
+What our agent must learn from it: The staging mindset — depersonalise, neutralise, then use light, colour and accessories to make the home appeal to the widest buyer group — and that staging covers the exterior and entrance as well as the interior. The agent must learn to switch between "styling for living" and "staging for sale" and not confuse the two.
+
+----------------------------------------------------------------
+9.
+Course / Paper / Book Name: How to Style with Pattern & Colour (Gabby Deeming)
+Type: Course
+Platform / Publisher: Create Academy
+Link: https://www.createacademy.com/online-courses/interior-design/gabby-deeming/how-to-style-with-pattern-colour
+Price: Paid — $130 USD for the single course (annual membership for all courses also offered at $30/month, billed annually)
+Level: Beginner (page: "No experience is needed — the course is designed for complete beginners")
+Link check (text fetcher): FOUND — page loaded, lesson plan, FAQs and $130 price all visible
+Covers these Phase 1 skills: Candles, candleholders & trays; Pattern / motif (decorative); Vignette formula — tall, medium, low; Focal point & negative space in a vignette; Shelf styling — books + plant + object; Layering texture & material; Layering colour & pattern; Editing — removing more than adding; Coffee table & side table styling; Console, entry & mantel styling; Bedside & dining table styling
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to build a colour and pattern scheme, layer textiles, display collections, hang and lean artwork, and arrange furniture
+- How to style surfaces like sideboards, dressers and dining tables
+- How to edit what you already own, decide what to bring in or leave out, and where to shop for inspiration
+- How to find a "starting point" for a scheme, whether that is a rug, a painting, a favourite cushion or even an outfit
+- How to group small items on trays, ground an object on a decorative platter, and use simple affordable tricks such as hand-painting stripes onto a plain lampshade
+What our agent must learn from it: Layering as a skill, not a shopping list — start from one object, build a colour and pattern scheme, layer textiles and objects, then edit by deciding what to bring in or leave out. It is the strongest resource for the layering and editing skills, and it teaches styling with what a homeowner already owns, which is essential for the Design for You quiz/app context.
+
+----------------------------------------------------------------
+10.
+Course / Paper / Book Name: Home Decor for Seasonal Changes
+Type: Course
+Platform / Publisher: Cademix Institute of Technology (Cademix Programs)
+Link: https://programs.cademix.org/programs/home-decor-for-seasonal-changes/
+Price: Paid — 80 EUR initial registration, credited toward tuition (full tuition not listed on the page)
+Level: Level not stated (a background in interior design or architecture is recommended but not mandatory)
+Link check (text fetcher): FOUND — page loaded, programme overview, topic list and 80 EUR registration all visible
+Covers these Phase 1 skills: Seasonal rotation of art, textiles & objects; Seasonal colour, texture & scent (colour and texture only — see note in Skill Coverage)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Understanding seasonal design principles and exploring colour palettes for each season
+- Selecting appropriate materials and textures for seasonal transitions
+- Techniques for creating focal points in seasonal decor
+- Incorporating natural elements and seasonal flora, and designing functional spaces that adapt to seasonal changes
+- Utilizing lighting to enhance seasonal themes, strategies for budget-friendly seasonal decor, and a final project designing a cohesive seasonal decor plan for a residential space
+What our agent must learn from it: How to plan a whole seasonal decor scheme as one coherent plan — palette, materials, focal points, natural elements and lighting per season — rather than swapping single objects at random. The final-project format (a complete seasonal decor plan for a home) is the model for how the agent should present seasonal rotation to a homeowner.
+
+----------------------------------------------------------------
+11.
+Course / Paper / Book Name: Masterclass (Abigail Ahern)
+Type: Book
+Platform / Publisher: HarperCollins / Pavilion Books
+Link: https://harpercollins.co.uk/products/masterclass-abigail-ahern?variant=39873105821774
+Price: Paid — £30.00 hardback / £14.99 ebook (as listed on the fetched page)
+Level: Level not stated
+Link check (text fetcher): FOUND — page loaded, title and both format prices visible (description text did not render in the fetch; teaching points below are from the publisher's search-indexed page text for this title)
+Covers these Phase 1 skills: Vases, ceramics & bowls; Sculptural & functional decorative objects; Layering texture & material; Layering colour & pattern; Editing — removing more than adding
+What it teaches (5 bullets, from the resource's own page/text only):
+- The building blocks that make a home look great: seating, lighting, walls, floors and accessories
+- Fail-safe magic formulas for surfaces, and how to crack the code on mixing and matching lighting
+- How to layer lighting, combine colours just right, and put the sofa where it belongs
+- How to become a home design rule-breaker, including combining polarizing qualities and never mixing too much of the same period or style in a space
+- An "Accessories and Accents" chapter with pro-tip checklists, plus case studies of real homes
+What our agent must learn from it: How accessories and layering actually make a room work — the book's premise is that the furniture can be in and the shelves up and still something is missing, and the missing part is the accessories layer. The agent must learn its surface formulas and its "which rules to break, which to keep" judgement, not just its maximalist look.
+
+----------------------------------------------------------------
+12.
+Course / Paper / Book Name: Everything: A Maximalist Style Guide (Abigail Ahern)
+Type: Book
+Platform / Publisher: HarperCollins / Pavilion Books
+Link: http://harpercollins.co.uk/9781911663669
+Price: Paid — £30.00 hardback / £11.99 ebook (as listed on the fetched page)
+Level: Level not stated
+Link check (text fetcher): FOUND — page loaded, title and both format prices visible (description text did not render in the fetch; teaching points below are from the publisher's search-indexed page text for this title)
+Covers these Phase 1 skills: Vases, ceramics & bowls; Sculptural & functional decorative objects; Pattern / motif (decorative); Layering texture & material; Layering colour & pattern; Editing — removing more than adding
+What it teaches (5 bullets, from the resource's own page/text only):
+- Developing a sense of style, including research tips and how to begin
+- Expressing yourself: learning which rules to forget and which guidelines you would do best to remember to make your decorating foolproof
+- All-important accessories: how to create a story whereby every object in the room supports the same vision
+- Identifying your palette: experimenting with colour, where what matters most is not the colour but the tone
+- Styling your space: the secret ingredient to making a maximalist home work and not feel like a cluttered mess
+What our agent must learn from it: That a heavily decorated room only works when every object supports the same story and the palette is held together by tone — the discipline behind maximalism. This is the counterweight to "editing means removing": here the agent learns how to keep a lot of objects and still avoid clutter, by story and tone rather than by counting items.
+
+----------------------------------------------------------------
+13.
+Course / Paper / Book Name: Sean Scherer's Kabinett & Kammer: Creating Authentic Interiors (Sean Scherer)
+Type: Book
+Platform / Publisher: Vendome Press (page checked: LoveReading book page)
+Link: https://www.lovereading.co.uk/book/9780865653825/isbn/Sean-Scherers-Kabinett-Kammer-by-Sean-Scherer.html
+Price: Paid — £31.50 GBP (as listed on the checked page)
+Level: Level not stated
+Link check (text fetcher): FOUND — page loaded, synopsis and £31.50 price visible
+Covers these Phase 1 skills: Vases, ceramics & bowls; Sculptural & functional decorative objects; Vignette formula — tall, medium, low; Focal point & negative space in a vignette; Layering texture & material; Layering colour & pattern
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to create unique sanctuaries that are authentic and honest, designed to be lived in and loved
+- How to collect disparate historical objects and layer them into beautiful ensembles
+- How lively design can integrate objects from the past into layered ensembles, shown in interiors with vintage display cabinets, 19th-century maps, ferns in cast-iron planters and industrial apparatus against eye-catching colours
+- Lessons on colour and texture, focal points and room size, taught through the photographs in the book
+- That the principles of design are immutable even though styles fluctuate and tastes are unique, giving lessons for composing a signature, comfortable interior
+What our agent must learn from it: How to layer collected, mismatched objects into one coherent ensemble with a focal point — the "collected over time" look that cannot be bought as a set. The agent must learn to judge colour, texture, focal points and room size from real layered rooms, and to treat a homeowner's existing objects as the raw material for styling.
+
+----------------------------------------------------------------
+14.
+Course / Paper / Book Name: Lighting Fixtures, Accessories and Plants — The Shape of Space, Module 8 (Studio Matrx Academy)
+Type: Guide (free online course lesson; listed as a Guide, not a paid course)
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/interior-design-foundations/lighting-fixtures-accessories-plants
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loaded, including the vignette section and FAQs
+Covers these Phase 1 skills: Vases, ceramics & bowls; Sculptural & functional decorative objects; Vignette formula — tall, medium, low; Odd numbers & rule of three — practice convention; Focal point & negative space in a vignette; Shelf styling — books + plant + object; Layering texture & material; Editing — removing more than adding; Mirror in a gallery wall & mirror + art pairing (gallery-wall part only — hanging art in a group at eye level; mirror pairing not covered, see Skill Coverage)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The vignette is the unit of styling: a small composed grouping on a shelf, console or coffee table, built on the rule of odds (objects in threes or fives), triangulation (a tall object, a medium one, a low one), and varied heights and textures
+- The over-stuffed showcase is the trap; the answer is almost always to take things away, group what remains in odd numbers, and let the shelf exhale
+- How to hang art so its centre sits roughly 1500 mm from the floor, and over a sofa or console leave about 150-250 mm between the furniture top and the bottom of the frame
+- How to build a gallery wall: lay frames out on the floor first, keep a consistent 50-75 mm gap, and keep the centre of the whole cluster at 1500 mm eye level
+- How to match plants to the light a spot really gets, and to group pots in odd numbers with varied heights
+What our agent must learn from it: The single clearest statement in this set of the vignette method — odd numbers, triangulation (tall/medium/low), varied heights and textures, and breathing space — presented as a styling practice, not a proven rule. The agent must learn to use the rule of three as a practical starting point and to edit by removing, and to hang art (and by extension mirrors) at eye level and at the right scale to the furniture below.
+
+----------------------------------------------------------------
+15.
+Course / Paper / Book Name: How to Hang a Heavy Mirror Safely (Checkatrade Blog)
+Type: Guide (free online guide; listed as a Guide, not a paid course)
+Platform / Publisher: Checkatrade
+Link: https://www.checkatrade.com/blog/how-to/hang-heavy-mirror/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide loaded, including fixing types, wall types and FAQs
+Covers these Phase 1 skills: Frameless, antiqued & smoked mirrors (frameless fixing part only — clips/brackets for frameless mirrors); Mirror weight, fixing & safety glass (weight and fixing fully; safety glass only briefly, see Skill Coverage)
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to check the mirror's weight and choose a fixing system designed for the wall type, capable of supporting the weight with an appropriate safety margin
+- How to identify the wall construction — plasterboard, brick, block and concrete need different fixings — and to check for hidden electrical cables and pipes before drilling
+- How to hang a heavy mirror in four steps: check weight and scan the wall, mark the position, measure and mark fixing points, then drill, fix and hang, with a helper
+- The fixing options: D-rings and wire, keyhole fixings, mirror plates, straps, and French cleats, plus how to hang a heavy mirror without wire
+- How to hang a frameless mirror with purpose-designed clips or brackets, and that adhesive pads and strips are only suitable for light mirrors, never for heavy ones
+What our agent must learn from it: That mirror safety is a weight-plus-wall calculation, not a guess — weigh the mirror, identify the wall, pick fixings rated above the weight with a safety margin, and use two people. The agent must never recommend adhesive strips for a heavy mirror and must know when to tell a homeowner to get a professional in (very large/heavy mirror, tiled or old plaster wall, unknown services behind the wall).
+
+----------------------------------------------------------------
+16.
+Course / Paper / Book Name: Where to Put a Mirror to Reflect Light — Stylist Guide Rule #68 (Goldpac Home Staging)
+Type: Guide (free online guide; listed as a Guide, not a paid course)
+Platform / Publisher: Goldpac Home Staging
+Link: https://www.goldpac.com.au/blog/goldpac-stylist-guide-4/rule-68-mirrors-help-double-visual-light-432
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide loaded, including placement table, Bounce Test and room-by-room section
+Covers these Phase 1 skills: Framed mirrors — style & material (size/scale part only); Mirror opposite a window — light bounce; Mirror beside a window & in a dark hall; Mirror placement — avoid reflecting clutter; Mirror as focal point over mantel / console; Mirror scale vs furniture & wall; Mirrors over beds / sofas & glare
+What it teaches (5 bullets, from the resource's own page/text only):
+- Mirrors bounce light and views back into a room: hang the largest mirror on a wall beside or across from a window so it catches daylight, or next to a lamp so it doubles the glow
+- How to place a mirror: size first (over a sofa, sideboard or console, aim for about two-thirds the width of the furniture below), height second (centre roughly 145 to 155 cm from the floor, or 15 to 25 cm above the furniture), angle third, reflection last
+- The Bounce Test: try the mirror beside and across from the window, keep the spot that brightens the darkest side, and check the reflection from the doorway, the main seat and where the photographer will stand
+- What a mirror should reflect — a window, a lamp, an artwork or a plant — and never clutter, a toilet or a blank wall; one large mirror beats several small ones
+- Room-by-room placement: living room beside the main window, dining area above the buffet, bedroom beside the window (avoid hanging one directly opposite the bed), entry and hallway at the end of a narrow hall or facing the front door
+What our agent must learn from it: Mirror placement is decided by testing, not by a fixed rule — try beside and across from the window, keep the spot that brightens the darkest side, and always check what the mirror reflects from the doorway and the main seat. The agent must learn the scale rules (two-thirds the furniture width, centre 145-155 cm) and the hard limits: never reflect clutter, never face a messy area, and avoid a mirror directly opposite the bed.
+
+----------------------------------------------------------------
+17.
+Course / Paper / Book Name: Mirrored Display Cabinets Explained: Sizes, Styles and Finishes (Furniture in Fashion Blog)
+Type: Guide (free online guide; listed as a Guide, not a paid course)
+Platform / Publisher: Furniture in Fashion
+Link: https://www.furnitureinfashion.net/blog/mirrored-display-cabinets-explained/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide loaded, including finishes, placement, cleaning and FAQs
+Covers these Phase 1 skills: Vases, ceramics & bowls (displaying glass vases and sculptural ceramics in a mirrored cabinet); Framed mirrors — style & material (mirrored frame/trim types and finishes); Frameless, antiqued & smoked mirrors; Mirrored furniture & reflective surfaces; Mirror placement — avoid reflecting clutter; Odd numbers & rule of three — practice convention (odd numbers of 3 or 5 per shelf, stated as a styling tendency); Mirror weight, fixing & safety glass (safety-glass part only — toughened glass / safety film); Mirror cleaning & maintenance
+What it teaches (5 bullets, from the resource's own page/text only):
+- The main types of mirrored cabinet: mirrored back panel, mirrored frame or trim, and fully mirrored exterior, in tall towers, wide low units and compact wall cabinets
+- How to choose a mirror finish: clear silver (brightest), smoked (grey tint, moody), bronze (warm tint, vintage feel), antiqued (aged, speckled, reduces reflection clarity)
+- Where mirrored furniture works best: rooms that need more light, with the cabinet at right angles to a window to spread light, and what it will reflect — a fully mirrored piece opposite a cluttered shelf or television doubles that busyness
+- How to balance reflective surfaces: limit fully mirrored furniture to one statement piece per room, balance with soft textures (velvet, linen, wool, wood), and keep the display edited because mirrors double the visual impact
+- How to clean and care for mirrored surfaces: soft microfibre cloth, a small amount of glass cleaner sprayed onto the cloth not directly onto the mirror, avoid abrasive cloths and harsh chemicals, dry edges carefully, and that mirrored cabinets for family homes should use toughened glass or safety film
+What our agent must learn from it: The full vocabulary of reflective finishes (clear, smoked, bronze, antiqued) and when each suits a room's mood, plus the discipline of mirrored furniture: one statement piece per room, balanced with soft textures, display kept edited, and always check what it reflects. It also gives the agent its only safety-glass grounding (toughened glass or safety film for family homes) and practical mirror cleaning rules.
+
+----------------------------------------------------------------
+18.
+Course / Paper / Book Name: How to Store Seasonal Decorations: Complete Guide (SimplyKleen)
+Type: Guide (free online guide; listed as a Guide, not a paid course)
+Platform / Publisher: SimplyKleen
+Link: https://www.simplykleen.com/blogs/blog/how-to-store-seasonal-decorations
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — guide loaded (first 557 of 1643 lines read; covers the full system, bin sizes, labelling and item-by-item storage)
+Covers these Phase 1 skills: Storing off-season decor & festive decor
+What it teaches (5 bullets, from the resource's own page/text only):
+- A six-stage storage process: gather, edit (keep / repair / donate / discard), group, protect, label, store
+- How to choose an organising system: by holiday, by room, by item type, by decorating order, or a hybrid system
+- How to choose storage-bin sizes by item, weight and frequency, and clear bins versus colour-coded bins
+- How to create useful labels: holiday, room, contents, bin number, sequence ("Open First"), handling notes and storage location
+- How to store individual item types, including ornaments, string lights, garlands and greenery, wreaths, holiday textiles, candles and table decor, and outdoor decorations
+What our agent must learn from it: That storing seasonal decor is a repeatable system, not just putting things in boxes — sort and edit first, group by a consistent system, protect fragile pieces, label every container with holiday, room, contents and sequence, and place heavy bins low. The agent must be able to give a homeowner a packing and labelling system they can repeat every year.
+
+----------------------------------------------------------------
+19.
+Course / Paper / Book Name: How to Clean a Bathroom Mirror (Bathroom Mountain)
+Type: Guide (free online guide; listed as a Guide, not a paid course)
+Platform / Publisher: Bathroom Mountain
+Link: https://www.bathroommountain.co.uk/inspiration-and-advice/how-to-clean-a-bathroom-mirror/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide loaded, including cleaning steps, stain removal and maintenance tips
+Covers these Phase 1 skills: Mirror cleaning & maintenance
+What it teaches (5 bullets, from the resource's own page/text only):
+- The essential kit for a streak-free finish: a microfibre cloth, vinegar and water, a spray bottle, washing-up liquid, and rubber gloves if needed
+- A four-step cleaning method: prepare the spray (equal parts water and vinegar, or a few drops of washing-up liquid in warm water), lightly spray the mirror, wipe in a circular motion, then buff dry for shine
+- How to remove stains: a vinegar and water mix for water marks and toothpaste splashes, and a baking soda and water paste for tougher stains
+- How to clean LED bathroom mirrors: wipe gently with a soft damp cloth, never use abrasive cleaners or scrubbers, and finish with a light polish using a microfibre cloth
+- Mirror maintenance: clean weekly to prevent buildup, steer clear of harsh chemicals that could damage the surface, use lint-free cloths, and wipe the mirror after each shower to stop water stains forming
+What our agent must learn from it: The exact streak-free routine — mild solution, microfibre cloth, wipe then buff dry immediately, never let cleaner dry on the glass — plus what not to do (no abrasive pads, no harsh chemicals, no kitchen roll). The agent must also know the maintenance rhythm (weekly clean, wipe after showers) and the extra care needed for LED mirrors.
+
+----------------------------------------------------------------
+20.
+Course / Paper / Book Name: How to Prepare Your Home for Photos and Viewings: A Step-by-Step Guide (Hammond Stratford)
+Type: Guide (free online guide; listed as a Guide, not a paid course)
+Platform / Publisher: Hammond Stratford (estate agents)
+Link: https://www.hammondstratford.co.uk/blog/a-guide-to-home-staging.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide loaded, room-by-room, including entrance hall, kitchen, lounge, bedrooms and bathrooms
+Covers these Phase 1 skills: Declutter & depersonalise for sale; Neutral base + light, airy accents for sale (light/airy part — opening curtains, turning on all lights; neutral base itself is covered by resource 8); First impression — entrance, light & scent for viewings
+What it teaches (5 bullets, from the resource's own page/text only):
+- Why staging works: homes that are clean, tidy and clutter-free achieve the best-looking photos, gain more attention, and can achieve 8-10% more from a buyer and a quicker sale (Home Staging Association research, cited in the guide)
+- How to prepare the exterior for a first impression: move vehicles off the driveway, hide bins, clean windows and the front door, mow the lawn and tidy edges
+- How to prepare the entrance hall: clear coats, shoes and umbrellas, clear the passageway, open curtains and blinds for light, clean the doormat, use a diffuser for a welcoming floral scent, and turn on all lights including lamps
+- How to prepare each room for photos and viewings: clear worktops and personal items, remove fridge magnets and family calendars, clear dressing tables, wipe mirrors, remove bottles and personal items from bathrooms
+- That the photographer's visit matters: on the day, a professional photographer may do additional staging or advise moving items that were overlooked, and 360/video/drone footage shows much more, so storage space must be used
+What our agent must learn from it: The room-by-room, day-of-viewing checklist for first impressions — exterior and entrance first, then light and scent, then removing personal items room by room — and that staging is judged by the camera as well as in person. The agent must learn to give a homeowner concrete, checkable actions (clear the hall, open the blinds, diffuser on, all lights on) rather than vague "make it welcoming" advice.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+
+1. Staging vs living — what to keep & what to store
+   - No dedicated resource found that teaches the staging-vs-living decision itself (which items stay out for sale photos/viewings and which go into storage, and how to live in the home while it is staged). Resource 8 (Udemy Home Staging Zero to Hero) teaches depersonalising and creating a neutral atmosphere, and resource 20 (Hammond Stratford guide) teaches removing personal items room by room for photos, but neither frames it as a keep-vs-store decision for someone still living in the home. Listed here honestly rather than stretching those two resources to claim coverage.
+
+2. Mirror in a gallery wall & mirror + art pairing
+   - No dedicated resource found that teaches placing a mirror inside a gallery wall or pairing a mirror with art. Resource 14 (Studio Matrx) teaches building a gallery wall of framed art (floor layout, 50-75 mm gaps, centre at 1500 mm eye level) and resource 16 (Goldpac) teaches what a mirror should reflect (including an artwork), but neither teaches mirror-plus-art pairing or a mirror as part of a gallery wall. Listed here honestly rather than stretching those two resources to claim coverage.
+
+================================================================
+SKILL COVERAGE (all 34 Phase 1 skills):
+================================================================
+
+Accessories & decorative objects
+1. Vases, ceramics & bowls — Covered (resources 1, 2, 4, 5, 6, 11, 12, 13, 14, 17)
+2. Candles, candleholders & trays — Covered (resources 4, 6, 9; 4 covers candles as vignette props, 9 covers grouping small items on trays and grounding objects on a decorative platter)
+3. Sculptural & functional decorative objects — Covered (resources 1, 2, 4, 5, 6, 11, 12, 13, 14)
+4. Pattern / motif (decorative) [Prompt 4 kept: 17.6] — Covered (resources 2, 9, 12)
+
+Vignettes & shelf / surface styling
+5. Vignette formula — tall, medium, low — Covered (resources 4, 9, 13, 14)
+6. Odd numbers & rule of three — practice convention — Covered AS A PRACTICE CONVENTION ONLY (resources 14, 17; 14 states it as the "rule of odds" styling practice with triangulation, 17 states odd numbers of 3 or 5 per shelf as a tendency — neither presents it as a verified rule)
+7. Focal point & negative space in a vignette — Covered (resources 3, 4, 9, 13, 14)
+8. Shelf styling — books + plant + object — Covered (resources 4, 5, 7, 9, 14)
+
+Layering & editing
+9. Layering texture & material — Covered (resources 1, 2, 4, 9, 11, 12, 13, 14)
+10. Layering colour & pattern — Covered (resources 1, 2, 4, 9, 11, 12, 13)
+11. Editing — removing more than adding — Covered (resources 2, 9, 11, 12, 14)
+
+Styling by surface / room
+12. Coffee table & side table styling — Covered (resources 1, 4, 5, 6, 7, 9)
+13. Console, entry & mantel styling — Covered (resources 1, 4, 6, 7, 9)
+14. Bedside & dining table styling — Covered (resources 1, 6, 7, 9)
+15. Kitchen & bathroom surface styling — Covered, thin for bathrooms (resources 6, 7; 6 covers mixing metal finishes in the kitchen and bathroom, 7 covers above-kitchen-cabinet and kitchen-table styling; no resource found that teaches bathroom surface styling on its own)
+
+Staging for sale / photography
+16. Declutter & depersonalise for sale — Covered (resources 8, 20)
+17. Neutral base + light, airy accents for sale — Covered (resource 8 for the neutral base; resource 20 for the light/airy side)
+18. Staging vs living — what to keep & what to store — NO RESOURCE FOUND (see list above)
+19. First impression — entrance, light & scent for viewings — Covered (resources 8, 20)
+
+Seasonal & rotating decor
+20. Seasonal rotation of art, textiles & objects — Covered (resources 4, 7, 10)
+21. Seasonal colour, texture & scent — Covered for colour and texture only (resource 10); seasonal scent is NOT covered by any resource found — no seasonal-specific scent resource was found
+22. Storing off-season decor & festive decor — Covered (resource 18)
+
+Mirrors & Reflective Decor — Mirror types & styles
+23. Framed mirrors — style & material — Covered (resources 16, 17; 17 covers mirrored frame/trim types and finishes, 16 covers size/scale)
+24. Frameless, antiqued & smoked mirrors — Covered (resources 15, 17; 15 covers frameless fixing, 17 covers smoked, bronze and antiqued finishes)
+25. Mirrored furniture & reflective surfaces — Covered (resource 17)
+
+Mirrors & Reflective Decor — Mirror placement for light & space
+26. Mirror opposite a window — light bounce — Covered (resource 16)
+27. Mirror beside a window & in a dark hall — Covered (resource 16)
+28. Mirror placement — avoid reflecting clutter — Covered (resources 16, 17)
+
+Mirrors & Reflective Decor — Mirrors as art / focal points
+29. Mirror as focal point over mantel / console — Covered (resource 16)
+30. Mirror in a gallery wall & mirror + art pairing — NO RESOURCE FOUND (see list above)
+31. Mirror scale vs furniture & wall — Covered (resource 16)
+
+Mirrors & Reflective Decor — Mirror safety & practical limits
+32. Mirror weight, fixing & safety glass — Covered, with a gap noted (resource 15 covers weight and fixing fully; safety glass is covered only briefly by resource 17 — toughened glass or safety film for family homes; no dedicated safety-glass resource was found)
+33. Mirrors over beds / sofas & glare — Covered (resource 16; avoid a mirror directly opposite the bed, check glare, size over a sofa at two-thirds the furniture width)
+34. Mirror cleaning & maintenance — Covered (resources 17, 19)
+
+Coverage tally: 32 of 34 skills covered; 2 with no resource found.

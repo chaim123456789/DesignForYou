@@ -1,0 +1,443 @@
+PHASE 2 — BATCH 1 — STYLES
+Category: 10. Styles
+Skills in this category: 42
+Resources found: 20
+Link check tally (text fetcher, 3 December 2026): FOUND 20 / NOT FOUND 0 / UNCONFIRMED 0
+Skills covered: 32 / Skills with no resource found: 10
+
+Notes — read first:
+- File 05 is DEAD and was NOT used as a source list. No resource below comes from File 05 (checked against the File 05 list on 3 December 2026). No Meta AI was used.
+- All 20 links were checked one at a time with the text fetcher on 3 December 2026. The fetcher was rate-limited at first (429); every link was then re-checked singly with pauses and all 20 returned.
+- Udemy does not show a price on the fetched course pages, so Udemy prices are recorded as "Price not listed on page" unless a course listing confirms Free. Udemy prices vary by sale and region — check live before use.
+- Domestika prices shown ($0.70 USD) are the sale price in the page metadata at the time of fetch; Domestika prices vary.
+- V&A Academy courses show past run dates on their pages (see each entry). Check for the next run before use in the app.
+- TRADE LABEL FLAG: Japandi, Coastal, Boho, Farmhouse, Shabby Chic and Retro are TRADE / POPULAR LABELS ONLY, not academic style categories. No resource found teaches them as academic styles, and none found explains the trade-label translation method. Courses that teach these looks are listed under the relevant resources marked "(look only — TRADE / POPULAR LABEL, not academic teaching)". The agent must translate a trade word into features (colour, texture, pattern, material) and must never present a trade style as a verified academic category.
+- Transitional style has no single verified academic definition (Phase 1). Resources below teach it as a blend of traditional and contemporary; keep it as a blend, not a fixed canon.
+
+LINKS TO CHECK LIVE:
+https://www.udemy.com/course/mastering-interior-design-styles-r/
+https://www.udemy.com/course/interior-design-styles-colors-and-finish-materials/
+https://www.udemy.com/course/learn-how-to-work-with-interior-design-styles-like-a-pro/
+https://www.udemy.com/course/interior-styles/
+https://www.udemy.com/course/5-popular-interior-styles/
+https://www.udemy.com/course/minimalist-vs-maximalist-interior-design/
+https://www.domestika.org/en/courses/2862-interior-styling-design-personalized-spaces
+https://www.domestika.org/en/courses/2488-eclectic-interior-design-combine-the-past-and-present?exp_set=1
+https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-design/styling-for-interiors-short-course-chelsea
+https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-styling/interior-styling-reworking-classic-styles-to-create-contemporary-interiors-short-course-csm
+https://www.vam.ac.uk/event/QB2dyg7PDK/o26008-mid-century-modern-design
+https://www.vam.ac.uk/event/Zlad40g1zz9/o25005-art-nouveau-to-deco-20th-century-europe
+https://www.vam.ac.uk/event/N5RpdPOvjv/o25034-later-stuart-to-georgian-a-time-of-change?srsltid=AfmBOoojtRWnAJyBLm35-uJwfb76MVrTh4bH0wsCZyiqeQSv8QapK5Ox
+https://www.vam.ac.uk/event/jGRw7oR6El/p26001-william-morris-designer-extraordinary-in-person
+https://www.coursera.org/learn/graphic-design-history
+https://biophilicdesign.umn.edu/sites/biophilic-net-positive.umn.edu/files/2022-05/Terrapin%20_%2014-Patterns-of-Biophilic-Design-Terrapin-2014p.pdf
+https://www.google.bs/books/edition/A_History_of_Interior_Design/lgPvEAAAQBAJ?sa=X&ved=2ahUKEwjwmvfmq5-YAxXLFlkFHTabBawQiqUDegQIERAI
+https://www.phaidon.com/en-int/products/defining-style-the-book-of-interior-design
+https://www.biblio.com/9781400050468
+https://www.reed.co.uk/courses/architecture-interior-design-training/545640
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Mastering Interior Design Styles
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/mastering-interior-design-styles-r/
+Price: Price not listed on page
+Level: Beginner to Advanced (page: "For all entry level to advanced Interior Designers")
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full syllabus visible, including every lecture listed below.
+Covers these Phase 1 skills: Classical style; Traditional style; Contemporary style; Modern style; Minimalist style; Mediterranean style; Industrial style; Rustic / Country style; Art Deco style; Art Nouveau style; Mid-Century Modern style; Transitional style; Zen style; Transitional mix as decor; Style mixing and confusable pairs (e.g. Scandinavian vs Minimalist, Modern vs Contemporary); Coastal (look only — TRADE LABEL, not academic teaching); Bohemian / Boho (look only — TRADE LABEL, not academic teaching); Shabby Chic — TRADE / POPULAR LABEL ONLY (look only, not academic teaching); Retro — LOOSE POPULAR LABEL ONLY (look only, not academic teaching)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The traits and features of styles from Bohemian to Rustic to Classical, plus interior design trends and how styles evolve over time
+- Modern and Mid-Century Modern together: colour palette, accessories and windows, and how the two styles relate to each other and differ
+- Contemporary and Minimalist together: proportions, patterns, designs and colours for each, with Minimalist as the "Less is More" philosophy
+- Traditional and Transitional together: Traditional as evergreen and timeless since the 18th century, Transitional as a blend of traditional and contemporary
+- Blending styles and ornamentation: which combinations of styles blend well, plus a quiz to help work out client requirements
+What our agent must learn from it: The defining features of the major named styles — line, material, colour, ornament and density — and how to tell Modern from Mid-Century Modern and Contemporary from Minimalist. It must also learn that Transitional is a blend, not a fixed canon, and that Coastal, Bohemian, Shabby Chic and Retro are taught here as popular looks only, never as verified academic styles.
+
+Course / Paper / Book Name: Interior Design Styles, Colors and Materials by Planner 5D
+Type: Course
+Platform / Publisher: Udemy (Planner 5D)
+Link: https://www.udemy.com/course/interior-design-styles-colors-and-finish-materials/
+Price: Free (confirmed in course listings; price not shown on the fetched page)
+Level: Beginner (page: for amateur and beginner designers; no equipment needed)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description visible.
+Covers these Phase 1 skills: Modern style; Minimalist style; Scandinavian style; Classical style; Industrial style; Eclectic style; Rustic / Country style; Style mixing and confusable pairs (e.g. Scandinavian vs Minimalist, Modern vs Contemporary)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The most common mistakes when applying an interior style, and tips for introducing more than one interior style in a space
+- Why it is important to choose colours and materials properly, and how colours can affect people's minds
+- What features to consider when choosing finish materials
+- Style-by-style walkthrough: Modern, Minimalist, Scandinavian, Classical and neoclassical, Country, Industrial and LOFT, Nautical, Eclectic
+- Methods of combining styles to put different styles together and create a harmonious interior design
+What our agent must learn from it: The common mistakes for each popular style and how to combine styles without losing harmony, plus how colour and material choices change how a style reads. This is the free entry-level anchor for the core modern styles.
+
+Course / Paper / Book Name: How to Work with Interior Design Styles Like a Pro
+Type: Course
+Platform / Publisher: Udemy (Erikka Fogleman)
+Link: https://www.udemy.com/course/learn-how-to-work-with-interior-design-styles-like-a-pro/
+Price: Price not listed on page
+Level: All levels (page: "appropriate for any level of interior design knowledge")
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description visible.
+Covers these Phase 1 skills: Style mixing and confusable pairs (e.g. Scandinavian vs Minimalist, Modern vs Contemporary); Mixing opposite decor styles — proportion; Traditional style; Contemporary style; Scandinavian style; Mediterranean style; French Provincial style; Zen style; Reading a style in five signals — NOTE: see "Style identification" note below; this course teaches identification generally, not the five-signal method itself.
+What it teaches (5 bullets, from the resource's own page/text only):
+- Defining furniture characteristics for each of 18 different popular interior design styles
+- Common materials, colour schemes and patterns for each style
+- Window and floor covering options, plus lighting, artwork and accessories appropriate to each style
+- A whole section on mixing styles well using a simple, formulaic approach, taught by lecture and by two real-life case studies
+- Style quizzes before each style section and repeated style-IQ practice, so learners can identify different interior design styles confidently
+What our agent must learn from it: How to break any style down into furniture, materials, colour, pattern, window and floor coverings, lighting and accessories — the feature vocabulary the quiz needs — and a formulaic way to mix styles, including opposite styles, with real case studies. NOTE on named styles: the fetched page confirms 18 styles but does not name them all; Traditional, Contemporary, Scandinavian, Mediterranean, French Provincial (Provence / French countryside) and Zen are named in the course's own lecture descriptions as indexed in search. Confirm the full 18-style list live before use in the app. The 70/30 proportion itself is not stated on the fetched page.
+
+Course / Paper / Book Name: Interior Styles (express course from Italy)
+Type: Course
+Platform / Publisher: Udemy (Italian E-Learning Fashion School — Daniele Esdra D'Aiuto and Stefania Ubiglia)
+Link: https://www.udemy.com/course/interior-styles/
+Price: Price not listed on Udemy page. NOTE: the school's own site lists the same express course at 190 EUR basic / 290 EUR standard.
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 3 December 2026; syllabus visible, but the fetched page displayed in Russian. The school's own site lists an English version of the same course.
+Covers these Phase 1 skills: Traditional style; Modern style; Minimalist style; Maximalist style; Scandinavian style; Industrial style; Mediterranean style; Rustic / Country style; Style mixing and confusable pairs (e.g. Scandinavian vs Minimalist, Modern vs Contemporary); Shabby Chic — TRADE / POPULAR LABEL ONLY (look only, as Country / Shabby Chic, not academic teaching)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Traditional and modern styles, and how to combine them, taught with residential examples and extensive photo material for visual identification
+- Minimalist, Modern, Scandinavian, Mediterranean and Traditional styles as separate lessons
+- Maximalist and Industrial styles, plus Rustic and Country / Shabby Chic
+- Popular sub-styles of the main styles, and which styles suit which interiors best
+- How styles should and should not be combined, and how to tell styles apart visually
+What our agent must learn from it: Visual identification of styles from photographs, which styles combine and which do not, and which style suits which kind of interior. The agent must treat the Country / Shabby Chic lesson as a popular look only, not as an academic style definition.
+
+Course / Paper / Book Name: 5 popular interior styles
+Type: Course
+Platform / Publisher: Udemy (Diskill school, with Anna Rocha)
+Link: https://www.udemy.com/course/5-popular-interior-styles/
+Price: Free (confirmed in course listings; price not shown on the fetched page)
+Level: Beginner (page: beginner-friendly, no prior experience required)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description visible.
+Covers these Phase 1 skills: Contemporary style; Scandinavian style; French Provincial style (taught as "French" — see note); Industrial style (taught as Loft); Style mixing and confusable pairs (e.g. Scandinavian vs Minimalist, Modern vs Contemporary); Japandi (look only — TRADE LABEL, not academic teaching)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Contemporary style: key characteristics including typical colour palettes, materials, textures, furniture and decor elements
+- French style: key characteristics including colour palettes, materials, textures, furniture and decor elements
+- Loft style: key characteristics including colour palettes, materials, textures, furniture and decor elements
+- Scandinavian style: simplicity and functionality, light colours and natural materials
+- Japandi style: the blend of Japanese and Scandinavian design principles, plus how to visually identify each style and combine elements from different styles harmoniously
+What our agent must learn from it: How to name and visually identify five current popular styles from their palettes, materials and furniture, and how to combine elements from them. NOTE: the course calls one style "French" without the words "French Provincial"; treat it as the French-country / French Provincial look, not as a verified academic definition. Japandi is taught here as a popular blend, not as an academic style.
+
+Course / Paper / Book Name: Minimalist vs. Maximalist Interior Design
+Type: Course
+Platform / Publisher: Udemy (Ana Marcu)
+Link: https://www.udemy.com/course/minimalist-vs-maximalist-interior-design/
+Price: Paid — price not listed on page
+Level: All levels (page: no prior knowledge or experience required)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description visible.
+Covers these Phase 1 skills: Minimalist style; Maximalist style; Maximalist layering vs clutter; Style mixing and confusable pairs (e.g. Scandinavian vs Minimalist, Modern vs Contemporary)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Why styles do not matter: how architectural styles have shifted between simplicity and complexity
+- How simplicity and complexity contribute to what we consider beautiful
+- How to curate objects so a space looks beautiful despite a high number of objects, using grouping, families and repetition
+- How the shape of objects influences complexity and how a space feels, and how to pick colours strategically for a simpler or more complex look
+- How the arrangement of objects creates simplicity or complexity, and how to place a room on a simplicity-to-complexity spectrum across eight categories (intensity, variety, shape, colour saturation, order, symmetry, focus point)
+What our agent must learn from it: That Minimalist and Maximalist are extremes of simplicity and complexity, not fixed style boxes; and the concrete tools that keep maximalist layering from reading as clutter — grouping, families, repetition, colour strategy and arrangement. This is the anchor resource for the maximalist layering skill.
+
+Course / Paper / Book Name: Interior Styling: Design Personalized Spaces
+Type: Course
+Platform / Publisher: Domestika (Dee Campling)
+Link: https://www.domestika.org/en/courses/2862-interior-styling-design-personalized-spaces
+Price: Paid — $0.70 USD listed (sale price in page metadata at time of fetch; Domestika prices vary)
+Level: Beginner (page FAQ: designed for beginners with no prior experience)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description and lesson list visible.
+Covers these Phase 1 skills: Reading a style in five signals — NOTE: this course teaches identification of the main 8 styles generally, NOT the five-signal method itself (see SKILLS WITH NO RESOURCE FOUND). Listed here only as general identification training.
+What it teaches (5 bullets, from the resource's own page/text only):
+- The eight most common interior styles and how to identify them, before deciding which one best describes your taste
+- Creating a mood board based on your personal style, using Pinterest, Roomstyler and PowerPoint
+- Planning a room to scale using Roomstyler, taking into account spacing and positioning
+- Adding a hero piece, colour and accessories, and styling a shelf or coffee table that ties a theme together
+- Including art in a scheme, incorporating a workspace into a living area, and photographing and sharing interiors online
+What our agent must learn from it: How to help a household name its own style from the eight most common ones and turn that into a mood board and a room plan. The page does not name the eight styles, so this resource teaches identification as a process, not the content of any one named style.
+
+Course / Paper / Book Name: Eclectic Interior Design: Combine the Past and Present
+Type: Course
+Platform / Publisher: Domestika (JOTAELE ARQUITECTURA — Jimena Londono and Laura Escobar)
+Link: https://www.domestika.org/en/courses/2488-eclectic-interior-design-combine-the-past-and-present?exp_set=1
+Price: Paid — $0.70 USD listed (sale price in page metadata at time of fetch; Domestika prices vary)
+Level: Intermediate (page FAQ: intermediate-level, for those with basic design or architecture knowledge)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description and lesson list visible.
+Covers these Phase 1 skills: Eclectic style; Eclectic unifying thread; Style mixing and confusable pairs (e.g. Scandinavian vs Minimalist, Modern vs Contemporary)
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to catalogue interior design styles according to their date, characteristics and a few iconic examples
+- What eclecticism is and how to approach it, including the moment of finding a one-of-a-kind item for a space
+- Application of styles to create eclectic spaces, combining items from various artistic and architectural time periods
+- Knowing the client, reading a space by its virtues and problem areas, and putting together a mood board to convey ideas and goals
+- Choosing furniture and decoration, including colourful items and unconventional shapes, and assembling the final result
+What our agent must learn from it: That eclectic mixing is deliberate, not random — styles are catalogued by date and characteristics, a unifying idea is carried through a mood board, and the final space is assembled from chosen pieces. This is the anchor resource for the eclectic skills.
+
+Course / Paper / Book Name: Styling for Interiors Short Course
+Type: Course
+Platform / Publisher: UAL (University of the Arts London, Chelsea College of Arts — Emma Morton-Turner)
+Link: https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-design/styling-for-interiors-short-course-chelsea
+Price: Paid — £740
+Level: Level not stated (page: anyone with an interest in interiors)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description visible.
+Covers these Phase 1 skills: Reading a style in five signals — NOTE: general styling training only, NOT the five-signal method itself (see SKILLS WITH NO RESOURCE FOUND). Listed here only as general identification/styling training.
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour theory, room layout, texture and fabrics, and key interior trends and styles
+- Decorative styles and styling principles, and developing a scheme from a client brief
+- Design concept and board, and the design process of a stylist
+- Displaying collections and arranging furniture, and sourcing objects and materials
+- Styling for magazines and interior product photography, and building a portfolio of work
+What our agent must learn from it: How a stylist works from a brief to a scheme — concept board, colour, texture, arrangement and sourcing — and how decorative styles are applied in practice rather than just named. This is professional styling method, not a catalogue of named historical styles.
+
+Course / Paper / Book Name: Interior Styling: Reworking Classic Styles to Create Contemporary Interiors Short Course
+Type: Course
+Platform / Publisher: UAL (University of the Arts London, Central Saint Martins — Debbie Flowerday per earlier listing; tutor shown on fetched page: Emma Morton-Turner)
+Link: https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-styling/interior-styling-reworking-classic-styles-to-create-contemporary-interiors-short-course-csm
+Price: Paid — £640
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 3 December 2026; page exists and description visible, BUT the fetched page shows a general Interior Styling syllabus, not the era list below. See note.
+Covers these Phase 1 skills: Classical style; Traditional style; Contemporary style; Reading a style in five signals — NOTE: general styling training only, NOT the five-signal method itself.
+What it teaches (5 bullets, from the resource's own page/text only):
+- How a stylist maximises the impact of a project by dressing interiors with pattern, colour, furnishings, texture, composition and arrangement
+- Lectures on styling methods and techniques: pattern, colour, texture, form and composition
+- How classic and historical styles inform contemporary practice, and how to keep informed of trends
+- Interpreting a brief, developing a concept, and presenting it as if to a client, including style boards
+- Developing a signature style, trend forecasting, and a photoshoot project
+What our agent must learn from it: How historical and classic styles are reworked into contemporary interiors, and how to present a style direction on boards to a client. NOTE — page-content discrepancy: an earlier search crawl of this same URL listed the topics as Art Deco, English Classic 18th Century, French 18th Century Rococo, English Country House, 20th Century Modern, Bohemian and Shaker. The page as fetched on 3 December 2026 does not show that era list. Do not use the era list in the app until it is confirmed live.
+
+Course / Paper / Book Name: Mid-Century Modern Design
+Type: Course
+Platform / Publisher: V&A Academy Online (Dr Elisabeth Darby)
+Link: https://www.vam.ac.uk/event/QB2dyg7PDK/o26008-mid-century-modern-design
+Price: Paid — £125.00
+Level: Level not stated (page: suitable for participants aged 18 and over)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description visible.
+Covers these Phase 1 skills: Mid-Century Modern style
+What it teaches (5 bullets, from the resource's own page/text only):
+- The new forms, materials and imagery of European and American design between c.1940 and 1965, with a particular focus on furniture, ceramics and glass
+- How design helped reconstruct economies and national identities after the Second World War, against the backdrop of Cold War politics
+- Key figures including Charles & Ray Eames, Gio Ponti, Hans Wegner, Robin & Lucienne Day, Timo Sarpaneva and Tapio Wirkkala
+- Companies that shaped the look, including Iittala, Arabia, Venini, Herman Miller and Knoll
+- How different countries (USA, Great Britain, France, Italy, Brazil, Scandinavia and Finland) responded to the challenges and opportunities of the post-war period
+What our agent must learn from it: What Mid-Century Modern actually is — post-war forms, materials and imagery from c.1940–1965, its key designers and makers, and its national variations — so the quiz can tell it apart from generic Modern and from Scandinavian style. NOTE: the dates shown on the page were 21 April–19 May 2026; check for the next run before use.
+
+Course / Paper / Book Name: Art Nouveau to Deco: 20th Century Europe
+Type: Course
+Platform / Publisher: V&A Academy Online (Dr Kathy McLauchlan)
+Link: https://www.vam.ac.uk/event/Zlad40g1zz9/o25005-art-nouveau-to-deco-20th-century-europe
+Price: Paid — £425.00
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description visible.
+Covers these Phase 1 skills: Art Nouveau style; Art Deco style
+What it teaches (5 bullets, from the resource's own page/text only):
+- European art from Art Nouveau to Deco, one of the most dynamic periods, and the contributions of individual artists and designers within it
+- How rapid industrialisation, colonial expansion, the First World War and the Russian Revolution shaped the period
+- Themes of taste, patronage and the art market, and how ideas of the past were subject to renewed critical examination
+- Simplicity, functionality and the use of new materials in architecture and design, and the Modernists' aim to reshape the world
+- More than 40 hours of study over 12 weeks using the V&A's collections, with lecture recordings, notes, copies of presentations and additional study materials
+What our agent must learn from it: Art Nouveau's flowing, nature-inspired curves and Art Deco's geometric glamour as two distinct movements with different historical causes, so the quiz never merges them into one "1920s style". NOTE: the dates shown on the page were 1 May–17 July 2025; check for the next run before use.
+
+Course / Paper / Book Name: Later Stuart To Georgian: A Time Of Change
+Type: Course
+Platform / Publisher: V&A Academy Online (Caroline Knight)
+Link: https://www.vam.ac.uk/event/N5RpdPOvjv/o25034-later-stuart-to-georgian-a-time-of-change?srsltid=AfmBOoojtRWnAJyBLm35-uJwfb76MVrTh4bH0wsCZyiqeQSv8QapK5Ox
+Price: Paid — £125.00
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description visible.
+Covers these Phase 1 skills: Georgian style
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Restoration of 1660 and the early 18th-century courts, the people and their portraits
+- Life in London and the country through houses, gardens and interiors after the Great Fire of 1666
+- Wren's churches and public buildings and how they transformed the architecture of London
+- The furnishings and luxury goods that filled palaces and country houses
+- The evolution of portraiture from Baroque display to the conversation piece
+What our agent must learn from it: Georgian style in its setting — Restoration and early 18th-century court life, proportioned houses and interiors, and the furnishings of palaces and country houses — so the quiz can place Georgian symmetry and restraint in its period instead of treating it as generic "classical". NOTE: the dates shown on the page were 25 September–23 October 2025; check for the next run before use.
+
+Course / Paper / Book Name: William Morris, Designer Extraordinary
+Type: Course
+Platform / Publisher: V&A Academy (Jo Banham) — one-day study day, in person at V&A South Kensington
+Link: https://www.vam.ac.uk/event/jGRw7oR6El/p26001-william-morris-designer-extraordinary-in-person
+Price: Paid — £100.00
+Level: Level not stated (page: suitable for participants aged 18 and over)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description visible.
+Covers these Phase 1 skills: Arts and Crafts style
+What it teaches (5 bullets, from the resource's own page/text only):
+- Morris's life and works: artist, artisan, businessman and poet, who could weave on a Jacquard loom, embroider, make screen prints and set type
+- His expertise in vegetable dyes and manuscript illumination, and the stories (Icelandic sagas, Greek myths, Arthurian legends) woven into his work alongside birds and strawberries
+- How his determination to revive the values and craftsmanship of the past created the Arts and Crafts Movement and shaped the taste of a generation
+- His role at the V&A as designer, decorator and Art Referee, and the museum's Morris collections
+- His legacy as an international design movement still alive today
+What our agent must learn from it: That Arts and Crafts means honest craftsmanship and natural materials as a deliberate reaction against factory-made goods, with Morris as its central figure — the "why" behind the style, not just its floral patterns. NOTE: the date shown was 4 June 2026, in person; the page links an online version of the same study day (separate booking, link not captured here — check live).
+
+Course / Paper / Book Name: Ideas from the History of Graphic Design
+Type: Course
+Platform / Publisher: Coursera — California Institute of the Arts (Louise Sandhaus, Lorraine Wild)
+Link: https://www.coursera.org/learn/graphic-design-history
+Price: Price not listed on page (page FAQ: a Certificate purchase is needed for materials, assignments and certificate; a free trial or a Full Course, No Certificate option may be available)
+Level: Beginner (page: Beginner level, no prior experience required)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description visible.
+Covers these Phase 1 skills: Bauhaus style; Postmodern style; Modern style (supporting — Modernism in America)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Four pivotal eras in the history of Western graphic design, from the Industrial Revolution through the mid-20th century
+- The Bauhaus (1919–1933): its work and teachings, and how design emerged as a recognised practice
+- Modernism in America through the eyes of four key mid-century designers
+- Graphic design radicalism of the late 1950s to early 1970s, and principles from the Bauhaus to Post-modernism
+- A professional vocabulary for analysing historical movements and defending design choices to clients and stakeholders
+What our agent must learn from it: The Bauhaus as a school and a set of principles (form follows function, no ornament for its own sake), and Postmodernism as the playful reaction against modernism — but note this course teaches design history through graphic design, not interiors, so its Postmodern and Bauhaus material must be translated into interior features (line, material, colour, ornament, density) before the quiz uses it.
+
+Course / Paper / Book Name: 14 Patterns of Biophilic Design
+Type: Paper
+Platform / Publisher: Terrapin Bright Green (William Browning, Catherine Ryan, Joseph Clancy, 2014) — free PDF hosted by University of Minnesota
+Link: https://biophilicdesign.umn.edu/sites/biophilic-net-positive.umn.edu/files/2022-05/Terrapin%20_%2014-Patterns-of-Biophilic-Design-Terrapin-2014p.pdf
+Price: Free (paper states: "available to the general public without fee or other access control"; personal or academic use only, no commercial use without written permission)
+Level: Level not stated — professional reference paper for interior designers, architects, landscape architects, urban designers and planners
+Link check (text fetcher): FOUND — full paper text fetched 3 December 2026; abstract, contents and all 14 patterns visible.
+Covers these Phase 1 skills: Biophilic style; Biophilic decor — plants, materials & light together; Biophilic vs just green colour
+What it teaches (5 bullets, from the resource's own page/text only):
+- Biophilia as humankind's innate biological connection with nature, and the evidence that it can reduce stress, enhance creativity and clarity of thought, improve well-being and expedite healing
+- Nature in the Space: visual and non-visual connection with nature, non-rhythmic sensory stimuli, thermal and airflow variability, presence of water, dynamic and diffuse light, connection with natural systems
+- Natural Analogues: biomorphic forms and patterns, material connection with nature, complexity and order
+- Nature of the Space: prospect, refuge, mystery and risk/peril as spatial experiences
+- For each pattern, the roots of the science behind it, then metrics, strategies and considerations for how to use it — moving from research on biophilic responses to design application
+What our agent must learn from it: The 14-pattern framework in three families, and the crucial distinction the paper makes between direct experience of nature (real plants, light, water, views) and indirect echoes (natural materials, organic forms, nature-like patterns). That distinction is what lets the quiz tell real biophilic design apart from merely green colour.
+
+Course / Paper / Book Name: A History of Interior Design (5th edition)
+Type: Book
+Platform / Publisher: Wiley (John Pile, Judith Gura, Drew Plunkett, 2024) — Google Books preview page
+Link: https://www.google.bs/books/edition/A_History_of_Interior_Design/lgPvEAAAQBAJ?sa=X&ved=2ahUKEwjwmvfmq5-YAxXLFlkFHTabBawQiqUDegQIERAI
+Price: Paid book — price not listed on the Google Books page
+Level: Level not stated (student / professional reference)
+Link check (text fetcher): FOUND — Google Books page fetched 3 December 2026; edition details, description and 190-page preview note visible.
+Covers these Phase 1 skills: Classical style; Art Deco style; Art Nouveau style; Modern style; Contemporary style (supporting broad historical coverage — see note)
+What it teaches (5 bullets, from the resource's own page/text only):
+- 6,000 years of domestic and public space, from cave dwellings and temple architecture, through Gothic cathedrals and Islamic palaces, to modern skyscrapers and 21st-century retail spaces
+- A broad range of styles and movements woven into one narrative, with over 700 images, more than 300 of them new or colour replacements
+- The contributions of women designers and architects, with additional coverage of furniture, product design and decoration
+- Diverse modern styles from around the world, in the fully updated fifth edition
+- A final chapter on the latest technology and current thinking on conservation and ethical sourcing
+What our agent must learn from it: The long history that sits behind the named styles — how Classical, Art Nouveau, Art Deco, Modern and Contemporary follow each other and borrow from each other — so the quiz can place a style in time instead of treating styles as timeless looks. NOTE: the preview page confirms broad style coverage but individual chapters were not verified from it; use it as supporting history, with the V&A and Udemy courses as the primary teaching sources for each named style.
+
+Course / Paper / Book Name: Defining Style: The Book of Interior Design
+Type: Book
+Platform / Publisher: Phaidon (Joan Barzilay Freund, introduction by Asad Syrkett)
+Link: https://www.phaidon.com/en-int/products/defining-style-the-book-of-interior-design
+Price: Paid — £49.95
+Level: Beginner (page: guides beginners and enthusiasts)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full description, price and format visible.
+Covers these Phase 1 skills: Contemporary style; Maximalist style; Mediterranean style; Organic Modern style (see note); Style identification (general — see note); Coastal (look only — TRADE LABEL, not academic teaching)
+What it teaches (5 bullets, from the resource's own page/text only):
+- 25 of the most recognisable design styles, each with introductory texts describing its key tenets, shown through 150 residential interiors from the world's leading designers
+- Styles named on the page include Coastal, Contemporary, Maximal, Mediterranean, Tailored and Textured
+- Learning to identify and understand each style like an expert, through real-world examples by today's best contemporary designers
+- An introduction by design editor Asad Syrkett exploring the meaning and recent history of interior style
+- A visual directory at the back of the book for seeing and making connections between different styles
+What our agent must learn from it: How to identify a style from a real room — introductory texts on each style's key tenets plus a visual directory that connects styles to each other. This is the best single source for Organic Modern and for the identification skill generally. NOTE on Organic Modern: the fetched book page names Coastal, Contemporary, Maximal, Mediterranean, Tailored and Textured; Organic Modern is named as one of the book's 25 styles in Phaidon's own announcement of the book. Confirm the full 25-style list live before use. NOTE on identification: the book teaches identification from real rooms, not the five-signal method itself (see SKILLS WITH NO RESOURCE FOUND).
+
+Course / Paper / Book Name: The Wabi-Sabi House: The Japanese Art of Imperfect Beauty
+Type: Book
+Platform / Publisher: Clarkson Potter Publishers (Robyn Griggs Lawrence, photographs by Joe Coca, 2004) — book details page via Biblio
+Link: https://www.biblio.com/9781400050468
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 3 December 2026; publisher description, full chapter-1 excerpt and edition details visible.
+Covers these Phase 1 skills: Wabi-Sabi style; Zen style (supporting — roots in Zen Buddhism)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Wabi-sabi defined: wabi as humble, simple and unmaterialistic; sabi as beauty in the natural progression of time — tarnish, rust, weathered wood, the extinguished gloss of that which once sparkled
+- Its roots in Zen Buddhism, brought from China to Japan by the twelfth-century monk Eisai, and the tea ceremony's influence on the aesthetic
+- Wabi-sabi as a mind-set, not a decorating style: stripping away excess and learning to be satisfied living in the moment
+- Introducing wabi-sabi elements into contemporary living spaces: salvaged materials, vintage furnishings, hand-crafted household items, and support for artisans
+- Wabi-sabi interiors: muted, dimly lit and shadowy rooms; natural materials that weather, warp and crack; palettes of browns, blacks, greys, earthy greens and rusts — with the warning that wabi-sabi is never messy or slovenly
+What our agent must learn from it: That Wabi-Sabi is an ethic of imperfection, age and handmade authenticity — not a shopping list of "Japanese-looking" objects — and that it is tied to Zen, so the quiz must test the idea (patina, restraint, natural materials) rather than a single visual cliché.
+
+Course / Paper / Book Name: Architecture & Interior Design Training
+Type: Course
+Platform / Publisher: Reed.co.uk (Airaax)
+Link: https://www.reed.co.uk/courses/architecture-interior-design-training/545640
+Price: Paid — £15 inc VAT
+Level: Beginner (page: no previous architecture or interior design qualification required)
+Link check (text fetcher): FOUND — page fetched 3 December 2026; full overview, curriculum and module descriptions visible.
+Covers these Phase 1 skills: Classical style; Victorian style; Art Deco style; Modern style; Contemporary style; Minimalist style; Scandinavian style; Industrial style; Mid-Century Modern style; Rustic / Country style; Biophilic style (supporting — Module 11, sustainable, biophilic and accessible design); Bohemian / Boho, Farmhouse and Coastal (looks only — TRADE LABELS, not academic teaching)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Classical, Victorian and Art Deco design styles: defining characteristics, materials, forms and decorative influences
+- Modern, Contemporary and Minimalist design styles compared: clean lines, functional simplicity and evolving contemporary aesthetics
+- Scandinavian, Industrial and Mid-Century Modern styles: characteristic materials, furniture, colour palettes and spatial principles
+- Bohemian, Rustic, Farmhouse and Coastal design styles through natural materials, textures, layered decoration and distinctive palettes
+- Sustainable, biophilic and accessible design, including environmental responsibility and connections with nature
+What our agent must learn from it: A compact, cheap, structured map of the main styles in four modules, including the direct Modern-vs-Contemporary-vs-Minimalist comparison the quiz needs for the confusable pairs. The Bohemian, Farmhouse and Coastal module must be used as feature vocabulary only — those are trade labels, not verified style definitions.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND
+================================================================
+
+1. Japandi, Coastal, Boho, Farmhouse — TRADE LABEL ONLY
+   NO RESOURCE FOUND for academic teaching. No course or paper found teaches these four as verified academic style categories, and none found explains them as trade labels. What exists: popular-style courses that teach them as looks — "5 popular interior styles" (Japandi as a Japanese-Scandinavian blend), "Mastering Interior Design Styles" (Coastal / Hamptons / Nautical; Bohemian), "Architecture & Interior Design Training" (Bohemian, Farmhouse, Coastal), "Defining Style" (Coastal as one of its 25 styles). Use those ONLY as feature vocabulary (palettes, materials, furniture) and keep the TRADE LABEL ONLY flag. The agent must translate each trade word into features and never present it as a verified style.
+
+2. Edwardian style
+   NO RESOURCE FOUND. No course or paper found teaches Edwardian interiors as a named style. "Mastering Interior Design Styles" and "Architecture & Interior Design Training" cover Victorian and Classical but do not name Edwardian; "A History of Interior Design" covers 6,000 years of periods but no Edwardian chapter was verified from its preview page. The Phase 1 definition (lighter and airier than Victorian, wider halls, bigger windows, simpler mouldings) has no teaching resource in this batch.
+
+3. Hollywood Regency style
+   NO RESOURCE FOUND. No course or paper found teaches Hollywood Regency by name. Adjacent only: "Mastering Interior Design Styles" has a Bollywood and Hollywood Glam lecture — Hollywood Glam is a related but different look (glamour generally), not Hollywood Regency (1930s–50s Hollywood: lacquer, mirror, brass, bold contrast). Do not use the Glam lecture as a Hollywood Regency source.
+
+4. Shabby Chic — TRADE / POPULAR LABEL ONLY
+   NO RESOURCE FOUND for academic teaching. No resource found frames Shabby Chic as a trade/popular label. What exists: "Mastering Interior Design Styles" (a full Shabby Chic lecture: origin, who it suits, its distinct elements) and "Interior Styles" (Country / Shabby Chic lesson) teach it as a popular look. Use those ONLY as feature vocabulary and keep the TRADE / POPULAR LABEL ONLY flag.
+
+5. Retro — LOOSE POPULAR LABEL ONLY
+   NO RESOURCE FOUND for academic teaching. No resource found frames Retro as a loose popular label. What exists: "Mastering Interior Design Styles" (a Vintage and Retro lecture) teaches it as a look. Use it ONLY as feature vocabulary and keep the LOOSE POPULAR LABEL ONLY flag.
+
+6. Reading a style in five signals (line, material, colour, ornament, density)
+   NO RESOURCE FOUND for the exact five-signal method. No course or paper found teaches style identification as line + material + colour + ornament + density. What exists: general identification training — "How to Work with Interior Design Styles Like a Pro" (style-IQ practice and quizzes), "5 popular interior styles" (visually identify each style), Domestika "Interior Styling" (identify the main 8 styles), "Defining Style" (identify each style like an expert, with a visual directory), UAL "Styling for Interiors" (decorative styles and styling principles). The five-signal framework itself comes from Phase 1, not from any resource found; the agent must apply it using the feature vocabulary from the courses above.
+
+7. Maximalist by room — where it works
+   NO RESOURCE FOUND. No resource found teaches which rooms suit maximalism and which need restraint. Adjacent only: "Minimalist vs. Maximalist Interior Design" teaches layering, density, grouping and arrangement for a room in general, but does not give by-room guidance (living/study vs rest/sleep rooms). The Phase 1 rule (display rooms vs rest/sleep rooms) has no teaching resource in this batch.
+
+8. Personal eclectic — travel, heritage & memory
+   NO RESOURCE FOUND. No resource found teaches that personal eclectic decor must come from the household's travel, heritage and memory rather than a shop list. Adjacent only: Domestika "Eclectic Interior Design" teaches knowing the client and finding one-of-a-kind objects, but does not frame travel, heritage and memory as the source. The Phase 1 rule has no teaching resource in this batch.
+
+9. Translating trade words to academic features
+   NO RESOURCE FOUND for the translation method itself. No course or paper found teaches how to translate a trade word (e.g. Boho) into features and test those features. What exists is the raw material for translation: the per-style feature breakdowns in "How to Work with Interior Design Styles Like a Pro" (furniture, materials, colour, pattern per style), "5 popular interior styles" (palettes, materials, textures, furniture per style) and "Mastering Interior Design Styles" (materials, colours, tones, flooring, artwork, furnishings per style). The translation method itself comes from Phase 1, not from any resource found.
+
+10. Do NOT present trade styles as verified
+    NO RESOURCE FOUND. This is a rule for the agent, not a topic any course or paper teaches. No resource found states it. Keep the flag in the app from Phase 1: never present a trade style as a verified academic category or as a rule about what a household must like.
+
+================================================================
+SKILL COVERAGE (all 42 Phase 1 skills)
+================================================================
+1. Classical style — Covered
+2. Traditional style — Covered
+3. Contemporary style — Covered
+4. Modern style — Covered
+5. Minimalist style — Covered
+6. Maximalist style — Covered
+7. Scandinavian style — Covered
+8. Industrial style — Covered
+9. Art Deco style — Covered
+10. Mid-Century Modern style — Covered
+11. Transitional style — Covered
+12. Eclectic style — Covered
+13. Biophilic style — Covered
+14. Style mixing and confusable pairs (e.g. Scandinavian vs Minimalist, Modern vs Contemporary) — Covered
+15. Japandi, Coastal, Boho, Farmhouse — TRADE LABEL ONLY — No resource found (academic teaching; looks taught as popular styles only — see SKILLS WITH NO RESOURCE FOUND #1)
+16. Bauhaus style — Covered
+17. Art Nouveau style — Covered
+18. Arts and Crafts style — Covered
+19. Georgian style — Covered
+20. Victorian style — Covered
+21. Edwardian style — No resource found
+22. Mediterranean style — Covered
+23. Wabi-Sabi style — Covered
+24. Organic Modern style — Covered
+25. French Provincial style — Covered
+26. Rustic / Country style — Covered
+27. Hollywood Regency style — No resource found
+28. Shabby Chic — TRADE / POPULAR LABEL ONLY — No resource found (academic teaching; look taught as a popular style only — see SKILLS WITH NO RESOURCE FOUND #4)
+29. Zen style — Covered
+30. Retro — LOOSE POPULAR LABEL ONLY — No resource found (academic teaching; look taught as a popular style only — see SKILLS WITH NO RESOURCE FOUND #5)
+31. Postmodern style — Covered
+32. Reading a style in five signals (line, material, colour, ornament, density) — No resource found (exact method; general identification training exists — see SKILLS WITH NO RESOURCE FOUND #6)
+33. Maximalist layering vs clutter — Covered
+34. Maximalist by room — where it works — No resource found
+35. Eclectic unifying thread — Covered
+36. Personal eclectic — travel, heritage & memory — No resource found
+37. Biophilic decor — plants, materials & light together — Covered
+38. Biophilic vs just green colour — Covered
+39. Mixing opposite decor styles — proportion — Covered
+40. Transitional mix as decor — Covered
+41. Translating trade words to academic features — No resource found
+42. Do NOT present trade styles as verified — No resource found
+
+END OF FILE — Phase 2 Batch 1, Category 10 Styles, 3 December 2026.

@@ -1,0 +1,128 @@
+{
+  "id": "general",
+  "scope": "general",
+  "category": "general",
+  "title": "Your general taste: a quick start",
+  "questions": [
+    {
+      "id": "general-q1",
+      "prompt": "Colour mood of a room. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Warm colours"
+        },
+        {
+          "id": "b",
+          "label": "Cool colours"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "general-q2",
+      "prompt": "Light and dark. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Light, bright rooms"
+        },
+        {
+          "id": "b",
+          "label": "Dark, deep rooms"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "general-q3",
+      "prompt": "Cosy or spacious. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cosy and intimate"
+        },
+        {
+          "id": "b",
+          "label": "Spacious and open"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "general-q4",
+      "prompt": "Calm or energising. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm and quiet"
+        },
+        {
+          "id": "b",
+          "label": "Lively and stimulating"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "general-q5",
+      "prompt": "Furniture shape. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Curved, soft shapes"
+        },
+        {
+          "id": "b",
+          "label": "Straight, angular shapes"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "general-q6",
+      "prompt": "Home or showroom. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A room that feels personal, like home"
+        },
+        {
+          "id": "b",
+          "label": "A room that feels neat and impersonal, like a showroom"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+PHASE 2 — BATCH 4 — 64. Cultural, Religious & Ritual Design
+Design for You — Prompt 6
+Date: 2026-12-03
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Category verified: "## 64. Cultural, Religious & Ritual Design" — exactly 21 skills extracted, count matches the map (21). No count discrepancy.
+File 05 is DEAD and was NOT used. No Meta AI was used.
+Sub-Agent: 1 Interior.
+Note on scope: this category is largely Jewish home practice (mezuzah, Shabbat, kashrut, sukkah, Judaica) with one skill asking the agent to ask other faiths/cultures about their own outdoor ritual needs. Resources below are official provider / organisation pages (Chabad.org, OU, My Jewish Learning, Jewish Virtual Library, Jewish Museum in Prague, Hebrew University Center for Jewish Art via Wikipedia, OU Jewish Action, FOCUS, RealityPathing, Oak Castle Furniture). No pirated downloads, no torrents, no Sci-Hub / LibGen / z-library. Summaries only, no full course download. Prices: all resources below are free-to-read web guides/articles — no paid course was found that actually teaches these specific skills, and none was invented. Levels are stated as "Level not stated" where the page does not state a level; do not treat a guide as a formal course.
+Caution for the agent: customs differ between communities, movements and families. Several sources say explicitly to ask the household and, for halachic questions, to ask a rabbi — the agent must not present one community's custom as a universal rule. This applies especially to: mezuzah angle (Ashkenazi slanted vs Sephardi vertical), east-facing prayer (face Jerusalem, not simply "east"), and kosher kitchen details (one vs two sinks/ovens varies by custom and rabbinic guidance).
+
+PHASE 1 SKILLS IN THIS CATEGORY (21)
+Subcategory: Judaica & ritual objects in the home
+1. Mezuzah placement — right side, lower upper third
+2. Shabbat candlesticks & Kiddush cup
+3. Menorah / chanukiah, shofar & other Judaica
+Subcategory: Shabbat & festival table / space change
+4. Changing the table for Shabbat — cloth, dishes, flowers
+5. Shabbat as multisensory — fire, water, earth, air
+6. Festival display / altar space — Rosh Hashanah, Passover
+Subcategory: Kosher kitchen & storage for ritual items
+7. Separate meat / dairy storage & dishes
+8. Passover dishes & holiday item storage
+9. Kosher kitchen layout — see also Cluster B/C
+Subcategory: Prayer, study & quiet space
+10. Dedicated prayer corner / room
+11. Bookshelf for Torah, Siddur & study books
+12. Morning light & east-facing prayer — practice, ask household
+Subcategory: Sukkah & outdoor ritual space
+13. Sukkah space — sky view, access & size
+14. Sukkah storage & temporary structure
+15. Outdoor ritual space for other festivals / faiths
+Subcategory: Cultural / religious art, symbols & textiles
+16. Hebrew letters, biblical scenes & Torah quotes in art
+17. Star of David, menorah & pomegranate motifs
+18. Challah covers, tallit bags & ritual textiles — blue / gold symbolism
+Subcategory: Hospitality & gathering
+19. Large dining table & guest seating — Hachnasat Orchim
+20. Flexible gathering space — large vs quiet evenings
+21. Storage for hosting — dishes, chairs, linen
+
+================================================================================
+RESOURCES
+================================================================================
+
+Course / Paper / Book Name: Mezuzah Placement — Where on the Doorpost Do I Place the Mezuzah?
+Type: Paper / Guide (article)
+Platform / Publisher: Chabad.org
+Link: https://www.chabad.org/library/article_cdo/aid/225405/jewish/Mezuzah-Placement.htm
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; states right-hand side as you enter, bottom of the top third, slight angle, 52 inches minimum in a typical 78-inch doorway.
+Covers these Phase 1 skills: Mezuzah placement — right side, lower upper third
+What it teaches (5 bullets, from the resource's own page/text only):
+- The mezuzah is affixed on the right-hand side of the door as you enter the room, at a slight angle, top pointing toward the inside of the room and bottom toward the outside.
+- The proper place is at the bottom of the top third of the doorway: divide the doorway height by three and align the bottom of the mezuzah two-thirds of the way up (about 52 inches from the floor in a typical 78-inch doorway).
+- If a doorway is much higher (90 inches or higher), affix the mezuzah at shoulder height, even if that is lower than the upper third; if the doorpost is very low, consult a rabbinical authority.
+- For the front door, the right as you enter is always the right side; inside the house, the right side is determined by how the door opens — the room the door opens into is the primary room.
+- If placement on the doorpost itself is physically impossible (e.g. a swinging door interferes), make a groove less than a handbreadth deep, or affix it behind the door on the doorpost; if in doubt, have a rabbi visit to determine the correct location.
+What our agent must learn from it: The exact placement rule (right on entry, lower part of the upper third, angled toward the room) and that "right side" is not always obvious inside a house — it depends on which room the door opens into. The agent must never guess at a doubtful doorway; the source itself says to ask a rabbi.
+
+Course / Paper / Book Name: The Shabbat table (Shulchan Shabbat): how to make Friday night dinner
+Type: Paper / Guide (article)
+Platform / Publisher: 4Jewish (4jewish.com)
+Link: https://www.4jewish.com/life/home/shabbat-table/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; lists white/festive tablecloth, two candlesticks, Kiddush cup, two challot under a cover, salt, knife, flowers, siddurim/benchers on the table.
+Covers these Phase 1 skills: Shabbat candlesticks & Kiddush cup; Changing the table for Shabbat — cloth, dishes, flowers; Challah covers, tallit bags & ritual textiles — blue / gold symbolism (challah cover only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Set the table with a white or festive tablecloth, the best dishes, two candlesticks, a Kiddush cup, kosher wine or grape juice, two challot on a board under a cloth cover, salt and a knife, plus a washing cup and bowl by the sink and flowers if you like.
+- Light at least two candles before sunset — in most communities 18 minutes before sunset, in Jerusalem 40 minutes — and in Ashkenazi custom light first, cover the eyes, say the blessing, then look at the light; many Sephardi families say the blessing first.
+- Kiddush makes Shabbat holy over a full cup of wine or grape juice; the head of the household, or everyone together, recites it and everyone tastes the wine (Shulchan Aruch, Orach Chayim 271).
+- Before eating bread, wash hands ritually (twice over the right hand and twice over the left, or three times each by many customs), then uncover the two challot — recalling the double portion of manna — say Hamotzi, cut or tear the bread, dip or sprinkle it with salt and pass it around.
+- The Friday-night table is the centre of Jewish home life: the same table is changed with cloth, best dishes, candles, wine, challah and flowers, and the meal includes blessing the children, singing zemirot (Shabbat table songs), and Birkat Hamazon afterwards; customs differ by movement and family, and the guide says "Ask your rabbi."
+What our agent must learn from it: Changing the table for Shabbat is a concrete set of objects and actions (cloth, best dishes, two candlesticks, Kiddush cup, covered challot, flowers, siddurim/benchers), not just "make it nice" — and the candlesticks and Kiddush cup are functional ritual items with a prominent, safe place on the table, used in a fixed order (candles, Kiddush, washing, Hamotzi).
+
+Course / Paper / Book Name: Shabbat: Shabbat Evening Home Rituals
+Type: Paper / Guide (article)
+Platform / Publisher: Jewish Virtual Library (jewishvirtuallibrary.org)
+Link: https://jewishvirtuallibrary.org/shabbat-evening-home-ritual
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; setting the table, lighting candles, Kiddush, washing hands, HaMotzi, with sources Judaism 101 and Cardin, The Tapestry of Jewish Time.
+Covers these Phase 1 skills: Shabbat candlesticks & Kiddush cup; Changing the table for Shabbat — cloth, dishes, flowers
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Sabbath table should be set with at least two candles (representing the dual commandments to remember and observe the Sabbath), a glass of wine, and at least two loaves of challah, whole and covered with a bread cover, towel or napkin.
+- Candles should be lit no later than 18 minutes before sundown; at least two candles are lit, representing the dual commandments to remember and to keep the Sabbath.
+- After lighting, the person lighting waves their hands over the candles, welcoming in the Sabbath, then covers their eyes so as not to see the candles before reciting the blessing, then looks at the candles.
+- Kiddush is recited while holding a cup of wine or other liquid, no less than 3.3 ounces; if wine or grape juice is not used, a different blessing (she-ha-kol) is substituted.
+- After Kiddush and before the meal, each person washes hands by pouring water over the top and bottom of the right hand and then the left, reciting the blessing before drying; then the head of the household removes the cover from the two challah loaves, lifts them for HaMotzi, and the challah is ripped or sliced and passed around.
+What our agent must learn from it: The Shabbat table has a fixed ritual order and meaning for each item — two candles for the two commandments, covered challah, a measured Kiddush cup — so the agent should treat the table change as a ritual sequence (set table, light candles, Kiddush, wash, uncover challah), not as decoration alone.
+
+Course / Paper / Book Name: Vayeshev: Placement of the Chanukah Menorah
+Type: Paper / Guide (article, by Rabbi Asher Meir)
+Platform / Publisher: OU Life / Orthodox Union (ou.org)
+Link: https://www.ou.org/life/torah/mm_lighting_the_chanukiya_in_shul1/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; ideal place is at the entrance to the house, left side opposite the mezuzah on the right.
+Covers these Phase 1 skills: Menorah / chanukiah, shofar & other Judaica (chanukiah/menorah placement only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Talmud rules that the ideal way of fulfilling the mitzvah of Chanukah lights is by lighting them at the entrance to the house, so they are clearly visible to passers-by (Shabbat 21b, Shulchan Aruch Orach Chayim 671:5).
+- When there is danger in lighting outside, it is sufficient to light the candles inside; the purpose then is to publicize the miracle to the household itself.
+- The ideal place for the Chanukah menorah is at the entrance, on the left side, so that one who enters is surrounded by mitzvot — mezuzah at the right and Chanukah lights at left (Shabbat 22a, Shulchan Aruch Orach Chayim 671:7).
+- Another way to state the same rule: the mezuzah is to our right as we enter, whereas the Chanukah lamp is to our right as we leave.
+- If there is no mezuzah on the door, then the menorah is indeed placed on the right; the Chanukah lamp is a public mitzvah (pirsumei nisa — publicizing the miracle), while the mezuzah is a private mitzvah.
+What our agent must learn from it: A chanukiah is not placed wherever it looks best — its ideal place is the house entrance, on the left, paired with the mezuzah on the right, because its purpose is to publicize the miracle; the agent must know this entrance pairing and that indoor placement is the fallback when outdoor lighting is not safe or practical.
+
+Course / Paper / Book Name: What Is a Shofar?
+Type: Paper / Guide (article)
+Platform / Publisher: My Jewish Learning (myjewishlearning.com)
+Link: https://www.myjewishlearning.com/article/shofar/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; ram's horn, four sounds, kosher requirements, when and where it is blown.
+Covers these Phase 1 skills: Menorah / chanukiah, shofar & other Judaica (shofar only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- A shofar is a ram's horn blown like a trumpet during Rosh Hashanah services, every day except Shabbat during the preceding month of Elul, and at the end of Yom Kippur.
+- The four sounds of the shofar — tekiah, shevarim, teruah, and tekiah gedolah — remind many people of a crying voice, and hearing it is a reminder to look inward and repent for the sins of the past year.
+- The shofar is made by hollowing out a ram's horn, shaping it and polishing it; it is evocative of the binding of Isaac, the ram stuck in the bush that Abraham sacrificed instead of his son.
+- To be kosher, a shofar must be made from the horn of a kosher animal, primarily rams, goats and antelope, with the ram preferred as a reminder of the Akedah; horns of non-kosher animals cannot produce a kosher shofar, and cracks, holes or blockages disqualify it.
+- The shofar is not supposed to be blown on Shabbat, because of the prohibitions against carrying ritual objects outside between home and synagogue on the day of rest; the most common place to hear it is in synagogue.
+What our agent must learn from it: A shofar is a ritual object with strict material and condition rules (kosher animal horn, ram preferred, no cracks/holes, no lacquer or decorative metal that disqualifies it), not a decorative horn — and it is sounded in synagogue at set times, not blown on Shabbat, so the agent must place and store it with respect and not treat it as ordinary decor.
+
+Course / Paper / Book Name: Shabbat for Families
+Type: Paper / Guide (article, by Sara Shapiro-Plevan)
+Platform / Publisher: My Jewish Learning (myjewishlearning.com)
+Link: https://www.myjewishlearning.com/article/shabbat-for-families/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; white tablecloth, polished silver candlesticks, goblets, flowers, kiddush cups, hallah cover made as a family.
+Covers these Phase 1 skills: Changing the table for Shabbat — cloth, dishes, flowers; Shabbat candlesticks & Kiddush cup
+What it teaches (5 bullets, from the resource's own page/text only):
+- For many families Shabbat is when the white tablecloth comes out, great-grandma's silver candlesticks are polished and used for lighting candles, and the whole family drinks from goblets instead of glasses; add flowers and use the finest china, silver and crystal.
+- Set the table in advance so everyone enjoys the anticipation of the family meal, invite another family or relatives over, and let children help set the table and make table decorations or place cards.
+- In some homes two candlesticks are lit, symbolizing each parent, with many smaller candles lit for each child and each guest; make candle lighting special by adding a candle for each child and lighting them all together.
+- At the Shabbat table, take out all the kiddush cups and give one to each person, or use nice goblets, and clink glasses in a celebratory "l'hayim"; since hallah is always welcome, dip it in honey and decorate one cloth napkin as a family to use as a hallah cover.
+- After the meal many families sing Shabbat songs (zemirot); the Talmud mentions the custom of singing songs of praise during the Shabbat meal, and each family can choose the songs they like, including family songs.
+What our agent must learn from it: The Shabbat table change is also a family and sensory event — best cloth and dishes, polished candlesticks, flowers, a kiddush cup per person, a family-made challah cover, and song after the meal — so the agent should plan the table as a weekly ritual the family prepares together in advance, not as a one-off styling choice. Note: this guide does NOT teach the Phase 1 "fire, water, earth, air" multisensory framework — see SKILLS WITH NO RESOURCE FOUND.
+
+Course / Paper / Book Name: Checklist: Setting a Passover Seder Table
+Type: Paper / Guide (article, checklist)
+Platform / Publisher: My Jewish Learning (myjewishlearning.com)
+Link: https://www.myjewishlearning.com/article/checklist-setting-the-seder-table/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; seder plate with six symbolic foods, three matzot under a cover, Elijah's cup, candlesticks, salt water, wine, pillows, Haggadahs.
+Covers these Phase 1 skills: Festival display / altar space — Rosh Hashanah, Passover (Passover seder table only)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Set the table beautifully for guests, with a water glass and a wine glass for each guest and an extra small plate at each setting for eating the ritual foods before the full meal.
+- The seder plate holds six symbolic foods: maror (bitter herb, horseradish, symbolizing the bitterness of slavery), karpas (usually parsley, symbolizing spring), charoset (sweet paste of fruits, nuts and wine, representing the mortar used in Pharaoh's building projects), beitzah (roasted egg, a symbol of springtime), zeroa (shankbone, representing the Passover sacrifice), and hazeret (second bitter herb, often romaine lettuce).
+- It is traditional to set up a plate with three whole pieces of matzah under (or in) a special cover, with extra matzah at the ready; the afikomen (broken matzah hidden during the seder) needs only a napkin, though many families have a dedicated cloth for it.
+- The Passover seder begins, like most other Jewish holidays, with lighting candles and saying a blessing; the seder calls for four cups of wine per person, with grape juice for children, and a goblet of wine is placed on the table for the Prophet Elijah.
+- Traditional extras on the table include salt water (karpas is dipped in it, symbolizing the tears of the enslaved Israelites), a pitcher and basin for the two ritual hand washings, pillows for reclining as a symbol of freedom, Haggadahs so guests can follow the ritual, and extra kippot for guests.
+What our agent must learn from it: A festival display is a set, labelled arrangement with a meaning for every item — the six seder-plate foods, three covered matzot, Elijah's cup, candles, salt water, wine — so the agent should plan a small, central, set-up-and-put-away display space for ritual items and memory, with room for guests and their books, not a permanent altar.
+
+Course / Paper / Book Name: What Goes on the Rosh HaShanah Seder Plate?
+Type: Paper / Guide (article)
+Platform / Publisher: Reform Judaism (reformjudaism.org)
+Link: https://reformjudaism.org/jewish-holidays/rosh-hashanah/what-goes-rosh-hashanah-seder-plate
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead — browser.open returned a 429 rate-limit error on 2026-12-03 and the request was not repeated. Search result text for this page describes the Rosh HaShanah seder plate and its simanim (dates, pomegranate with 613 seeds for the 613 mitzvot, string beans, leeks, beets, pumpkin, carrots, fish, apples and honey).
+Covers these Phase 1 skills: Festival display / altar space — Rosh Hashanah, Passover (Rosh HaShanah seder plate only); Star of David, menorah & pomegranate motifs (pomegranate only, via the Rosh HaShanah simanim)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+-
+-
+-
+-
+What our agent must learn from it: Could not verify from a readable page — do not use this resource as the sole source for Rosh HaShanah display or pomegranate symbolism until the page is re-checked in a live browser. The companion resource "Checklist: Setting a Passover Seder Table" (FOUND above) is the verified festival-display source; this Reform Judaism page is listed only because its search result confirms it exists and covers the Rosh HaShanah seder plate (simanim), and its pomegranate point (613 seeds = 613 mitzvot) matches the search snippet, not a verified page read.
+
+Course / Paper / Book Name: Koshering Your Kitchen
+Type: Paper / Guide (article)
+Platform / Publisher: Chabad.org
+Link: https://www.chabad.org/library/article_cdo/aid/82667/jewish/Koshering-Your-Kitchen.htm
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead — browser.open returned a 429 rate-limit error on 2026-12-03 and the request was not repeated. Search result text for this page describes separate sets of dishes, pots, silverware and serving dishes, separate cabinets, labelling storage areas, a colour scheme (red for meat, blue for dairy), separate sinks recommended, and a kitchen remodelled for kashrut with two sinks, two stoves and separate working areas.
+Covers these Phase 1 skills: Separate meat / dairy storage & dishes; Kosher kitchen layout — see also Cluster B/C
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+-
+-
+-
+-
+What our agent must learn from it: Could not verify from a readable page — do not use this resource as the sole source for kosher kitchen separation until the page is re-checked in a live browser. The companion resource "Planning a Kosher Kitchen: Sinks, Zones and Cabinets" (FOUND below) is the verified source for the same two skills and covers zones, sinks, storage and labelling in full.
+
+Course / Paper / Book Name: Planning a Kosher Kitchen: Sinks, Zones and Cabinets
+Type: Paper / Guide (article, cabinet planning notes)
+Platform / Publisher: VC Woodworks (vcwoodworks.com) — a cabinet maker; the guide states it does not decide what is kosher and that the reader's rabbi does, and it draws its religious background from OU Kosher, Star-K and Chabad.org.
+Link: https://vcwoodworks.com/planning-a-kosher-kitchen-sinks-zones-and-cabinets/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read (263 lines); two zones with a pareve buffer, sink options, cabinet storage for two sets, Passover storage solutions, planning order.
+Covers these Phase 1 skills: Separate meat / dairy storage & dishes; Passover dishes & holiday item storage; Kosher kitchen layout — see also Cluster B/C
+What it teaches (5 bullets, from the resource's own page/text only):
+- A kosher kitchen is set up so meat and dairy never touch: separate dishes, pots, utensils and cleanup for each, plus a third neutral category called pareve (fruit, vegetables, eggs, fish); meat (fleishig) and dairy (milchig) each need their own pots, pans, dishes, cutlery, cutting boards and often their own sponge and drying rack.
+- Split the room into a meat zone and a dairy zone, with a pareve prep area between them or close by — a meat zone with its own prep counter, cooktop/oven nearby and cabinets for meat pots and dishes, and a dairy zone with its own counter and storage, ideally on a different wall or a different run of cabinets; duplicate the work stations rather than relying on discipline.
+- Two separate sinks, or one sink with two separate basins, is the traditional arrangement because food-contact items cannot be washed together; options are one sink with two inserts, a double-bowl sink (one bowl per category), or two full sinks on different walls, with separate sponges and soap for each category.
+- Storage is where planning matters most: a kosher kitchen has roughly twice the dishes, pots and utensils of an ordinary one, so use drawers instead of doors for pots, peg-board dish drawers (one drawer per category), labelled or colour-coded interiors, separate cutlery trays (two trays, one per drawer), and a shallow pareve drawer.
+- For Passover, many households switch to a separate set of dishes, pots and utensils and remove or seal off all chametz; common storage solutions are a tall lockable or taped-off pantry cabinet, dedicated Passover storage in a basement, garage shelving or an upper cabinet, cabinet doors that can be taped or latched shut, or a second pantry/mudroom cabinet run — and households using four sets (meat, dairy, Passover meat, Passover dairy) must count the stacks before sketching cabinets.
+What our agent must learn from it: A kosher kitchen is a functional brief first and a style brief second — two zones plus a pareve buffer, duplicated workstations, sinks and storage planned per category, clear zones and labelling (colour-coded interiors/tags), and Passover storage planned for the other 357 days of the year. The agent must ask the household about its custom and rabbi's guidance before the design drawings are done, not after the cabinets arrive.
+
+Course / Paper / Book Name: How Do I Prepare for Passover?
+Type: Paper / Guide (article)
+Platform / Publisher: OU / Orthodox Union (ou.org)
+Link: https://www.ou.org/holidays/how_do_i_prepare_for_passover/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; special Passover dishes with separate meat and dairy sets, kashering, covering shelves and counters.
+Covers these Phase 1 skills: Passover dishes & holiday item storage
+What it teaches (5 bullets, from the resource's own page/text only):
+- The home must be thoroughly cleaned of all chametz before Passover; any chametz not removed should be sold, and all cooking and eating utensils must be either set aside exclusively for Passover use or, in some cases, made kosher in consultation with a rabbi.
+- Jewish law requires special dishes, cooking utensils, glassware and silverware for Passover use, with separate meat and dairy sets; they can be made of any material, including plastic or paper, and once used for chametz they may not be used again on Passover.
+- If a complete set of separate Passover utensils cannot be maintained, some year-round utensils may be used for Passover after a special kashering procedure, done only under the guidance of an Orthodox rabbi; metal and wooden utensils that can be thoroughly cleaned may be kashered, but earthenware utensils may not be kashered.
+- Shelves, countertops and eating surfaces used year-round should be cleaned and covered for Passover use, with special dish racks, sink racks and wash basins; cooking surfaces should be thoroughly cleaned and covered, and ovens thoroughly cleaned and either kashered by being burnt out or used with a special insert liner.
+- Chametz that is sold is locked away until after Passover, when the rabbi repurchases it for the community; for detailed instructions a competent halachic authority should be consulted.
+What our agent must learn from it: Passover is a second, separate set of dishes on top of the meat/dairy split — four sets in total for many households — plus cleaning and covering of shelves, counters and ovens, and locked-away storage for sold chametz; the agent must plan accessible, thoughtful storage for the Passover set and for large gatherings, and must not improvise kashering rules, which need a rabbi.
+
+Course / Paper / Book Name: Creating a Sacred Space: How to Set Up a Prayer Space in Your Home
+Type: Paper / Guide (article)
+Platform / Publisher: FOCUS (focus.org)
+Link: https://focus.org/posts/creating-a-sacred-space-how-to-set-up-a-prayer-space-in-your-home/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; quiet corner, privacy, religious items, comfortable seating, natural light, keep it flexible. NOTE: this guide is written for a Christian audience (crucifix, rosary, Bible, saints) — its design principles transfer, but its religious items must be replaced by the household's own practice (Torah, Siddur, mizrach, tallit) and must not be presented as a Jewish guide.
+Covers these Phase 1 skills: Dedicated prayer corner / room
+What it teaches (5 bullets, from the resource's own page/text only):
+- Select a quiet corner or area in your home that offers privacy and tranquility — a small part of a bedroom, a nook in a living room, or a less-frequented part of a hallway — where you can be alone and undisturbed.
+- Keep the prayer area clean and free from clutter, because a tidy space reduces distractions and creates a peaceful environment conducive to prayer and meditation.
+- Include religious items that inspire faith and enhance the prayer experience — in this guide's examples a crucifix or religious images/statues, candles, a Bible and other spiritual readings, prayer cards, a rosary, flowers/plants — and include a comfortable chair or a cushion if you prefer to kneel.
+- Good lighting is important: natural light is ideal, but soft artificial lighting can also create a warm, inviting glow, and adjustable lighting can match the time of day and the mood; plants can enhance the beauty and serenity of the space.
+- Keep the prayer space flexible — it does not have to be static; add or remove items as spiritual needs and seasons change, which keeps the prayer life more dynamic and meaningful.
+What our agent must learn from it: A prayer space needs quiet, light and privacy, with seating and a place for books, in a corner that is not a through-route — the design principles (quiet spot, uncluttered, comfortable seat, natural light, a few meaningful objects, flexibility) transfer directly to a Jewish prayer corner, but the objects, books and direction must come from the household's own practice, not from this guide's Christian examples.
+
+Course / Paper / Book Name: Mizrah
+Type: Paper / Guide (reference article)
+Platform / Publisher: Wikipedia (en.wikipedia.org) — citing the Talmud, Mishnah, Shulchan Aruch, and the Jewish Museum, New York (Mizrah/Shiviti).
+Link: https://en.wikipedia.org/wiki/Mizrach
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read (crawled 2026-07-11); mizrah as east / direction of Jerusalem, mizrah wall plaques in Jewish homes.
+Covers these Phase 1 skills: Morning light & east-facing prayer — practice, ask household
+What it teaches (5 bullets, from the resource's own page/text only):
+- Mizrah (also spelled Mizrach) is "east" and the direction that Jews in the Diaspora west of Israel face during prayer; practically speaking, Jews face the city of Jerusalem, and those north, east or south of Jerusalem face south, west and north respectively.
+- The Talmud states that a Jew praying in the Diaspora shall direct themself toward the Land of Israel; in Israel, toward Jerusalem; in Jerusalem, toward the Temple; and in the Temple, toward the Holy of Holies (Mishnah Berakhot 4:5, Talmud Berakhot 30a).
+- The custom is based on the prayer of Solomon (I Kings 8:33, 44, 48; II Chronicles 6:34) and on Daniel, who prayed three times daily in an upper chamber whose windows were opened toward Jerusalem (Daniel 6:10).
+- The Shulchan Aruch records the same rule but also recommends turning toward the southeast instead of the east, to avoid the semblance of worshipping the sun; if one cannot ascertain the cardinal points, one should direct the heart toward Jerusalem.
+- It is customary in traditional Jewish homes to mark the wall in the direction of mizrah to facilitate proper prayer, using artistic wall plaques inscribed with the word "mizrah" and scriptural passages such as "From the rising (mi-mizrah) of the sun unto the going down thereof, the Lord's name is to be praised" (Psalm 113:3), kabbalistic inscriptions or pictures of holy places; these plaques are generally placed in rooms in which people pray, such as the living room or bedrooms.
+What our agent must learn from it: East-facing prayer is not "face east" as a fixed rule — it is "face Jerusalem", which is east only for Jews west of Israel, and the Shulchan Aruch even suggests southeast to avoid sun-worship appearance; the agent must ask the household, mark the direction with a mizrah plaque on the relevant wall, and use morning light on that wall as a preference to confirm, never as a rule to impose.
+
+Course / Paper / Book Name: How to Build a Sukkah
+Type: Paper / Guide (article)
+Platform / Publisher: Chabad.org
+Link: https://www.chabad.org/holidays/JewishNewYear/template_cdo/aid/420823/jewish/How-To-Build-Your-Sukkah.htm
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; outdoor location under open sky, materials, wall and sechach dimensions, prefabricated sukkahs, sukkah built anew every year (sechach).
+Covers these Phase 1 skills: Sukkah space — sky view, access & size; Sukkah storage & temporary structure
+What it teaches (5 bullets, from the resource's own page/text only):
+- Construct the sukkah outdoors, ideally in a spot most accessible to the residence — porches, backyards, courtyards, lawns, balconies and rooftops — basically any location under the open sky, with nothing between the sukkah and the open sky (no trees, canopies or roofs overhanging it).
+- The walls can be made of any material provided they are sturdy enough not to move in a normal wind (wood or fibreglass panels, waterproof fabrics on a metal frame, or pre-existing walls); a sukkah must have at least two full walls plus part of a third wall (minimum 3.2 inches wide), preferably four complete walls.
+- The walls must be at least 32 inches high and the entire structure may not be taller than 30 feet; in length and breadth a sukkah cannot be smaller than 22.4 inches by 22.4 inches, and there is no size limit on how large it may be.
+- The roof covering (sechach) must be raw, unfinished vegetable matter, detached from its source of growth (bamboo poles, evergreen branches, reeds, corn stalks, unfinished lumber strips or special sechach mats); there must be enough sechach to give more shade than sun at bright midday, spread evenly with no gap larger than 9.6 inches.
+- There are excellent prefabricated sukkahs available in a variety of sizes from many Judaica vendors — make sure any prefabricated sukkah comes with proper rabbinical certification; a sukkah must be built anew every year for the mitzvah, which applies only to the sechach, so the walls may be left standing all year and the roof covering placed before the festival, or lifted up and replaced.
+What our agent must learn from it: A sukkah needs an outdoor space with a clear sky view, easy access from home, and room for family and guests — with minimum sizes (22.4 x 22.4 inches, walls at least 32 inches high, no taller than 30 feet) and no maximum size — and it is a temporary structure whose sechach must be renewed yearly, so the space must work the rest of the year too and the parts (walls, sechach, chairs/tables) need a storage plan. Caveat: this guide does not give a detailed parts-storage plan (where to store panels/sechach the rest of the year) — that detail is not confirmed by this resource.
+
+Course / Paper / Book Name: Those who see this picture won't sin: Jewish art on parchment and paper
+Type: Paper / Guide (exhibition text, Jewish Museum in Prague)
+Platform / Publisher: Jewish Museum in Prague (jewishmuseum.cz)
+Link: https://www.jewishmuseum.cz/en/program-and-education/exhibits/archive-exhibits/339/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; Hebrew script as holy/creative, micrography, Moses and Aaron, menorah, Star of David (Magen David), mizrah plaques with biblical scenes, Zeh ha-shulhan table plaques.
+Covers these Phase 1 skills: Hebrew letters, biblical scenes & Torah quotes in art; Star of David, menorah & pomegranate motifs (Star of David and menorah only — pomegranate is not covered by this page); Morning light & east-facing prayer — practice, ask household (mizrah plaques only, secondary)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The essential, and sometimes only, means of expression in these Jewish folk pictures is Hebrew script, which, together with the Hebrew language, is considered holy and endowed with creative powers — for it was through the Torah written in these letters that God created the world.
+- Most of these pictures were made by trained scribes of Torah scrolls, phylacteries and mezuzot (sofre sta"m), rabbis and students at religious schools, on parchment and paper, with Hebrew calligraphy as their most distinctive medium.
+- A specific decorative technique is micrography, the creation of ornaments and figurative motifs and symbols out of texts written in miniature Hebrew script, already appearing in the oldest extant biblical codices from the ninth century.
+- Folk imagination adorns the works with motifs from Jewish tradition and folklore — deer, eagles and lions exemplifying fulfilment of the Torah, royal animals guarding the menorah, the tablets of the Ten Commandments and God's Holy Name — and the founding figures Moses and Aaron are the most frequent companions, usually set within an architectural frame recalling the Holy Ark or the Temple.
+- The Mizrah (Hebrew: east) is hung on the eastern wall to mark the direction of Jerusalem and the Temple, toward which prayers are turned; some Mizrahs are adorned with biblical scenes, and the letters of the word Mizrah are usually elaborated upon in the verse "From this side [comes] the spirit of life" — and an essential symbol on the exhibited amulets is the Magen David (Shield of David), the six-pointed star and hexagram.
+What our agent must learn from it: Hebrew-letter and biblical art is not decoration for its own sake — the letters themselves are holy and creative, micrography turns Torah text into image, and motifs (Moses and Aaron, menorah, Ten Commandments, Star of David, mizrah) carry spiritual meaning and protection; the agent must treat such art as chosen by the household's practice and taste, and must know that a mizrah plaque is both art and a prayer-direction marker.
+
+Course / Paper / Book Name: Bearing Witness — The Stories Behind the Images
+Type: Paper / Guide (article, illustrated)
+Platform / Publisher: American Friends of Soroka Medical Center (soroka.org)
+Link: https://www.soroka.org/bearing-witness/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; Star of David history, Hebrew letters, micrography, challah cover, tallit clasps, seder plate.
+Covers these Phase 1 skills: Star of David, menorah & pomegranate motifs (Star of David and menorah only — pomegranate is not covered by this page); Hebrew letters, biblical scenes & Torah quotes in art (secondary); Challah covers, tallit bags & ritual textiles — blue / gold symbolism (challah cover and tallit only — tallit bags are not detailed on this page)
+What it teaches (5 bullets, from the resource's own page/text only):
+- One of the earliest known uses of the Star of David is a decorative stone carving from the synagogue in Capernaum (2nd–3rd century); at that point in time the Star of David was not an exclusively Jewish symbol, and its use as a worldwide Jewish symbol accelerated after the Zionist movement adopted it in the 1880s and it was incorporated into the Israeli flag in 1948.
+- A chuppa (wedding) stone from Heinsheim (1796) shows the Star of David along with Hebrew letters — the two letters in the centre stand for "mazel tov" and the other letters for a biblical quote from Jeremiah 7:34 — and chuppa stones were traditionally used in Jewish wedding ceremonies.
+- A carpet page from the Leningrad Codex (written in Cairo in 1009, the oldest complete manuscript of the Hebrew Bible still in existence) shows a Star of David made by micrography, a uniquely Jewish art form where very small Hebrew letters are used to form representational and abstract designs.
+- A silk challah cover decorated with the Star of David and symbolic images of the twelve constellations, often thought to represent the 12 tribes of Israel, is a traditional decorative and ceremonial cloth used to cover the two braided loaves of challah set out on the dinner table at the beginning of a Shabbat or holiday meal; covering challah is an ancient tradition in both Judaism and Judaica art.
+- Tallit clasps decorated with the Star of David from the 19th century: the tallit is a prayer shawl made from a white rectangular piece of fabric, usually wool but sometimes cotton, polyester or silk, with special knots (tzitzit) on each of its four corners, and the clasps hold the prayer shawl in place; the growing popularity of the Star of David on Judaica items such as tallit clasps expressed Jewish self-consciousness, pride and tradition.
+What our agent must learn from it: The Star of David, menorah and Hebrew-letter motifs are cultural/religious symbols with a long history — not only decoration — and must be used with respect; a challah cover is a ceremonial cloth (here, silk with a Star of David and the twelve tribes), and a tallit is a white wool/cotton/silk prayer shawl with tzitzit, so ritual textiles must be stored and handled as ritual objects, not as ordinary linen. Caveat: blue/gold symbolism and tallit bags specifically are not taught on this page — the Phase 1 skill says blue/gold is cultural, not universal, and the agent must ask, not assume.
+
+Course / Paper / Book Name: Welcome to the Shapiros' — Open 24/7: Perfecting the Mitzvah of Hachnasat Orchim
+Type: Paper / Guide (article, by Yehudis Nachman)
+Platform / Publisher: Jewish Action / OU (jewishaction.com)
+Link: https://jewishaction.com/jewish-world/people/welcome_to_the_shapiros_open_24_7_perfecting_the_mitzvah_of_hachnasat_orchi/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; extended dining table for around forty people, guest bedrooms in the basement, children giving up beds for guests.
+Covers these Phase 1 skills: Large dining table & guest seating — Hachnasat Orchim
+What it teaches (5 bullets, from the resource's own page/text only):
+- From the very first Shabbat of their married life, the Shapiros opened their Brooklyn home to all who needed a place to eat or sleep; on a typical Shabbat about thirty guests arrive, and on Thursday evenings their extended dining room table stands bedecked in an extra-long Shabbat tablecloth, with settings for around forty people (ten from the immediate family and the rest guests-turned-family).
+- The host's approach was to seek out people in shul without a tallit and invite them over for the upcoming Shabbat, because a person without a tallit probably needed a place to eat; most came, and all of those who did returned.
+- Guests say they have never felt like a guest in the home and that no one feels like they are imposing — "Your place is set whether you come or not" — and that the hosts provide a lavish meal, genuine concern, camaraderie, and the message that they are not alone.
+- Much preparation goes into the Shabbat atmosphere: the hostess shops and cooks in institutional-size pots and pans, makes approximately twenty large challot per week, and prepares everything homemade from beginning to end, expecting a full house.
+- To accommodate their growing family and guest list, the hosts purchased a larger house and renovated it to provide more space for guests to sleep over, converting the basement (which could have been rented out for $2,000 a month) into guest bedrooms, along with another one upstairs; the children gave up their beds to make room for guests.
+What our agent must learn from it: Jewish hospitality (Hachnasat Orchim) is a design brief, not just a value — a large, extendable dining table with settings for dozens, comfortable seating, space for guests to stay overnight (guest bedrooms), and a kitchen that can cook at scale; the agent must plan the dining room and guest space around the household's actual hosting practice, and must know that a welcoming home is one where a guest's place is already set.
+
+Course / Paper / Book Name: Creating a Sacred Space for Group Prayer
+Type: Paper / Guide (article)
+Platform / Publisher: RealityPathing (realitypathing.com)
+Link: https://realitypathing.com/creating-a-sacred-space-for-group-prayer/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; dedicated room, outdoor setting, or designated area; quiet, natural light, boundaries, symbols, senses, inclusivity.
+Covers these Phase 1 skills: Outdoor ritual space for other festivals / faiths; Dedicated prayer corner / room (group/outdoor angle, secondary)
+What it teaches (5 bullets, from the resource's own page/text only):
+- A sacred space is more than a physical location; it embodies reverence and purpose, whether it is a dedicated room in a home, an outdoor setting, or a designated area within a community centre, where individuals come together to share thoughts, feelings and prayers with intention.
+- Choose an appropriate location that is relatively quiet and free from distractions; if indoors, select a room with natural light or tranquility, and if outdoors, find a serene spot that invites peace and reflection.
+- Create physical boundaries to signal that the space is intended for prayer and reflection — rugs, cushions or plants can create distinct areas within a larger room or outdoor setting, helping participants mentally transition into the prayer environment.
+- Incorporate symbols significant to the group's faith (candles, statues, icons or images), use lighting wisely (soft, warm lighting, dim lighting or candles), and engage all five senses — sight, sound, smell, touch and taste — to deepen the experience.
+- Creating an inclusive environment is critical: recognise that spiritual backgrounds may vary widely even within ostensibly cohesive communities, embrace diversity by encouraging open dialogue about differing beliefs, and invite participants to take part in shaping the group's rituals according to their perspectives.
+What our agent must learn from it: Other faiths and cultures also need outdoor ritual space — and the agent must ask the household, not assume one faith's needs; the design principles are a quiet, serene outdoor or indoor spot, clear boundaries (rugs, cushions, plants), the group's own symbols, natural/soft light, seating in a circle or semicircle for eye contact, and inclusive, participant-shaped rituals. Note: this is a general guide, not a Jewish or faith-specific authority — use it for the "ask, do not assume" principle and for outdoor/group space design, not for any one faith's rules.
+
+Course / Paper / Book Name: Holiday Hosting Made Easy With an Extending Dining Table
+Type: Paper / Guide (article)
+Platform / Publisher: Oak Castle Furniture (oakcastlefurniture.co.uk)
+Link: https://oakcastlefurniture.co.uk/holiday-hosting-made-easy-with-an-extending-table/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03, full text read; extending tables, measuring, extension mechanisms, seating, sideboard for hosting storage, traffic flow.
+Covers these Phase 1 skills: Flexible gathering space — large vs quiet evenings; Storage for hosting — dishes, chairs, linen; Large dining table & guest seating — Hachnasat Orchim (flexible-table angle, secondary)
+What it teaches (5 bullets, from the resource's own page/text only):
+- An extending dining table gives flexibility to enjoy a comfortable dining space every day while still having room for family, friends and festive gatherings when needed, instead of living with a permanently oversized table; choose a size that suits the household most of the time, then extend it for Sunday lunch, birthdays, festive dinners or impromptu meals.
+- Before choosing a table, consider how many people eat there every day, how often additional guests are hosted, the maximum number realistically expected, the width and depth of the dining space, where chairs will be positioned when extended, and whether the extended table will block a route to the kitchen, garden, hallway or living area.
+- Measure the room with the table fully extended, allowing around 90cm of clearance between the edge of the table and walls or furniture where possible, and allow about 60cm of table width per person for elbow room; check the extension mechanism (centre extension, butterfly leaf that folds and stores within the table, or end extension) and whether leaves store inside the table or need to be kept elsewhere.
+- An extending table becomes even more useful when paired with a dining-room sideboard, which can store spare plates, bowls and serving dishes, wine glasses, tablecloths, runners, napkins and placemats, candles and decorative accessories, serving spoons and drinks accessories — and, when hosting a larger meal, drinks, desserts or side dishes can be placed on the sideboard to free the table.
+- Plan traffic flow before guests arrive: extend the table fully and walk around it as if guests were seated, checking that people can reach every chair, that there is a clear route to the kitchen, that serving dishes can be carried safely, and that doors, drawers or cupboards are not blocked; it is usually better to seat slightly fewer people comfortably than to make the room difficult for everyone.
+What our agent must learn from it: Gathering space must flex between large family meals and quiet evenings — a compact everyday table that extends (with a mechanism the household will actually use, and leaves that store inside the table or in a known place), movable seating, extra-chair storage, and a sideboard for hosting storage (extra dishes, chairs, linen, tablecloths, candles) — so hosting does not become a burden, and the room stays usable on quiet nights.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================================
+- Shabbat as multisensory — fire, water, earth, air
+  Reason: No official course, paper or book was found that teaches the specific Phase 1 framework (candles = fire, wine = water, challah = earth, song/prayer = air). The Shabbat table guides above (4Jewish, Jewish Virtual Library, My Jewish Learning "Shabbat for Families") cover candles, wine, challah, flowers and song individually, but none of them teaches the four-elements framework, so it is NOT counted as covered. Do not invent a source for it.
+- Bookshelf for Torah, Siddur & study books
+  Reason: No dedicated official guide was found for a respectful, accessible bookshelf for Torah, Siddur and study books near a prayer/study space. The FOCUS prayer-space guide (FOUND above) mentions "a Bible and other spiritual readings" in a Christian prayer corner, which is not a Jewish Torah/Siddur bookshelf and does not teach respectful placement, accessibility or storage of religious texts, so it is NOT counted as covering this skill. Do not invent a source for it.
+
+================================================================================
+COVERAGE — ALL 21 SKILLS
+================================================================================
+1. Mezuzah placement — right side, lower upper third — COVERED (Mezuzah Placement, Chabad.org)
+2. Shabbat candlesticks & Kiddush cup — COVERED (The Shabbat table, 4Jewish; Shabbat Evening Home Rituals, Jewish Virtual Library; Shabbat for Families, My Jewish Learning)
+3. Menorah / chanukiah, shofar & other Judaica — COVERED (Placement of the Chanukah Menorah, OU; What Is a Shofar?, My Jewish Learning)
+4. Changing the table for Shabbat — cloth, dishes, flowers — COVERED (The Shabbat table, 4Jewish; Shabbat Evening Home Rituals, Jewish Virtual Library; Shabbat for Families, My Jewish Learning)
+5. Shabbat as multisensory — fire, water, earth, air — NO RESOURCE FOUND
+6. Festival display / altar space — Rosh Hashanah, Passover — COVERED (Checklist: Setting a Passover Seder Table, My Jewish Learning; What Goes on the Rosh HaShanah Seder Plate?, Reform Judaism — UNCONFIRMED link check, see note in its entry)
+7. Separate meat / dairy storage & dishes — COVERED (Planning a Kosher Kitchen, VC Woodworks; Koshering Your Kitchen, Chabad.org — UNCONFIRMED link check, see note in its entry)
+8. Passover dishes & holiday item storage — COVERED (Planning a Kosher Kitchen, VC Woodworks; How Do I Prepare for Passover?, OU)
+9. Kosher kitchen layout — see also Cluster B/C — COVERED (Planning a Kosher Kitchen, VC Woodworks; Koshering Your Kitchen, Chabad.org — UNCONFIRMED link check, see note in its entry)
+10. Dedicated prayer corner / room — COVERED (Creating a Sacred Space, FOCUS; Creating a Sacred Space for Group Prayer, RealityPathing)
+11. Bookshelf for Torah, Siddur & study books — NO RESOURCE FOUND
+12. Morning light & east-facing prayer — practice, ask household — COVERED (Mizrah, Wikipedia; Jewish art on parchment and paper, Jewish Museum in Prague — mizrah plaques, secondary)
+13. Sukkah space — sky view, access & size — COVERED (How to Build a Sukkah, Chabad.org)
+14. Sukkah storage & temporary structure — COVERED, with caveat (How to Build a Sukkah, Chabad.org — teaches temporary structure, prefabricated sukkahs and yearly renewal of sechach; a detailed parts-storage plan is NOT confirmed by this resource)
+15. Outdoor ritual space for other festivals / faiths — COVERED (Creating a Sacred Space for Group Prayer, RealityPathing)
+16. Hebrew letters, biblical scenes & Torah quotes in art — COVERED (Jewish art on parchment and paper, Jewish Museum in Prague; Bearing Witness, Soroka — secondary)
+17. Star of David, menorah & pomegranate motifs — COVERED, with caveat (Bearing Witness, Soroka — Star of David and menorah; Jewish art on parchment and paper, Jewish Museum in Prague — Star of David and menorah; pomegranate only via What Goes on the Rosh HaShanah Seder Plate?, Reform Judaism — UNCONFIRMED link check, search snippet only)
+18. Challah covers, tallit bags & ritual textiles — blue / gold symbolism — COVERED, with caveat (Bearing Witness, Soroka — challah cover and tallit; The Shabbat table, 4Jewish — challah cover; blue/gold symbolism and tallit bags specifically are NOT taught on these pages — the skill itself says blue/gold is cultural, not universal, ask, do not assume)
+19. Large dining table & guest seating — Hachnasat Orchim — COVERED (Welcome to the Shapiros', Jewish Action; Holiday Hosting Made Easy With an Extending Dining Table, Oak Castle — flexible-table angle, secondary)
+20. Flexible gathering space — large vs quiet evenings — COVERED (Holiday Hosting Made Easy With an Extending Dining Table, Oak Castle)
+21. Storage for hosting — dishes, chairs, linen — COVERED (Holiday Hosting Made Easy With an Extending Dining Table, Oak Castle — sideboard storage section)
+
+Totals: 19 of 21 skills covered; 2 skills with NO RESOURCE FOUND.
+
+================================================================================
+ALL LINKS (one per line)
+================================================================================
+https://www.chabad.org/library/article_cdo/aid/225405/jewish/Mezuzah-Placement.htm
+https://www.4jewish.com/life/home/shabbat-table/
+https://jewishvirtuallibrary.org/shabbat-evening-home-ritual
+https://www.ou.org/life/torah/mm_lighting_the_chanukiya_in_shul1/
+https://www.myjewishlearning.com/article/shofar/
+https://www.myjewishlearning.com/article/shabbat-for-families/
+https://www.myjewishlearning.com/article/checklist-setting-the-seder-table/
+https://reformjudaism.org/jewish-holidays/rosh-hashanah/what-goes-rosh-hashanah-seder-plate
+https://www.chabad.org/library/article_cdo/aid/82667/jewish/Koshering-Your-Kitchen.htm
+https://vcwoodworks.com/planning-a-kosher-kitchen-sinks-zones-and-cabinets/
+https://www.ou.org/holidays/how_do_i_prepare_for_passover/
+https://focus.org/posts/creating-a-sacred-space-how-to-set-up-a-prayer-space-in-your-home/
+https://en.wikipedia.org/wiki/Mizrach
+https://www.chabad.org/holidays/JewishNewYear/template_cdo/aid/420823/jewish/How-To-Build-Your-Sukkah.htm
+https://www.jewishmuseum.cz/en/program-and-education/exhibits/archive-exhibits/339/
+https://www.soroka.org/bearing-witness/
+https://jewishaction.com/jewish-world/people/welcome_to_the_shapiros_open_24_7_perfecting_the_mitzvah_of_hachnasat_orchi/
+https://realitypathing.com/creating-a-sacred-space-for-group-prayer/
+https://oakcastlefurniture.co.uk/holiday-hosting-made-easy-with-an-extending-table/

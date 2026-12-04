@@ -1,0 +1,216 @@
+48 BASEMENT — PHASE 2, BATCH 2 ONLY
+========================================
+
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Category: ## 48. Basement
+Skills verified in the map: exactly 3 — count matches the task. No discrepancy.
+File 05 is DEAD and was NOT used as a source list. No Meta AI used.
+
+Phase 1 skills (exact titles, from the map):
+1. Basement damp, waterproofing and ventilation
+   (Basement → Moisture & Light → Basement damp, waterproofing and ventilation → Agent must know: tanking / damp-proofing and ventilation before finishes; check moisture, not just paint over it — see also Bathrooms waterproofing)
+2. Basement light and ceiling height
+   (Basement → Moisture & Light → Basement light and ceiling height → Agent must know: light wells, light colours and layered artificial light; low ceilings need low-glare, ceiling-hugging fittings)
+3. Basement use and safety (egress, fire, stairs)
+   (Basement → Use & Safety → Basement use and safety (egress, fire, stairs) → Agent must know: use follows escape, head height and services; bedrooms need compliant egress — check building regulations, do not assume)
+
+Research question used (once per subcategory/skill group): "Find the best real, legal, official courses / papers / books for [Basement - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+IMPORTANT — LINK-CHECK LIMITATION: every browser.open link check in this task returned a 429 rate-limit error from the text fetcher, and the fetcher was not retried. Every link below is therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. No link was called dead and none was replaced with a guessed link. All links below are copied verbatim from web-search results (official provider pages). A live-browser pass is still needed to confirm each link opens, and to confirm prices/levels on the page. The "What it teaches" bullets below are drawn ONLY from the search-result excerpts of each provider's own page (the only page text available); no bullet was invented. Where a bullet rests on a secondary summary of a document rather than the document text itself, that is flagged in the entry.
+
+--------------------------------------------------------------------------------
+SKILL 1: Basement damp, waterproofing and ventilation
+--------------------------------------------------------------------------------
+
+Course / Paper / Book Name: Waterproofing Surveyor — Online
+Type: Course
+Platform / Publisher: Federation of Damp (FOD)
+Link: https://federationofdamp.co.uk/damp-training-courses/
+Price: Price not listed on page (the FOD listing page states clear prices per course, but no price figure for this course was captured in the available text)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit; page not read, link NOT dead. Link is the FOD official course-listing page as returned by search; the individual Waterproofing Surveyor course page URL was not returned, so no individual-page link is given and none was guessed.
+Covers these Phase 1 skills: Basement damp, waterproofing and ventilation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Below-ground investigations for waterproofing work
+- Waterproofing system types and how they differ
+- Damp surveying, waterproofing, mould, ventilation and diagnostics
+- Clear survey reporting for waterproofing work
+- Self-paced online study, to be fitted around work
+What our agent must learn from it: Below-ground investigation comes before any system choice, and the agent must distinguish waterproofing system types and report findings clearly. Ventilation is part of the same damp picture, not an afterthought to tanking.
+
+Course / Paper / Book Name: Damp Proof Training Course (Manchester)
+Type: Course
+Platform / Publisher: PAM Ties Limited
+Link: https://pamties.co.uk/product/damp-proof-training-course-manchester/
+Price: Paid — £250 including VAT
+Level: Level not stated (provider says the course is suitable for experienced tradespeople as well as people looking to develop a new property-related service)
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit; page not read, link NOT dead. Link and price are as returned by search from the provider's own page.
+Covers these Phase 1 skills: Basement damp, waterproofing and ventilation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Key causes, diagnosis and treatment of common damp, timber and moisture-related problems in UK properties
+- Condensation and mould control alongside damp proofing
+- Cellar and basement conversions and waterproofing principles in accordance with BS 8102
+- Basement waterproofing and conversion work as a service, including the principles involved
+- Supporting D.P.C. manual to take away as a reference, with an Approved Contractor certificate on completion
+What our agent must learn from it: Damp must be diagnosed by cause (rising, penetrating, condensation, salts) before any treatment, and basement conversions follow BS 8102 waterproofing principles. The agent must never recommend painting over damp — tanking/damp-proofing and ventilation come before finishes.
+
+Course / Paper / Book Name: Basements and Cellars: Damp, Conversions and Surveys
+Type: Guide (professional surveyor guide — not a course, paper or book; included because it is the clearest free official-source guide found that covers this exact skill)
+Platform / Publisher: AJA Surveyors (Patrick Oliver BSc (Hons) MRICS, RICS Registered Valuer)
+Link: https://ajasurveyors.co.uk/basements-cellars-damp-conversions-what-survey-checks/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit; page not read, link NOT dead. Link is as returned by search from the provider's own page.
+Covers these Phase 1 skills: Basement damp, waterproofing and ventilation
+What it teaches (5 bullets, from the resource's own page/text only):
+- What a survey checks in a basement or cellar, including whether original airbricks and grilles are open or the cellar has been sealed up
+- How tanking and cavity drain membranes work, as two of the three waterproofing types in BS 8102:2022
+- The three BS 8102:2022 protection types — Type A barrier (tanking), Type B structurally integral, Type C drained cavity — and when each is used
+- That a properly converted basement has a designed waterproofing system, insulation, ventilation, a safe means of escape and building regulations approval, with paperwork for all of them
+- Warning signs of a paint-only conversion: no designed system, no sump/pump service record, no completion certificate or guarantee
+What our agent must learn from it: A basement is only a converted basement if it has a designed BS 8102 waterproofing system plus ventilation and paperwork; a coat of paint over damp is not a conversion. The agent must check moisture, ventilation and documentation before specifying any finish.
+
+--------------------------------------------------------------------------------
+SKILL 2: Basement light and ceiling height
+--------------------------------------------------------------------------------
+Note: no basement-specific lighting course was found. The resources below are (a) the only basement-specific low-ceiling design guide found, and (b) two general residential lighting courses that teach the layered, low-glare, ceiling-hugging lighting this skill requires. Light wells are covered in the guide and in Skill 3's egress material (escape windows and window wells), but no dedicated light-well course was found.
+
+Course / Paper / Book Name: Transforming Tiny Basements: Low Ceiling Small Basement Ideas
+Type: Guide (professional interior-design guide — not a course, paper or book; included because it is the only basement-specific low-ceiling resource found)
+Platform / Publisher: Maisonly Interior Design
+Link: https://maisonlyinteriordesign.com/transforming-tiny-basements-low-ceiling-small-basement-ideas/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit; page not read, link NOT dead. Link is as returned by search from the provider's own page.
+Covers these Phase 1 skills: Basement light and ceiling height
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour drenching (same colour on walls, baseboards, trim and ceiling) to blur boundaries so a low ceiling reads taller; soft warm neutrals or moody charcoal for a media-room feel
+- Light reflection without glare: matte or eggshell walls, flat ceiling finish, and warm-white paint (e.g. warm-undertoned whites) rather than glossy or clinical finishes
+- Layered lighting for height and depth: avoid a single grid of recessed lights ("Swiss cheese" effect with harsh shadows); push recessed lights to the perimeter to wash walls with light
+- Small 3-inch or 4-inch gimbal recessed fixtures rather than standard 6-inch cans, with 3000K warm-white bulbs (4000K/5000K reads too clinical)
+- Uplighting to bounce light off the ceiling and draw the eye horizontally, instead of relying on overhead cans alone
+What our agent must learn from it: In a low basement, light on the walls — not on the floor — is what makes the room feel taller, so the agent must layer perimeter recessed light with uplighting, keep fittings ceiling-hugging and low-glare, and use warm colour and continuous colour to blur the ceiling line.
+
+Course / Paper / Book Name: How to Use Lighting Design to Transform your Home
+Type: Course
+Platform / Publisher: Udemy (via Class Central listing)
+Link: https://www.classcentral.com/course/udemy-lighting-design-to-transform-your-home-36760
+Price: Paid — $94 (price as shown on the Class Central listing for this Udemy course)
+Level: Beginner (provider text: "a great course for all levels", including interior design students or professionals new to the field)
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit; page not read, link NOT dead. Link is the Class Central listing page for the Udemy course as returned by search, not the Udemy page itself.
+Covers these Phase 1 skills: Basement light and ceiling height
+What it teaches (5 bullets, from the resource's own page/text only):
+- The 3 layers of light (ambient, task, accent) to create a cohesive lighting scheme in any room
+- How to calculate the correct lumens for rooms, including rooms with high ceilings or dark walls
+- How to effectively use and control both artificial and natural light in the home
+- How to choose the right type and size of light fixtures based on the function of the room
+- How to use artificial light to make a room appear larger or smaller, alter the intensity of colours, and create a focal point — plus how to build a simplified professional lighting plan
+What our agent must learn from it: Layered lighting (ambient, task, accent) plus correct lumen calculation and fixture sizing is the transferable method for a low, dark basement: the agent must size and place fixtures by room function and use light to make the room read larger, not just add brightness.
+
+Course / Paper / Book Name: Online Residential Lighting Design Course
+Type: Course
+Platform / Publisher: Willie Duggan
+Link: https://willieduggan.com/product/residential-lighting-design-course/
+Price: Paid — €250 (fee as stated on the provider's own page)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit; page not read, link NOT dead. Link and fee are as returned by search from the provider's own page.
+Covers these Phase 1 skills: Basement light and ceiling height
+What it teaches (5 bullets, from the resource's own page/text only):
+- A clear method to layer light across the home, using a layered approach for depth, warmth and balance
+- Lighting fundamentals and language: colour temperature, CRI (Colour Rendering Index), glare, IP ratings
+- Lighting techniques including downlighting, uplighting, shelf lighting and marker lighting
+- Room-by-room lighting design (kitchen, dining, bedroom, bathroom, hallway, garden, double-height ceilings)
+- How to design a lighting plan, including dimming systems and a sample lighting consultation discussion
+What our agent must learn from it: Glare control, colour temperature/CRI and uplighting are the technical levers for a low basement ceiling, and the agent must turn them into a written lighting plan with dimming — not a list of fixtures. Note the course's room-by-room modules do not include a basement module, so basement application must be transferred from the general method.
+
+--------------------------------------------------------------------------------
+SKILL 3: Basement use and safety (egress, fire, stairs)
+--------------------------------------------------------------------------------
+
+Course / Paper / Book Name: How to Design Safe and Code-Compliant Egress Systems
+Type: Course
+Platform / Publisher: Black Spectacles (Spectacular CE continuing education)
+Link: https://www.blackspectacles.com/spectacular-ce/continuing-education-courses/how-to-design-safe-and-code-compliant-egress-systems
+Price: Free
+Level: Level not stated (continuing-education course for architects; 1 Learning Unit, 50 minutes)
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit; page not read, link NOT dead. Link, price and duration are as returned by search from the provider's own page.
+Covers these Phase 1 skills: Basement use and safety (egress, fire, stairs)
+What it teaches (5 bullets, from the resource's own page/text only):
+- How architects apply International Building Code (IBC) egress principles to design safe evacuation routes
+- How to determine occupant loads and calculate required exits
+- How to evaluate travel distance limitations for egress paths
+- How to design compliant egress paths that protect occupants during emergencies, covering exits, corridors, stairs and doors
+- How life safety requirements influence architectural planning and building configuration
+What our agent must learn from it: Use follows escape: the agent must work out occupant load, required exits and travel distance before placing rooms or stairs, because the egress configuration decides whether a basement room can be a bedroom at all.
+
+Course / Paper / Book Name: Approved Document B (Fire safety), Volume 1: Dwellings, 2019 edition (2019 edition incorporating 2020 and 2022 amendments)
+Type: Book (official government guidance document — Approved Document to the Building Regulations 2010, England)
+Platform / Publisher: GOV.UK / Ministry of Housing, Communities and Local Government (assets.publishing.service.gov.uk)
+Link: https://assets.publishing.service.gov.uk/media/677fa35a99c93b7286a3982b/Approved_Document_B__fire_safety__volume_1_-_Dwellings__2019_edition.pdf
+Price: Free
+Level: Level not stated (professional regulatory guidance; not a beginner course)
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit; page not read, link NOT dead. Link is the GOV.UK asset PDF as returned by search. NOTE: the bullets below are grounded in published summaries of this document's basement paragraphs (2.10 and 2.16) and in the document's own contents as returned by search — not in the PDF text itself, which the fetcher could not read. A live-browser pass should confirm them against the PDF.
+What it teaches (5 bullets, from the resource's own page/text only):
+- Requirement B1: means of warning and escape, including fire detection and alarm systems
+- Basement rule (paragraph 2.16): a basement storey containing habitable rooms should have either an emergency escape window or external door providing escape from the basement, or a protected stairway leading from the basement to a final exit
+- Escape-window minima (paragraph 2.10): unobstructed openable area at least 0.33 sq m, at least 450 mm high and at least 450 mm wide, bottom of the opening no more than 1,100 mm above the floor, and the window must stay open without being held
+- Escape must lead to a place free from danger from fire — a window into a sealed lightwell or enclosed courtyard with no way out does not qualify
+- The document also covers internal fire spread (linings and structure), external fire spread, and access and facilities for the fire service (Requirements B2–B5)
+What our agent must learn from it: A basement bedroom is only lawful with compliant egress — either a qualifying escape window/door or a protected stairway to a final exit — and the agent must check the window size, sill height and onward escape route against building regulations and never assume a room is usable as a bedroom.
+
+Course / Paper / Book Name: Fire Protection Design and Construction
+Type: Course
+Platform / Publisher: HalfMoon Education (HalfMoon Seminars), presented by Bryan Hoskins, PE, PhD, Associate Professor of Fire Protection & Safety, Oklahoma State University
+Link: https://halfmoonseminars.org/on-demand/fire-protection-design-and-construction-3-196305/?_gl=1*8hutjx*_up*MQ..*_gs*MQ..&gclid=_removed_&gclsrc=aw.ds
+Price: Price not listed on page (no price figure was captured in the available text)
+Level: Level not stated (6-hour on-demand course; approved for 6.0 PDHs for professional engineers, 6.0 HSW CE hours / LUs for architects, 0.6 ICC CEUs — i.e. professional level)
+Link check (text fetcher): UNCONFIRMED — fetcher returned 429 rate-limit; page not read, link NOT dead. Link is as returned by search, verbatim including its tracking parameters.
+Covers these Phase 1 skills: Basement use and safety (egress, fire, stairs)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fire behaviour and dynamics: how fire behaves and spreads through a structure
+- The codes that govern design and construction, including the development of the IBC, IRC, IEBC and NFPA standards, and how model codes, adopted codes and local amendments interact
+- Fire detection, alarm and notification systems, and wet and dry pipe sprinkler systems (classification and sizing)
+- Fire-resistant construction: wall and floor methods and ratings, fire stopping, penetrations, dampers, and fire-rated windows and doors
+- Egress, emergency power, lighting and signage: occupancy classification and egress requirements, exit access / exit / exit discharge, travel distance and remoteness
+What our agent must learn from it: Fire safety is a system — detection, suppression, fire-resistant construction and egress together — and the agent must treat the stair and escape route as a protected, code-governed system (ratings, travel distance, emergency lighting and signage), not as a layout preference. Note this course is US-code based (IBC/IRC/NFPA); UK projects must be checked against Approved Document B, listed above.
+
+--------------------------------------------------------------------------------
+SKILLS WITH NO RESOURCE FOUND:
+--------------------------------------------------------------------------------
+(none — all 3 skills have at least one resource)
+
+--------------------------------------------------------------------------------
+COVERAGE — ALL 3 PHASE 1 SKILLS:
+--------------------------------------------------------------------------------
+1. Basement damp, waterproofing and ventilation — COVERED (3 resources: FOD Waterproofing Surveyor — Online; PAM Ties Damp Proof Training Course; AJA Basements and Cellars guide)
+2. Basement light and ceiling height — COVERED (3 resources: Maisonly low-ceiling basement guide; Udemy How to Use Lighting Design to Transform your Home; Willie Duggan Online Residential Lighting Design Course)
+3. Basement use and safety (egress, fire, stairs) — COVERED (3 resources: Black Spectacles egress course; Approved Document B Volume 1: Dwellings 2019 edition; HalfMoon Fire Protection Design and Construction)
+
+Gaps and honest limits:
+- No basement-specific lighting course was found; Skill 2 relies on one basement-specific guide plus two general residential lighting courses. No dedicated light-well course was found.
+- No exact BSI shop product URL for BS 8102:2022 was returned by search, so no BSI link is listed and none was guessed. BS 8102 itself is covered through the PAM Ties course (taught to BS 8102), the FOD course and the AJA guide. The only legitimate source for the standard itself is BSI (shop.bsigroup.com) as a paid PDF/hard copy — confirmed by the CLW guide, whose page is https://clw.consulting/knowledge/where-to-find-bs-8102-2022/ — but that is a guide about where to buy it, not the standard, so it is not listed as a resource above.
+- The HalfMoon course is US-code based; for UK basement work Approved Document B (listed above) is the governing guidance.
+- Every link needs a live-browser confirmation pass (see link-check limitation at the top).
+
+--------------------------------------------------------------------------------
+ALL LINKS (one per line):
+--------------------------------------------------------------------------------
+https://federationofdamp.co.uk/damp-training-courses/
+https://pamties.co.uk/product/damp-proof-training-course-manchester/
+https://ajasurveyors.co.uk/basements-cellars-damp-conversions-what-survey-checks/
+https://maisonlyinteriordesign.com/transforming-tiny-basements-low-ceiling-small-basement-ideas/
+https://www.classcentral.com/course/udemy-lighting-design-to-transform-your-home-36760
+https://willieduggan.com/product/residential-lighting-design-course/
+https://www.blackspectacles.com/spectacular-ce/continuing-education-courses/how-to-design-safe-and-code-compliant-egress-systems
+https://assets.publishing.service.gov.uk/media/677fa35a99c93b7286a3982b/Approved_Document_B__fire_safety__volume_1_-_Dwellings__2019_edition.pdf
+https://halfmoonseminars.org/on-demand/fire-protection-design-and-construction-3-196305/?_gl=1*8hutjx*_up*MQ..*_gs*MQ..&gclid=_removed_&gclsrc=aw.ds
+
+--------------------------------------------------------------------------------
+TALLY:
+--------------------------------------------------------------------------------
+- Skills covered: 3 / 3
+- Resources found: 9
+- Unique links: 9
+- Link check (text fetcher): FOUND 0 / NOT FOUND 0 / UNCONFIRMED 9
+  (all 9 UNCONFIRMED because the text fetcher returned 429 rate-limit on every browser.open attempt; none was found dead and none was called dead)
+- Skills with NO RESOURCE FOUND: none

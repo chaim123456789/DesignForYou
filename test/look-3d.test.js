@@ -333,7 +333,7 @@ test('L6: the clash outline takes its colour from the theme in both themes', asy
 test('L6: the 3D view and the page use no outside images and no outside fonts, and viewer.js and the plan write no colour of their own', () => {
   const read = (name) => readFileSync(new URL(`../docs/${name}`, import.meta.url), 'utf8');
   const plain = (text) => text.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1');
-  for (const name of ['old-flow.html', 'styles.css', 'theme.css', 'viewer.js', 'scene-data.js', 'workspace/theme-colours.js', 'workspace/shell.js', 'workspace/agents-page.js']) {
+  for (const name of ['old-flow.html', 'styles.css', 'tokens.css', 'viewer.js', 'scene-data.js', 'workspace/theme-colours.js', 'workspace/shell.js', 'workspace/agents-page.js']) {
     const text = plain(read(name));
     assert.doesNotMatch(text, /@font-face|@import|url\(|https?:\/\/|\/\/fonts\.|<img\b|<link[^>]*(icon|preload|preconnect)/i, `${name} loads nothing from outside`);
     assert.doesNotMatch(text, /\bnew Image\b|TextureLoader|FontLoader|TTFLoader|\.load\(/, `${name} loads no texture or font`);
@@ -346,7 +346,7 @@ test('L6: the 3D view and the page use no outside images and no outside fonts, a
     assert.doesNotMatch(plain(read(name)), /0x[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3,8}\b|\brgba?\(|\bhsla?\(/, `${name} writes no colour`);
   }
   // The font names are in the theme only, and they are fonts already on the device (no @font-face, no outside file).
-  assert.match(read('theme.css'), /--font-text: system-ui/);
+  assert.match(read('tokens.css'), /--font-text: system-ui/);
   for (const m of plain(read('styles.css')).matchAll(/font-family:\s*([^;]+);/g)) assert.match(m[1].trim(), /^var\(--font-[a-z]+\)$/, 'a font comes from the theme');
   assert.equal(LAYERS.length, 6);
 });

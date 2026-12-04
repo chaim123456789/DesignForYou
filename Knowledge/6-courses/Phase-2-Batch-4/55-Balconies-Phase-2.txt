@@ -1,0 +1,314 @@
+55. BALCONIES — PHASE 2 (BATCH 4)
+Design for You — Prompt 6, Phase 2, Batch 4 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 55. Balconies"
+Skills extracted: 14 — count verified against the map, matches the task (14). No discrepancy.
+File 05 is DEAD and was NOT used as a source list. No Meta AI used.
+Research question used, once per subcategory/skill group: "Find the best real, legal, official courses / papers / books for [Balconies - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+Date of research: 2026-12-03.
+Note on link checks: one link (Cantilever Slab Design, build-construct.com) could not be opened because the text fetcher returned a 429 rate-limit error; it is marked UNCONFIRMED — blocked to fetcher, NOT dead — and no replacement link was guessed. All other links were opened and read with the text fetcher.
+
+================================================================
+PHASE 1 SKILLS (14) — from "## 55. Balconies" in the map
+================================================================
+Balcony Types & Design:
+1. Balcony types — projecting, recessed, Juliet, cantilevered
+2. Balcony design & proportion
+3. Balcony as adaptable space
+Structure & Loading:
+4. Structural limits & loading
+5. Balcony flooring & drainage
+Safety & Regulations:
+6. Balustrades, guarding & fall safety
+7. Balcony fire safety & building regulations
+8. Planning permission for balconies
+Privacy & Wind:
+9. Balcony privacy — overlooking & screening
+10. Wind & exposure on balconies
+Balcony Planting:
+11. Planting on balconies — containers, weight & watering
+12. Balcony planting palettes
+Balcony Furniture & Use:
+13. Balcony furniture — foldable, weatherproof, scaled
+14. Balcony use — dining, lounging, growing
+
+================================================================
+RESOURCES
+================================================================
+
+------------------------------------------------------------
+1.
+Course / Paper / Book Name: BS 8579:2020 — Guide to the design of balconies and terraces
+Type: Book (British Standard)
+Platform / Publisher: British Standards Institution (BSI), via ANSI Webstore
+Link: https://webstore.ansi.org/standards/bsi/bs85792020
+Price: Paid — $546.00 (PDF)
+Level: Level not stated
+Link check (text fetcher): FOUND — store page opened; content provider listed as British Standards Institution [bsi], PDF price $546.00, description "Guide to the design of balconies and terraces (British Standard)".
+Covers these Phase 1 skills: Balcony types — projecting, recessed, Juliet, cantilevered; Balcony design & proportion; Structural limits & loading; Balcony flooring & drainage; Balustrades, guarding & fall safety; Balcony fire safety & building regulations; Wind & exposure on balconies
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed (the store page lists only the title, provider, format and price; the standard's contents are not shown on the page. Its scope is covered in detail by the free BS 8579 summaries listed as resources 2 and 3 below.)
+What our agent must learn from it: This is the authoritative reference the Phase 1 map itself cites (BS 8579:2020) for balcony types, flooring/drainage figures and guarding. The agent must treat it as the primary standard for balcony design, and use the free summaries below for its day-to-day teaching points until the paid standard is bought.
+
+------------------------------------------------------------
+2.
+Course / Paper / Book Name: BS 8579 Explained: Balcony Design & Compliant Products
+Type: Course (guide article summarising the standard)
+Platform / Publisher: EnviroBuild
+Link: https://www.envirobuild.com/blogs/articles/bs8579-balcony-design-decking-solutions
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full page read; covers fire performance, drainage, guarding, wind resistance, slip resistance, structural loading and installation.
+Covers these Phase 1 skills: Structural limits & loading; Balcony flooring & drainage; Balustrades, guarding & fall safety; Balcony fire safety & building regulations; Wind & exposure on balconies
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Fire performance: non-combustible construction (Class A1/A2-s1,d0 to BS EN 13501-1) on qualifying buildings above 11 metres, aligning with Approved Document B.
+- Drainage: edge drainage only up to 2.5 m projection (drainage edge at least 30 mm from the balcony sides); larger balconies need piped ("positive") drainage to a downpipe, with an overflow route.
+- Balustrades / guarding: minimum 1,100 mm guarding height (700 mm above steps), designed to BS 6180 line loads, with gaps between balusters below 100 mm.
+- Wind resistance: decking, balustrade infill and loose components must be fixed against wind, flotation and dislodgement; wind-uplift fixing systems are part of compliance.
+- Slip resistance and loading: walking surfaces assessed to BS 7976 (pendulum test), with PTV 36 as the commonly cited low-slip-risk threshold; structural capacity must be engineered and visibly labelled with a safe-load sign.
+What our agent must learn from it: The agent must learn the BS 8579 numbers that decide a compliant balcony — 1,100 mm guarding, edge vs piped drainage at 2.5 m, A1/A2-s1,d0 fire classes, PTV 36 slip resistance — and that BS 8579 is good-practice guidance, not law, while the 11-metre fire rule comes from Approved Document B.
+
+------------------------------------------------------------
+3.
+Course / Paper / Book Name: Key Takeaways From BS 8579:2020
+Type: Course (guide article summarising the standard)
+Platform / Publisher: MyDek
+Link: https://www.mydek.com/blogs/key-takeaways-from-bs-85792020-2/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full page read; definitions, structural stability, balustrade height, wind uplift, fire issues and drainage requirements.
+Covers these Phase 1 skills: Balcony types — projecting, recessed, Juliet, cantilevered; Structural limits & loading; Balcony flooring & drainage; Balustrades, guarding & fall safety; Balcony fire safety & building regulations; Wind & exposure on balconies
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Definitions: a balcony is an "accessible external amenity platform above ground level, exterior to and with direct access from a building"; the standard also defines enclosed balcony, controlled drainage, edge drainage and "Juliet guarding".
+- Structural stability: every projecting or partially projecting balcony should carry a durable, permanently visible label stating the total safe imposed load, warning against heavy objects such as paddling pools, hot tubs and large planters.
+- Balustrade height: balustrades must be a minimum of 1,100 mm high in all cases, or 700 mm above any adjacent step that can be climbed.
+- Wind uplift: walking surfaces and supporting layers must be properly affixed so they cannot be dislodged by wind, foot traffic or flotation.
+- Fire and drainage: balconies must not provide a medium for undue fire spread over the external envelope or propagate fire downwards (no falling brands or flaming droplets); balconies need controlled drainage (edge or piped) that prevents water ingress, staining and nuisance below.
+What our agent must learn from it: The agent must learn the safety language of BS 8579 — the exact balcony definition, the safe-load signage duty, the 1,100 mm / 700 mm guarding rule, and that fire and drainage are inseparable from the balcony's design, not afterthoughts.
+
+------------------------------------------------------------
+4.
+Course / Paper / Book Name: Balconies as adaptable spaces in apartment housing (Peters & Masoudinejad, 2022)
+Type: Paper
+Platform / Publisher: Buildings & Cities, 3(1), pp. 265–278 (open access)
+Link: https://journal-buildingscities.org/print/articles/10.5334/bc.191
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — full paper read; DOI 10.5334/bc.191, open-access journal page.
+Covers these Phase 1 skills: Balcony as adaptable space; Balcony design & proportion; Balcony use — dining, lounging, growing
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- The "adaptable balcony" concept: balconies can support housing adaptability, with active adaptability (residents changing the space daily/seasonally) and passive adaptability (design that allows change).
+- Balconies are often too small to use, serving merely as horizontal facade elements for visual variety rather than amenity spaces; future designs should focus on quality of life and health.
+- Typologies are identified from built international housing projects (e.g. Habitat 67, Lacaton & Vassal Grand Parc, NEXT21), analysed by size and ratio (e.g. 4 x 4 m, 1:1; 6 x 3 m, 2:1), orientation, connection, roof and access.
+- Design parameters that make a balcony functional, convertible (folding/sliding/glazed walls and doors residents can open and close) and able to make the whole dwelling adaptable.
+- Balconies can improve quality of life as private or semi-private outdoor space, giving access to nature, restorative views and prospect-refuge, but can also cause loss of visual privacy and thermal bridging if badly configured.
+What our agent must learn from it: The agent must learn to judge a balcony by adaptability, not just looks — size and ratio, enclosure strategy, and whether the balcony lets the home flex across work, rest, growing and socialising through the seasons — and to warn that a too-small balcony is decoration, not a room.
+
+------------------------------------------------------------
+5.
+Course / Paper / Book Name: Balcony Design for Urban Living: A Comprehensive Guide (Mohieldin Gamal, 2024)
+Type: Course (guide article)
+Platform / Publisher: ArchDaily
+Link: https://www.archdaily.com/1020684/balcony-design-for-urban-living-a-comprehensive-guide
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full article read, published 8 September 2024.
+Covers these Phase 1 skills: Balcony types — projecting, recessed, Juliet, cantilevered; Balcony design & proportion; Balustrades, guarding & fall safety; Balcony privacy — overlooking & screening; Wind & exposure on balconies; Balcony use — dining, lounging, growing
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Uses: lounging, socialising, dining, gardening and growing food, hanging washing and storing bulky items such as bicycles; a successful balcony design should cater to a variety of uses.
+- Formats: projecting balconies sit entirely outside the facade line, open on three sides, most exposed and best on lower storeys; recessed balconies sit within the facade line, open on one side, least exposed and usable on upper storeys as a sheltered "outdoor room"; semi-recessed and winter gardens sit between; a Juliette balcony (large patio doors plus balustrade, no platform) is the fallback where no real balcony is feasible.
+- Privacy: distance between balconies matters; proximate balconies can be subdivided with walls or privacy screens, and balconies close to street level benefit from solid balustrades; stacked balconies shelter each other and give better privacy, staggered ones can compromise it.
+- Structure: a projecting balcony typically cantilevers from the main structure in steel or reinforced concrete (aluminium is a lightweight option); larger balconies may need propping with columns or posts; recessed balconies are simpler, supported on three sides.
+- Safety and rainwater: balustrading must be high enough, withstand a minimum force, avoid head-trap gaps and not be climbable; combustible materials may be banned depending on building height and codes; floors must be robust and non-slippery when wet; rainwater must be shed away from the facade and door threshold.
+What our agent must learn from it: The agent must learn to choose the balcony format from exposure and use — projecting for connection and low floors, recessed for shelter and tall buildings, Juliet where no platform is possible — and to balance privacy, daylight, shading and facade composition in the same decision.
+
+------------------------------------------------------------
+6.
+Course / Paper / Book Name: Permitted development rights for householders: technical guidance
+Type: Course (official government guidance)
+Platform / Publisher: GOV.UK — Ministry of Housing, Communities and Local Government
+Link: https://www.gov.uk/government/publications/permitted-development-rights-for-householders-technical-guidance/permitted-development-rights-for-householders-technical-guidance
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — GOV.UK page read; sets out the Town and Country Planning (General Permitted Development) (England) Order 2015, Classes A–H.
+Covers these Phase 1 skills: Planning permission for balconies
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Permitted development rights let householders improve and extend homes without applying for planning permission where that would be out of proportion with the impact of the works.
+- The rules are set out in the Town and Country Planning (General Permitted Development) (England) Order 2015, Part 1 of Schedule 2; Class A covers enlargement, improvement or alteration of a house, Class E covers buildings within the curtilage.
+- "Raised", in relation to a platform, means a platform with a height greater than 0.3 metres — the definition that catches balconies and roof terraces as raised platforms.
+- Where there is doubt whether development is permitted development, advice should be sought from the local planning authority; a lawful development certificate can be applied for to confirm lawfulness.
+- Permitted development rights do not remove requirements for permissions or consents under other regimes such as the building regulations and the Party Wall Act; rights can also be removed by an Article 4 Direction or by conditions on a previous permission.
+What our agent must learn from it: The agent must learn that this is the official source for the planning rule behind the Phase 1 skill — balconies, verandas and raised platforms fall outside householder permitted development in England, so council consent is needed — and that planning permission and building regulations are separate regimes that must both be satisfied. (The balcony exclusion itself is stated in Class A of the Order this guidance explains.)
+
+------------------------------------------------------------
+7.
+Course / Paper / Book Name: Balcony Building Regulations: The 11m Rule Explained
+Type: Course (guide article on Approved Document B)
+Platform / Publisher: EnviroBuild
+Link: https://www.envirobuild.com/blogs/articles/balcony-building-regulations
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full page read; explains Approved Document B paragraph 10.10 and Regulation 7(2).
+Covers these Phase 1 skills: Balcony fire safety & building regulations
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- The 11-metre rule: since 1 December 2022, Approved Document B (Volume 1, paragraph 10.10; Volume 2, paragraph 12.11) requires balconies on residential buildings with a storey 11 metres or more above ground to be built from non-combustible materials (Class A1 or A2-s1,d0), or to use a fire-resisting soffit alternative.
+- The 18-metre rule is different: Regulation 7(2) of the Building Regulations 2010 bans combustible materials in external walls and "specified attachments" (including balconies) of "relevant buildings" with a storey at least 18 metres above ground.
+- Two compliance routes at 11 m: either the balcony contains only A1 or A2-s1,d0 materials (with a short list of exemptions such as cavity trays, seals, gaskets and thermal breaks), or a combustible decking surface sits on an imperforate soffit covering the full balcony area with at least REI 30 fire resistance.
+- Most timber and wood-plastic composite decking does not meet the standard (typically Euroclass B, C or D), so it is generally not used on balconies of qualifying buildings; below 11 metres it remains a widely used, typically compliant choice.
+- The rule applies to new building work and material alterations from 1 December 2022 onward, not automatically retrospectively; existing balconies are still caught by fire risk assessment duties, PAS 9980 appraisals and lender/insurer requirements.
+What our agent must learn from it: The agent must learn to separate the two heights — 11 m (Approved Document B guidance, balcony-specific) from 18 m (Regulation 7(2), walls generally) — and that balconies are "specified attachments", so their frame, deck, soffit and balustrade all fall under the combustibility test, with BS 8579 as supporting good practice, not the law itself.
+
+------------------------------------------------------------
+8.
+Course / Paper / Book Name: Handrail & Balustrade Regulations UK (England): Heights & Gaps
+Type: Course (technical guide to Approved Document K and BS 6180)
+Platform / Publisher: Koyda Ltd
+Link: https://www.koyda.com/guides/handrail-and-balustrade-regulations/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full page read, last reviewed 2 November 2026; every figure tied to its Approved Document K paragraph.
+Covers these Phase 1 skills: Balustrades, guarding & fall safety
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Guarding heights (Approved Document K, Diagram 3.1): in a single-family dwelling, 900 mm on stairs, landings and internal floor edges, and 1,100 mm on external balconies (including Juliet balconies) and roof edges; in most other buildings, 900 mm on flights and 1,100 mm elsewhere.
+- When guarding is needed: in a dwelling, where the drop is more than 600 mm (ADK 1.41); in other buildings, stairs with two or more risers, and other drops of more than two risers or 380 mm.
+- The 100 mm sphere rule: where children under five may be present, no opening in the guarding may let a 100 mm sphere through, and guarding should not be easy to climb (no horizontal rails).
+- Loads: guarding must resist the loads in BS EN 1991-1-1 with its UK National Annex and PD 6688-1-1 (ADK 3.2); BS 6180 Table 2 gives 0.36 kN/m inside a house and 0.74 kN/m for balconies including Juliet balconies, rising to 1.5 kN/m and 3.0 kN/m where crowds gather.
+- Glass in guarding: glass within 800 mm of the floor and in or beside doors up to 1,500 mm is in a critical location and must break safely (at least Class 3 of BS EN 12600); free-standing glass with no independently supported handrail should be toughened laminated.
+What our agent must learn from it: The agent must learn the three guarding numbers that settle most balcony arguments — 1,100 mm height, the 100 mm sphere gap limit, and the 0.74 kN/m line load for balconies — plus that Part K is under review (Building Safety Regulator call for evidence, October 2026) but the current rules still apply.
+
+------------------------------------------------------------
+9.
+Course / Paper / Book Name: Roof Gardens and Balcony Ideas
+Type: Course (official advice guide)
+Platform / Publisher: Royal Horticultural Society (RHS)
+Link: https://www.rhs.org.uk/garden-design/roof-gardens-balconies
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full RHS advice page read.
+Covers these Phase 1 skills: Planting on balconies — containers, weight & watering; Balcony planting palettes; Wind & exposure on balconies
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Building restrictions first: check whether planning permission is required, how much weight the roof/balcony can take (strict weight restrictions on balconies suspended from the building), and whether the roof is waterproof; use a chartered structural engineer or surveyor if unsure.
+- Weight and placement: heavy containers should be placed near load-bearing walls or over a load-bearing beam or joist; a false floor can direct weight onto surrounding walls.
+- Wind and sun are the main limitations: use existing shelter, and prefer slatted or mesh screens that filter the wind and create a microclimate — solid walls can cause turbulence on the leeward side; an overhang above can also stop rainfall reaching containerised plants.
+- Containers and compost: containers dry out rapidly in windy, hot weather, so make them a good width and depth; small containers should be non-porous (plastic, metal, fibreglass) rather than terracotta; ensure ample drainage holes, use lightweight drainage material at the base, and note that soil-based compost holds water better but is heavier.
+- Watering and plant choice: containerised plants need watering all year round except in freezing conditions, often twice a day in summer; wind- and sun-tolerant plants have needle-like or very small leaves (pines, grasses, cotoneaster, escallonia), hairy grey foliage (lavenders, santolinas) or waxy cuticles (phormiums, cordylines); windbreak plants such as Pinus mugo, Viburnum tinus and junipers create shelter.
+What our agent must learn from it: The agent must learn that balcony planting starts with engineering, not plants — weight limit, container weight when wet, drainage and wind — and then picks palettes by leaf adaptation (narrow, grey/hairy, waxy) and shelter-first planting, with daily watering in wind and heat.
+
+------------------------------------------------------------
+10.
+Course / Paper / Book Name: How to choose a privacy screen — guide
+Type: Course (guide)
+Platform / Publisher: Balustrade Design (balustradedesign.co.uk)
+Link: https://balustradedesign.co.uk/guides/privacy-screen-guide/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide read, published 1 July 2026, updated 30 November 2026.
+Covers these Phase 1 skills: Balcony privacy — overlooking & screening; Wind & exposure on balconies
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Start by identifying where the overlooking comes from; it is often enough to screen one or two sightlines instead of enclosing the whole balcony, deck or patio.
+- Compare the options: plants and hedges, slats and trellises, fences and solid fencing, fabric/screen walls, window film and curtains, and frosted or tinted glass — trading screening against light, air, maintenance, durability and cost.
+- Solid structures give the most screening but the least light and air; slats and trellises let more air and light through; frosted or opal glass screens direct overlooking while letting daylight through.
+- On a balcony, the safety function must come first: if a privacy screen is fitted in, replaces or changes a balustrade, it must also work as safe fall protection where required.
+- Combine privacy and windbreaks: glass can reduce wind while keeping daylight and views, while slats, trellis or plants give a softer look; in flats, check with the management company before drilling into the facade or fixing anything permanently to the balustrade.
+What our agent must learn from it: The agent must learn to screen sightlines, not whole balconies — find the one or two intrusive directions first, then choose the lightest screen that blocks them (slats, plants or frosted glass) without stealing light and air, and never let a privacy screen weaken the balustrade's fall-protection job.
+
+------------------------------------------------------------
+11.
+Course / Paper / Book Name: Outdoor Furniture Arrangement Ideas: A Complete Layout Guide for Patios, Balconies, and Rooftops
+Type: Course (guide)
+Platform / Publisher: Homary
+Link: https://www.homary.com/tips-and-ideas/article/outdoor-furniture-arrangement-ideas-a-complete-layout-guide-for-patios-balconies-and-rooftops-515.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide read.
+Covers these Phase 1 skills: Balcony furniture — foldable, weatherproof, scaled; Balcony use — dining, lounging, growing
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Plan before buying: measure the usable floor area, note doors, railings, drains and outlets, divide the space into zones (lounging, dining, cooking, entertaining, quiet relaxation), and test the arrangement on paper before buying anything.
+- Scale to the space: a compact balcony may work better with two lightweight chairs than a full sofa; a small balcony is around 2 x 2.5 m, and furniture should be the smallest size that still supports how the space is actually used.
+- Small-balcony layouts: a corner conversation nook, a bistro-for-two swap (small folding round table with two stackable chairs), a rail-mounted planter divider, a bench with storage, or a single lounger plus side table.
+- Sizing and clearances: two-seat lounge chair/compact loveseat approx. 120–160 cm wide; round dining table approx. 90–120 cm diameter for 2–4 people; main walking path 75–90 cm minimum; about 60 cm behind a dining chair; 75–90 cm clear in front of a sofa.
+- Check the rules before installing heavy furniture or permanent structures: verify balcony load limits, fire access requirements, and building or property-management rules.
+What our agent must learn from it: The agent must learn to size furniture to the balcony, not the catalogue — measure first, zone by use, keep a clear 75–90 cm circulation path, prefer folding/stackable/multi-use pieces on small balconies, and always check the balcony's load limit before placing heavy furniture.
+
+------------------------------------------------------------
+12.
+Course / Paper / Book Name: Bridging indoor and outdoor; an exploration of balconies in residential buildings
+Type: Paper (master's thesis)
+Platform / Publisher: Chalmers University of Technology — ODR (Open Digital Repository)
+Link: https://odr.chalmers.se/items/78e95235-f952-4ff8-831f-07b9523a91db
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — repository page and abstract read.
+Covers these Phase 1 skills: Balcony design & proportion; Balcony privacy — overlooking & screening; Balcony use — dining, lounging, growing
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- The thesis investigates the balcony and the related indoor spaces of the home, focusing on the relationship between indoor and outdoor spaces and how balcony design can improve the living environment.
+- Its research questions cover the functional, aesthetic and social qualities of private balconies and how the design of the interface between indoors and outdoors contributes to housing qualities.
+- Method: a theoretical framework on housing qualities, balcony use and design; an analysing tool developed from theory and used to study several balcony types in built projects; surveys and interviews with residents.
+- Balcony qualities are categorised into four groups: the border zone, Experience, Usage, and Material and detail; the analyses reveal both common and varying qualities within balcony typologies.
+- Conclusion: balconies are important for physical and mental well-being by providing access to nature, promoting social interaction and creating a sense of spaciousness; keywords include privacy and social interaction.
+What our agent must learn from it: The agent must learn to read a balcony as an interface, not an add-on — the border zone between inside and outside, its experience, its actual usage and its materials/details together decide whether it feels spacious and private or exposed and unused.
+
+------------------------------------------------------------
+13.
+Course / Paper / Book Name: Cantilever Slab Design: Calculation Procedure and Worked Example
+Type: Course (worked example article, Eurocode 2)
+Platform / Publisher: Build-Construct (build-construct.com)
+Link: https://build-construct.com/structural-engineering/cantilever-slab-design-calculation-procedure-and-worked-example/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. The text fetcher returned a 429 rate-limit error when this link was opened; the page was not read. Do NOT treat it as dead and do NOT replace it with a guessed link. (A web search returned this page as a live result describing a Eurocode 2 worked example for a 1.5 m cantilever slab, with balconies as the usual case and imposed loads of 4 kN/m² or more — but that is search-snippet evidence only, not a verified page read.)
+Covers these Phase 1 skills: Structural limits & loading
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify — no teaching points confirmed from a page read. The skill itself is already covered by resources 1, 2 and 3 (BS 8579 and its summaries, including the safe-load signage duty and engineered spans); this resource is listed only as a candidate for a later live-browser verification pass, not as verified teaching material.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 14 skills have at least one resource.
+
+================================================================
+COVERAGE — ALL 14 SKILLS
+================================================================
+1. Balcony types — projecting, recessed, Juliet, cantilevered — COVERED (resources 1, 3, 5)
+2. Balcony design & proportion — COVERED (resources 1, 4, 5, 12)
+3. Balcony as adaptable space — COVERED (resource 4)
+4. Structural limits & loading — COVERED (resources 1, 2, 3, 13 — note resource 13 is UNCONFIRMED to the fetcher, but the skill is covered by resources 1–3)
+5. Balcony flooring & drainage — COVERED (resources 1, 2, 3)
+6. Balustrades, guarding & fall safety — COVERED (resources 1, 2, 3, 5, 8)
+7. Balcony fire safety & building regulations — COVERED (resources 1, 2, 3, 7)
+8. Planning permission for balconies — COVERED (resource 6)
+9. Balcony privacy — overlooking & screening — COVERED (resources 5, 10, 12)
+10. Wind & exposure on balconies — COVERED (resources 1, 2, 3, 5, 9, 10)
+11. Planting on balconies — containers, weight & watering — COVERED (resource 9)
+12. Balcony planting palettes — COVERED (resource 9)
+13. Balcony furniture — foldable, weatherproof, scaled — COVERED (resource 11)
+14. Balcony use — dining, lounging, growing — COVERED (resources 4, 5, 11, 12)
+
+Coverage: 14 / 14 skills covered. 0 skills with no resource found.
+
+================================================================
+LINK-CHECK TALLY
+================================================================
+Resources listed: 13
+Unique links: 13
+FOUND: 12
+NOT FOUND: 0
+UNCONFIRMED: 1 (Cantilever Slab Design — fetcher 429 rate-limit, NOT dead; needs a later live-browser verification pass if the parent wants it confirmed)
+Note: the fetcher also rate-limited (429) once during checking and recovered after a wait; no link was called dead on the basis of a failed fetch.
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://webstore.ansi.org/standards/bsi/bs85792020
+https://www.envirobuild.com/blogs/articles/bs8579-balcony-design-decking-solutions
+https://www.mydek.com/blogs/key-takeaways-from-bs-85792020-2/
+https://journal-buildingscities.org/print/articles/10.5334/bc.191
+https://www.archdaily.com/1020684/balcony-design-for-urban-living-a-comprehensive-guide
+https://www.gov.uk/government/publications/permitted-development-rights-for-householders-technical-guidance/permitted-development-rights-for-householders-technical-guidance
+https://www.envirobuild.com/blogs/articles/balcony-building-regulations
+https://www.koyda.com/guides/handrail-and-balustrade-regulations/
+https://www.rhs.org.uk/garden-design/roof-gardens-balconies
+https://balustradedesign.co.uk/guides/privacy-screen-guide/
+https://www.homary.com/tips-and-ideas/article/outdoor-furniture-arrangement-ideas-a-complete-layout-guide-for-patios-balconies-and-rooftops-515.html
+https://odr.chalmers.se/items/78e95235-f952-4ff8-831f-07b9523a91db
+https://build-construct.com/structural-engineering/cantilever-slab-design-calculation-procedure-and-worked-example/

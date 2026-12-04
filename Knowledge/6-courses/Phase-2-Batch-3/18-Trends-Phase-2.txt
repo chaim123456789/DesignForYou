@@ -1,0 +1,322 @@
+18. Trends — Phase 2 (Batch 3)
+Design for You — Prompt 6, PHASE 2 BATCH 3 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Category: 18 Trends — 8 skills extracted from the map. Count verified: exactly 8 skills, as expected.
+File 05 is DEAD and was NOT used as a source list. No Meta AI used. No pirated sources used (no Sci-Hub, LibGen, z-library, torrents, pirated PDFs).
+
+IMPORTANT — LINK-CHECK LIMITATION (read first):
+browser.open worked for the first 3 resources below (FOUND). After that the fetcher
+returned an upstream rate limit (HTTP 429) on every further attempt, including a
+single retry after a 60-second wait. Those pages were NOT re-attempted, per the
+rate-limit instruction. A 429 is NOT a dead link: the 8 resources marked
+UNCONFIRMED below were not opened, their status is unknown, and they must NOT be
+treated as dead. They still need a live-browser re-check (same as Batch 1 had).
+For UNCONFIRMED resources, the teaching points below come ONLY from the official
+page's own text as returned in search results — no points were invented, and no
+full page read was completed. Where a price or level was not shown in that
+returned text, it is stated as not listed.
+
+THE 8 PHASE 1 SKILLS (exact titles from the map):
+1. Trend forecasting sources — trade shows, magazines, WGSN, Pantone
+   (Subcategory: Tracking trends)
+2. Social and media signal tracking — Instagram, Pinterest, Houzz
+   (Subcategory: Tracking trends)
+3. Convergence test — same signal across unrelated industries
+   (Subcategory: Tracking trends)
+4. Fad vs trend vs timeless — the longevity test
+   (Subcategory: Trend vs fad / timeless)
+5. Timeless envelope — classic backdrop, trendy layers
+   (Subcategory: Trend vs fad / timeless)
+6. Putting trends in replaceable, low-cost layers
+   (Subcategory: Trend vs fad / timeless)
+7. Trend cycles and diffusion — innovators to mainstream
+   (Subcategory: Forecasting / cycles)
+8. Cultural, economic and environmental drivers of trends
+   (Subcategory: Forecasting / cycles)
+
+RESEARCH QUESTION USED (once per subcategory/skill group):
+"Find the best real, legal, official courses / papers / books for [Trends -
+SUBCATEGORY - TITLE] in interior design / architecture. Only official provider
+pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct
+Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+================================================================================
+RESOURCE 1
+================================================================================
+Course / Paper / Book Name: Introduction to Fashion Marketing and Research
+Type: Course
+Platform / Publisher: FutureLearn — Bloomsbury Publishing / Fairchild Books
+Link: https://www.futurelearn.com/courses/introduction-fashion-marketing-research/1
+Price: Price not listed on page (listed as a premium course; no price shown on the fetched page)
+Level: Level not stated (described as for anyone interested in fashion marketing, including those considering a marketing career)
+Link check (text fetcher): FOUND — page opened 2026-12-03; full course description and syllabus returned.
+Covers these Phase 1 skills:
+- Trend forecasting sources — trade shows, magazines, WGSN, Pantone
+- Cultural, economic and environmental drivers of trends
+What it teaches (5 bullets, from the resource's own page/text only):
+- Marketing research tools and techniques used by fashion companies, to improve business processes and predict future trends.
+- Various types of research, including analysis of economic indicators, market analysis, and consumer and product research, and when to use each method.
+- How to analyse data in a fashion context, and how data mining and big data analysis can improve long-range and short-range planning.
+- How forecasting companies, textile manufacturers and fashion brands predict the colours that will be popular for upcoming seasons.
+- The processes for predicting the fibre, fabric and finishes consumers will desire, and the research processes to predict trends in styles consumers will want.
+What our agent must learn from it: Forecasting is a research process, not guesswork: economic indicators, market analysis and consumer/product research feed colour, material and style forecasts. The agent must learn which research method fits which question, and how long-range planning differs from short-range planning, so a trend claim is backed by a method rather than a single image.
+
+================================================================================
+RESOURCE 2
+================================================================================
+Course / Paper / Book Name: Careers in Fashion: Trend Forecasting and Textile Design
+Type: Course
+Platform / Publisher: FutureLearn — Bloomsbury Academic
+Link: https://www.futurelearn.com/courses/careers-in-forecasting-textiles-and-manufacturing
+Price: Price not listed on page (no price shown on the fetched page)
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03; course description returned (short page, no syllabus/price in the fetched text).
+Covers these Phase 1 skills:
+- Trend forecasting sources — trade shows, magazines, WGSN, Pantone
+What it teaches (5 bullets, from the resource's own page/text only):
+- The many roles involved in fashion forecasting, and the sources of information that forecasters use.
+- That fashion products often require weeks, months or even years of lead time for planning, purchasing and production.
+- The career path and job market for trend forecasters.
+- The differences between textile roles such as designer, stylist and colorist, as well as technicians and engineers.
+- What each textile/production role does, the qualifications needed for it, and the challenges involved.
+What our agent must learn from it: The agent must learn who forecasters are and, crucially, what sources of information they actually use — so it can name and check real forecasting sources (rather than inventing them) and understand the long lead times that make forecasting necessary in the first place.
+
+================================================================================
+RESOURCE 3
+================================================================================
+Course / Paper / Book Name: The Trend Forecaster's Handbook: Second Edition — Martin Raymond
+Type: Book
+Platform / Publisher: Laurence King Publishing, via The Future Laboratory (author's agency)
+Link: https://www.thefuturelaboratory.com/the-trend-forecasters-handbook
+Price: Paid £36 (signed copy price shown on the page)
+Level: Advanced (written for the professional forecaster, researcher, innovator and foresight strategist)
+Link check (text fetcher): FOUND — page opened 2026-12-03; overview, chapter list, skills list and £36 price returned. (The Google Books page for the same book was also opened and FOUND on 2026-12-03.)
+Covers these Phase 1 skills:
+- Trend forecasting sources — trade shows, magazines, WGSN, Pantone
+- Social and media signal tracking — Instagram, Pinterest, Houzz
+- Convergence test — same signal across unrelated industries
+- Fad vs trend vs timeless — the longevity test
+- Trend cycles and diffusion — innovators to mainstream
+- Cultural, economic and environmental drivers of trends
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Anatomy of a Trend: the science behind a trend's origins, identification and the ways it is disseminated into the culture.
+- The Trend Forecaster's Toolkit: pan-global techniques and processes used to identify, manage and use trends.
+- Cultural Triangulation: the role of observation, intuition and hard and soft data in future planning and strategy.
+- Network Forecasting: the hidden laws of social, cultural and data-driven networks, and how to harness them more effectively.
+- Scenario Planning, and Foresight, Strategy and Sprint Innovation: practices for mapping tomorrow's plausible, probable and problematic scenarios and driving innovation.
+What our agent must learn from it: This is the core textbook for this category. The agent must learn the full forecasting method — anatomy of a trend, toolkit, cultural triangulation (checking a signal against observation, intuition and hard/soft data), network forecasting and scenario planning — so it can test a signal for convergence and longevity instead of repeating a single viral image as a trend.
+
+================================================================================
+RESOURCE 4
+================================================================================
+Course / Paper / Book Name: Diffusion of Innovations, 5th Edition — Everett M. Rogers
+Type: Book
+Platform / Publisher: Simon & Schuster (Free Press); listing checked via Waterstones
+Link: https://www.waterstones.com/book/diffusion-of-innovations-5th-edition/everett-m-rogers/9780743222099?ebr=1
+Price: Paid £25.00 (paperback price shown in the Waterstones listing)
+Level: Advanced (academic classic; 576 pages)
+Link check (text fetcher): UNCONFIRMED — browser.open not completed: upstream rate limit (HTTP 429) on 2026-12-03; page not opened, NOT dead, do not treat as dead. Teaching points below are from the book's own publisher/Google Books text as returned in search results only, not from a full page read.
+Covers these Phase 1 skills:
+- Trend cycles and diffusion — innovators to mainstream
+What it teaches (5 bullets, from the resource's own page/text only):
+- How new ideas spread via communication channels over time, explained by Everett M. Rogers, professor and chair of the Department of Communication & Journalism at the University of New Mexico.
+- Diffusion is a process in which innovations are communicated over time among members of a social system, with four main elements: time, the innovation itself, communication channels and social systems.
+- The five-step adoption process: knowledge, persuasion, decision, implementation and confirmation (awareness, interest, evaluation, trial and adoption).
+- The adopter categories: innovators, early adopters, early majority, late majority and laggards — innovators are risk-taking, early adopters have the highest opinion leadership.
+- The rate of adoption: the speed at which participants adopt, determined by the time taken to fully adopt, and by the five perceived attributes of the innovation.
+What our agent must learn from it: The agent must learn Rogers' diffusion model as the theory behind "innovators to mainstream": who adopts when, why timing decides whether a choice looks fresh or dated, and that adoption is a staged process over time, not a single moment.
+
+================================================================================
+RESOURCE 5
+================================================================================
+Course / Paper / Book Name: Anatomy of a Trend — Henrik Vejlgaard
+Type: Book
+Platform / Publisher: McGraw-Hill (Google Books listing)
+Link: https://books.google.com/books?id=fHboAwAAQBAJ
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open not completed: upstream rate limit (HTTP 429) on 2026-12-03; page not opened, NOT dead, do not treat as dead. Teaching points below are from the book's own Google Books text as returned in search results only, not from a full page read.
+Covers these Phase 1 skills:
+- Trend cycles and diffusion — innovators to mainstream
+- Cultural, economic and environmental drivers of trends
+What it teaches (5 bullets, from the resource's own page/text only):
+- Why millions of people end up wearing the same style of clothing, and what makes people change their tastes in food, music and cars.
+- Trends are a powerful process of change that affects every industry across the globe.
+- How trends emerge and go mainstream, and the influential individuals who make this happen.
+- Real-life stories of famous and anonymous movers and shakers who have had worldwide influence in changing styles of living, including business leaders, designers and artists.
+- The development of little-known trends that illustrate the trend's life cycle, and the tools and knowledge needed to capitalise on every stage of the trend process.
+What our agent must learn from it: The agent must learn the trend life cycle and who drives it — the people, places and motives behind the buying behaviour that creates trends — so it can judge where a trend is in its cycle (emerging, mainstream, fading) rather than treating every new look as equally current.
+
+================================================================================
+RESOURCE 6
+================================================================================
+Course / Paper / Book Name: Transforming the Fashion Business Specialization — Parsons School of Design, The New School (includes the Fashion Design course, Week 4: Fashion Trends)
+Type: Course (specialization, 3 courses)
+Platform / Publisher: Coursera — Parsons School of Design, The New School
+Link: https://www.coursera.org/specializations/transforming-fashion-business
+Price: Free to enrol (per the course listing; certificate/paid options not confirmed — Coursera page itself was not opened)
+Level: Intermediate (described as an intermediate-level specialization)
+Link check (text fetcher): UNCONFIRMED — browser.open not completed: upstream rate limit (HTTP 429) on 2026-12-03; page not opened, NOT dead, do not treat as dead. Teaching points below are from Coursera's own course/blog text as returned in search results only, not from a full page read.
+Covers these Phase 1 skills:
+- Trend forecasting sources — trade shows, magazines, WGSN, Pantone
+- Cultural, economic and environmental drivers of trends
+- Convergence test — same signal across unrelated industries
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to integrate observation and intuition into the design process by interpreting trends and fashion forecasting.
+- How trend analysis can be conducted on a micro and macro level.
+- How methods used to predict, interpret and forecast fashion can be viewed through the lens of social movements, political and pop cultural events.
+- How the observation of trends, social movements, politics, environmentalism and pop culture are crucial to building a brand strategy.
+- Analytical and statistical trend forecasting, and how to bring new strategies and technologies into design while maintaining awareness of social movements and cultural shifts.
+What our agent must learn from it: The agent must learn to read trends at both micro and macro levels and through social movements, politics, environmentalism and pop culture — the cultural/economic/environmental drivers in the map — and to cross-check a signal across those lenses (a convergence test) before calling it a trend.
+
+================================================================================
+RESOURCE 7
+================================================================================
+Course / Paper / Book Name: WGSN Interiors — Interior Design Trend Forecasting
+Type: Course / Paper / Book — forecasting service (official provider platform; subscription service, not a single course)
+Platform / Publisher: WGSN
+Link: https://www.wgsn.com/en/products/interiors
+Price: Price not listed on page (subscription service; no price shown in the returned text)
+Level: Level not stated (professional forecasting service)
+Link check (text fetcher): UNCONFIRMED — browser.open not completed: upstream rate limit (HTTP 429) on 2026-12-03; page not opened, NOT dead, do not treat as dead. Teaching points below are from WGSN's own page text as returned in search results only, not from a full page read.
+Covers these Phase 1 skills:
+- Trend forecasting sources — trade shows, magazines, WGSN, Pantone
+- Social and media signal tracking — Instagram, Pinterest, Houzz
+- Cultural, economic and environmental drivers of trends
+- Convergence test — same signal across unrelated industries
+What it teaches (5 bullets, from the resource's own page/text only):
+- Up-to-the-minute trends and two-, five- and ten-year strategic forecasts, so users can stay ahead of the right trends and translate them into products and spaces.
+- Design direction across CMF (colour, material and finish), product and interiors, with comprehensive forecasts covering key design directions.
+- Trade show coverage: the latest trends, key items and brands direct from the world's most important trade shows, both in real life and virtual.
+- WGSN's STEPIC methodology, analysing developments in society, technology, environment, politics, industry and creativity, with trends validated by data and industry examples.
+- How macro forces such as climate change, AI integration, shifting consumer trust and a desire for both stability and expressive individuality shape interiors towards 2028.
+What our agent must learn from it: WGSN is one of the named forecasting sources in the map, so the agent must know what it actually is and how it works: multi-year forecasts, CMF direction, trade-show coverage, and the STEPIC driver framework (society, technology, environment, politics, industry, creativity) that maps macro drivers onto specific trends — the model for the convergence test.
+
+================================================================================
+RESOURCE 8
+================================================================================
+Course / Paper / Book Name: Pantone — Global Color Trend Forecasts and Reports (including PANTONEVIEW Home + Interiors and Color of the Year)
+Type: Course / Paper / Book — official forecasting publications (trend books/reports)
+Platform / Publisher: Pantone / Pantone Color Institute
+Link: https://www.pantone.com/color-consulting/trend-forecasts-reports?srsltid=AfmBOookLnvfmbyZWLTnio_suE1KQlG1sWmp5laxvr9sob34TBoqPJU-
+Price: Price not listed on page (no price shown in the returned text)
+Level: Level not stated (for design professionals)
+Link check (text fetcher): UNCONFIRMED — browser.open not completed: upstream rate limit (HTTP 429) on 2026-12-03; page not opened, NOT dead, do not treat as dead. Teaching points below are from Pantone's own page text as returned in search results only, not from a full page read.
+Covers these Phase 1 skills:
+- Trend forecasting sources — trade shows, magazines, WGSN, Pantone
+- Cultural, economic and environmental drivers of trends
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour trend books address the influences that will affect colour in tomorrow's world, and provide an overarching colour viewpoint 6–24 months ahead of the season.
+- PANTONEVIEW Colour Planner takes a macro look at global colour and trend 24 months ahead for mens, womens, active, colour cosmetics, interiors, industrial and multi-media design.
+- PANTONEVIEW Home + Interiors provides focused colour trend direction for home product and interior designers 15 months ahead.
+- The Pantone Fashion Color Trend Report gives an inside look at the top fashion colours featured on the runways, twice a year.
+- The Pantone Color of the Year reflects what is taking place in global culture at that moment in time, selected through year-round macro-level colour trend forecasting and research by the Pantone Color Institute.
+What our agent must learn from it: Pantone is the other named forecasting source in the map. The agent must learn its lead times (6–24 months for colour, 15 months for Home + Interiors), that Color of the Year is the culmination of year-round research into the global cultural mood — not a single meeting — and that colour trends are driven by culture, not taste alone.
+
+================================================================================
+RESOURCE 9
+================================================================================
+Course / Paper / Book Name: Pinterest Predicts (and the Pinterest Trends tool)
+Type: Course / Paper / Book — official trend report / trend tool (free)
+Platform / Publisher: Pinterest (Pinterest Business / Pinterest Creators)
+Link: https://create.pinterest.com/en-us/creators/trends/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open not completed: upstream rate limit (HTTP 429) on 2026-12-03; page not opened, NOT dead, do not treat as dead. Teaching points below are from Pinterest's own page/report text as returned in search results only, not from a full page read.
+Covers these Phase 1 skills:
+- Social and media signal tracking — Instagram, Pinterest, Houzz
+- Fad vs trend vs timeless — the longevity test
+- Convergence test — same signal across unrelated industries
+What it teaches (5 bullets, from the resource's own page/text only):
+- Pinterest Predicts trends are based on more than just search queries, using a comprehensive universe of Pinterest data.
+- Pinterest analyses billions of Pinterest searches and the visual content people engage with, then trend experts combine data insights with real-world observations to identify emerging patterns.
+- Trends are validated with sustained, measurable consumer behaviour, so decisions can be made with confidence — Pinterest describes its users as freeing themselves from the fads and thoughtfully deciding what is next.
+- The Pinterest Trends tool displays a historic view (up to the last two years) of the top search, save and shopping trends across different regions and countries.
+- The Trends tool shows when people start searching for keywords, what content people are saving to boards, and which shopping trends are growing.
+What our agent must learn from it: The agent must learn how to use a social signal properly: Pinterest is a search/save signal with up to two years of history, and a credible trend needs sustained, measurable behaviour — not one viral image. It must also learn Pinterest Predicts' own distinction between fads and trends with staying power, and to check a signal across regions and over time before trusting it.
+
+================================================================================
+RESOURCE 10
+================================================================================
+Course / Paper / Book Name: Interior Design Trends That Never Go Out of Style
+Type: Course / Paper / Book — guide/article (free)
+Platform / Publisher: AdoBuzz
+Link: https://www.adobuzz.com/interior-design-trends-that-never-go-out-of-style/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open not completed: upstream rate limit (HTTP 429) on 2026-12-03; page not opened, NOT dead, do not treat as dead. Teaching points below are from the article's own text as returned in search results only, not from a full page read.
+Covers these Phase 1 skills:
+- Fad vs trend vs timeless — the longevity test
+- Timeless envelope — classic backdrop, trendy layers
+- Putting trends in replaceable, low-cost layers
+What it teaches (5 bullets, from the resource's own page/text only):
+- Design choices built around natural materials, neutral colour foundations, quality over quantity and functional layouts have consistently outlasted passing trends.
+- Understanding the difference between a passing trend and a genuinely timeless choice helps avoid the expensive cycle of redecorating every few years.
+- Wood, stone, linen and other natural materials tend to age gracefully, often developing character over time, while synthetic materials chasing a specific trend moment tend to date quickly.
+- Large, expensive elements — walls, major furniture, flooring — tend to age best in neutral tones, with personality and trend-driven colour introduced through smaller, easily replaceable elements like pillows, art and accessories.
+- Layered lighting, combining ambient, task and accent sources, consistently improves how a space feels regardless of the specific decorating style.
+What our agent must learn from it: The agent must learn the timeless-envelope rule in practice: invest in a neutral, natural-material, functional envelope (walls, floors, major furniture) and put trend and personality only in cheap, replaceable layers (cushions, art, accessories) — so a trend can be enjoyed without an expensive redecoration when it dates.
+
+================================================================================
+RESOURCE 11
+================================================================================
+Course / Paper / Book Name: Trendy or Timeless? How to Know What Styles Will Last
+Type: Course / Paper / Book — guide/article (free)
+Platform / Publisher: Dwellect
+Link: https://dwellect.com/trendy-or-timeless-how-to-know-what-styles-will-last/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open not completed: upstream rate limit (HTTP 429) on 2026-12-03; page not opened, NOT dead, do not treat as dead. Teaching points below are from the article's own text as returned in search results only, not from a full page read.
+Covers these Phase 1 skills:
+- Fad vs trend vs timeless — the longevity test
+- Timeless envelope — classic backdrop, trendy layers
+- Putting trends in replaceable, low-cost layers
+What it teaches (5 bullets, from the resource's own page/text only):
+- Timelessness is not about being old-fashioned, but about having a versatile foundation that will last for years.
+- Long-lasting styles are inspired by nature (wood, stone, linen, wool, leather), prioritise function ("form follows function"), and embrace simplicity.
+- Patterns that are geometrically simple or have historical roots — stripes, plaid, herringbone, simple florals — stand the test of time.
+- Fleeting-trend red flags: overexposure on social media (a style appearing everywhere on TikTok, Instagram and Pinterest at once signals saturation, not lasting appeal).
+- Other red flags: overly specific or bold choices tied to one era (e.g. Tuscan kitchens of the early 2000s, avocado-green appliances of the 1970s), and low-quality or synthetic materials.
+What our agent must learn from it: The agent must learn concrete longevity tests it can apply to any look: is it nature-based, functional and simple? Is it already overexposed on every social platform at once? Is it so era-specific or cheaply made that it will date fast? A "yes" to the red flags means fad, not trend — and the trend, if used at all, belongs in a replaceable layer.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+--------------------------------------------------------------------------------
+None. All 8 skills have at least one resource.
+
+COVERAGE — all 8 skills:
+1. Trend forecasting sources — trade shows, magazines, WGSN, Pantone — COVERED (Resources 1, 2, 3, 6, 7, 8)
+2. Social and media signal tracking — Instagram, Pinterest, Houzz — COVERED (Resources 3, 7, 9)
+3. Convergence test — same signal across unrelated industries — COVERED (Resources 3, 6, 7, 9)
+4. Fad vs trend vs timeless — the longevity test — COVERED (Resources 3, 9, 10, 11)
+5. Timeless envelope — classic backdrop, trendy layers — COVERED (Resources 10, 11)
+6. Putting trends in replaceable, low-cost layers — COVERED (Resources 10, 11)
+7. Trend cycles and diffusion — innovators to mainstream — COVERED (Resources 3, 4, 5)
+8. Cultural, economic and environmental drivers of trends — COVERED (Resources 1, 3, 5, 6, 7, 8)
+
+Note on skill 2: no dedicated Houzz/Instagram course was found; coverage comes
+from Pinterest Predicts/Trends (Resource 9), WGSN's social-media analysis
+(Resource 7) and the Handbook's network forecasting (Resource 3). A live-browser
+pass could add a Houzz trends page if one is wanted.
+
+ALL LINKS (one per line):
+https://www.futurelearn.com/courses/introduction-fashion-marketing-research/1
+https://www.futurelearn.com/courses/careers-in-forecasting-textiles-and-manufacturing
+https://www.thefuturelaboratory.com/the-trend-forecasters-handbook
+https://www.waterstones.com/book/diffusion-of-innovations-5th-edition/everett-m-rogers/9780743222099?ebr=1
+https://books.google.com/books?id=fHboAwAAQBAJ
+https://www.coursera.org/specializations/transforming-fashion-business
+https://www.wgsn.com/en/products/interiors
+https://www.pantone.com/color-consulting/trend-forecasts-reports?srsltid=AfmBOookLnvfmbyZWLTnio_suE1KQlG1sWmp5laxvr9sob34TBoqPJU-
+https://create.pinterest.com/en-us/creators/trends/
+https://www.adobuzz.com/interior-design-trends-that-never-go-out-of-style/
+https://dwellect.com/trendy-or-timeless-how-to-know-what-styles-will-last/
+
+TALLY:
+- Skills covered: 8 / 8
+- Resources found: 11
+- Unique links: 11
+- Link check (text fetcher): FOUND 3 / NOT FOUND 0 / UNCONFIRMED 8
+- Skills with no resource: none
+- UNCONFIRMED reason (all 8): browser.open upstream rate limit (HTTP 429) on
+  2026-12-03 — pages not opened, not dead; live-browser re-check still needed.

@@ -1,0 +1,535 @@
+04 WALLS — PHASE 2 (BATCH 2)
+Design for You — Prompt 6, Phase 2, Batch 2 ONLY
+Category: 04 Walls — 15 skills
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Skills extracted: exactly 15 rows under "## 04. Walls" — count verified, matches the task.
+File 05 is DEAD and was NOT used as a source list. No Meta AI used.
+Research date: 2026-12-03
+Research question used per skill: "Find the best real, legal, official courses / papers / books for [Walls - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+
+NOTE ON LINK CHECKS: 6 links are marked UNCONFIRMED because the text fetcher returned a 429 rate-limit error at the time of checking (browser_open blocked, 3 attempts each). Those pages are NOT dead — their content was visible in search-result text from the provider's own page, and the bullets below for those 6 resources come only from that search-result text. They were NOT re-checked live, and must be re-checked with a live browser pass before use. No link was guessed or invented.
+
+================================================================
+SKILL 1: Wall colour preference by room
+================================================================
+
+Course / Paper / Book Name: Colour Room by Room (Colour Theory & Application — Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/colour-theory-and-application/colour-room-by-room
+Price: Free (the Academy states its lessons are "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read in full; lesson on colour per room, function/light/people method, living room, bedroom, bathroom, kitchen and workspace
+Covers these Phase 1 skills: Wall colour preference by room
+What it teaches (5 bullets, from the resource's own page/text only):
+- There is no single "best colour" for a room; colour must follow what happens in the room, what light it gets, and who uses it.
+- Most room colour decisions are really value and chroma decisions: how light or dark, and how muted or vivid, not which hue family.
+- Brighter, more saturated colour is more arousing and dimmer, more muted colour is more restful, largely regardless of hue; fixed hue meanings ("green calms") are far weaker and more culture-dependent than magazines claim.
+- Living rooms reward a flexible warm neutral base with changeable accents; bedrooms want low chroma and gentle value contrast; bathrooms are ruled by light and mirror flattery; kitchens follow their fixed materials first; workspaces need a calm sightline with energy placed to the side.
+- Rooms in one home should share one palette family with variations per room, not five unrelated colour schemes.
+What our agent must learn from it: Wall colour is judged per room by function, light and user, answered mainly in value and chroma rather than hue. The agent must reason from the room's job and light before reaching for a swatch, and keep a shared palette thread across rooms.
+
+Course / Paper / Book Name: How to Use Color Like a Pro (Udemy, via Class Central)
+Type: Course
+Platform / Publisher: Udemy (listed on Class Central)
+Link: https://www.classcentral.com/course/udemy-learn-how-to-use-color-like-a-pro-32995
+Price: Paid — 109 USD (as listed on the Class Central product offer)
+Level: Beginner ("a great choice for the novice or aspiring interior designer")
+Link check (text fetcher): FOUND — Class Central page read; "What you'll learn" list and course description confirmed
+Covers these Phase 1 skills: Wall colour preference by room
+What it teaches (5 bullets, from the resource's own page/text only):
+- Create the ideal colour scheme for any room using a guided tool, based on the room's orientation, interior design style, or function.
+- Use the colour wheel in a practical way to build beautiful, cohesive colour schemes.
+- Use the psychology of colour to create the perfect mood in a home.
+- Choose popular colour schemes for different rooms based on room type and on whether the room faces north or south.
+- Choose the right paint colours, test them effectively before starting, and transition colours from room to room.
+What our agent must learn from it: The agent must be able to build a room-by-room colour scheme from orientation, function and style, test paint properly, and move colour coherently between rooms — not just name a colour per room.
+
+================================================================
+SKILL 2: Wall texture and finish (smooth vs textured)
+================================================================
+
+Course / Paper / Book Name: Texture and the Feel of a Surface (The Shape of Space — Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/interior-design-foundations/texture-in-interior-design
+Price: Free (the Academy states its lessons are "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read in full; tactile vs visual texture, light and texture, texture palette
+Covers these Phase 1 skills: Wall texture and finish (smooth vs textured)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Texture is the surface quality of a material — how rough or smooth, soft or hard, matt or glossy — and it decides whether a room feels warm and alive or flat and sterile.
+- Tactile texture is real three-dimensional relief you can feel (lime plaster, raw stone, handloom weave); visual texture is only the printed look of texture on a dead-flat surface (wood-grain laminate, stone-look tile).
+- Texture is really an effect of light: a rough surface looks rough because thousands of tiny bumps each cast a tiny shadow; raking evening light brings a lime plaster wall alive, flat noon light erases it.
+- Glossy surfaces bounce light back hard and read as cool, sleek and formal, while matt surfaces drink light in and feel warm, soft and quiet.
+- Compose a texture palette by contrast — rough beside smooth, matt beside gloss, hard beside soft — using three or four well-chosen textures, not ten; and rough/matt surfaces hide dust and scuffs while high gloss shows every fingerprint.
+What our agent must learn from it: Texture changes perceived spaciousness and comfort, and how light plays on a wall depends on the finish: smooth/gloss reads sleek and shows flaws, rough/matt reads warm and hides them. The agent must balance tactile and visual texture and judge texture under the room's actual light.
+
+================================================================
+SKILL 3: Wallpaper and pattern scale
+================================================================
+
+Course / Paper / Book Name: Advanced Skill Certificate in Textile Design Sketching for Wallpaper
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=227757&CourseTitle=Advanced+Skill+Certificate+in+Textile+Design+Sketching+for+Wallpaper&Subject=&Award=
+Price: Paid — £90 (Standard mode, 2 months) / £140 (Fast-track mode, 1 month), as listed on the course page
+Level: Advanced (as named in the certificate title)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) at time of check; page NOT dead; course content below is from the provider's own page as shown in search results only
+Covers these Phase 1 skills: Wallpaper and pattern scale
+What it teaches (5 bullets, from the resource's own page/text only):
+- Pattern design, colour theory and surface ornamentation specifically for wallpaper applications.
+- Hand-sketching and digital illustration methods for seamless repeating patterns.
+- Pattern repetition and motif development for wallpaper designs.
+- Scale and proportion in wallpaper design, including creating seamless wallpaper repeats using software.
+- Different wallpaper printing methods and their impact on design, plus portfolio development and market/trend research.
+What our agent must learn from it: Pattern scale is a design decision, not decoration: the agent must know how repeat, motif size and proportion change how big a room feels, and how large/bold versus fine/small patterns should be chosen and scaled for the wall.
+
+Course / Paper / Book Name: Interior Design: Patterns | Style and Decor with Patterns like a Pro
+Type: Course
+Platform / Publisher: Skillshare (teacher: Arch Ba Saba)
+Link: https://www.skillshare.com/en/classes/interior-design-patterns-style-and-decor-with-patterns-like-a-pro/807323071
+Price: Price not listed on page (Skillshare is subscription-based; no price shown on the class page)
+Level: Level not stated on page (class says it suits beginners)
+Link check (text fetcher): FOUND — full class transcript read; pattern mixing, scale, pattern types, patterns per room and per style
+Covers these Phase 1 skills: Wallpaper and pattern scale
+What it teaches (5 bullets, from the resource's own page/text only):
+- Pattern is the repetition of a shape on a surface; use two or three different scales — one bigger, one medium, one or two small — in different proportions such as 60/30/10.
+- Use larger-scale patterns for areas or furniture you want as the focal point, and small patterns when you want something to get less attention or to hide it.
+- Enlarging the scale of classic patterns like florals makes them more modern; a small room should not use very big-scale patterns, or the room feels much smaller.
+- Small-scale patterns read like solid colours or textured surfaces from a distance and can act as base or supporting patterns, with one special pattern as the star.
+- Vertical stripes add height to a short room and horizontal stripes add width; complex busy patterns overwhelm small rooms but suit larger spaces, and are a good choice for walls with surface irregularities.
+What our agent must learn from it: Large/bold versus fine/small pattern directly changes how big a room feels and where the eye goes. The agent must mix scales deliberately (big/medium/small in set proportions), keep most of the room solid, and never put a very large-scale pattern in a small room.
+
+================================================================
+SKILL 4: Panelling, wainscoting and cladding
+================================================================
+
+Course / Paper / Book Name: The Panelling Course
+Type: Course
+Platform / Publisher: Rejig Interiors (rejiginteriors.com)
+Link: https://rejiginteriors.com/the-panelling-course
+Price: Price not verified — no price was visible in the search result and the live page check was blocked (see link check)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) at time of check; page NOT dead; content below is from the provider's own page as shown in search results only
+Covers these Phase 1 skills: Panelling, wainscoting and cladding
+What it teaches (5 bullets, from the resource's own page/text only):
+- The complete panelling course, with a bonus library of additional lessons, tools and resources for planning panelling.
+- A quicker method for creating panelling layouts in SketchUp, to experiment and visualise concepts without a fully detailed model every time.
+- A Panelling Calculator to calculate moulding quantities and understand the potential material cost of a proposed scheme.
+- Panelling hacks and creative techniques for working with panelling and developing designs beyond the core course.
+- A downloadable Moulding, Beading & Wainscoting Guide exploring different types of moulding, decorative beading and wainscoting, plus curated panelling inspiration.
+What our agent must learn from it: Panelled versus plain walls is a treatment choice with traditional and modern forms. The agent must know the types of moulding, beading and wainscoting, how to lay out panelling, and how to cost the moulding for a scheme.
+
+Course / Paper / Book Name: Wall Systems 2 (HMRN 213)
+Type: Course
+Platform / Publisher: Humber College (humber.ca)
+Link: https://www.humber.ca/course.html?code=HMRN%20213
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) at time of check; page NOT dead; content below is from the provider's own page as shown in search results only
+Covers these Phase 1 skills: Panelling, wainscoting and cladding
+What it teaches (5 bullets, from the resource's own page/text only):
+- Students become familiar with wall panelling and millwork, specifically within the home renovation field.
+- There are many options for wall finishes, but the most popular are panelling and millwork.
+- Students explore the different wall panelling systems available to residential construction.
+- Students explore the associated millwork and trim work that will enhance the project.
+- Course code HMRN 213, academic year 2026-2027, Humber College.
+What our agent must learn from it: Panelling and millwork are the most popular residential wall finish options, and the agent must know the different panelling systems available and the trim work that goes with them, so it can specify a panelled wall rather than just describe one.
+
+================================================================
+SKILL 5: Feature / accent wall
+================================================================
+
+Course / Paper / Book Name: Wall and Ceiling Finishes: Paint, Plaster, Panel (The Shape of Space — Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/interior-design-foundations/wall-ceiling-finishes-paint-plaster
+Price: Free (the Academy states its lessons are "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read in full; layered paint system, sheen trade-off, beyond-paint finishes, feature wall discipline
+Covers these Phase 1 skills: Feature / accent wall; Wall finishes (paint, plaster, limewash, tile, cladding); Wall specification and substrate preparation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Texture finishes (combed, stippled, trowelled), wallpaper, wood veneer and laminate panelling, and stone cladding are one-wall moves, not whole-room moves: choose a single feature wall — behind the bed, the TV, the dining table — and let the other three breathe in plain paint.
+- A feature wall on every wall is just noise, and it costs four times as much to make.
+- Wallpaper is instantly characterful but genuinely risky on damp walls: trapped damp lifts seams and breeds mould behind the sheet, so use it only on internal, dry walls.
+- Acoustic panels tame echo in media rooms and home offices, as one of the beyond-paint accent finishes.
+- Paint is a system, not one coat: sound plaster, then two coats of wall putty, then a primer, then two topcoats; the best paint fails over bad prep and the cheapest paint looks expensive over good prep.
+What our agent must learn from it: One feature wall versus all walls the same is a question of how much accent the homeowner wants — and the disciplined answer is one rich surface with the rest calm. The agent must pick the feature wall by what it sits behind, match the finish to the wall's damp risk, and never recommend a feature finish on every wall.
+
+Course / Paper / Book Name: Professional Certificate in Bedroom Accent Wall Ideas
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=5253&CourseTitle=Professional+Certificate+in+Bedroom+Accent+Wall+Ideas&Subject=&Award=
+Price: Paid — £90 (Standard mode, 2 months) / £140 (Fast-track mode, 1 month), as listed on the course page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) at time of check; page NOT dead; content below is from the provider's own page as shown in search results only
+Covers these Phase 1 skills: Feature / accent wall
+What it teaches (5 bullets, from the resource's own page/text only):
+- Understanding bedroom styles and choosing the right accent wall.
+- Colour psychology and its impact on bedroom design, plus creating a mood board for the accent wall.
+- Different accent wall materials: paint, wallpaper, wood, brick.
+- Accent wall techniques for pattern and texture, and lighting and its role in highlighting the accent wall.
+- DIY vs professional installation, budgeting and cost considerations, and styling the accent wall with accessories and decor.
+What our agent must learn from it: An accent wall is a full decision — material, pattern, texture, lighting and budget together. The agent must help the homeowner choose one wall, pick a material that suits it, light it so it reads, and cost it honestly.
+
+================================================================
+SKILL 6: Wall use — art display, hanging and storage
+================================================================
+
+Course / Paper / Book Name: Professional Certificate in Wall Art and Interior Design Integration
+Type: Course
+Platform / Publisher: London School of Business and Administration (LSBA)
+Link: https://certificates.lsba.org.uk/Home/CourseDetails/17768/professional-certificate-in-wall-art-and-interior-design-integration
+Price: Paid — £90 Standard (2 months) / £140 Fast Track (1 month) as listed on the course page; the page also lists $115 / $175 USD, currency not resolved — live check blocked, verify before use
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) at time of check; page NOT dead; content below is from the provider's own page as shown in search results only
+Covers these Phase 1 skills: Wall use — art display, hanging and storage
+What it teaches (5 bullets, from the resource's own page/text only):
+- Techniques for integrating wall art into interior design, enhancing aesthetics and spatial harmony in residential and commercial spaces.
+- Art selection, placement and styling to create visually appealing spaces, across 10 units including creative conceptualisation, space planning, colour theory and design execution.
+- How to enhance the overall aesthetic of a room through different art forms.
+- Colour theory and its application, and interior design fundamentals, as they apply to wall art.
+- Spatial planning and layout design, including integrating wall art into interior spaces.
+What our agent must learn from it: Walls must be planned for art, shelves, bare space or storage — not filled by default. The agent must treat art selection and placement as a space-planning decision tied to colour and layout. NOTE: art hanging height (e.g. the 57-inch / eye-level rule) is a PRACTICE CONVENTION ONLY, not a verified rule — this course does not present it as a rule, and the agent must not present it as one either.
+
+================================================================
+SKILL 7: Wall construction types (timber stud, masonry, partition, demountable)
+================================================================
+
+Course / Paper / Book Name: Components & Nomenclature — Interior Materials & Construction I (Studio Matrx)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/interior-materials-construction-1/components-nomenclature
+Price: Free (the Academy states its lessons are "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read in full; partition types, wall vocabulary, spec-sheet decoding
+Covers these Phase 1 skills: Wall construction types (timber stud, masonry, partition, demountable); Skirting, dado, cornice and trim detailing
+What it teaches (5 bullets, from the resource's own page/text only):
+- Non-load-bearing dividers the interior designer specifies: masonry (half-brick 115 mm or hollow-block, heavy and permanent, good acoustics, needs plaster), stud/drywall (light GI or timber stud frame at 400/600 mm centres, faced both sides with gypsum board), glass, and plywood/panelled joinery screens.
+- A stud/drywall partition is fast, dry and demountable, its cavity takes services and mineral wool, and double-boarded it can be fire- and acoustic-rated.
+- The wall read bottom to top: skirting (protective band 75–150 mm where wall meets floor), dado (lower wall zone up to ~900 mm–1 m, often a harder finish, capped by the dado rail), the field, and the cornice at the wall-to-ceiling junction.
+- False ceilings come as accessible grid, seamless gypsum board or traditional POP, and exist to hide services in the plenum.
+- Specify by the spec sheet — grade, IS mark, core, thickness, size, emission class — not by a showroom name.
+What our agent must learn from it: Wall type decides what can be hung, how sound travels, and whether a wall can move: masonry is heavy, permanent and good acoustically; stud/drywall is light, fast, demountable and rateable when double-boarded. The agent must name each type correctly and know its consequences before specifying anything on the wall.
+
+================================================================
+SKILL 8: Wall finishes (paint, plaster, limewash, tile, cladding)
+================================================================
+
+Course / Paper / Book Name: Wall and Ceiling Finishes: Paint, Plaster, Panel (The Shape of Space — Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/interior-design-foundations/wall-ceiling-finishes-paint-plaster
+Price: Free (the Academy states its lessons are "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read in full (see Skill 5 entry for the same resource)
+Covers these Phase 1 skills: Wall finishes (paint, plaster, limewash, tile, cladding); Feature / accent wall; Wall specification and substrate preparation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Washable acrylic emulsion is the modern default — water-based, low-odour, wipeable, right for living rooms, bedrooms, kids' rooms and kitchens; distemper is cheaper and chalkier and rubs off under a wet hand, so reserve it for budgets, rentals or temporary spaces.
+- Enamel (oil or water-based) is the tough glossy coat for wooden trim, doors and metal grilles; exterior and anti-damp paints carry waterproofing and anti-fungal properties interior grades do not.
+- Sheen is a trade-off: as sheen rises from matte/flat through eggshell/satin to semi-gloss/gloss, washability rises but flaw-hiding falls — matte hides lumpy plaster, gloss scrubs clean but throws every bump into relief.
+- Choose sheen per room: matte for ceilings and calm bedrooms, eggshell/satin as the everyday washable middle, semi-gloss or gloss for kitchens, bathrooms, trim and doors.
+- Beyond paint: texture finishes add depth and hide minor flaws but feel heavy across a whole room; wood veneer and laminate panelling bring warmth; stone cladding brings weight and texture; damp and efflorescence must be fixed at the water source first — no coat of emulsion beats them.
+What our agent must learn from it: Each finish has different durability, cleanability, moisture tolerance and light behaviour. The agent must match paint type and sheen to how the room lives and cleans, know when a finish is wrong for a damp wall, and use texture, veneer and stone as accents, not whole-room defaults.
+
+================================================================
+SKILL 9: Acoustic wall performance (STC / Rw, mass and sealing)
+================================================================
+
+Course / Paper / Book Name: Best Practices: Fire and Sound Solutions by Building Type (AIA-approved continuing education course)
+Type: Course
+Platform / Publisher: National Gypsum Company (via nationalgypsum.com)
+Link: https://www.nationalgypsum.com/ngconnects/blog/fire-resistance/design-fire-sound-wall-assemblies-building-type
+Price: Free (the page describes it as a free AIA-approved course)
+Level: Level not stated (AIA continuing education for design professionals)
+Link check (text fetcher): FOUND — National Gypsum blog page read; course description, STC explanation, fire and sound requirements by building type
+Covers these Phase 1 skills: Acoustic wall performance (STC / Rw, mass and sealing); Fire-rated walls and compartmentation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Sound Transmission Class (STC) rates how effectively a wall assembly attenuates airborne sound, measured at 16 frequencies between 125 Hz and 4000 Hz; the higher the STC, the greater the reduction, and STC values are logarithmic, not linear.
+- STC is determined by the standardised test ASTM E90, and single-number ratings are calculated per ASTM E413.
+- Sound travels through walls as structure-borne sound, airborne sound, and via flanking paths (ceilings, floors, electrical outlets); achieving airtightness and sealing all potential sound leakage points is crucial.
+- The course covers STC rating guidelines for healthcare, schools and multifamily buildings, and the role gypsum boards play in acoustic wall assembly performance.
+- Selecting a sound-rated assembly that also meets the required UL fire rating varies by building type: healthcare and multifamily need 1- and 2-hour fire protection, schools 1-hour.
+What our agent must learn from it: Sound insulation depends on mass, sealing and build-up, not on the finish alone. The agent must know what STC measures, that gaps and flanking paths defeat a rated wall, and that fire and sound requirements must be coordinated in the same assembly.
+
+Course / Paper / Book Name: Building Physics · Envelope Performance (MMC for University, Week 6)
+Type: Course
+Platform / Publisher: MMC for University (mmc4uni.com)
+Link: https://mmc4uni.com/en/envelope.html
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — full course page read; seven wall layers, thermal bridging, moisture, acoustics, fire, energy compliance
+Covers these Phase 1 skills: Wall build-ups, insulation and thermal performance; Acoustic wall performance (STC / Rw, mass and sealing); Fire-rated walls and compartmentation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Airborne sound insulation relies on a mass-spring-mass system: two massive linings (plasterboard) with an absorbent-filled cavity between them.
+- To improve sound insulation: add plasterboard layers (mass), deepen the cavity, or use double/staggered studs or resilient channels to structurally decouple the two faces and cut the solid-borne sound bridge.
+- Fill the cavity with absorbent batts (rockwool/glasswool), which damps cavity resonance.
+- The seven layers of an external wall each have a job: internal lining, vapour control layer, structure + cavity insulation, structural sheathing, weather-resistive barrier, ventilated cavity/rainscreen, external cladding — miss one and you embed a latent defect.
+- For fire, the rating is set mainly by the number and thickness of plasterboard linings (especially fire-grade board): a single fire-grade layer gives roughly 30–45 minutes, a double layer roughly 60+ minutes; specific FRLs must come from certified assemblies tested to AS 1530.
+What our agent must learn from it: Acoustic performance comes from mass, cavity depth, absorbent fill and decoupling — not from the surface finish. The agent must know the mass-spring-mass principle and that the same wall build-up carries the fire rating too, so acoustic and fire choices are made together.
+
+================================================================
+SKILL 10: Fire-rated walls and compartmentation
+================================================================
+
+Course / Paper / Book Name: Best Practices: Fire and Sound Solutions by Building Type (AIA-approved continuing education course)
+Type: Course
+Platform / Publisher: National Gypsum Company (via nationalgypsum.com)
+Link: https://www.nationalgypsum.com/ngconnects/blog/fire-resistance/design-fire-sound-wall-assemblies-building-type
+Price: Free (the page describes it as a free AIA-approved course)
+Level: Level not stated (AIA continuing education for design professionals)
+Link check (text fetcher): FOUND — see Skill 9 entry for the same resource
+Covers these Phase 1 skills: Fire-rated walls and compartmentation; Acoustic wall performance (STC / Rw, mass and sealing)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fire and sound requirements must be coordinated: a sound-rated assembly also has to meet the required UL fire rating, and the combination varies by building type.
+- Healthcare facilities: egress requirements of 1- and 2-hour fire protection, with STC requirements for adjacencies, public spaces and privacy.
+- Multifamily dwellings: egress requirements of 1- and 2-hour fire protection, with STC requirements for unit demising walls and corridor walls.
+- Schools and classrooms: egress requirements of 1-hour fire protection, with STC and NIC sound protection to promote better learning.
+- The course covers the fire and acoustical performance of wall assemblies by building type and how sound and fire ratings work together.
+What our agent must learn from it: Fire-rated walls are a life-safety requirement with tested ratings, not a decorative choice. The agent must know the required fire-protection hours differ by building type and use, and that a wall's fire rating and its sound rating are specified together, never traded off casually.
+
+Course / Paper / Book Name: What is Fire Compartmentation? Explanation & Examples
+Type: Course (free guide / article with linked Fire Safety Courses)
+Platform / Publisher: Human Focus (humanfocus.co.uk)
+Link: https://humanfocus.co.uk/blog/what-is-fire-compartmentation-explanation-examples/
+Price: Free (article freely readable; course prices not listed on this page)
+Level: Level not stated
+Link check (text fetcher): FOUND — full article read; compartmentation, regulations, examples, fire stopping and fire doors
+Covers these Phase 1 skills: Fire-rated walls and compartmentation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fire compartmentation divides buildings into separate fire-resistant sections (compartments) made with fire-resistant walls, floors and ceilings, so fire, smoke and heat are contained for a set period.
+- Compartments contain flames, heat and smoke for between 30 to 120 minutes, depending on the fire-resistant materials used, giving people more time to escape.
+- It is required under the Regulatory Reform (Fire Safety) Order 2005 and the Building Regulations 2010 (Schedule 1, Part B).
+- Walls, floors and ceilings used in compartmentation must be fire-resistant for the required time (typically 30, 60 or 120 minutes); voids must be protected with fire-stopping, and service penetrations sealed with fire-resistant materials.
+- Each storey must be divided into fire-resistant compartments; common walls between buildings must be fire-resistant and extend the full height; fire doors protect escape routes and must never be propped open.
+What our agent must learn from it: A fire-rated wall only works as part of a compartment: the wall, its joints, voids, penetrations and doors must all hold for the rated time. The agent must treat fire walls as a regulated life-safety system with 30/60/120-minute ratings, not as a material choice.
+
+================================================================
+SKILL 11: Wet-area and moisture-resistant walls
+================================================================
+
+Course / Paper / Book Name: Good Industry Practices — Drywall Installation including Wet Areas Application
+Type: Course
+Platform / Publisher: BCA Academy (Singapore) (bcaa.edu.sg)
+Link: https://www.bcaa.edu.sg/what-we-offer/courses/details/good-industry-practices---drywall-installation-including-wet-areas-application
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — course page read; overview and objectives confirmed (event code 81025)
+Covers these Phase 1 skills: Wet-area and moisture-resistant walls
+What it teaches (5 bullets, from the resource's own page/text only):
+- Drywall as internal partition is gaining popularity as a leading solution for quality finishing with higher productivity, and is recognised under CONQUAS 8th edition.
+- The course covers drywall design including drywall structure, material, preparation and installation, common defects and corresponding remedies.
+- It equips participants with knowledge of good practices on wet areas application of drywall.
+- It introduces design considerations for drywall for Prefabricated Bathroom Unit (PBU).
+- Drywall construction is quicker, with lesser labour requirement, and gives a cleaner, quieter and more environmentally friendly worksite.
+What our agent must learn from it: Kitchens and bathrooms need moisture-resistant build-ups and finishes, and even a standard partition system like drywall has specific good practices for wet areas. The agent must know that wet-area walls are a different specification from dry-room walls, including structure, material and defect remedies.
+
+Course / Paper / Book Name: Wet Area Waterproofing in Practice (AS 3740)
+Type: Course
+Platform / Publisher: CPD On Demand (cpdondemand.com.au)
+Link: https://cpdondemand.com.au/courses/wet-area-waterproofing-in-practice-as-3740/
+Price: Paid — $99 AUD inc. GST
+Level: Intermediate
+Link check (text fetcher): FOUND — full course page read; price, modules, substrate, membrane, flood test
+Covers these Phase 1 skills: Wet-area and moisture-resistant walls
+What it teaches (5 bullets, from the resource's own page/text only):
+- Wet areas leak at the waste, the corners and the doorway; the course covers falls, wastes, junctions, the membrane and the flood test before the tiler arrives.
+- Check the setout and the substrate against the Housing Provisions figures, and read the substrate — concrete, screed, sheet and timber — for clean, sound, primed and dry, and reject an unfit one in writing.
+- Detail the membrane at every junction, height and termination, matching the bond breaker to the membrane class, and cure it to the data sheet, not the clock.
+- Run a flood test before the tiler, hand over in writing, and keep the record that defends the work when a leak is blamed on the membrane.
+- Covers showers, bathrooms, ensuites and laundries under AS 3740:2021 and Part 10.2 of the ABCB Housing Provisions, from setout to handover (60 minutes, self-paced, 1 formal CPD point).
+What our agent must learn from it: A wet-area wall fails at junctions, heights and penetrations, not in the middle of a flat surface. The agent must specify moisture-resistant build-ups with correct falls, membrane detailing, substrate checks and a flood test — and know that the membrane must be proven before tiling hides it.
+
+================================================================
+SKILL 12: Skirting, dado, cornice and trim detailing
+================================================================
+
+Course / Paper / Book Name: Components & Nomenclature — Interior Materials & Construction I (Studio Matrx)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/interior-materials-construction-1/components-nomenclature
+Price: Free (the Academy states its lessons are "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — see Skill 7 entry for the same resource
+Covers these Phase 1 skills: Skirting, dado, cornice and trim detailing; Wall construction types (timber stud, masonry, partition, demountable)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Read a wall bottom to top: the skirting is the protective band (75–150 mm) where wall meets floor, hiding the junction.
+- The dado is the lower wall zone (up to ~900 mm–1 m, waist height), often given a harder finish, capped by the dado rail.
+- At the top of the wall sits the cornice, the moulded transition at the wall-to-ceiling junction (POP, gypsum, timber or PU).
+- The architrave is the trim covering the joint between a door/window frame and the wall; door and window members include frame, shutter, stile, rail, mullion and transom.
+- Skirting and dado are different things: skirting is the base band at the floor, the dado is the lower wall zone above it.
+What our agent must learn from it: Trim profiles set the period character of a wall and must be consistent within a room. The agent must name skirting, dado, dado rail, field and cornice correctly and in order, and know their positions and materials before specifying any of them.
+
+Course / Paper / Book Name: Anatomy of a Classical Room: Dado, Frieze, Cornice, Picture Rail Defined
+Type: Course (journal article / reference)
+Platform / Publisher: Classic Interior Design Journal (classicinterior.design)
+Link: https://www.classicinterior.design/articles/anatomy-classical-room-mouldings.html
+Price: Free (article freely readable)
+Level: Level not stated
+Link check (text fetcher): FOUND — full article read; moulding hierarchy, standard heights, orders, period profiles, pitfalls
+Covers these Phase 1 skills: Skirting, dado, cornice and trim detailing
+What it teaches (5 bullets, from the resource's own page/text only):
+- A classical room is a vertical hierarchy from floor to ceiling: skirting (or base), surbase, dado rail (chair rail), panelled or decorated dado, wall field, picture rail, frieze, and cornice.
+- Standard 18th-century dimensions for a 3.0 m room: Georgian dado rail at 900 mm above finished floor, cornice projection 150–200 mm, skirting 150–240 mm, picture rail 250–400 mm below the cornice; proportions scale up in taller rooms.
+- The proportions follow the orders codified by Vignola (Regola, 1562) and adapted to British practice by Chambers (Treatise, 1759): an Ionic interior typically has an entablature one-fifth the wall height, a Doric one-quarter.
+- Cornice profiles are dateable: Georgian (egg-and-dart or dentil, low projection), Regency (sharper Greek-revival, palmette/anthemion), Victorian (heavy leafwork, deeper projection), Edwardian (lighter Regency-revival, smaller).
+- Pitfalls: rooms below 2.7 m cannot take a full Georgian composition without compressing every element (omit the picture rail or the dado); a classical cornice through open-plan space needs careful joint detailing where materials change; services add 10–18% to a classical refurbishment budget.
+What our agent must learn from it: Trim is a proportional system, not a set of decorative strips: skirting, dado, frieze and cornice follow the classical orders and scale with ceiling height. The agent must keep profiles consistent within a room, size them to the room height, and know when a low ceiling forces an omission.
+
+================================================================
+SKILL 13: Acoustic wall panels and absorbers
+================================================================
+
+Course / Paper / Book Name: Acoustics in Architecture — T4 — Noise Control Basics — S4 — Noise Reduction Techniques
+Type: Course
+Platform / Publisher: Company Educator (companyeducator.com)
+Link: https://companyeducator.com/acoustics-in-architecture-t4-noise-control-basics-s4-noise-reduction-techniques/
+Price: Price not verified — live check blocked (see link check)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (429) at time of check; page NOT dead; content below is from the provider's own page as shown in search results only
+Covers these Phase 1 skills: Acoustic wall panels and absorbers
+What it teaches (5 bullets, from the resource's own page/text only):
+- Absorptive materials reduce echo and improve speech clarity; the absorption coefficient is a number between 0 and 1 showing how much sound a material absorbs.
+- NRC (Noise Reduction Coefficient) is the average absorption coefficient at 250, 500, 1000 and 2000 Hz; reverberation time (RT60) is the time for sound to decay by 60 dB.
+- Thicker and denser materials absorb lower frequencies better; 1-inch foam handles speech while 4-inch panels address deeper tones, and porous absorbers include mineral wool and foam.
+- Placement matters: ceilings and upper walls are most effective for general noise control, and doubling the absorptive surface area halves the reverberation time.
+- Absorptive treatments do not block sound transmission between rooms — they control echoes within a room.
+What our agent must learn from it: Absorptive panels reduce echo inside a room but do not by themselves stop sound passing through a wall. The agent must specify absorbers by absorption coefficient and NRC, place them where they work (ceilings and upper walls), and never promise sound insulation from an absorber alone.
+
+Course / Paper / Book Name: Acoustic Materials and Metamaterials — Lecture 15: Sound Absorbing Materials (Prof. Sneha Singh, IIT Roorkee)
+Type: Course (NPTEL lecture transcript/PDF)
+Platform / Publisher: NPTEL / Indian Institute of Technology Roorkee (via elearn.psgcas.ac.in)
+Link: http://elearn.psgcas.ac.in/nptel/courses/video/112107290/lec15.pdf
+Price: Free (NPTEL course material, freely available)
+Level: Level not stated (IIT Roorkee NPTEL technical course)
+Link check (text fetcher): FOUND — lecture transcript PDF read; sound absorbing materials, absorption coefficient, NRC, absorber types
+Covers these Phase 1 skills: Acoustic wall panels and absorbers
+What it teaches (5 bullets, from the resource's own page/text only):
+- A sound absorbing material is designed to absorb most of the sound energy incident on it and reflect back very little; it lets sound enter and dissipates it as heat inside the material.
+- Absorbers are not blocking materials: a blocking material reflects sound away, while an absorber allows sound in and dissipates it — so absorbers control the reflected sound field, not transmission.
+- Performance is measured by two metrics: the sound absorption coefficient alpha (fraction of incident energy absorbed, 0 to 1, a function of frequency) and the Noise Reduction Coefficient (NRC).
+- NRC is the average of the absorption coefficients at 250, 500, 1000 and 2000 Hz, rounded to the nearest 0.05 — a single-value metric for quickly ranking materials.
+- Alpha depends on frequency, material thickness, material type, surface finish and method of assembly; porous fibrous absorbers are the first and most common type discussed.
+What our agent must learn from it: An acoustic panel's job is absorption, measured by alpha and NRC, and its performance depends on thickness, material and frequency — not on how it looks. The agent must distinguish absorbers (echo control inside the room) from barriers (sound blocking between rooms) and combine them where both are needed.
+
+================================================================
+SKILL 14: Wall build-ups, insulation and thermal performance
+================================================================
+
+Course / Paper / Book Name: U-Values & Thermal Resistance (Building Performance Simulation — Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/building-performance-simulation/u-values-and-thermal-resistance
+Price: Free (the Academy states its lessons are "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read in full; R-value, U-value, worked cavity wall, thermal bridging, codes
+Covers these Phase 1 skills: Wall build-ups, insulation and thermal performance
+What it teaches (5 bullets, from the resource's own page/text only):
+- A wall's U-value (W/m2K) is the watts of heat leaking through each square metre per degree of temperature difference; lower is better, and it is the number codes regulate.
+- Each layer's R-value is thickness divided by conductivity (R = t/k); resistances add in series along with the two surface air films (Rsi ~0.13, Rso ~0.04), and U = 1 / R total.
+- Worked cavity wall: 20 mm external plaster, 230 mm brick, 50 mm insulation, 100 mm concrete block, 20 mm internal plaster gives R total 2.09 and U = 0.48 W/m2K — the 50 mm of insulation alone contributes 1.39, two-thirds of the resistance.
+- Thermal bridges (concrete slab, steel column, window reveal, mortar joints, wall ties) bypass the insulation, so the real wall loses more than the ideal U-value predicts, and the inside surface at the bridge runs colder — a prime site for condensation and mould.
+- India's ECBC (commercial) sets maximum U-values by climate zone and Eco Niwas Samhita (residential) sets an overall envelope transmittance limit; compliance and certification remain the job of the relevant authority and an accredited professional.
+What our agent must learn from it: A wall's insulation and thermal performance sit inside its build-up, not on its surface. The agent must be able to build a U-value layer by layer, know the insulation layer does most of the work, and flag thermal bridges and code limits rather than judging a wall by its finish.
+
+Course / Paper / Book Name: Building Physics · Envelope Performance (MMC for University, Week 6)
+Type: Course
+Platform / Publisher: MMC for University (mmc4uni.com)
+Link: https://mmc4uni.com/en/envelope.html
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — see Skill 9 entry for the same resource
+Covers these Phase 1 skills: Wall build-ups, insulation and thermal performance; Acoustic wall performance (STC / Rw, mass and sealing); Fire-rated walls and compartmentation
+What it teaches (5 bullets, from the resource's own page/text only):
+- The seven layers of an external wall, inside to outside: internal lining (plasterboard, also fire protection), vapour control layer, structure + cavity insulation (rockwool/glasswool, the main insulation zone), structural sheathing, weather-resistive barrier, ventilated cavity/rainscreen, external cladding.
+- Total thermal resistance RT = Rsi + sum of (thickness / conductivity) for each layer + cavity resistance + Rse; U = 1 / RT, in W/(m2K), lower is better insulated.
+- Steel conducts about 400x more than timber, so metal studs short-circuit cavity insulation; the counters are slotted (thermal) studs, continuous external insulation, and thermal-break strips.
+- Moisture strategy in one line: drain on the outside, control on the inside — a vapour-permeable weather-resistive barrier plus ventilated cavity outside, a climate-matched vapour-control layer on the warm side inside.
+- NCC 2022 energy efficiency offers two paths: whole-home simulation to 7 stars, or the elemental table-by-table path with minimum total R-values per element (external walls via Housing Provisions 13.2.5).
+What our agent must learn from it: Every layer of a wall build-up has a job — structure, insulation, weather, vapour, fire — and missing one embeds a latent defect. The agent must read a wall as a system of layers, compute its U-value, and check thermal bridging, moisture and fire together, not one at a time.
+
+================================================================
+SKILL 15: Wall specification and substrate preparation
+================================================================
+
+Course / Paper / Book Name: Wall and Ceiling Finishes: Paint, Plaster, Panel (The Shape of Space — Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/interior-design-foundations/wall-ceiling-finishes-paint-plaster
+Price: Free (the Academy states its lessons are "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — see Skill 5 entry for the same resource
+Covers these Phase 1 skills: Wall specification and substrate preparation; Feature / accent wall; Wall finishes (paint, plaster, limewash, tile, cladding)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Paint is a stack: sound plaster first (if it is hollow, cracked or still damp, nothing above it will hold), then two coats of wall putty to fill pits and ripples, then a primer to seal the porous alkaline surface, then two topcoats.
+- Each layer exists to fix a flaw the layer below cannot; the best paint in the world fails over bad prep, and the cheapest paint looks expensive over good prep.
+- Most of the labour and cost of a paint job is in the surface you will never see — the prep.
+- Damp and efflorescence (white crystalline bloom) push paint off from the inside; fix the water source first (leaking pipe, failed waterproofing, seeping terrace), then repair the surface — painting over efflorescence only buries the problem.
+- Run your fingertips along a painted wall and tilt a phone torch low across it: ripples, hollows and the gritty chalk of distemper tell you how good the prep beneath was.
+What our agent must learn from it: The substrate, preparation and primer decide whether a finish lasts, whatever the top coat is. The agent must specify the full stack — plaster condition, putty, primer, topcoats — and refuse to specify paint over damp or unsound plaster.
+
+Course / Paper / Book Name: Paint Specification — Commercial (TS003, Issue 20)
+Type: Book (technical specification document, PDF)
+Platform / Publisher: Dulux Trade / AkzoNobel (duluxtradepaintexpert.co.uk)
+Link: https://www.duluxtradepaintexpert.co.uk/content/dam/akzonobel-painters/duluxtrade/gb/en/services/architects-specifiers/commercial---office/paint-specification-ts003-commercial-offices-issue20.pdf
+Price: Free (specification PDF freely available)
+Level: Level not stated (professional specification for specifiers and contractors)
+Link check (text fetcher): FOUND — specification PDF read; paint schedule by area, systems by substrate, preparation and primer per system
+Covers these Phase 1 skills: Wall specification and substrate preparation
+What it teaches (5 bullets, from the resource's own page/text only):
+- A paint specification is written as systems per area and substrate: e.g. D282 emulsion to internal dry-lined/plasterboard/plastered walls in low-wear areas, with mist coat then two finishing coats.
+- Preparation is stated per system as recommended by the manufacturer; initial coats are specified, not left to chance — e.g. Dulux Trade Dry Wall Primer Sealer as the initial coat under Diamond Matt in high-traffic areas.
+- Different areas get different systems: low wear, high traffic, durable/hygienic (Sterishield Diamond Eggshell in kitchens and medical areas), and joinery (skirting, architrave, doors) gets undercoat plus gloss.
+- A 10 m2 sample area of finished work shall be prepared for benchmarking workmanship and client approval of surface finish, before general coating work.
+- Work must comply with BS 6150:2006 Code of Practice for Painting of Buildings, and products comply with the VOC Regulations (Statutory Instrument 2005 No. 2773).
+What our agent must learn from it: A wall finish is specified as a system — substrate, preparation, primer/sealer, initial coat and finishing coats — written per area and per wear level, with a sample area approved first. The agent must write specifications this way, naming preparation and primer explicitly, not just the top-coat colour.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 15 skills have at least one resource.
+
+================================================================
+COVERAGE — ALL 15 SKILLS
+================================================================
+1. Wall colour preference by room — COVERED (Colour Room by Room; How to Use Color Like a Pro)
+2. Wall texture and finish (smooth vs textured) — COVERED (Texture and the Feel of a Surface)
+3. Wallpaper and pattern scale — COVERED (Advanced Skill Certificate in Textile Design Sketching for Wallpaper; Interior Design: Patterns)
+4. Panelling, wainscoting and cladding — COVERED (The Panelling Course; Wall Systems 2, HMRN 213)
+5. Feature / accent wall — COVERED (Wall and Ceiling Finishes: Paint, Plaster, Panel; Professional Certificate in Bedroom Accent Wall Ideas)
+6. Wall use — art display, hanging and storage — COVERED (Professional Certificate in Wall Art and Interior Design Integration)
+7. Wall construction types (timber stud, masonry, partition, demountable) — COVERED (Components & Nomenclature — Interior Materials & Construction I)
+8. Wall finishes (paint, plaster, limewash, tile, cladding) — COVERED (Wall and Ceiling Finishes: Paint, Plaster, Panel)
+9. Acoustic wall performance (STC / Rw, mass and sealing) — COVERED (Best Practices: Fire and Sound Solutions by Building Type; Building Physics · Envelope Performance)
+10. Fire-rated walls and compartmentation — COVERED (Best Practices: Fire and Sound Solutions by Building Type; What is Fire Compartmentation?; Building Physics · Envelope Performance)
+11. Wet-area and moisture-resistant walls — COVERED (Good Industry Practices — Drywall Installation including Wet Areas Application; Wet Area Waterproofing in Practice (AS 3740))
+12. Skirting, dado, cornice and trim detailing — COVERED (Components & Nomenclature — Interior Materials & Construction I; Anatomy of a Classical Room)
+13. Acoustic wall panels and absorbers — COVERED (Acoustics in Architecture — Noise Reduction Techniques; Acoustic Materials and Metamaterials, Lecture 15)
+14. Wall build-ups, insulation and thermal performance — COVERED (U-Values & Thermal Resistance; Building Physics · Envelope Performance)
+15. Wall specification and substrate preparation — COVERED (Wall and Ceiling Finishes: Paint, Plaster, Panel; Paint Specification — Commercial TS003)
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://www.studiomatrx.org/students/colour-theory-and-application/colour-room-by-room
+https://www.classcentral.com/course/udemy-learn-how-to-use-color-like-a-pro-32995
+https://www.studiomatrx.org/students/interior-design-foundations/texture-in-interior-design
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=227757&CourseTitle=Advanced+Skill+Certificate+in+Textile+Design+Sketching+for+Wallpaper&Subject=&Award=
+https://www.skillshare.com/en/classes/interior-design-patterns-style-and-decor-with-patterns-like-a-pro/807323071
+https://rejiginteriors.com/the-panelling-course
+https://www.humber.ca/course.html?code=HMRN%20213
+https://www.studiomatrx.org/students/interior-design-foundations/wall-ceiling-finishes-paint-plaster
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=5253&CourseTitle=Professional+Certificate+in+Bedroom+Accent+Wall+Ideas&Subject=&Award=
+https://certificates.lsba.org.uk/Home/CourseDetails/17768/professional-certificate-in-wall-art-and-interior-design-integration
+https://www.studiomatrx.org/students/interior-materials-construction-1/components-nomenclature
+https://www.nationalgypsum.com/ngconnects/blog/fire-resistance/design-fire-sound-wall-assemblies-building-type
+https://humanfocus.co.uk/blog/what-is-fire-compartmentation-explanation-examples/
+https://www.bcaa.edu.sg/what-we-offer/courses/details/good-industry-practices---drywall-installation-including-wet-areas-application
+https://cpdondemand.com.au/courses/wet-area-waterproofing-in-practice-as-3740/
+https://www.classicinterior.design/articles/anatomy-classical-room-mouldings.html
+https://companyeducator.com/acoustics-in-architecture-t4-noise-control-basics-s4-noise-reduction-techniques/
+http://elearn.psgcas.ac.in/nptel/courses/video/112107290/lec15.pdf
+https://www.studiomatrx.org/students/building-performance-simulation/u-values-and-thermal-resistance
+https://mmc4uni.com/en/envelope.html
+https://www.duluxtradepaintexpert.co.uk/content/dam/akzonobel-painters/duluxtrade/gb/en/services/architects-specifiers/commercial---office/paint-specification-ts003-commercial-offices-issue20.pdf

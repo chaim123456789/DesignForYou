@@ -1,0 +1,384 @@
+26. Mechanical / HVAC Engineering — PHASE 2 (Batch 3)
+=====================================================
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section read: "## 26. Mechanical / HVAC Engineering"
+Skill count verified: exactly 14 skills in the map — count matches the task (14). No discrepancy.
+File 05 is DEAD and was NOT used as a source list. No Meta AI used.
+Research date: 2026-12-03.
+Research question used per subcategory/skill group: "Find the best real, legal, official courses / papers / books for [Mechanical / HVAC Engineering - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+
+Link-check note: the text fetcher (browser.open) was rate-limited (HTTP 429) during part of this work. 13 links were read directly and are marked FOUND. 5 links could not be fetched and are marked UNCONFIRMED — blocked to fetcher, NOT dead; for each of those, the search engine had crawled the page within the last ~30 days and returned its own text, which is noted as evidence, but no teaching bullets are claimed from an unread page. 0 links were NOT FOUND.
+
+The 14 Phase 1 skills:
+Heating (4):
+  1. Heating systems — boiler, heat pump, radiators
+  2. Underfloor heating
+  3. Heat pumps — air source and ground source
+  4. Heating controls and zoning
+Cooling and ventilation (5):
+  5. Cooling — passive first, mechanical second
+  6. Ventilation — natural, mechanical, MVHR
+  7. MVHR — balanced, heat recovery, bypass
+  8. Air quality, filtration and humidity
+  9. Extract ventilation — kitchens and bathrooms — Part F
+Thermal comfort and modelling (5):
+  10. Thermal comfort — adaptive vs PMV
+  11. Energy modelling — SAP / TM54
+  12. Overheating — Part O, solar gain, shading
+  13. Insulation and airtightness interface
+  14. Combustion appliances and flues — Part J
+
+=====================================================================
+HEATING
+=====================================================================
+
+Course / Paper / Book Name: Mastering the Application of Heat Pumps
+Type: Course
+Platform / Publisher: CIBSE (Chartered Institution of Building Services Engineers) Training
+Link: https://www.cibse.org/training/search-courses/mastering-the-application-of-heat-pumps/
+Price: Price not listed on page
+Level: Advanced (page states the audience needs experience of heat loss assessments, fundamentals of hydraulic design and experience with design of heating systems)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at time of check), NOT dead. Search engine crawled the page 1 day before this check and returned the course description, learning outcomes and audience.
+Covers these Phase 1 skills: Heat pumps — air source and ground source; Heating systems — boiler, heat pump, radiators
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Could not verify — no teaching points confirmed
+-
+-
+-
+-
+What our agent must learn from it: Per the search-result summary of the page, this is CIBSE's most comprehensive heat pump course, built on Application Manuals AM16 and AM17, covering small and large air source, ground source and in-home heat pumps, with sizing exercises for heat pumps and thermal stores and the "7 golden rules of heat pumps". Treat as a candidate advanced resource; confirm price and dates on the live page before use.
+
+Course / Paper / Book Name: Low Carbon Systems
+Type: Course
+Platform / Publisher: BESA Academy (presented by Ideal Heating Commercial Products); CIBSE accredited CPD
+Link: https://besa.academy/local/intellicart/view.php?id=55&_hsenc=p2ANqtz-9vl1mXf6phi10ZLJ3s7gwS-BxCnkf_zOO-_SzHGnVqT7k0Ifp450i8iV5h---J7IMMmBKHIrxtzv2opz-yIIJMziRz6w&_hsmi=87862655
+Price: Free
+Level: Level not stated (introductory course; "introduces low carbon heating systems")
+Link check (text fetcher): FOUND — page text read 2026-12-03; states "This course is free of charge and CIBSE accredited for CPD" and "Price: 0 GBP".
+Covers these Phase 1 skills: Heat pumps — air source and ground source; Heating systems — boiler, heat pump, radiators
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- The principles underpinning the mechanics and operation of heat pump systems
+- The different types of heat pumps and heat pump technology (air source, ground source and water source)
+- How heat pump systems work within a hybrid or bivalent combination (heat pump plus another heat source, often a gas boiler)
+- The importance of correctly sizing heat pumps, and why oversized or undersized systems reduce performance and shorten lifespan
+- The market drivers, industry bodies, regulations, and available government incentives supporting low carbon heating
+What our agent must learn from it: Heat pumps move heat using a refrigeration cycle rather than making heat, so correct sizing and low flow temperatures matter more than boiler-style oversizing; and hybrid/bivalent systems let a heat pump carry base load while a boiler covers peak demand. This is the free introductory grounding for the heat pump skill before the advanced CIBSE course above.
+
+Course / Paper / Book Name: Domestic Building Services Guides (including Domestic Heating Design Guide 2026, Domestic Heat Pump Design and Installation Guide 2026, and Underfloor Heating Design & Installation Guide)
+Type: Book (set of official design guides)
+Platform / Publisher: CIBSE Domestic Building Services Panel
+Link: https://www.cibse.org/knowledge-research/domestic-building-services-panel-dbsp/domestic-building-services-guides/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at time of check), NOT dead. Search engine crawled the page 2 days before this check and listed the guides, including the Underfloor Heating Design & Installation Guide.
+Covers these Phase 1 skills: Underfloor heating; Heating systems — boiler, heat pump, radiators; Heat pumps — air source and ground source
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Could not verify — no teaching points confirmed
+-
+-
+-
+-
+What our agent must learn from it: Per the search-result summary of the page, CIBSE publishes dedicated domestic guides for heating design, heat pump design and installation, and underfloor heating design and installation — the official reference set for domestic heating choices. Treat as a candidate reference set; confirm contents and price on the live page before use.
+
+Course / Paper / Book Name: Underfloor Heating (CIBSE Directory of CPD Course Providers — Purmo Group UK Ltd)
+Type: Course (CPD seminar, 1 hour, on site / lunch & learn)
+Platform / Publisher: Purmo Group UK Ltd, via CIBSE Directory of CPD Course Providers
+Link: https://www.cibse.org/directories/cpd-directory/cpd-directory-listing/purmo-group-uk-ltd
+Price: Free of charge
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at time of check), NOT dead. Search engine crawled the page 1 day before this check and returned the course description and "Free of Charge".
+Covers these Phase 1 skills: Underfloor heating
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Could not verify — no teaching points confirmed
+-
+-
+-
+-
+What our agent must learn from it: Per the search-result summary of the page, this free CIBSE-listed CPD covers the benefits of underfloor heating and the points to consider to ensure an end user gets high comfort with economical operation, aimed at architects, building services engineers, consultants and heating engineers. Treat as a candidate free resource; confirm booking details on the live page before use.
+
+Course / Paper / Book Name: Resideo Academy — free installer training (heating controls, smart zoning, underfloor heating controls)
+Type: Course (free online e-learning modules and instructor-led classroom/webinar sessions, via Resideo Academy app)
+Platform / Publisher: Resideo (Honeywell Home)
+Link: https://www.resideo.com/gb/en/news-events/all-articles/resideo-academy-offers-training-your-way/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at time of check), NOT dead. Search engine crawled the page 21 hours before this check and returned the course catalogue description, including heating controls wiring (S Plan / Y Plan), evohome smart zoning and the HCC100 underfloor heating controller.
+Covers these Phase 1 skills: Heating controls and zoning; Underfloor heating
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Could not verify — no teaching points confirmed
+-
+-
+-
+-
+What our agent must learn from it: Per the search-result summary of the page, Resideo Academy is a free training portal covering heating controls wiring, smart zoning (evohome, room-by-room zones, TRVs) and underfloor heating controls — the practical source for how zoning, thermostats, TRVs and timers control comfort and energy. Treat as a candidate free resource; confirm course access on the live page before use. Note: this is manufacturer training (Honeywell Home products), so use it for controls principles, not as a neutral product recommendation.
+
+=====================================================================
+COOLING AND VENTILATION
+=====================================================================
+
+Course / Paper / Book Name: Approved Document F: Ventilation, Volume 1: Dwellings (2021 edition, in force in England)
+Type: Book (official government guidance document / Approved Document)
+Platform / Publisher: HM Government (MHCLG), via gov.uk / assets.publishing.service.gov.uk
+Link: https://assets.publishing.service.gov.uk/media/61deba42d3bf7f054fcc243d/ADF1.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429 rate limit at time of check), NOT dead. Search engine crawled the document 1–2 days before this check and returned its full text, including Requirement F1, extract rates and whole-dwelling rates. A newer 2026 edition exists (takes effect 24 March 2027); the 2021 edition is the one in force at the time of this research.
+Covers these Phase 1 skills: Ventilation — natural, mechanical, MVHR; Extract ventilation — kitchens and bathrooms — Part F; Air quality, filtration and humidity
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Could not verify — no teaching points confirmed
+-
+-
+-
+-
+What our agent must learn from it: Approved Document F is the authoritative source for Part F: Requirement F1 ("adequate means of ventilation"), the four ventilation systems (natural with intermittent extract, continuous extract/MEV, MVHR), minimum extract rates for kitchens, bathrooms, utility rooms and WCs, whole-dwelling ventilation rates, background ventilator areas and purge ventilation — and it ties system choice to airtightness. Treat as the primary reference; confirm the edition in force on the live gov.uk page before use.
+
+Course / Paper / Book Name: Understanding Mechanical Ventilation With Heat Recovery For Commercial Applications
+Type: Course
+Platform / Publisher: BESA Academy (presented by Ian Palmer, Head of UK Specification at Airflow); CIBSE accredited CPD
+Link: https://besa.academy/local/intellicart/view.php?id=37
+Price: Free
+Level: Level not stated (page states it is suitable for both newcomers and experienced professionals)
+Link check (text fetcher): FOUND — page text read 2026-12-03; states "This course is free of charge and CIBSE accredited for CPD" and "Price: 0 GBP".
+Covers these Phase 1 skills: MVHR — balanced, heat recovery, bypass; Ventilation — natural, mechanical, MVHR
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Why we need ventilation in commercial buildings
+- Why ventilation with MVHR is an ideal solution, and how MVHR works and the principles of heat recovery
+- Key drivers for MVHR in commercial applications, and legislation and regulatory requirements (including Building Regulations Part F)
+- Types of heat exchangers (plate, rotary and counterflow) and their performance characteristics
+- Energy saving via different MVHR technologies, and typical MVHR applications in commercial buildings
+What our agent must learn from it: MVHR supplies fresh outdoor air while extracting stale indoor air and recovers heat from the outgoing air through a heat exchanger, so it delivers controlled ventilation in airtight buildings without wasting the heat; the exchanger type (plate, rotary, counterflow) changes efficiency and moisture transfer. This is the core MVHR principles course.
+
+Course / Paper / Book Name: Understanding UK Building Regulations Relating to Residential MVHR
+Type: Course
+Platform / Publisher: BESA Academy (presented by Airflow); CIBSE accredited CPD
+Link: https://besa.academy/local/intellicart/view.php?id=38
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read 2026-12-03; states "This course is free of charge and CIBSE accredited for CPD" and "Price: 0 GBP".
+Covers these Phase 1 skills: MVHR — balanced, heat recovery, bypass; Ventilation — natural, mechanical, MVHR; Extract ventilation — kitchens and bathrooms — Part F
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- UK Building Regulations and how they apply to residential ventilation, and recent changes to Building Regulations relating to ventilation requirements
+- The features and benefits of using mechanical ventilation with heat recovery in residential buildings
+- How MVHR systems meet regulatory requirements for indoor air quality and energy efficiency (Part F for ventilation, Part L for energy efficiency)
+- Good practice examples of residential MVHR installations
+- Common installation challenges and how to overcome them (including incorrect duct sizing, poor system balancing, inadequate insulation of ductwork, and insufficient space)
+What our agent must learn from it: In airtight modern homes MVHR is the compliant way to meet Part F while recovering heat, but only if ductwork is sized and balanced correctly and the unit is sited well; poor installation (wrong duct size, poor balancing, uninsulated ducts) is what makes real systems underperform. This pairs with the commercial MVHR course above — this one is the residential/regulatory companion.
+
+Course / Paper / Book Name: Improving Indoor Air Quality
+Type: Course
+Platform / Publisher: BESA Academy (presented by Daikin); CIBSE accredited CPD
+Link: https://besa.academy/local/intellicart/view.php?id=21
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read 2026-12-03; states "This course is free of charge and CIBSE accredited for CPD" and "Price: 0 GBP".
+Covers these Phase 1 skills: Air quality, filtration and humidity; Ventilation — natural, mechanical, MVHR
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- The legislative framework for indoor air quality management in the UK
+- Building Regulations Part F and its requirements for ventilation and air quality
+- The minimum requirements to account for when designing ventilation systems
+- Best practices for delivering healthy indoor air in residential and commercial buildings
+- How HVAC systems can be designed and operated to improve indoor air quality, and the solutions and technologies available to meet indoor air quality standards
+What our agent must learn from it: Indoor air quality depends on the whole system — ventilation rate, filtration, moisture control and pollutant sources — not just opening windows, and Part F sets only the minimum; designing beyond compliance means choosing ventilation, filtration and humidity control together. This is the core course for the air quality skill.
+
+Course / Paper / Book Name: HVAC System Air Filtration for Clean Healthy Indoor Air Quality
+Type: Course
+Platform / Publisher: BESA Academy (presented by Camfil); CIBSE accredited CPD
+Link: https://besa.academy/local/intellicart/view.php?id=20
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read 2026-12-03; states "This course is free of charge and CIBSE accredited for CPD" and "Price: 0 GBP".
+Covers these Phase 1 skills: Air quality, filtration and humidity
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Why air filtration is the best proven technology for removing hazardous airborne particles
+- The concerns around traffic air pollution particles in cities and Covid-19 droplet aerosol virus particles inside buildings
+- Practical measures that can be used as a strategy to deliver clean, safe air inside buildings
+- HVAC system maintenance with use of PPE in adherence to current safety guidance
+- How to achieve enhanced air filter efficiency, and how to reduce running costs using Low Energy Air Filters, plus best practices for selecting and maintaining air filtration systems
+What our agent must learn from it: Filtration is the proven way to remove hazardous airborne particles, but a filter only works if air actually passes through it — selection, maintenance and Low Energy Air Filters matter because a high-rated filter that adds too much resistance or is bypassed by leaks does nothing. This is the filtration companion to the Improving Indoor Air Quality course above.
+
+=====================================================================
+THERMAL COMFORT AND MODELLING
+=====================================================================
+
+Course / Paper / Book Name: Module 113: Determining thermal comfort in naturally conditioned buildings (CIBSE Journal CPD)
+Type: Course (free CPD article)
+Platform / Publisher: CIBSE Journal
+Link: https://www.cibsejournal.com/cpd/modules/2017-07-nat/
+Price: Free (openly readable on the CIBSE Journal site; no price listed on page)
+Level: Level not stated
+Link check (text fetcher): FOUND — full article text read 2026-12-03.
+Covers these Phase 1 skills: Thermal comfort — adaptive vs PMV; Overheating — Part O, solar gain, shading; Cooling — passive first, mechanical second
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- There are two principal approaches to comfort: the heat-balance model and the adaptive thermal-comfort model
+- The best known heat-balance model is the predicted mean vote (PMV), developed by Ole Fanger, which is the basis of many national and international comfort standards — but its application can be inappropriate in naturally ventilated and mixed-mode buildings
+- The adaptive model: people adapt physiologically, behaviourally (clothing, opening/closing windows, blinds or curtains, local heaters or fans) and psychologically, and adaptive comfort is measured in field surveys
+- The standards of comfort: BS EN ISO 7730 (PMV/PPD), ASHRAE Standard 55 (including its adaptive comfort equation for occupant-controlled naturally conditioned spaces), and BS EN 15251 (adaptive categories, CIBSE recommends Category II for free-running buildings)
+- Materials that store heat accessibly in the building fabric can time-shift energy flow, and buildings benefit from orientation towards the midday sun with appropriate structural shading and without excess glazing, plus dumping excess heat via single-sided, cross or stack ventilation
+What our agent must learn from it: PMV is a fixed deterministic heat-balance model suited to mechanically conditioned buildings, while adaptive comfort depends on outdoor temperature, building type and occupant control — so the agent must not apply PMV targets to a naturally ventilated home, and must treat shading, thermal mass and ventilation as the first cooling strategy. This is the core thermal-comfort resource.
+
+Course / Paper / Book Name: Thermal comfort, behavioural adaptation and overheating — chapter in "Science and technology of low Carbon design" (open textbook)
+Type: Book (open-access textbook chapter)
+Platform / Publisher: University of Sheffield (Sheffield Pressbooks)
+Link: https://sheffield.pressbooks.pub/scienceandtechnologyoflowcarbondesign/chapter/thermal-comfort/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — chapter text read 2026-12-03.
+Covers these Phase 1 skills: Thermal comfort — adaptive vs PMV; Overheating — Part O, solar gain, shading; Cooling — passive first, mechanical second
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Fanger's PMV model: a steady-state heat-balance model translating heat loss/gain from the human body into a mean thermal sensation vote from cold (-3) to hot (+3), based on climate-chamber experiments
+- The PMV model requires six parameters: four environmental (air temperature, radiant temperature, air velocity, relative humidity) and two personal (metabolic rate and clothing insulation)
+- PMV can be transformed into predicted percentage of dissatisfied (PPD), with a minimum PPD of 5% at PMV = 0 — it is not possible to satisfy every member of a population
+- Criticisms of PMV: it assumes the body is at equilibrium with the thermal environment, which is not a safe assumption in free-running (naturally ventilated) buildings, and it was calibrated on college-aged individuals so it does not discriminate by age and gender
+- Adaptive models predict a neutral (comfort) temperature based on a running mean of outdoor temperature, because occupants adapt clothing, location, posture, window openings, shading and local controls
+What our agent must learn from it: This chapter gives the full technical grounding behind Module 113 — the PMV equation, its six inputs, the PMV-to-PPD conversion, and exactly why PMV breaks down in free-running buildings — so the agent can explain the logic of both models rather than just naming them. Use it as the deep reference alongside the shorter CIBSE Journal module.
+
+Course / Paper / Book Name: SAP 10.2 — The Government's Standard Assessment Procedure for Energy Rating of Dwellings (Version 10.2, 20-08-2021)
+Type: Book (official government methodology document)
+Platform / Publisher: BRE, published on behalf of BEIS (now DESNZ); Crown copyright 2021
+Link: https://bregroup.com/documents/d/bre-group/sap-10-2-20-08-2021
+Price: Free
+Level: Advanced (full technical specification and worksheet)
+Link check (text fetcher): FOUND — full document text read 2026-12-03 (12,898 lines). Note: SAP 10.2 with March 2025 amendments is the approved methodology for new dwellings in England; the Home Energy Model (HEM) and SAP 10.3 are named for new dwellings from 24 March 2027 under the 2026 edition of Approved Document L — verify which version applies before use.
+Covers these Phase 1 skills: Energy modelling — SAP / TM54; Heating systems — boiler, heat pump, radiators; Heating controls and zoning; Underfloor heating; Insulation and airtightness interface; Ventilation — natural, mechanical, MVHR
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- The main indicators of energy performance: Fabric Energy Efficiency (FEE), energy consumption per unit floor area, the energy cost rating (SAP rating, 1–100), the Environmental Impact rating, the Dwelling Primary Energy Rate (DPER) and the Dwelling CO2 Emission Rate (DER)
+- The calculation is based on the energy balance, taking into account materials, thermal insulation, air leakage and ventilation characteristics, heating system efficiency and control, solar gains, fuel used, cooling energy and renewables
+- Space heating requirement, including heating systems, heating system efficiency, temperature of heat emitters for condensing boilers and heat pumps, and heating controls (Chapter 9, Tables 4d–4e)
+- Heat transmission, including U-values of opaque elements and windows, and thermal bridging (Chapter 3, Appendix K), plus ventilation rate including air permeability measurements, chimneys and flues, and mechanical ventilation (Chapter 2)
+- Space cooling requirement (Chapter 10) and Fabric Energy Efficiency (Chapter 11), with the assessment of summer internal temperatures refined in SAP 10.2
+What our agent must learn from it: SAP is the UK compliance model for dwellings — a standardised, asset-based calculation (independent of the actual occupants) that produces the EPC rating and the Part L targets — and it is not an operational-energy forecast; that distinction is exactly why TM54 exists alongside it. This document is also the agent's reference for how heating systems, controls, emitter temperatures, U-values, thermal bridging and airtightness are treated in the compliance calculation.
+
+Course / Paper / Book Name: Module 249: Closing the gap: operational energy prediction in UK buildings (CIBSE Journal CPD)
+Type: Course (free CPD article)
+Platform / Publisher: CIBSE Journal
+Link: https://www.cibsejournal.com/cpd/modules/2025-05-cgoep/
+Price: Free (openly readable on the CIBSE Journal site; no price listed on page)
+Level: Level not stated
+Link check (text fetcher): FOUND — full article text read 2026-12-03.
+Covers these Phase 1 skills: Energy modelling — SAP / TM54
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- CIBSE TM54 offers a structured methodology specifically designed for the evaluation of operational energy use during a building project's design stages, to reduce the discrepancy between predicted and actual energy consumption (the energy performance gap)
+- TM54 differs from design-for-compliance methods such as Part L, SAP or SBEM: it uses realistic assumptions about occupancy, operating hours, small power, IT, lifts, catering and HVAC controls, and tests results with scenario testing and sensitivity analysis
+- TM54 covers both regulated energy loads (space heating, hot water, cooling, fans, pumps, lighting) and typically unregulated loads (office equipment, IT servers, lifts, catering)
+- The TM54 methodology is structured around 17 core steps and is integrated across the whole project life-cycle, from briefing through concept and detailed design, construction, commissioning, handover and into in-use operation, as a living document
+- The design-stage TM54 model provides a baseline for post-occupancy evaluation, particularly with CIBSE TM63, and supports continuous, data-driven commissioning and fine-tuning of building systems
+What our agent must learn from it: SAP is the compliance model and TM54 is the operational-energy model — TM54 asks "how much energy will this building actually use?" using realistic occupancy and unregulated loads, while SAP asks "does it pass Part L?"; the agent must verify which model applies before quoting energy figures. Note: this article explains TM54; the full TM54 technical memorandum itself is a paid CIBSE publication and was not included as a separate resource here.
+
+Course / Paper / Book Name: Approved Document O: Overheating (2021 edition, in force in England)
+Type: Book (official government guidance document / Approved Document)
+Platform / Publisher: HM Government (MHCLG), via gov.uk / assets.publishing.service.gov.uk
+Link: https://assets.publishing.service.gov.uk/media/6218c5aad3bf7f4f0b29b624/ADO.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full document text read 2026-12-03 (2,863 lines); Requirement O1, simplified method (Section 1) and dynamic thermal modelling (Section 2) confirmed in contents.
+Covers these Phase 1 skills: Overheating — Part O, solar gain, shading; Cooling — passive first, mechanical second
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Requirement O1: limit unwanted solar gains in summer and provide an adequate means to remove heat, accounting for occupant safety and reasonable enjoyment; mechanical cooling only where heat cannot otherwise be removed
+- Two ways to comply: the simplified method in Section 1 (glazing limits and minimum opening/free areas, by risk location and cross-ventilation), or dynamic thermal modelling to CIBSE TM59 in Section 2
+- Section 3: ensuring the overheating mitigation strategy is usable — noise, pollution, security, protection from falling and protection from entrapment (openings that cannot be used because of noise or security do not count)
+- Regulation 40B: providing information to the owner about the overheating mitigation provision so the systems can be operated to protect against overheating
+- Appendix C categorises overheating risk by postcode (high risk in parts of London, moderate risk elsewhere), and Appendix D explains calculating equivalent area of windows
+What our agent must learn from it: Part O requires new homes to limit overheating from unwanted solar gain by shading, glazing limits and ventilation first, with mechanical cooling only as a last resort — and a strategy only counts if occupants can actually use it (windows on a noisy or insecure facade do not count). This is the authoritative Part O reference; the TM59 article below explains the modelling route.
+
+Course / Paper / Book Name: Using TM59 to assess overheating risk in homes (CIBSE Journal article)
+Type: Paper (journal article explaining CIBSE TM59)
+Platform / Publisher: CIBSE Journal
+Link: https://www.cibsejournal.com/technical/using-tm59-to-assess-overheating-risk-in-homes/
+Price: Free (openly readable on the CIBSE Journal site; no price listed on page)
+Level: Level not stated
+Link check (text fetcher): FOUND — full article text read 2026-12-03.
+Covers these Phase 1 skills: Overheating — Part O, solar gain, shading; Cooling — passive first, mechanical second; MVHR — balanced, heat recovery, bypass
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Many factors contribute to overheating risk in new or refurbished homes, including high proportions of glazing, thermally insulating and single-aspect designs, community heating systems, and inadequate natural ventilation strategies
+- TM59's methodology shares its first criterion with TM52 (percentage of hours that cannot exceed the target temperature, based on the running mean, applying to all occupied spaces); the second criterion is CIBSE Guide A's number of hours exceeding 26°C in bedrooms at night, above which sleep patterns are disturbed
+- TM59 also prescribes input parameters for assessing overheating, including occupancy profiles, internal gains and window-opening profiles, and requires simulations based on 24-hour occupancy
+- Mitigation strategy: designers must carry out noise and pollution assessments before assuming a building will be naturally ventilated, because windows that need opening for cooling may be unusable on a noisy facade or where air quality is bad
+- Shading is key: if blinds are part of the mitigation strategy they must be allowed for in the model and then actually installed, and the overheating report must show dynamic modelling results both with and without blinds
+What our agent must learn from it: TM59 is the dynamic thermal modelling route under Part O, tested on live residential projects (e.g. Arup's Watermeadow Court), and it forces passive measures first — glazing, shading, ventilation and MVHR with summer bypass and boost mode — before any mechanical cooling is justified. Note: the full TM59 technical memorandum itself is a paid CIBSE publication (2026 edition updates the 2017 version); this free article is the explainer, not the memorandum.
+
+Course / Paper / Book Name: How to build a Passivhaus, Chapter 7: Building fabric (second edition, June 2023)
+Type: Book (free official guide, chapter 7)
+Platform / Publisher: Passivhaus Trust
+Link: https://www.passivhaustrust.org.uk/UserFiles/File/Technical%20Papers/How%20to%20Build%202023/HowToBuild-Ch7.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — chapter text read 2026-12-03 (2,621 lines).
+Covers these Phase 1 skills: Insulation and airtightness interface; Ventilation — natural, mechanical, MVHR; Cooling — passive first, mechanical second
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- The essential elements of the thermal envelope: rainscreen, windtight vapour-open layer, super insulation, airtight layer, structural zone, service zone
+- Airtightness: Passivhaus buildings need 0.6 air changes per hour at 50 Pa, with a continuous airtight layer joining each fabric component; it stops draughts, reduces heat loss, and protects the fabric by preventing warm humid air passing into it and forming interstitial condensation
+- Insulation: a very high quality insulated envelope, with consistency of "wrapping" the whole building and particular attention to junctions, to prevent thermal bridging and thermal bypass
+- Minimising thermal bridging and bypass: good design of each junction detail is crucial to keep heating demand down and avoid cold spots where condensation might form; thermal bypass is heat wicked from a building by air movement around and through its fabric
+- Ventilation: MVHR is essential for any airtight building — it extracts warm stale humid air from wet rooms and passes it over a heat exchanger to transfer heat to incoming fresh filtered air; walls should aspire to U-values of 0.10–0.15 W/m²K with minimal thermal bridging
+What our agent must learn from it: Heating and ventilation design fails if insulation and airtightness are discontinuous — a gap in the insulation or airtight layer creates a thermal bridge or bypass, cold spots and condensation, and defeats both the heating system and the MVHR; the agent must treat the envelope as one continuous system, not separate layers. This is the core resource for the insulation/airtightness interface skill.
+
+Course / Paper / Book Name: Approved Document J: Combustion appliances and fuel storage systems (2010 edition incorporating 2010, 2013 and 2022 amendments)
+Type: Book (official government guidance document / Approved Document)
+Platform / Publisher: HM Government, via the UK Government Web Archive copy of the gov.uk asset (assets.publishing.service.gov.uk)
+Link: https://webarchive.nationalarchives.gov.uk/ukgwa/20250305005544mp_/https://assets.publishing.service.gov.uk/media/6336e58be90e0772dc9651a2/ADJ_2022.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full document text read 2026-12-03 (12,338 lines); Requirements J1–J7, Sections 1–5 and appendices confirmed in contents.
+Covers these Phase 1 skills: Combustion appliances and flues — Part J
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- The requirements J1–J7: air supply, discharge of products of combustion, warning of release of carbon monoxide, protection of building, provision of information, protection of liquid fuel storage systems, protection against pollution
+- Air supply for combustion appliances, including permanently open ventilation of rooms and appliance compartments, and provisions complying with both Part F and Part J
+- Interaction of mechanical extract ventilation and open-flued combustion appliances — a safety interface the agent must not overlook when specifying extract fans or MVHR near an open-flued appliance
+- Provision of flues: size of flues, height of flues, outlets from flues, connecting fluepipes, construction of masonry and flueblock chimneys, factory-made metal chimneys, concealed flues, and relining of flues
+- Carbon monoxide alarms (J3, extended by the 2022 amendments to gas and oil appliances as well as solid fuel), hearths, and fuel storage (oil and LPG)
+What our agent must learn from it: Part J covers boilers, flues, fuel storage and carbon monoxide safety as one system — air supply, flue sizing and height, terminal positions and CO alarms — and it interacts directly with Part F ventilation, so a heating or ventilation choice that starves an open-flued appliance of air or depressurises its room is unsafe. This is the authoritative Part J reference.
+
+=====================================================================
+SKILLS WITH NO RESOURCE FOUND:
+=====================================================================
+None. All 14 skills have at least one resource.
+
+=====================================================================
+COVERAGE — ALL 14 PHASE 1 SKILLS:
+=====================================================================
+1. Heating systems — boiler, heat pump, radiators — COVERED (Mastering the Application of Heat Pumps [UNCONFIRMED]; Low Carbon Systems [FOUND]; Domestic Building Services Guides [UNCONFIRMED]; SAP 10.2 [FOUND])
+2. Underfloor heating — COVERED (Underfloor Heating — Purmo CPD [UNCONFIRMED]; Domestic Building Services Guides incl. Underfloor Heating Design & Installation Guide [UNCONFIRMED]; Resideo Academy [UNCONFIRMED]; SAP 10.2 [FOUND])
+3. Heat pumps — air source and ground source — COVERED (Mastering the Application of Heat Pumps [UNCONFIRMED]; Low Carbon Systems [FOUND])
+4. Heating controls and zoning — COVERED (Resideo Academy [UNCONFIRMED]; SAP 10.2 Table 4e heating controls [FOUND])
+5. Cooling — passive first, mechanical second — COVERED (Approved Document O [FOUND]; Using TM59 to assess overheating risk in homes [FOUND]; Module 113 [FOUND]; Thermal comfort chapter, Sheffield [FOUND]; How to build a Passivhaus Ch. 7 [FOUND])
+6. Ventilation — natural, mechanical, MVHR — COVERED (Approved Document F [UNCONFIRMED]; Understanding MVHR for Commercial Applications [FOUND]; Understanding UK Building Regulations Relating to Residential MVHR [FOUND]; Improving Indoor Air Quality [FOUND]; SAP 10.2 [FOUND]; How to build a Passivhaus Ch. 7 [FOUND])
+7. MVHR — balanced, heat recovery, bypass — COVERED (Understanding MVHR for Commercial Applications [FOUND]; Understanding UK Building Regulations Relating to Residential MVHR [FOUND]; Using TM59 to assess overheating risk in homes — MVHR summer bypass and boost mode [FOUND])
+8. Air quality, filtration and humidity — COVERED (Improving Indoor Air Quality [FOUND]; HVAC System Air Filtration for Clean Healthy Indoor Air Quality [FOUND]; Approved Document F [UNCONFIRMED])
+9. Extract ventilation — kitchens and bathrooms — Part F — COVERED (Approved Document F [UNCONFIRMED]; Understanding UK Building Regulations Relating to Residential MVHR [FOUND])
+10. Thermal comfort — adaptive vs PMV — COVERED (Module 113 [FOUND]; Thermal comfort chapter, Sheffield [FOUND])
+11. Energy modelling — SAP / TM54 — COVERED (SAP 10.2 [FOUND]; Module 249 — TM54 [FOUND])
+12. Overheating — Part O, solar gain, shading — COVERED (Approved Document O [FOUND]; Using TM59 to assess overheating risk in homes [FOUND]; Module 113 [FOUND]; Thermal comfort chapter, Sheffield [FOUND])
+13. Insulation and airtightness interface — COVERED (How to build a Passivhaus Ch. 7 [FOUND]; SAP 10.2 — U-values, thermal bridging App. K, air permeability [FOUND]; Module 113 — fabric improvements [FOUND])
+14. Combustion appliances and flues — Part J — COVERED (Approved Document J [FOUND])
+
+=====================================================================
+ALL LINKS (one per line):
+=====================================================================
+https://www.cibse.org/training/search-courses/mastering-the-application-of-heat-pumps/
+https://besa.academy/local/intellicart/view.php?id=55&_hsenc=p2ANqtz-9vl1mXf6phi10ZLJ3s7gwS-BxCnkf_zOO-_SzHGnVqT7k0Ifp450i8iV5h---J7IMMmBKHIrxtzv2opz-yIIJMziRz6w&_hsmi=87862655
+https://www.cibse.org/knowledge-research/domestic-building-services-panel-dbsp/domestic-building-services-guides/
+https://www.cibse.org/directories/cpd-directory/cpd-directory-listing/purmo-group-uk-ltd
+https://www.resideo.com/gb/en/news-events/all-articles/resideo-academy-offers-training-your-way/
+https://assets.publishing.service.gov.uk/media/61deba42d3bf7f054fcc243d/ADF1.pdf
+https://besa.academy/local/intellicart/view.php?id=37
+https://besa.academy/local/intellicart/view.php?id=38
+https://besa.academy/local/intellicart/view.php?id=21
+https://besa.academy/local/intellicart/view.php?id=20
+https://www.cibsejournal.com/cpd/modules/2017-07-nat/
+https://sheffield.pressbooks.pub/scienceandtechnologyoflowcarbondesign/chapter/thermal-comfort/
+https://bregroup.com/documents/d/bre-group/sap-10-2-20-08-2021
+https://www.cibsejournal.com/cpd/modules/2025-05-cgoep/
+https://assets.publishing.service.gov.uk/media/6218c5aad3bf7f4f0b29b624/ADO.pdf
+https://www.cibsejournal.com/technical/using-tm59-to-assess-overheating-risk-in-homes/
+https://www.passivhaustrust.org.uk/UserFiles/File/Technical%20Papers/How%20to%20Build%202023/HowToBuild-Ch7.pdf
+https://webarchive.nationalarchives.gov.uk/ukgwa/20250305005544mp_/https://assets.publishing.service.gov.uk/media/6336e58be90e0772dc9651a2/ADJ_2022.pdf
+
+=====================================================================
+TALLY:
+=====================================================================
+- Skills covered: 14 / 14
+- Resources found: 18
+- Unique links: 18
+- Link check (text fetcher): FOUND 13 / NOT FOUND 0 / UNCONFIRMED 5
+- UNCONFIRMED (fetcher rate-limited HTTP 429, NOT dead — each was crawled by the search engine within ~30 days of this check): Mastering the Application of Heat Pumps (CIBSE); Domestic Building Services Guides (CIBSE); Underfloor Heating — Purmo CPD; Resideo Academy; Approved Document F Vol. 1 2021 PDF. A live-browser re-check is recommended for these 5 before the agent is trained on them.
+- Skills with no resource: none.

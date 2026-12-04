@@ -1,14 +1,34 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=B4';
-import { breadcrumbHtml, screenHtml } from './views.js?v=B4';
-import { CONFIG } from './config.js?v=B4';
-import { startMic } from './chat.js?v=B4';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=B4';
+import { parseHash, toHash } from './routes.js?v=C13';
+import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C13';
+import { CONFIG } from './config.js?v=C13';
+import { replyTo } from './chat-skills.js?v=C13';
+import { loadChat, saveChat } from './chat-store.js?v=C13';
+import { buildWall, addWall, deleteWall } from './walls.js?v=C13';
+import { validateSize } from './room-size.js?v=C13';
+import { scalePlan } from './plan-scale.js?v=C13';
+import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C13';
+import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C13';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C13';
+import * as projects from './project-store.js?v=C13';
+import * as profile from './profile-store.js?v=C13';
+import { saveTemplate, removeTemplate } from './template-store.js?v=C13';
+import { exportFor } from './export.js?v=C13';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C13';
+import { wrapQuarter } from './iso.js?v=C13';
+import { applyFinish, clearFinish } from './finishes.js?v=C13';
+import { READY_PROMPTS } from './config.js?v=C13';
+import { loadTheme } from '../workspace/store.js?v=C13';
+
+// The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
+document.documentElement.setAttribute('data-theme', loadTheme());
 
 const crumbs = document.getElementById('breadcrumb');
 const screen = document.getElementById('app-screen');
 let route = { name: 'home' };
 let state = null;
+let ui = {};
+let pendingNotice = null; // M5: shown once on Home after "Reset demo data"
 
 // The markup comes from views.js: fixed lists and the config files, escaped. The page rules ban innerHTML, so it is parsed and adopted here.
 function show(target, markup) {
@@ -25,7 +45,7 @@ function drawWorkspace() {
 }
 
 function focusAfter(action, id) {
-  const next = { send: '#chat-input', 'mic-text': '#chat-input', 'mic-failed': '#chat-input', 'mic-listening': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]' }[action]
+  const next = { send: '#chat-input', 'mic-note': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]', 'toggle-chat': '[data-action="toggle-chat"]', 'back-to-plan': '[data-action="select-step"][data-id="plan"]', 'toggle-build-expand': '[data-action="toggle-build-expand"]' }[action]
     || `[data-action="${action}"][data-id="${id}"]`;
   const el = document.querySelector(next);
   if (el) el.focus({ preventScroll: true });
@@ -34,15 +54,506 @@ function focusAfter(action, id) {
 function render() {
   if (!location.hash) { location.replace(toHash({ name: 'home' })); return; }
   route = parseHash(location.hash);
+  ui = {};
+  if (route.name === 'home' && pendingNotice) ui.notice = pendingNotice;
+  pendingNotice = null;
   state = route.name === 'workspace' ? createState(CONFIG) : null;
+  if (state) state.chat.messages = loadChat(route.project); // M7: the messages of this project
   show(crumbs, breadcrumbHtml(route));
-  show(screen, screenHtml(route, { state, config: CONFIG }));
+  show(screen, screenHtml(route, { state, config: CONFIG, ...ui }));
   screen.classList.remove('fade');
   void screen.offsetWidth;
   screen.classList.add('fade');
   document.title = `${route.name === 'home' ? 'Home' : 'DesignForYou'} - DesignForYou`;
   const heading = document.getElementById('screen-heading');
   if (heading) heading.focus({ preventScroll: true });
+}
+
+// C2: redraw the screen after a change in the Projects page (delete question, form errors) without moving the page or replaying the fade.
+function redraw(focusSelector) {
+  show(screen, screenHtml(route, { state, config: CONFIG, ...ui }));
+  const el = focusSelector ? document.querySelector(focusSelector) : null;
+  if (el) el.focus({ preventScroll: true });
+}
+
+function submitCreate() {
+  const name = document.getElementById('project-name').value;
+  const rooms = Array.from(document.querySelectorAll('#create-form input[name="rooms"]')).filter((box) => box.checked).map((box) => box.value);
+  const startBox = document.getElementById('start-from');
+  const start = startBox ? startBox.value : '';
+  const made = projects.create(start ? { name, rooms, template: start } : { name, rooms });
+  if (made.ok) { location.hash = toHash({ name: 'project', project: made.project.id }); return; }
+  ui.form = { name, rooms, start, errors: made.errors };
+  redraw(made.errors.name ? '#project-name' : (made.errors.start ? '#start-from' : '#rooms-error'));
+}
+
+function projectsClick(event) {
+  const el = event.target.closest ? event.target.closest('[data-act]') : null;
+  if (!el || route.name !== 'projects') return;
+  const id = el.dataset.id;
+  if (el.dataset.act === 'delete') { ui.confirmDelete = id; redraw(`[data-act="delete-yes"][data-id="${id}"]`); }
+  if (el.dataset.act === 'delete-no') { ui.confirmDelete = null; redraw(`[data-act="delete"][data-id="${id}"]`); }
+  if (el.dataset.act === 'copy-sample') copySample(id);
+  if (el.dataset.act === 'tpl-delete') { ui.confirmTemplate = id; redraw(`[data-act="tpl-delete-yes"][data-id="${id}"]`); }
+  if (el.dataset.act === 'tpl-delete-no') { ui.confirmTemplate = null; redraw(`[data-act="tpl-delete"][data-id="${id}"]`); }
+  if (el.dataset.act === 'tpl-delete-yes') { removeTemplate(id); ui.confirmTemplate = null; redraw('#my-templates'); }
+  if (el.dataset.act === 'delete-yes') { projects.remove(id); ui.confirmDelete = null; redraw('#screen-heading'); }
+}
+
+// M5: Profile Save and the Settings reset question.
+function submitProfile() {
+  const checked = Array.from(document.querySelectorAll('#profile-form input[name="style"]')).find((r) => r.checked);
+  const values = { name: document.getElementById('profile-name').value, style: checked ? checked.value : undefined };
+  const made = profile.saveProfile(values);
+  if (made.ok) { ui.profileForm = undefined; ui.profileSaved = true; redraw('#profile-status'); return; }
+  ui.profileSaved = false;
+  ui.profileForm = { name: values.name, style: values.style, errors: made.errors };
+  redraw(made.errors.name ? '#profile-name' : '#profile-save');
+}
+
+function settingsClick(event) {
+  const el = event.target.closest ? event.target.closest('[data-act]') : null;
+  if (!el || route.name !== 'settings') return;
+  if (el.dataset.act === 'reset-demo') { ui.confirmReset = true; redraw('[data-act="reset-yes"]'); }
+  if (el.dataset.act === 'reset-no') { ui.confirmReset = false; redraw('#reset-demo'); }
+  if (el.dataset.act === 'reset-yes') {
+    projects.resetAll();
+    ui.confirmReset = false;
+    pendingNotice = 'Demo data cleared';
+    if (location.hash === toHash({ name: 'home' })) render(); else location.hash = toHash({ name: 'home' });
+  }
+}
+
+// M2: "Make my own copy" makes a stored project from a sample and opens it.
+function copySample(id) {
+  const made = projects.copySample(id);
+  if (made.ok) location.hash = toHash({ name: 'project', project: made.project.id });
+}
+
+// ---- M9: Change plan. The Plan step panel and the chat command both scale the whole layout to a new size and save it as one history entry. ----
+const sizeStrings = (size) => ({ w: String(size.w), l: String(size.l), h: String(size.h) });
+
+// Checks the new size and scales the current scene. Returns { ok, text, preview } where preview is { text, valid } and errors are the size field errors.
+function planPreview(values) {
+  const size = roomSize();
+  const check = validateSize(values);
+  if (!check.ok) return { ok: false, errors: check.errors, preview: null };
+  const scaled = scalePlan(size, check.value, projects.getScene(route.project, route.room));
+  return { ok: true, size: check.value, preview: { text: scaled.text, valid: scaled.ok } };
+}
+
+function readPlanInputs() {
+  const read = (key) => { const el = document.getElementById(`plan-${key}`); return el ? el.value : ''; };
+  return { w: read('w'), l: read('l'), h: read('h') };
+}
+
+function planChangeClick(event) {
+  const el = event.target && event.target.closest ? event.target.closest('[data-action="preview-plan"],[data-action="apply-plan"]') : null;
+  if (!el || route.name !== 'workspace' || !state) return false;
+  if (el.disabled || projects.isSample(route.project) || !roomSize()) return true;
+  const values = readPlanInputs();
+  const result = planPreview(values);
+  if (!result.ok) { state.planChange = { room: route.room, values, errors: result.errors, preview: null }; drawWorkspace(); return true; }
+  if (el.dataset.action === 'preview-plan') {
+    state.planChange = { room: route.room, values, errors: {}, preview: result.preview };
+  } else if (!result.preview.valid) {
+    state.planChange = { room: route.room, values, errors: {}, preview: result.preview };
+  } else {
+    const made = projects.changePlan(route.project, route.room, values);
+    state.planChange = made.ok
+      ? { room: route.room, values: sizeStrings(made.size), errors: {}, preview: { text: `Plan changed: ${made.text}`, valid: false } }
+      : { room: route.room, values, errors: made.errors.project ? {} : made.errors, preview: { text: made.errors.project || '', valid: false } };
+    state.sizeForm = null;
+  }
+  drawWorkspace();
+  const focus = document.getElementById(el.dataset.action === 'apply-plan' ? 'plan-preview-btn' : 'plan-apply'); if (focus && !focus.disabled) focus.focus({ preventScroll: true });
+  return true;
+}
+
+// The chat command. Returns the reply text.
+function changePlanFromChat(command) {
+  if (projects.isSample(route.project)) return PLAN_SAMPLE_REPLY;
+  const size = roomSize();
+  if (!size) return 'Set the room size in Plan first.';
+  const values = { w: command.w, l: command.l, h: command.h === null ? String(size.h) : command.h };
+  const result = planPreview(values);
+  if (!result.ok) return `Cannot apply: ${Object.values(result.errors)[0]}`;
+  if (!result.preview.valid) return result.preview.text;
+  const made = projects.changePlan(route.project, route.room, values);
+  if (!made.ok) return made.errors.project || 'Cannot apply.';
+  state.planChange = null; state.sizeForm = null;
+  return `${made.text}. Plan changed.`;
+}
+
+// ---- M8: walls. The Build wall button, two clicks on the 2D plan, the Walls list and the chat command all create walls through the same code. ----
+const wallLock = () => (projects.isSample(route.project) ? 'Make my own copy to build walls' : (!roomSize() ? 'Set the room size in Plan first' : null));
+
+// Creates a wall from two points (metres) through updateScene. Returns { ok: true } or { ok: false, error }.
+function createWall(start, end) {
+  const size = roomSize();
+  const made = buildWall(start, end, size);
+  if (!made.ok) return { ok: false, error: made.error };
+  const saved = projects.updateScene(route.project, route.room, (scene) => addWall(scene, made.wall));
+  return saved.ok ? { ok: true } : { ok: false, error: saved.errors.project };
+}
+
+function wallClick(event) {
+  const target = event.target;
+  if (!state || !target || !target.closest || route.name !== 'workspace') return false;
+  const button = target.closest('[data-action="build-wall"],[data-action="delete-wall"]');
+  if (button && button.closest('#build-header, #walls')) {
+    if (button.disabled || wallLock()) return true;
+    if (button.dataset.action === 'delete-wall') {
+      projects.updateScene(route.project, route.room, (scene) => deleteWall(scene, button.dataset.id));
+      state.wallMessage = '';
+      drawWorkspace();
+      const next = document.getElementById('build-wall'); if (next) next.focus({ preventScroll: true });
+      return true;
+    }
+    state.wallMode = !state.wallMode; state.wallStart = null; state.wallMessage = '';
+    if (state.wallMode) state.buildView = '2d';
+    drawWorkspace();
+    const el = document.getElementById('build-wall'); if (el) el.focus({ preventScroll: true });
+    return true;
+  }
+  if (!state.wallMode || state.currentStep !== 'build' || !target.closest('#build-2d')) return false;
+  const svg = target.closest('svg');
+  if (!svg) return true;
+  const at = clientToMetres({ x: event.clientX, y: event.clientY }, svg.getBoundingClientRect(), svg.getAttribute('viewBox'), PLAN_K, PLAN_MARGIN);
+  const point = { x: Math.round(at.x * 10) / 10, y: Math.round(at.y * 10) / 10 };
+  const size = roomSize();
+  if (!state.wallStart) {
+    if (point.x < 0 || point.y < 0 || point.x > size.w || point.y > size.l) state.wallMessage = 'A wall must be inside the room.';
+    else { state.wallStart = point; state.wallMessage = ''; }
+  } else {
+    const made = createWall(state.wallStart, point);
+    state.wallStart = null;
+    if (made.ok) { state.wallMode = false; state.wallMessage = 'Wall built.'; } else state.wallMessage = made.error;
+  }
+  drawWorkspace();
+  return true;
+}
+
+// ---- M6: the top bar. Undo and Redo, Rename, Save as Template and Export. ----
+function afterHistory(made, kind) {
+  if (made.ok) {
+    if (state.selectedId && !made.scene.items.some((i) => i.id === state.selectedId)) state.selectedId = null;
+    state.planChange = null; // the Change plan numbers follow the restored size
+    drawWorkspace();
+    const button = document.getElementById(kind);
+    const next = button && !button.disabled ? button : document.querySelector(`[data-action="select-step"][data-id="${state.currentStep}"]`);
+    if (next) next.focus({ preventScroll: true });
+  }
+}
+function doHistory(kind) {
+  if (!state || route.name !== 'workspace') return false;
+  afterHistory(kind === 'undo' ? projects.undo(route.project, route.room) : projects.redo(route.project, route.room), kind);
+  return true;
+}
+
+function submitRename() {
+  const box = document.getElementById('rename-input');
+  const value = box ? box.value : '';
+  const made = projects.rename(route.project, value);
+  if (made.ok) {
+    state.renaming = false; state.renameError = ''; state.renameDraft = '';
+    show(crumbs, breadcrumbHtml(route));
+    redraw('#rename-open');
+    return;
+  }
+  state.renameDraft = value;
+  state.renameError = made.errors.name || made.errors.project;
+  drawWorkspace();
+  const el = document.getElementById('rename-input'); if (el) el.focus({ preventScroll: true });
+}
+
+function submitTemplate() {
+  const box = document.getElementById('template-name');
+  const value = box ? box.value : '';
+  const made = saveTemplate({ name: value, room: route.room, size: roomSize(), scene: projects.getScene(route.project, route.room) });
+  if (made.ok) {
+    state.templateOpen = false; state.templateError = ''; state.templateDraft = '';
+    state.topNote = `Template saved: ${made.template.name}`;
+    drawWorkspace();
+    const el = document.getElementById('template-open'); if (el) el.focus({ preventScroll: true });
+    return;
+  }
+  state.templateDraft = value;
+  state.templateError = made.errors.limit || made.errors.name || made.errors.size;
+  drawWorkspace();
+  const el = document.getElementById('template-name'); if (el) el.focus({ preventScroll: true });
+}
+
+// Downloads text as a file through a Blob and an anchor. Nothing is sent anywhere.
+function downloadFile(fileName, text) {
+  const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = fileName;
+  const host = document.body || null;
+  if (host && host.appendChild) host.appendChild(link);
+  link.click();
+  if (host && link.remove) link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 0);
+}
+
+function doExport() {
+  const out = exportFor(route.project);
+  if (!out) return;
+  downloadFile(out.fileName, out.text);
+  state.topNote = `Exported ${out.fileName}`;
+  drawWorkspace();
+  const el = document.getElementById('export'); if (el) el.focus({ preventScroll: true });
+}
+
+// Returns true when the click was a top bar button.
+function topbarClick(event) {
+  const el = event.target && event.target.closest ? event.target.closest('[data-action]') : null;
+  if (!el || route.name !== 'workspace' || !el.closest('#topbar')) return false;
+  const action = el.dataset.action;
+  if (action === 'undo' || action === 'redo') { if (!el.disabled) doHistory(action); return true; }
+  if (action === 'export') { doExport(); return true; }
+  if (action === 'open-rename') {
+    const own = projects.get(route.project); // a sample has no stored record, so it has no Rename
+    if (!own) return true;
+    state.renameDraft = own.name; dispatch(state, { type: 'open-rename' }, CONFIG); drawWorkspace();
+    const box = document.getElementById('rename-input'); if (box) box.focus({ preventScroll: true });
+    return true;
+  }
+  if (action === 'open-template' || action === 'cancel-template' || action === 'cancel-rename') {
+    dispatch(state, { type: action }, CONFIG); drawWorkspace();
+    const next = document.querySelector(action === 'open-template' ? '#template-name' : (action === 'cancel-rename' ? '#rename-open' : '#template-open'));
+    if (next) next.focus({ preventScroll: true });
+    return true;
+  }
+  return false;
+}
+
+// M2: Save size. Reads the three boxes, saves through the store, and draws the workspace again with the status or the inline errors.
+function submitSize() {
+  const read = (key) => { const el = document.getElementById(`size-${key}`); return el ? el.value : ''; };
+  const values = { w: read('w'), l: read('l'), h: read('h') };
+  const made = projects.setRoomSize(route.project, route.room, values);
+  state.sizeForm = made.ok ? null : { room: route.room, values, errors: made.errors };
+  if (made.ok) state.planChange = null;
+  drawWorkspace();
+  const first = ['w', 'l', 'h'].find((k) => !made.ok && made.errors[k]);
+  const target = made.ok ? document.getElementById('size-status') : document.getElementById(first ? `size-${first}` : 'size-save');
+  if (target) target.focus({ preventScroll: true });
+}
+
+// ---- M3: stickers and items in the Plan step. Every change goes through projects.updateScene (the store checks it and saves it). ----
+const PLAN_K = 40; // drawing units per metre in the plan svg, and the space left of and above the room (same numbers as views.js)
+const PLAN_MARGIN = 10;
+const MOVE_AFTER = 4; // pixels the pointer must travel before a press counts as a drag
+let drag = null;
+let suppressClick = false;
+
+const roomSize = () => projects.getRoomSize(route.project, route.room);
+const planPoint = (event) => {
+  const svg = document.getElementById('plan-svg');
+  if (!svg) return null;
+  const rect = svg.getBoundingClientRect();
+  const point = { x: event.clientX, y: event.clientY };
+  const inside = point.x >= rect.left && point.x <= rect.right && point.y >= rect.top && point.y <= rect.bottom;
+  return { ...clientToMetres(point, rect, svg.getAttribute('viewBox'), PLAN_K, PLAN_MARGIN), inside };
+};
+
+function afterSceneChange(selectId, focusSelector) {
+  state.selectedId = selectId;
+  drawWorkspace();
+  const el = document.querySelector(focusSelector || (selectId ? `[data-item="${selectId}"]` : '[data-sticker]'));
+  if (el) el.focus({ preventScroll: true });
+}
+
+function addSticker(stickerId, x, y) {
+  const size = roomSize();
+  if (!size || (state.currentStep !== 'plan' && state.currentStep !== 'materials')) return;
+  if (state.currentStep === 'materials') {
+    // M4: the Furniture tab uses this same function. The new item is not selected; the focus stays on the button.
+    if (materialsLock(route.project, route.room)) return;
+    const done = projects.updateScene(route.project, route.room, (scene) => addItem(scene, stickerId, roomCentre(size).x, roomCentre(size).y, size));
+    if (done.ok && done.changed) afterSceneChange(state.selectedId, `[data-action="add-furniture"][data-id="${stickerId}"]`);
+    return;
+  }
+  const at = x === undefined ? roomCentre(size) : { x, y };
+  const made = projects.updateScene(route.project, route.room, (scene) => addItem(scene, stickerId, at.x, at.y, size));
+  if (made.ok && made.changed) afterSceneChange(made.scene.items[made.scene.items.length - 1].id);
+}
+
+function changeSelected(fn) {
+  const size = roomSize();
+  const id = state.selectedId;
+  if (!size || !id) return false;
+  const made = projects.updateScene(route.project, route.room, (scene) => fn(scene, id, size));
+  if (made.ok && made.changed) { afterSceneChange(made.scene.items.some((i) => i.id === id) ? id : null); return true; }
+  return false;
+}
+
+// Returns true when the click was about stickers or items (so the generic buttons do not see it).
+function sceneClick(event) {
+  const target = event.target;
+  if (!target || !target.closest || route.name !== 'workspace') return false;
+  const sticker = target.closest('[data-sticker]');
+  if (sticker) {
+    if (suppressClick) { suppressClick = false; return true; }
+    addSticker(sticker.dataset.sticker);
+    return true;
+  }
+  const control = target.closest('[data-action="rotate-item"],[data-action="delete-item"]');
+  if (control) { changeSelected(control.dataset.action === 'rotate-item' ? (sc, id, size) => rotateItem(sc, id, size) : (sc, id) => deleteItem(sc, id)); return true; }
+  const item = target.closest('[data-item]');
+  if (item) {
+    if (state.selectedId !== item.dataset.item) afterSceneChange(item.dataset.item);
+    return true;
+  }
+  // A click on empty floor puts the item down (nothing selected).
+  if (target.closest('#plan-svg') && state.selectedId) { afterSceneChange(null); return true; }
+  return false;
+}
+
+// ---- M4: the Materials step. Finishes go through projects.updateScene. Everything that edits stops when materialsLock gives a reason. ----
+function finishChange(fn, focusSelector) {
+  if (materialsLock(route.project, route.room)) return;
+  const made = projects.updateScene(route.project, route.room, fn);
+  if (made.ok) { drawWorkspace(); const el = document.querySelector(focusSelector); if (el) el.focus({ preventScroll: true }); }
+}
+
+function copyPrompt(id) {
+  const prompt = READY_PROMPTS.find((p) => p.id === id);
+  if (!prompt) return;
+  const board = typeof navigator !== 'undefined' && navigator ? navigator.clipboard : null;
+  const manual = () => { state.copiedId = null; state.manualId = id; drawWorkspace(); const box = document.getElementById('prompt-manual'); if (box) { if (box.focus) box.focus({ preventScroll: true }); if (box.select) box.select(); } };
+  if (!board || typeof board.writeText !== 'function') { manual(); return; }
+  const shown = state;
+  let pending;
+  try { pending = Promise.resolve(board.writeText(prompt.text)); } catch { manual(); return; }
+  pending.then(() => {
+    if (state !== shown) return;
+    state.copiedId = id; state.manualId = null; drawWorkspace();
+    const el = document.querySelector(`[data-action="copy-prompt"][data-id="${id}"]`); if (el) el.focus({ preventScroll: true });
+  }, () => { if (state === shown) manual(); });
+}
+
+// Returns true when the click was a Materials button.
+function materialsClick(event) {
+  const el = event.target && event.target.closest ? event.target.closest('[data-action="apply-finish"],[data-action="clear-finish"],[data-action="rate"],[data-action="add-furniture"],[data-action="copy-prompt"],[data-action="use-prompt"]') : null;
+  if (!el || route.name !== 'workspace' || state.currentStep !== 'materials') return false;
+  const d = el.dataset;
+  if (el.dataset.action === 'apply-finish') finishChange((scene) => applyFinish(scene, d.id), `[data-action="apply-finish"][data-id="${d.id}"]`);
+  else if (el.dataset.action === 'clear-finish') finishChange((scene) => clearFinish(scene, d.kind), `[data-action="select-step"][data-id="materials"]`);
+  else if (el.dataset.action === 'rate') {
+    if (!materialsLock(route.project, route.room) && projects.rateInspiration(route.project, d.card, d.rating).ok) {
+      drawWorkspace();
+      const next = document.querySelector(`[data-action="rate"][data-card="${d.card}"][data-rating="${d.rating}"]`); if (next) next.focus({ preventScroll: true });
+    }
+  } else if (el.dataset.action === 'add-furniture') addSticker(d.id);
+  else if (el.dataset.action === 'use-prompt') { if (dispatch(state, { type: 'use-prompt', id: d.id }, CONFIG)) { drawWorkspace(); const box = document.getElementById('chat-input'); if (box) box.focus({ preventScroll: true }); } }
+  else copyPrompt(d.id);
+  return true;
+}
+
+function scenePointerDown(event) {
+  if (!state || route.name !== 'workspace' || !event.target || !event.target.closest) return;
+  suppressClick = false;
+  const sticker = event.target.closest('[data-sticker]');
+  const item = event.target.closest('[data-item]');
+  const turn = event.target.closest('#build-3d-svg');
+  const base = { x0: event.clientX, y0: event.clientY, moved: false, pointerId: event.pointerId };
+  if (sticker) drag = { ...base, kind: 'sticker', id: sticker.dataset.sticker, el: sticker };
+  else if (item) {
+    const scene = projects.getScene(route.project, route.room);
+    const found = scene && scene.items.find((i) => i.id === item.dataset.item);
+    const start = planPoint(event);
+    if (!found || !start) return;
+    drag = { ...base, kind: 'item', id: found.id, el: item, item: found, start, size: roomSize() };
+  } else if (turn) drag = { ...base, kind: 'turn', el: turn };
+  else return;
+  if (drag.el.setPointerCapture && event.pointerId !== undefined) { try { drag.el.setPointerCapture(event.pointerId); } catch { /* the pointer is already gone */ } }
+}
+
+function dragTarget(held, event) {
+  const now = planPoint(event);
+  if (!now || !held.size) return null;
+  return clampCentre(held.item, held.size, held.item.x + (now.x - held.start.x), held.item.y + (now.y - held.start.y));
+}
+
+function scenePointerMove(event) {
+  if (!drag) return;
+  if (!drag.moved && Math.hypot(event.clientX - drag.x0, event.clientY - drag.y0) > MOVE_AFTER) drag.moved = true;
+  if (drag.kind === 'item' && drag.moved) {
+    const at = dragTarget(drag, event);
+    if (at) drag.el.setAttribute('transform', `translate(${Math.round((PLAN_MARGIN + at.x * PLAN_K) * 100) / 100} ${Math.round((PLAN_MARGIN + at.y * PLAN_K) * 100) / 100}) rotate(${drag.item.rotation})`);
+  }
+}
+
+function scenePointerUp(event) {
+  if (!drag) return;
+  const done = drag;
+  drag = null;
+  if (!done.moved) return;
+  suppressClick = true; // the click that follows a drag must not also act
+  if (done.kind === 'sticker') {
+    const at = planPoint(event);
+    if (at && at.inside) addSticker(done.id, at.x, at.y);
+  } else if (done.kind === 'item') {
+    const at = dragTarget(done, event);
+    if (at) {
+      projects.updateScene(route.project, route.room, (scene) => moveItem(scene, done.id, at.x, at.y, done.size));
+      afterSceneChange(done.id);
+    }
+  } else if (done.kind === 'turn') {
+    const dx = event.clientX - done.x0;
+    if (Math.abs(dx) >= 30) {
+      state.viewTurn = wrapQuarter(state.viewTurn + Math.sign(dx) * Math.max(1, Math.round(Math.abs(dx) / 60)));
+      drawWorkspace();
+    }
+  }
+}
+
+function scenePointerCancel() {
+  if (drag && drag.kind === 'item' && drag.moved) drawWorkspace();
+  drag = null;
+}
+
+// Keys for the selected item (Plan step): arrows move 0.1 m (Shift: 0.5 m), R rotates, Delete removes. Not while typing in a box.
+function sceneKey(event) {
+  if (!state || route.name !== 'workspace' || state.currentStep !== 'plan' || !state.selectedId) return false;
+  const tag = event.target && event.target.tagName ? String(event.target.tagName).toLowerCase() : '';
+  if (tag === 'input' || tag === 'textarea' || tag === 'select') return false;
+  const step = event.shiftKey ? 0.5 : 0.1;
+  const moves = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] };
+  let did = false;
+  if (moves[event.key]) did = changeSelected((sc, id, size) => nudgeItem(sc, id, moves[event.key][0], moves[event.key][1], size)) || true;
+  else if (event.key === 'r' || event.key === 'R') did = changeSelected((sc, id, size) => rotateItem(sc, id, size)) || true;
+  else if (event.key === 'Delete' || event.key === 'Backspace') did = changeSelected((sc, id) => deleteItem(sc, id)) || true;
+  if (did && event.preventDefault) event.preventDefault();
+  return did;
+}
+
+// M7: the reply comes from the local rules, using the current room, its saved size and its scene. The messages are saved per project.
+function chatContext() {
+  return { room: route.room, size: projects.getRoomSize(route.project, route.room), scene: projects.getScene(route.project, route.room) };
+}
+// M8: "build wall from 2,0 to 2,3" is checked first and uses the same creation as the Build wall button. Everything else goes to the local reply rules.
+function chatReply(text) {
+  const plan = parseChangePlan(text);
+  if (plan) return plan.kind === 'usage' ? PLAN_USAGE : changePlanFromChat(plan);
+  const command = parseBuildWall(text);
+  if (!command) return replyTo(text, chatContext());
+  if (command.kind === 'usage') return USAGE;
+  if (projects.isSample(route.project)) return SAMPLE_REPLY;
+  if (!roomSize()) return 'Set the room size in Plan first.';
+  const made = createWall(command.start, command.end);
+  return made.ok ? BUILT_REPLY : made.error;
+}
+
+function sendChat(text) {
+  if (!state || route.name !== 'workspace') return;
+  const clean = String(text ?? '').trim();
+  if (!clean) return;
+  act({ type: 'send', text: clean, reply: chatReply(clean) });
+  saveChat(route.project, state.chat.messages);
 }
 
 function act(action) {
@@ -52,26 +563,73 @@ function act(action) {
 // Typing is remembered as it happens, so the words survive a redraw (for example when Expand is pressed).
 screen.addEventListener('input', (event) => {
   if (state && event.target.id === 'chat-input') state.chat.draft = event.target.value;
+  if (state && route.name === 'workspace' && event.target.closest && event.target.closest('#change-plan-form')) {
+    state.planChange = { room: route.room, values: { ...readPlanInputs(), [event.target.name]: event.target.value }, errors: {}, preview: null }; // a changed number needs a new preview
+    const apply = document.getElementById('plan-apply'); if (apply) apply.setAttribute('disabled', '');
+    const summary = document.getElementById('plan-preview'); if (summary) summary.replaceChildren();
+  }
+  if (state && event.target.id === 'rename-input') state.renameDraft = event.target.value;
+  if (state && event.target.id === 'template-name') state.templateDraft = event.target.value;
+  // M2: typed size values are remembered, so they survive a redraw (for example when a side panel is collapsed).
+  if (state && route.name === 'workspace' && event.target.closest && event.target.closest('#room-form')) {
+    const prior = state.sizeForm && state.sizeForm.room === route.room ? state.sizeForm : { room: route.room, values: { w: '', l: '', h: '' }, errors: {} };
+    state.sizeForm = { ...prior, values: { ...prior.values, [event.target.name]: event.target.value } };
+  }
 });
 
 screen.addEventListener('submit', (event) => {
   event.preventDefault();
-  if (state && event.target.id === 'chat-form') act({ type: 'send', text: document.getElementById('chat-input').value });
+  if (route.name === 'projects' && event.target.id === 'create-form') { submitCreate(); return; }
+  if (route.name === 'profile' && event.target.id === 'profile-form') { submitProfile(); return; }
+  if (state && route.name === 'workspace' && event.target.id === 'room-form') { submitSize(); return; }
+  if (state && route.name === 'workspace' && event.target.id === 'rename-form') { submitRename(); return; }
+  if (state && route.name === 'workspace' && event.target.id === 'template-form') { submitTemplate(); return; }
+  if (state && event.target.id === 'chat-form') sendChat(document.getElementById('chat-input').value);
 });
 
+screen.addEventListener('pointerdown', scenePointerDown);
+screen.addEventListener('pointermove', scenePointerMove);
+screen.addEventListener('pointerup', scenePointerUp);
+screen.addEventListener('pointercancel', scenePointerCancel);
+
 screen.addEventListener('click', (event) => {
+  projectsClick(event);
+  settingsClick(event);
+  if (state && planChangeClick(event)) return;
+  if (state && wallClick(event)) return;
+  if (state && topbarClick(event)) return;
+  if (state && materialsClick(event)) return;
+  if (state && sceneClick(event)) return;
   const el = state && event.target.closest ? event.target.closest('[data-action]') : null;
   if (!el) return;
   const action = el.dataset.action;
-  if (action === 'mic') {
-    startMic(window, { onText: (text) => act({ type: 'mic-text', text }), onFail: (code) => act({ type: 'mic-failed', code }), onListening: () => act({ type: 'mic-listening' }) });
-    return;
-  }
+  if (action === 'mic') { act({ type: 'mic-note' }); return; }
+  if (action === 'clear-chat') { if (!el.disabled && dispatch(state, { type: action }, CONFIG)) { saveChat(route.project, state.chat.messages); drawWorkspace(); focusAfter(action, el.dataset.id); } return; }
   if (dispatch(state, { type: action, id: el.dataset.id }, CONFIG)) { drawWorkspace(); focusAfter(action, el.dataset.id); }
 });
 
+// M6: Ctrl or Cmd + Z is Undo; with Shift it is Redo. Ignored while typing in a box.
+function historyKey(event) {
+  if (!state || route.name !== 'workspace' || !(event.ctrlKey || event.metaKey) || event.altKey || String(event.key).toLowerCase() !== 'z') return false;
+  const tag = event.target && event.target.tagName ? String(event.target.tagName).toLowerCase() : '';
+  if (tag === 'input' || tag === 'textarea' || tag === 'select') return false;
+  doHistory(event.shiftKey ? 'redo' : 'undo');
+  if (event.preventDefault) event.preventDefault();
+  return true;
+}
+
 document.addEventListener('keydown', (event) => {
-  if (state && handleKey(state, event.key, CONFIG)) { drawWorkspace(); focusAfter('collapse'); }
+  // M7: Enter in the chat box sends (the same as Send).
+  if (state && route.name === 'workspace' && event.key === 'Enter' && !event.shiftKey && !event.isComposing && event.target && event.target.id === 'chat-input') {
+    if (event.preventDefault) event.preventDefault();
+    sendChat(event.target.value);
+    return;
+  }
+  if (historyKey(event)) return;
+  if (sceneKey(event)) return;
+  const wasBuildExpanded = Boolean(state && state.build3dExpanded);
+  const wasWallMode = Boolean(state && state.wallMode);
+  if (state && handleKey(state, event.key, CONFIG)) { drawWorkspace(); if (wasWallMode) { const el = document.getElementById('build-wall'); if (el) el.focus({ preventScroll: true }); } else focusAfter(wasBuildExpanded ? 'toggle-build-expand' : 'collapse'); }
 });
 
 window.addEventListener('hashchange', render);

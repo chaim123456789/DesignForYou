@@ -1,0 +1,229 @@
+PHASE 2 — BATCH 3 — 24 STRUCTURAL ENGINEERING
+Category: Structural Engineering
+Skill count: 18 — verified against PHASE-1-FULL-MAP.txt, "## 24. Structural Engineering" (lines 710-727): exactly 18 skills, in 4 subcategories:
+  Load paths and stability (4): Load paths — slab to beam to column to footing to soil; Dead, live, wind and environmental loads — EN 1991; Load-bearing vs non-load-bearing walls; Stability, bracing and lateral loads.
+  Beams, columns, slabs and walls (5): Beams — steel, timber, concrete; Columns and posts; Slabs and floors — one-way, two-way, flat slab; Openings in walls — lintels and beams over openings; Roof structure — trusses, joists, rafters.
+  Materials and codes (5): Steel — EN 1993; Concrete — EN 1992; Timber — EN 1995; Masonry — EN 1996; Eurocodes basis — EN 1990, limit states.
+  Movement and deflection (4): Deflection and vibration — floors and beams; Building movement — settlement, thermal, shrinkage; Cracks — when structural vs cosmetic; Underpinning and basement structure.
+Resource count: 10
+Unique links: 10
+Link tally: FOUND 0 / NOT FOUND 0 / UNCONFIRMED 10
+Note on link checks: browser.open was rate-limited (HTTP 429) at check time, so every link below is marked UNCONFIRMED — blocked to fetcher, NOT dead. Each link was returned by web search with page text matching the resource name and content (see evidence note per resource). All 10 links need a live-browser re-check before use in the app.
+Note on evidence for bullets: the "What it teaches" bullets below are drawn ONLY from page text returned by web search for that exact resource (syllabus / contents / course description excerpts). Nothing was invented. Where a bullet set is thinner than the full resource, that is because only the search-returned excerpt was available.
+Note on File 05: File 05 is DEAD and was not used as a source list. No resource below is listed because it was in File 05; every resource was found by independent search now.
+Note on scope: 24 Structural Engineering ONLY. No other Batch 3 category, no Batch 1/2/4, no Phase 3, no Meta AI.
+Note on gaps: dedicated searches for BSI Eurocodes shop pages, TRADA timber Eurocode 5 guidance, underpinning/basement guidance and the Millais "Building Structures" book were rate-limited (HTTP 429) and could not be retried in this pass. Consequence: "Underpinning and basement structure" has NO RESOURCE FOUND; Timber EN 1995 and Masonry EN 1996 are covered only at general design level by MIT 4.440 (not Eurocode-clause level) — see caveats in the coverage list.
+
+LINKS TO CHECK LIVE:
+https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/readings/
+https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/pages/syllabus/
+https://www.edx.org/course/art-structural-engineering-bridges-princetonx-cee262-1x
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/429060/BR_PDF_AD_A_2013.pdf
+https://www.coursera.org/learn/materials-structures?utm_source=impact&utm_campaignid=truescho&utm_content=b2c&irclickid&afsrc=1&utm_campaign=5817438&irgwc=1&utm_medium=partners&utm_term=14726_CR_1164545_&authMode=login
+https://steelconstruction.info/upload/Wiki-Files/0/0e/Sci_p360.pdf
+https://steelconstruction.info/topics/design/the-blue-book/
+https://www.bre.co.uk/page.jsp?id=3356&/1000
+https://www.waterstones.com/book/structures/j-gordon/9780306812835
+https://steelconstruction.info/topics/design/eurocode-design-guides/
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Structural Engineering Design (MIT OpenCourseWare 1.051, Fall 2003)
+Type: Course
+Platform / Publisher: MIT OpenCourseWare
+Link: https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/readings/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429); search returned the course readings/calendar pages on ocw.mit.edu with lecture topics matching this course.
+Covers these Phase 1 skills: Load paths — slab to beam to column to footing to soil; Dead, live, wind and environmental loads — EN 1991; Stability, bracing and lateral loads; Beams — steel, timber, concrete; Columns and posts; Slabs and floors — one-way, two-way, flat slab; Concrete — EN 1992; Deflection and vibration — floors and beams; Building movement — settlement, thermal, shrinkage
+What it teaches (5 bullets, from the resource's own page/text only):
+- Materials, loads and design safety, including wind and earthquake loads, in the opening weeks of the course.
+- Behaviour and properties of concrete and steel, and the design of reinforced concrete beams for flexure and for shear.
+- Bond, anchorage and serviceability, including a handout on shrinkage, expansion and plastic dimensional changes.
+- Reinforced concrete columns and slabs, including short columns and slab systems, and prestressed concrete.
+- Introduction to steel design: tension members and connections, compression members and bending members, ending with structural systems.
+What our agent must learn from it: This is the backbone technical course for the category — it walks the full load path from loads through beams, columns and slabs to structural systems, in concrete and steel. The agent should use its sequence (loads first, then member behaviour, then serviceability) as the spine for structural reasoning, while remembering it teaches to US codes (ACI / IBC), not the Eurocodes, so its load values and code clauses must not be quoted as EN 1991 / EN 1992 rules.
+
+Course / Paper / Book Name: Basic Structural Design (MIT OpenCourseWare 4.440, Spring 2009)
+Type: Course
+Platform / Publisher: MIT OpenCourseWare
+Link: https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/pages/syllabus/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429); search returned the course syllabus page on ocw.mit.edu with the course description quoted below.
+Covers these Phase 1 skills: Load paths — slab to beam to column to footing to soil; Load-bearing vs non-load-bearing walls; Beams — steel, timber, concrete; Columns and posts; Roof structure — trusses, joists, rafters; Timber — EN 1995; Masonry — EN 1996
+What it teaches (5 bullets, from the resource's own page/text only):
+- A basic knowledge of structural analysis and design for buildings, bridges and other structures, with emphasis on the historical development of structural form.
+- Investigation of the behaviour of structural systems and elements through design exercises, case studies and load testing of models.
+- Design of structures using timber, masonry, steel and concrete, with appreciation of the importance of structural design and the environmental impact of large-scale construction.
+- Graphical analysis and design of structures, properties of construction materials, and environmental assessment of materials.
+- Analysis, design and behaviour of beams, columns, trusses, frames and arches, with laboratory exercises in design, materials testing and model building.
+What our agent must learn from it: This is the best beginner-level bridge between architecture and engineering in this set — it teaches how beams, columns, trusses and frames actually behave, in all four materials including timber and masonry. The agent should use it for plain-language explanations of why a member or system works, but note it does not teach EN 1995 or EN 1996 clause by clause, so it covers the Timber and Masonry skills at general design level only.
+
+Course / Paper / Book Name: The Art of Structural Engineering: Bridges (Princeton University, edX)
+Type: Course
+Platform / Publisher: edX / Princeton University (PrincetonX)
+Link: https://www.edx.org/course/art-structural-engineering-bridges-princetonx-cee262-1x
+Price: Free (free to enrol / free audit; no certificate awarded)
+Level: Introductory
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429); search returned the edX course page and Princeton announcement confirming the course, its 8-week length and free enrolment.
+Covers these Phase 1 skills: Load paths — slab to beam to column to footing to soil; Stability, bracing and lateral loads; Beams — steel, timber, concrete
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to analyse bridges from three perspectives: efficiency (calculations of forces/stresses), economy (societal context and cost) and elegance (form/appearance based on engineering principles, not decoration).
+- How to analyse bridge forms: suspension, beams, pre-stressed, arch, cable-stayed and tied-arch.
+- The development of outstanding bridges from the industrial revolution until today, through real bridges and engineers.
+- The interplay between forces and form, and the influence of economic and social context on bridge design.
+- Structural art through iconic bridges: Telford's metal forms, Roebling and the Brooklyn Bridge, the Golden Gate Bridge, Maillart's reinforced concrete innovations and Menn's modern bridge forms.
+What our agent must learn from it: This course teaches structural judgement — how force, form and economy interact — rather than calculation, which is exactly what an interior-design agent needs when talking to a structural engineer. The agent should use its efficiency/economy/elegance lens to explain why a beam, column or bracing choice was made, not to size members itself.
+
+Course / Paper / Book Name: Approved Document A — Structure (The Building Regulations 2010, 2004 edition incorporating 2010 and 2013 amendments)
+Type: Book (official guidance document)
+Platform / Publisher: UK Government / NBS (Crown copyright, free PDF on GOV.UK)
+Link: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/429060/BR_PDF_AD_A_2013.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429); search returned the full text of this PDF from assets.publishing.service.gov.uk, including its contents listing quoted below.
+Covers these Phase 1 skills: Dead, live, wind and environmental loads — EN 1991; Load-bearing vs non-load-bearing walls; Openings in walls — lintels and beams over openings; Roof structure — trusses, joists, rafters; Masonry — EN 1996; Eurocodes basis — EN 1990, limit states; Building movement — settlement, thermal, shrinkage
+What it teaches (5 bullets, from the resource's own page/text only):
+- Requirements A1 (loading), A2 (ground movement) and A3 (disproportionate collapse), with guidance on codes, standards and references for all building types.
+- Basis of structural design and loading, and structural work of timber, masonry, reinforced/prestressed/plain concrete, steel and aluminium.
+- Sizes of structural elements for certain residential buildings and small buildings of traditional construction, including loading on walls, end restraint and lateral support by roofs and floors.
+- Thickness of walls in certain small buildings, wall types and conditions, plus openings, recesses, overhangs and chases, and sizes of timber members in floors and roofs for dwellings.
+- Foundations of plain concrete (minimum width and depth of strip foundations), ground movement, wall cladding, roof covering and disproportionate collapse.
+What our agent must learn from it: This is the official UK reference for what counts as a compliant structure in a home — the agent must know its scope (England, traditional small buildings) and its limits (it gives deemed-to-satisfy sizes, not a substitute for a structural engineer). It is the source for load-bearing-wall, opening/lintel, roof-member and foundation rules, and for the ground-movement requirement behind settlement and cracking.
+
+Course / Paper / Book Name: Mechanics of Materials IV: Deflections, Buckling, Combined Loading & Failure Theories (Georgia Tech, Coursera)
+Type: Course
+Platform / Publisher: Coursera / Georgia Institute of Technology
+Link: https://www.coursera.org/learn/materials-structures?utm_source=impact&utm_campaignid=truescho&utm_content=b2c&irclickid&afsrc=1&utm_campaign=5817438&irgwc=1&utm_medium=partners&utm_term=14726_CR_1164545_&authMode=login
+Price: Free to audit; certificate paid (Rs. 2,699 listed for India; price varies by region)
+Level: Intermediate
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429); search returned the Coursera course page and listings confirming the syllabus and free audit mode.
+Covers these Phase 1 skills: Beams — steel, timber, concrete; Columns and posts; Deflection and vibration — floors and beams
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to calculate deflections in beams using various methods, including double integration and singularity functions.
+- How to solve statically indeterminate beam problems using superposition techniques.
+- How to analyse column buckling under different end conditions and determine critical buckling loads.
+- The concept of slenderness ratio and its importance in column design.
+- How to solve problems involving combined loading scenarios in engineering structures, and failure theories.
+What our agent must learn from it: This is the deflection-and-buckling specialist in the set — the maths behind why a beam sags and a column buckles. The agent should use it to understand deflection and vibration as serviceability problems (cracked finishes, bouncy floors) and column buckling as a stability problem, without presenting its calculation methods as design advice for a real home.
+
+Course / Paper / Book Name: Stability of Steel Beams and Columns (SCI Publication P360, L. Gardner)
+Type: Book (design guide, free PDF)
+Platform / Publisher: The Steel Construction Institute (SCI) via steelconstruction.info
+Link: https://steelconstruction.info/upload/Wiki-Files/0/0e/Sci_p360.pdf
+Price: Free (PDF hosted free on steelconstruction.info)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429); search returned the full text of this PDF from steelconstruction.info, including its contents and foreword quoted below.
+Covers these Phase 1 skills: Stability, bracing and lateral loads; Beams — steel, timber, concrete; Columns and posts; Steel — EN 1993
+What it teaches (5 bullets, from the resource's own page/text only):
+- Guidance on the determination of buckling resistance of beams and columns in accordance with Eurocode 3.
+- The theoretical background of column buckling and beam buckling, including effective length parameters for beams and cantilevers.
+- Practical examples of lateral stability in beams, including end and intermediate restraints, beams supporting cavity walls, timber floors, steel decking and concrete slabs.
+- Columns in multi-storey and single-storey buildings, and requirements for plastic design including portal frame rafters.
+- U-frame bracing, beams with tension flange restraint, and composite beams in negative (hogging) bending.
+What our agent must learn from it: This is the Eurocode 3 stability reference — it explains why a steel beam or column fails by buckling sideways rather than by squashing, and what restraint and bracing actually do. The agent should use it to understand lateral stability and bracing as the reason a frame stays up, and to know that member resistance depends on restraint, not just section size.
+
+Course / Paper / Book Name: The Blue Book — SCI P363: Steel Building Design Data Guide
+Type: Book (design data guide, free interactive version)
+Platform / Publisher: The Steel Construction Institute (SCI) via steelconstruction.info
+Link: https://steelconstruction.info/topics/design/the-blue-book/
+Price: Free (interactive web version freely available; PDF download offered on the page)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429); search returned the steelconstruction.info Blue Book page describing the section data and member resistances quoted below.
+Covers these Phase 1 skills: Beams — steel, timber, concrete; Columns and posts; Steel — EN 1993
+What it teaches (5 bullets, from the resource's own page/text only):
+- Section property data for hot rolled open sections such as beams, columns, channels and angles, and hollow sections.
+- Tables of member resistances for grades S275 and S355, enabling rapid selection of steel members in compression, bending and tension.
+- Resistances in accordance with the UK version of Eurocode 3, together with the relevant UK National Annexes.
+- Tables for combined bending and compression, web resistance and shear resistance, and resistances for bolts, pre-loaded bolts and welds.
+- Design data for universal beams, universal columns, bearing piles, parallel flange channels, structural tees, angles and hollow sections, with explanatory notes for the Eurocodes.
+What our agent must learn from it: This is the working data book a structural engineer reaches for when sizing a steel beam or column to Eurocode 3 — the agent must know it exists and what it contains, but must never use its tables to size a member itself. Its value for the agent is knowing that steel choice is a lookup against grade, section and restraint, not a guess.
+
+Course / Paper / Book Name: Assessing cracks in houses (BRE — Building Research Establishment; summarises BRE Digest 251, Assessment of damage in low-rise buildings)
+Type: Paper (BRE Digest summary page; the Digest itself is a BRE publication)
+Platform / Publisher: BRE (bre.co.uk)
+Link: https://www.bre.co.uk/page.jsp?id=3356&/1000
+Price: Free (web page); BRE Digest 251 publication price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429); search returned the full text of this BRE page, including the six damage categories quoted below.
+Covers these Phase 1 skills: Cracks — when structural vs cosmetic; Building movement — settlement, thermal, shrinkage
+What it teaches (5 bullets, from the resource's own page/text only):
+- Six categories of crack linking width and number of cracks to the type of repair: category 0 hairline cracks under about 0.1 mm (negligible, no action); category 1 fine cracks up to 1 mm (normal decoration); category 2 cracks up to 5 mm (easily filled).
+- Category 3 cracks of 5 to 15 mm requiring opening up and patching by a mason, with repointing and possible brickwork replacement.
+- Category 4 extensive damage with cracks of 15 to 25 mm, requiring breaking-out and replacing sections of walls, especially over doors and windows.
+- Category 5 structural damage with cracks over 25 mm, requiring a major repair involving partial or complete rebuilding, with danger of instability.
+- Categories 0, 1 and 2 (up to 5 mm) are generally aesthetic; categories 3 and 4 are serviceability issues affecting weathertightness and door/window operation; category 5 presents stability issues and is likely to require structural intervention.
+What our agent must learn from it: This is the industry-standard crack scale surveyors, engineers and insurers use — the agent must use its width bands and the aesthetic / serviceability / stability split, and must never diagnose a crack's cause from a photo alone. Its key lesson is that width classifies the damage, not the cause, and that movement over time matters as much as width.
+
+Course / Paper / Book Name: Structures: Or Why Things Don't Fall Down (J. E. Gordon)
+Type: Book
+Platform / Publisher: Springer / Da Capo Press / Hachette Books (Waterstones listing used; ISBN 9780306812835)
+Link: https://www.waterstones.com/book/structures/j-gordon/9780306812835
+Price: Paid — price not listed on page
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429); search returned the Springer and bookseller listings confirming author, title and publisher, and the Google Books description quoted below.
+Covers these Phase 1 skills: Load paths — slab to beam to column to footing to soil; Stability, bracing and lateral loads; Beams — steel, timber, concrete; Deflection and vibration — floors and beams
+What it teaches (5 bullets, from the resource's own page/text only):
+- An informal explanation of the basic forces that hold together the ordinary and essential things of this world, from buildings and bodies to flying aircraft and eggshells.
+- Elasticity, tension and compression structures, bridges, shear, torsion and design philosophy, in four parts (from the table of contents reported in the listings).
+- Why structures stand or collapse, explained for non-engineers, with historical examples and natural structures.
+- The difficulty of writing an elementary book on structures, and the aim of communicating with engineers (from the foreword, as reported).
+- A structure defined as any assemblage of materials intended to sustain loads, and the point that structural failure can kill people (from Chapter 1, as reported).
+What our agent must learn from it: This is the plain-language foundation book for the whole category — it teaches the intuition (tension vs compression, elasticity, why things fall down) that every other resource builds on. The agent should use it as its first explanation layer for homeowners, and never as a source of load values or code rules.
+
+Course / Paper / Book Name: Eurocode Design Guides for Steel Construction and Joints (steelconstruction.info)
+Type: Course (guide index page; individual SCI publications linked from it)
+Platform / Publisher: The Steel Construction Institute (SCI) via steelconstruction.info
+Link: https://steelconstruction.info/topics/design/eurocode-design-guides/
+Price: Free (index page); individual SCI publications priced separately — price not listed on page
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (HTTP 429); search returned the full text of this steelconstruction.info page, including the guide list quoted below.
+Covers these Phase 1 skills: Dead, live, wind and environmental loads — EN 1991; Stability, bracing and lateral loads; Steel — EN 1993; Eurocodes basis — EN 1990, limit states
+What it teaches (5 bullets, from the resource's own page/text only):
+- A comprehensive range of information to assist designers in the use of the first generation of the Eurocodes, including design guides and worked examples.
+- SCI P361 Steel Building Design: Introduction to the Eurocodes, and SCI P362 Steel Building Design: Concise Eurocodes.
+- SCI P394 Wind Actions to BS EN 1991-1-4, covering wind loading to the Eurocode.
+- SCI P365 Steel Building Design: Medium Rise Braced Frames, and SCI P359 Composite Design of Steel Framed Buildings.
+- SCI P358 Joints in Steel Construction: Simple Joints to Eurocode 3, SCI P398 Moment-resisting Joints to Eurocode 3, and SCI P399 Design of steel portal frame buildings to Eurocode 3.
+What our agent must learn from it: This is the map of the Eurocode steel library — the agent should use it to know which guide answers which question (P361/P362 for the Eurocode basis, P394 for wind actions to EN 1991, P365 for braced frames, P358/P398 for joints), rather than guessing a clause. It is an index, not a textbook: the teaching sits in the individual SCI publications it lists.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+- Underpinning and basement structure — no dedicated resource found in this pass. Approved Document A covers foundations and ground movement generally, and BRE Digest 251 covers subsidence damage, but neither teaches underpinning or basement structure. Dedicated searches for underpinning/basement guidance were rate-limited (HTTP 429) and could not be retried in this pass; re-search this skill next pass.
+
+================================================================
+COVERAGE — ALL 18 SKILLS:
+1. Load paths — slab to beam to column to footing to soil — COVERED (MIT 1.051; MIT 4.440; edX Bridges; Gordon)
+2. Dead, live, wind and environmental loads — EN 1991 — COVERED (MIT 1.051; Approved Document A; SCI Eurocode Design Guides — P394 Wind Actions to BS EN 1991-1-4)
+3. Load-bearing vs non-load-bearing walls — COVERED (Approved Document A; MIT 4.440)
+4. Stability, bracing and lateral loads — COVERED (SCI P360; SCI Eurocode Design Guides — P365 braced frames; MIT 1.051; edX Bridges; Gordon)
+5. Beams — steel, timber, concrete — COVERED (MIT 1.051; MIT 4.440; SCI P360; Blue Book; Coursera Mechanics of Materials IV; Gordon; edX Bridges)
+6. Columns and posts — COVERED (MIT 1.051; MIT 4.440; SCI P360; Blue Book; Coursera Mechanics of Materials IV)
+7. Slabs and floors — one-way, two-way, flat slab — COVERED (MIT 1.051 — reinforced concrete slabs; MIT 4.440 general slab/floor behaviour) — caveat: one-way vs two-way vs flat-slab distinction is taught at general level, not as a dedicated Eurocode 2 slab-design module.
+8. Openings in walls — lintels and beams over openings — COVERED (Approved Document A — openings, recesses, overhangs and chases)
+9. Roof structure — trusses, joists, rafters — COVERED (MIT 4.440 — trusses, frames, arches; Approved Document A — timber members in floors and roofs, lateral support by roofs)
+10. Steel — EN 1993 — COVERED (SCI Blue Book P363; SCI P360; SCI Eurocode Design Guides)
+11. Concrete — EN 1992 — COVERED (MIT 1.051 — reinforced concrete beams, columns, slabs; textbook Nilson, Design of Concrete Structures) — caveat: taught to ACI rather than EN 1992 clauses; the Eurocode-2-specific teaching is the gap, not the concrete behaviour.
+12. Timber — EN 1995 — COVERED at general design level only (MIT 4.440 — design of structures using timber) — caveat: no dedicated EN 1995 clause-level resource found in this pass; dedicated TRADA / Eurocode 5 search was rate-limited (HTTP 429).
+13. Masonry — EN 1996 — COVERED at general design level only (MIT 4.440 — design of structures using masonry; Approved Document A — masonry walls and wall thickness) — caveat: no dedicated EN 1996 clause-level resource found in this pass.
+14. Eurocodes basis — EN 1990, limit states — COVERED (Approved Document A — basis of structural design and loading; SCI Eurocode Design Guides — P361 Introduction to the Eurocodes, P362 Concise Eurocodes) — caveat: covered via the introductory guides, not a full EN 1990 course.
+15. Deflection and vibration — floors and beams — COVERED (Coursera Mechanics of Materials IV — beam deflections; MIT 1.051 — serviceability; Gordon)
+16. Building movement — settlement, thermal, shrinkage — COVERED (Approved Document A — ground movement A2; BRE Digest 251 — subsidence; MIT 1.051 — shrinkage/expansion handout)
+17. Cracks — when structural vs cosmetic — COVERED (BRE Digest 251 via BRE "Assessing cracks in houses")
+18. Underpinning and basement structure — NO RESOURCE FOUND
+
+================================================================
+ALL LINKS (one per line):
+https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/readings/
+https://ocw.mit.edu/courses/4-440-basic-structural-design-spring-2009/pages/syllabus/
+https://www.edx.org/course/art-structural-engineering-bridges-princetonx-cee262-1x
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/429060/BR_PDF_AD_A_2013.pdf
+https://www.coursera.org/learn/materials-structures?utm_source=impact&utm_campaignid=truescho&utm_content=b2c&irclickid&afsrc=1&utm_campaign=5817438&irgwc=1&utm_medium=partners&utm_term=14726_CR_1164545_&authMode=login
+https://steelconstruction.info/upload/Wiki-Files/0/0e/Sci_p360.pdf
+https://steelconstruction.info/topics/design/the-blue-book/
+https://www.bre.co.uk/page.jsp?id=3356&/1000
+https://www.waterstones.com/book/structures/j-gordon/9780306812835
+https://steelconstruction.info/topics/design/eurocode-design-guides/

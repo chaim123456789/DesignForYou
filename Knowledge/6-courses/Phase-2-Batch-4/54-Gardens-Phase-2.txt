@@ -1,0 +1,391 @@
+54 GARDENS — PHASE 2 RESEARCH
+Design for You — Prompt 6, Phase 2, Batch 4
+Category: 54 Gardens
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Skills in map under "## 54. Gardens": 16 — count verified, matches the task (16).
+Research date: 2026-12-03
+Research question per skill: "Find the best real, legal, official courses / papers / books for [Gardens - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+File 05 was NOT used as a source list (File 05 is dead).
+Note on link checks: the text fetcher rate-limited (429) on the first parallel batch; every link was then re-checked one at a time with waits in between. All 15 links were eventually fetched and confirmed FOUND. No link was replaced with a guessed link. The RHS "Get, Set, Grow!" page was fetched with junk query parameters appended by the search system; the clean canonical URL is listed below and the fetched page title/content confirm it is the same page.
+No Sci-Hub, LibGen, z-library, torrent or pirated PDF is listed. (A pirated full-text PDF of "Teaming with Microbes" exists on the web; it was NOT used — the official Hachette publisher page is listed instead.)
+
+================================================================
+RESOURCE 1
+================================================================
+Course / Paper / Book Name: Landscaping III — BHT235 (Themed Gardens)
+Type: Course
+Platform / Publisher: ACS Distance Education (UK)
+Link: https://www.acsedu.co.uk/courses/landscaping/landscaping-iii-bht235-themed-gardens-502.aspx
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03; course code BHT235, 100 hours, Statement of Attainment, 10 lessons listed (Creating the Mood, Historic Gardens, Formal Gardens, Oriental Gardens, Middle Eastern and Spanish Style, Mediterranean Gardens, Coastal Gardens, Modern Gardens, Eclectic Gardens, Other Styles)
+Covers these Phase 1 skills:
+- Garden styles — formal, informal, modern, cottage, Mediterranean, Japanese
+- Small gardens & courtyards
+- Garden rooms (as zones) — partial cover only (see note below)
+- Garden sculpture & focal points — partial cover only (see note below)
+- Drought-tolerant & climate-resilient planting — partial cover only (dry-land gardens / xeriscapes lesson)
+- Wildlife gardens — pollinators, birds & habitat — partial cover only (bird-attracting gardens lesson)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Formal, informal, natural, eclectic, oriental, Mediterranean, modern and historic garden styles, and how to apply design principles and features to create each style
+- Cottage garden design and how to use plants in a cottage garden; formal garden elements including parterre, avenue and hedged beds, and formal courtyards
+- Japanese gardens: hill and pond, dry landscape, tea garden, stroll garden, courtyard, rock garden and pebble garden, with features such as torii, moss, deer scarers and bridges
+- Mediterranean gardens (French, Spanish, Greek, Italian differences), making the most of small spaces and microclimate management
+- Modern gardens and courtyards, inner-city gardens, dry-land gardens, xeriscapes, bird-attracting gardens, garden ornaments, statuary and topiary
+What our agent must learn from it: The style language of each garden type — symmetry and clipped form for formal gardens versus naturalistic lines for informal and Japanese gardens — and which materials, plants and features signal each style. It also teaches small-space tactics (courtyards, inner-city gardens) and that a garden room has identifiable components, which the agent can use when dividing a garden into zones.
+
+================================================================
+RESOURCE 2
+================================================================
+Course / Paper / Book Name: RHS Level 3 Certificate in the Principles of Plant Growth, Garden Planning and Applied Propagation — Qualification Specification (from September 2026)
+Type: Course (qualification specification — the official syllabus document, not a taught course in itself; the qualification is delivered by RHS-approved centres)
+Platform / Publisher: Royal Horticultural Society (RHS Qualifications)
+Link: https://www.RHS.Org.UK/education-learning/pdf/qualifications/level-3/level-3-cert-in-the-principles-of-plant-growth.pdf
+Price: Price not listed on page (fees are in a separate RHS Qualifications Fees Notice, not in this document)
+Level: Advanced (Level 3 qualification; 120 guided learning hours, 180 total qualification time; two written examinations)
+Link check (text fetcher): FOUND — PDF fetched 2026-12-03; contents list Units 1-8 including Unit 5 "Garden Styles and Specialist Areas", Unit 6 "Productive Growing", Unit 7 "Gardens Management"
+Covers these Phase 1 skills:
+- Garden styles — formal, informal, modern, cottage, Mediterranean, Japanese
+- Plant combinations & communities
+- Kitchen gardens — vegetables, herbs & fruit
+- Garden maintenance — pruning, feeding, watering — partial cover only (via Unit 7 Gardens Management)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Unit 5: how to determine and work with different design styles, including formal, woodland, cottage, modernist, coastal, prairie, ecological, alpine/rock and water gardens, and how hard landscaping materials contribute to style and ambience
+- Unit 5: suitable plant species for each planting style, including formal gardens, prairie plantings and ecological plantings, and how gardens can benefit wildlife, biodiversity and visitor wellbeing
+- Unit 6 (Productive Growing): the principles of productive growing — the syllabus unit covering growing fruit and vegetables
+- Unit 7 (Gardens Management): managing gardens and landscapes, including cost-effective, sustainable techniques that comply with legislation
+- Unit 2-3 (Plant Knowledge; Plant Selection and Cultivation): plant selection and cultivation principles that underpin planting palettes and seasonal interest
+What our agent must learn from it: The formal RHS framework for garden styles — the exact style list (formal, cottage, modernist, prairie, ecological, coastal, woodland, alpine, water) and which plants belong to each — plus the productive-growing and garden-management principles the agent needs when advising on kitchen gardens and upkeep. Use it as the authoritative syllabus backbone for this category, not as a how-to course.
+
+================================================================
+RESOURCE 3
+================================================================
+Course / Paper / Book Name: Garden Planning and Management
+Type: Course
+Platform / Publisher: Coursera, offered by University of Minnesota (instructor Emily Tepe)
+Link: https://www.coursera.org/learn/garden-planning-and-management
+Price: Price not listed on page — certificate requires purchase; page mentions a free trial and that some courses offer a "Full Course, No Certificate" option (not confirmed for this course on the page)
+Level: Beginner
+Link check (text fetcher): FOUND — page fetched 2026-12-03; "Beginner level", 2 weeks at 10 hours a week, 5 modules, 23 assignments, updated June 2026
+Covers these Phase 1 skills:
+- Kitchen gardens — vegetables, herbs & fruit — partial cover only (productive layout)
+- Garden rooms (as zones) — partial cover only (functional layout)
+- Garden maintenance — pruning, feeding, watering — partial cover only (watering, mulching, weed control)
+- Soil health & composting — partial cover only (soil fertility, mulching)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Design a functional garden layout that supports productivity, accessibility, and long-term management
+- Apply practical techniques for watering, mulching, weed control, and soil fertility to maintain plant health
+- Identify plant diseases, environmental stress, and common pests, and implement strategies to prevent and manage them
+- The science behind designing and maintaining a productive, resilient garden, and how plants function
+- How thoughtful planning and management support long-term garden success, for gardeners of all experience levels
+What our agent must learn from it: How to plan a garden as a working system — layout for productivity and access, then watering, mulching, soil fertility and pest management as the ongoing maintenance loop. This is the agent's core source for the practical "how a garden is kept alive" knowledge behind kitchen gardens and maintenance.
+
+================================================================
+RESOURCE 4
+================================================================
+Course / Paper / Book Name: Gardening in Small Spaces
+Type: Course
+Platform / Publisher: Emory University, Emory Continuing Education
+Link: https://ece.emory.edu/areas-of-study/art-home-garden/gardening-small-spaces.php
+Price: Paid — $55.00 (tuition, non-credit)
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03; self-paced online, 1.5 contact hours, enrol any time, fee $55.00 shown on page
+Covers these Phase 1 skills:
+- Small gardens & courtyards
+What it teaches (5 bullets, from the resource's own page/text only):
+- The basics of garden design, plant selection, planting, maintaining a garden, and troubleshooting, for size-limited spaces
+- The function and importance of soil on plant growth, and how to differentiate among soil types
+- Best practices for watering, mulching, and growing plants from seeds
+- Design principles for small spaces and containers, and the elements of square foot gardening
+- Categories of plants and their role in garden design, plants' light needs, and how to maintain and troubleshoot a small garden
+What our agent must learn from it: How to make a small plot or courtyard feel larger and work harder — zoning, container design, square-foot planting, and choosing the right plant for the light and soil available — which is exactly the Phase 1 skill of "zoning, light, vertical planting and one strong focal point" in miniature.
+
+================================================================
+RESOURCE 5
+================================================================
+Course / Paper / Book Name: Create a Planting Plan for Spring (RHS Garden Harlow Carr workshop)
+Type: Course
+Platform / Publisher: Royal Horticultural Society (RHS Garden Harlow Carr)
+Link: https://www.rhs.org.uk/gardens/harlow-carr/viewevent?EFID=5094&ESRC=CMS
+Price: Paid — £71
+Level: Beginner
+Link check (text fetcher): FOUND — page fetched 2026-12-03; 27 February 2027, 10am-4pm, Beginner, Garden Design, tutor Richard Easton, £71 shown on page
+Covers these Phase 1 skills:
+- Planting palettes — colour, texture & form
+- Seasonal interest across the year — partial cover only (spring focus)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The principles of successful planting, and how structure, form, foliage and colour work together to create attractive and cohesive planting schemes
+- How to develop a detailed planting plan for a bed or border of your own garden, using photographs and rough dimensions
+- Plant recommendations to bring a planting plan to life, drawn from the seasonal displays at RHS Garden Harlow Carr
+- How to combine plants for spring interest, working from a real garden area as the starting point
+- No prior knowledge is required — the workshop is aimed at anyone interested in creating beautiful planting combinations
+What our agent must learn from it: The practical method for building a planting palette — structure first, then form, foliage and colour layered together — and how to turn that into a concrete planting plan for a specific bed, which is what the agent must do when it proposes a palette to a homeowner.
+
+================================================================
+RESOURCE 6
+================================================================
+Course / Paper / Book Name: Summer Planting Design Workshop (RHS Garden Wisley)
+Type: Course
+Platform / Publisher: Royal Horticultural Society (RHS Garden Wisley, Hilltop), tutor Amanda Patton (London College of Garden Design)
+Link: https://www.rhs.org.uk/shows-events/viewevent?efid=4410
+Price: Paid — £99 (the listed 13 August 2026 date was sold out when checked; check the RHS site for future dates)
+Level: General (as listed)
+Link check (text fetcher): FOUND — page fetched 2026-12-03; 13 August 2026, 10.30am-4pm, General, Garden Design, £99, marked SOLD OUT
+Covers these Phase 1 skills:
+- Planting palettes — colour, texture & form
+- Seasonal interest across the year
+What it teaches (5 bullets, from the resource's own page/text only):
+- The principles of successful planting, starting with the basics of composition
+- How to create interest through form, texture and layering
+- How to create mood through repetition, colour and style
+- Analysis of available plant material and opportunities for summer planting, without losing sight of the overall picture throughout the year
+- A practical how-to session working on a border or area of your choosing, to enhance it with summer interest
+What our agent must learn from it: That a palette is built from composition, layering and repetition — not from picking pretty plants one by one — and that every seasonal choice must be judged against the whole-year picture, so the garden never has a dead season. This is the agent's source for colour/texture/form working together with year-round interest.
+
+================================================================
+RESOURCE 7
+================================================================
+Course / Paper / Book Name: Planting: A New Perspective, by Piet Oudolf and Noel Kingsbury (2013)
+Type: Book
+Platform / Publisher: Timber Press (page via Google Books)
+Link: https://www.google.com.br/books/edition/Planting/YTEggsf79d8C?sa=X&ved=2ahUKEwj1usWj-4CXAxVvKFkFHcuFBV8QiqUDegQIERAI
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — Google Books page fetched 2026-12-03; ISBN 9781604693706, 280 pages, Timber Press, published 9 April 2013, 59-page preview available
+Covers these Phase 1 skills:
+- Planting palettes — colour, texture & form
+- Plant combinations & communities
+- Seasonal interest across the year
+- Multi-season plants
+What it teaches (5 bullets, from the resource's own page/text only):
+- How Oudolf's plant-rich gardens combine long-lived perennials and woody plants that are rich in texture and sophisticated in colour, and support biodiversity
+- Plant ecology: how plants behave in different situations, what goes on underground, and which species make good neighbours
+- How to choose plants for their structure, colour and texture, using extensive plant charts and planting plans
+- A detailed plant directory giving each plant's life expectancy, the persistence of its seedheads, and its propensity to self-seed
+- That form and texture are valued as much as flower colour, and that plant structure is the most important aspect of a successful garden
+What our agent must learn from it: The naturalistic planting method — plants chosen as communities that support each other, judged on structure, texture and behaviour through the seasons (including seedheads and self-seeding), not just on flower colour. This is the key source for prairie-style plant communities and for multi-season plants such as Amelanchier-type performers with blossom, berries and autumn colour.
+
+================================================================
+RESOURCE 8
+================================================================
+Course / Paper / Book Name: The Dry Garden: The definitive gardening book for minimum watering, by Beth Chatto (2018 edition)
+Type: Book
+Platform / Publisher: Orion Publishing Co (Weidenfeld & Nicolson); page via Waterstones
+Link: https://www.waterstones.com/book/the-dry-garden/beth-chatto/9781474610964
+Price: Paid — £10.99 (paperback, 288 pages)
+Level: Level not stated
+Link check (text fetcher): FOUND — Waterstones page fetched 2026-12-03; price £10.99, paperback, published 06/09/2018, ISBN 9781474610964, in stock
+Covers these Phase 1 skills:
+- Drought-tolerant & climate-resilient planting
+- Seasonal interest across the year — partial cover only (year-round display in dry conditions)
+- Multi-season plants — partial cover only (year-round foliage and flowers)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Guidance on plants that thrive in dry conditions, using plants naturally adapted to flourish with very little attention and minimum watering
+- How to provide a year-round display of beautiful foliage and flowers from dry-condition planting
+- Valuable guidance on types of soil and on basic principles of design for the dry garden
+- Which plants and plantings are suited to dry conditions, with a detailed list of plants and notes on their characteristics
+- That good foliage, form and other characteristics matter as much as colour and flowering season (per the Open Library description of the same book)
+What our agent must learn from it: The right-plant-right-place rule for hot, dry conditions — Mediterranean plants, succulents and native grasses chosen for the soil and climate, not forced with water — and that a dry garden can still give year-round interest through foliage, form and structure. This is the agent's source for climate-resilient, low-water planting.
+
+================================================================
+RESOURCE 9
+================================================================
+Course / Paper / Book Name: Gardening for Wildlife (online course, tutor Andy McIndoe)
+Type: Course
+Platform / Publisher: Learning with Experts, in partnership with the RHS
+Link: https://www.learningwithexperts.com/collections/gardening/products/gardening-for-wildlife
+Price: Paid — Peer £125.00 / Expert £175.00 (Expert includes personal tutor feedback, certificate and CPD hours)
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03; 4 on-demand video lessons, lifetime access, designed and approved by RHS wildlife plant experts, prices £125 / £175 shown on page
+Covers these Phase 1 skills:
+- Wildlife gardens — pollinators, birds & habitat
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to combine a garden you love with a wildlife-friendly garden, and how to create a plan for your own wildlife-friendly garden
+- Which trees, shrubs, perennials, bulbs, annuals and grasses to choose to attract and nurture birds, animals and insects
+- Adapting garden habitats — from ponds to lawns — for wildlife, including water gardens and garden ponds
+- The importance of pollinators, continuity of nectar and pollen supply, and whether to go native or use garden varieties
+- How to provide food and shelter for wildlife, make habitats and shelters including insect and bird boxes, and naturally discourage unwanted visitors
+What our agent must learn from it: That a wildlife garden is a designed garden, not a wild one — native species, feeders, insect hotels, ponds and log piles placed deliberately, with a continuous nectar supply across the seasons. The agent must know which plants feed pollinators and birds, and how ponds, lawns and meadows each function as habitat.
+
+================================================================
+RESOURCE 10
+================================================================
+Course / Paper / Book Name: Get, Set, Grow! (12-part video series)
+Type: Course
+Platform / Publisher: Royal Horticultural Society (RHS)
+Link: https://www.rhs.org.uk/advice/grow-your-own/get-set-grow
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03 (fetched URL carried junk query parameters appended by the search system; the page title, content and canonical path confirm it is the RHS Get, Set, Grow! page). 12 video episodes covering a full growing season.
+Covers these Phase 1 skills:
+- Kitchen gardens — vegetables, herbs & fruit
+- Herb gardens & scented planting — partial cover only (herbs appear among the crops; the dedicated herb source is Resource 11)
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to prepare, sow, plant and harvest a whole range of fruit and vegetable crops during the growing season
+- Crop rotation and why it is important for the plot, plus successional sowing
+- Sowing seeds outdoors and indoors, thinning out and hardening off seedlings, and planting out tender vegetables
+- Protecting crops from pests and diseases, and preventing problems such as powdery mildew
+- Clearing crops, prepping the plot for winter, and planning for next spring — the full seasonal cycle of a productive plot
+What our agent must learn from it: The month-by-month reality of a kitchen garden — rotation, succession sowing, sun and soil needs, and fitting edibles into an ornamental garden — taught as a complete season from first sowing to winter clear-up. This is the agent's step-by-step source for productive beds.
+
+================================================================
+RESOURCE 11
+================================================================
+Course / Paper / Book Name: Herbs: Growing and Harvesting (RHS Advice guide)
+Type: Course (official RHS advice guide — not a taught course; no dedicated herb-garden course was found, so this is the best official source)
+Platform / Publisher: Royal Horticultural Society (RHS)
+Link: https://www.rhs.org.uk/herbs/growing
+Price: Free
+Level: Beginner ("Difficulty — Easy to moderate" as listed on the page)
+Link check (text fetcher): FOUND — page fetched 2026-12-03; covers all culinary herbs, sowing, planting out, harvesting, and a herb-by-herb guide
+Covers these Phase 1 skills:
+- Herb gardens & scented planting
+What it teaches (5 bullets, from the resource's own page/text only):
+- All commonly used culinary herbs can be grown in traditional herb or vegetable gardens, raised beds, containers or the mixed border — including basil, coriander, dill, caraway, chervil, parsley, borage, chives, fennel, oregano, mint, sage, tarragon and thyme
+- Herbs grow best with full sun and light, well-drained, moisture-retentive, fertile soil with plenty of organic matter
+- How to keep a continuous supply: fortnightly sowings of fast-bolting herbs, several cultivars with different maturing times, and containers near the house for easy picking
+- Starting off: sowing seed under glass from January to early April, direct sowing from March, cuttings in late summer to early autumn, dividing hardy herbs in spring or after flowering
+- Harvesting and use herb by herb — e.g. mint is strongly aromatic and best grown in a container, rosemary needs full sun and shelter in cold areas, thyme prefers well-drained stony poor soils
+What our agent must learn from it: That culinary and scented herbs belong near the kitchen door in sun and free-draining soil, in containers or raised beds where they are easy to pick, and that scent is part of the garden experience — with the practical detail of which herbs need containing (mint), shelter (rosemary) or poor soil (thyme).
+
+================================================================
+RESOURCE 12
+================================================================
+Course / Paper / Book Name: Planning Permission — Outbuildings (official guidance page)
+Type: Course (official government guidance page — not a taught course; this is the authoritative source for the rules)
+Platform / Publisher: Planning Portal (UK)
+Link: https://www.planningportal.co.uk/permission/common-projects/outbuildings/planning-permission/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03; full permitted-development conditions for outbuildings listed on the page
+Covers these Phase 1 skills:
+- Garden buildings — studios, sheds, greenhouses
+What it teaches (5 bullets, from the resource's own page/text only):
+- Outbuilding rules apply to sheds, playhouses, greenhouses and garages as well as other ancillary garden buildings, for a purpose incidental to the enjoyment of the dwellinghouse — but not to separate self-contained living accommodation
+- Outbuildings are permitted development (no planning application) only if all limits are met: not forward of the principal elevation; single storey; maximum eaves height 2.5 metres; maximum overall height 4 metres with a dual-pitched roof or 3 metres otherwise
+- Maximum height of 2.5 metres for any building within 2 metres of a boundary
+- No verandas, balconies or raised platforms (a platform must not exceed 0.3 metres in height); no more than half the land around the "original house" covered by additions or other buildings
+- On designated land, buildings at the side need planning permission; within the curtilage of listed buildings any outbuilding needs permission; the allowances apply to houses, not flats and maisonettes
+What our agent must learn from it: The exact legal limits for garden buildings — height, position, boundary distance and the 50% rule — so the agent never proposes a studio, shed or greenhouse that breaches permitted development, and knows when to tell the homeowner to check with the local planning authority. The agent must also know how a building sits in the planting, which comes from Resources 1 and 3.
+
+================================================================
+RESOURCE 13
+================================================================
+Course / Paper / Book Name: RHS Pruning and Training: Revised New Edition; Over 800 Plants; What, When, and How to Prune, by Christopher Brickell and David Joyce (2017)
+Type: Book
+Platform / Publisher: Dorling Kindersley (DK); page via Waterstones
+Link: https://www.waterstones.com/book/rhs-pruning-and-training/christopher-brickell/david-joyce/9780241282908
+Price: Paid — £19.99 (hardback, 336 pages; Waterstones showed this edition as currently out of stock when checked — other retailers / editions may have stock)
+Level: Level not stated
+Link check (text fetcher): FOUND — Waterstones page fetched 2026-12-03; price £19.99, hardback, 336 pages, published 01/03/2017, ISBN 9780241282908, availability OutOfStock
+Covers these Phase 1 skills:
+- Garden maintenance — pruning, feeding, watering — partial cover only (pruning and training; feeding/watering are covered by Resource 3)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Comprehensive guidance for pruning and training over 800 plants — trees, shrubs, roses, fruit bushes, ornamental trees and climbing plants
+- Clear artworks and step-by-step photographs showing precisely where, how, and when to make pruning cuts
+- A practical A-Z approach organised by plant type, with detailed information on general pruning principles, growth habits and the particular needs of each plant
+- Specialised techniques for each plant type, such as renovation pruning, pollarding, fruit bush training, topiary, and pinch pruning
+- How different trees change through the seasons and the best way and time to cut them, so plants stay healthy, flower well and remain disease-free
+What our agent must learn from it: Pruning is species-specific and time-specific — when to cut, when not to cut, and exactly where the cut goes — for over 800 plants. The agent must never give generic pruning advice; it must know the plant, the season and the technique (renovation, pollarding, topiary, pinch pruning) before advising.
+
+================================================================
+RESOURCE 14
+================================================================
+Course / Paper / Book Name: Teaming with Microbes: The Organic Gardener's Guide to the Soil Food Web, Revised Edition, by Jeff Lowenfels and Wayne Lewis (2010)
+Type: Book
+Platform / Publisher: Timber Press; page via Hachette UK (official publisher page)
+Link: https://www.hachette.co.uk/titles/jeff-lowenfels/teaming-with-microbes/9781604691139/
+Price: Paid — £22 (hardcover, ISBN 9781604691139)
+Level: Level not stated
+Link check (text fetcher): FOUND — Hachette page fetched 2026-12-03; on sale 24 February 2010, hardcover, price £22, in stock. Note: a pirated full-text PDF of this book circulates online; it was NOT used — this is the official publisher page only.
+Covers these Phase 1 skills:
+- Soil health & composting
+What it teaches (5 bullets, from the resource's own page/text only):
+- Healthy soil is teeming with life — not just earthworms and insects, but a staggering multitude of bacteria, fungi, and other microorganisms
+- Chemical fertilisers injure the microbial life that sustains plants, making gardeners increasingly dependent on toxic substances
+- How to garden in a way that strengthens, rather than destroys, the soil food web
+- The book's contents (from the publisher's edition data) cover the soil food web science, compost, mulch, compost teas and mycorrhizal fungi as tools for restoring and maintaining soil
+- The guide is written for everyone from devoted organic gardeners to weekend gardeners who want healthy, vigorous plants without resorting to chemicals
+What our agent must learn from it: That soil is a living system — bacteria, fungi, archaea and mycorrhizae — and that compost, mulch and organic matter feed the soil food web rather than feeding the plant directly. Soil type, improvement, mulch and compost are the foundation of all planting, so the agent must treat soil health as the first step, not an afterthought.
+
+================================================================
+RESOURCE 15
+================================================================
+Course / Paper / Book Name: Front Garden Design Ideas and Layouts (RHS Advice guide)
+Type: Course (official RHS advice guide — not a taught course; no dedicated front-garden course was found, so this is the best official source)
+Platform / Publisher: Royal Horticultural Society (RHS)
+Link: https://www.rhs.org.uk/garden-design/front-garden-designing
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03; three worked examples (including a terraced house), permeable surfaces, planting under cars, climbers and screening
+Covers these Phase 1 skills:
+- Front gardens
+What it teaches (5 bullets, from the resource's own page/text only):
+- A front garden should balance hard landscaping and plants: it prevents flooding by soaking up summer storm rains, provides homes for up to 260 species of wildlife, absorbs pollutants, and keeps the house cool in summer and insulated in winter
+- How to reduce paving and increase planting: use permeable materials so rain soaks into the ground, and keep hard surfaces to a minimum (e.g. two paved tracks for car wheels, the rest gravel over permeable membrane)
+- How to plan the space: how many cars really need parking, whether walls and fences could carry climbers, and whether dead spaces such as corners could hold plants
+- Plants that tolerate being parked over (creeping jenny, bugle, thymes) if the car moves regularly, with planting pockets left in paving or gravel so they have soil to grow in
+- Containers, climbers and narrow trees (e.g. Pyrus calleryana 'Chanticleer') for front gardens with little or no soil, and keeping the entrance visible and welcoming
+What our agent must learn from it: The front garden is the arrival — path, planting, bins and parking balanced with beauty — and it must be designed as a whole: permeable surfaces, planting pockets, a clear route to the door, and structure planting that gives curb appeal in every season. The agent must also know that paving over a front garden can require planning permission for a non-permeable driveway.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 16 Phase 1 skills have at least one resource. Two skills have only partial cover and no dedicated course/book was found for them specifically:
+- Garden rooms (as zones): covered only in part — ACS Landscaping III Lesson 1 includes "Components of a Garden Room", and the Coursera Garden Planning and Management course covers functional garden layout. No dedicated course on garden-room zoning was found.
+- Garden sculpture & focal points: covered only in part — ACS Landscaping III covers garden ornaments and statuary (Lesson 9 "Garden Ornaments", Lesson 1 colour use of statuary). No dedicated course or book on focal-point placement / sculpture selection was found.
+Other honest gaps within otherwise-covered skills:
+- Herb gardens: no dedicated herb-garden course was found; the best official source is the free RHS advice guide (Resource 11).
+- Front gardens: no dedicated front-garden course was found; the best official source is the free RHS advice guide (Resource 15).
+- Garden buildings: no taught course was found; the authoritative source is the free Planning Portal guidance page (Resource 12) for the rules, plus Resources 1 and 3 for siting in the planting.
+
+================================================================
+COVERAGE — ALL 16 PHASE 1 SKILLS:
+================================================================
+1. Garden styles — formal, informal, modern, cottage, Mediterranean, Japanese — COVERED (Resources 1, 2)
+2. Small gardens & courtyards — COVERED (Resources 4, 1)
+3. Front gardens — COVERED (Resource 15)
+4. Planting palettes — colour, texture & form — COVERED (Resources 5, 6, 7)
+5. Plant combinations & communities — COVERED (Resources 7, 2)
+6. Seasonal interest across the year — COVERED (Resources 6, 5, 7, 8)
+7. Multi-season plants — COVERED (Resources 7, 8)
+8. Kitchen gardens — vegetables, herbs & fruit — COVERED (Resources 10, 3, 2)
+9. Herb gardens & scented planting — COVERED (Resources 11, 10)
+10. Wildlife gardens — pollinators, birds & habitat — COVERED (Resources 9, 1)
+11. Drought-tolerant & climate-resilient planting — COVERED (Resources 8, 1)
+12. Garden rooms (as zones) — COVERED, PARTIAL (Resources 1, 3 — no dedicated course found)
+13. Garden buildings — studios, sheds, greenhouses — COVERED (Resource 12; siting in planting via Resources 1, 3)
+14. Garden sculpture & focal points — COVERED, PARTIAL (Resource 1 — no dedicated course/book found)
+15. Garden maintenance — pruning, feeding, watering — COVERED (Resources 13, 3)
+16. Soil health & composting — COVERED (Resources 14, 3)
+
+Skills covered: 16 / 16 (14 fully, 2 partial — garden rooms as zones, garden sculpture & focal points)
+Skills with NO resource found: 0
+
+================================================================
+ALL LINKS (one per line):
+================================================================
+https://www.acsedu.co.uk/courses/landscaping/landscaping-iii-bht235-themed-gardens-502.aspx
+https://www.RHS.Org.UK/education-learning/pdf/qualifications/level-3/level-3-cert-in-the-principles-of-plant-growth.pdf
+https://www.coursera.org/learn/garden-planning-and-management
+https://ece.emory.edu/areas-of-study/art-home-garden/gardening-small-spaces.php
+https://www.rhs.org.uk/gardens/harlow-carr/viewevent?EFID=5094&ESRC=CMS
+https://www.rhs.org.uk/shows-events/viewevent?efid=4410
+https://www.google.com.br/books/edition/Planting/YTEggsf79d8C?sa=X&ved=2ahUKEwj1usWj-4CXAxVvKFkFHcuFBV8QiqUDegQIERAI
+https://www.waterstones.com/book/the-dry-garden/beth-chatto/9781474610964
+https://www.learningwithexperts.com/collections/gardening/products/gardening-for-wildlife
+https://www.rhs.org.uk/advice/grow-your-own/get-set-grow
+https://www.rhs.org.uk/herbs/growing
+https://www.planningportal.co.uk/permission/common-projects/outbuildings/planning-permission/
+https://www.waterstones.com/book/rhs-pruning-and-training/christopher-brickell/david-joyce/9780241282908
+https://www.hachette.co.uk/titles/jeff-lowenfels/teaming-with-microbes/9781604691139/
+https://www.rhs.org.uk/garden-design/front-garden-designing
+
+================================================================
+TALLY:
+================================================================
+Resources found: 15
+Unique links: 15
+Link check (text fetcher): FOUND 15 / NOT FOUND 0 / UNCONFIRMED 0
+Skills covered: 16 / 16 (14 fully, 2 partial)
+Skills with no resource found: 0

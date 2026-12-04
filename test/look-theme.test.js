@@ -9,7 +9,7 @@ import { readDoc, themeVariables, readStyles } from '../test-helpers/fake-page.j
 import { withLook, walk, savedSettings, THEME_KEY } from '../test-helpers/look-page.js';
 
 const plain = (text) => text.replace(/\/\*[\s\S]*?\*\//g, '');
-const theme = plain(readDoc('theme.css'));
+const theme = plain(readDoc('tokens.css'));
 const styles = plain(readDoc('styles.css'));
 const html = readDoc('old-flow.html');
 
@@ -88,7 +88,7 @@ test('L1: dark is the default, the light theme defines every colour the dark the
   assert.ok(lum(dark['--text']) > 0.7);
   assert.ok(lum(light['--bg']) > 0.8);
   // The first colour block of the theme is the dark one and applies with no attribute at all (so a page with no script is dark too).
-  assert.match(theme, /:root,\s*:root\[data-theme="dark"\] \{[\s\S]*?--bg: #08090b;/);
+  assert.match(theme, /:root,\s*:root\[data-theme="dark"\] \{[\s\S]*?--bg: #0f0d0b;/);
   assert.match(theme, /:root\[data-theme="light"\] \{/);
   assert.match(html, /<html lang="en" data-theme="dark">/);
   assert.match(html, /<meta name="color-scheme" content="dark light">/);
@@ -179,7 +179,7 @@ function listFiles(dir, out = []) {
 }
 
 test('L1: every page file carries the cache tag build-look-1: the links, the scripts, every import of a page script, and the status lines', async () => {
-  assert.match(html, /theme\.css\?v=fix-look-2/);
+  assert.match(html, /tokens\.css\?v=fix-look-2/);
   assert.match(html, /styles\.css\?v=fix-look-2/);
   assert.match(html, /viewer\.js\?v=fix-look-2/);
   assert.match(html, /intake\/screens\.js\?v=fix-look-2/);

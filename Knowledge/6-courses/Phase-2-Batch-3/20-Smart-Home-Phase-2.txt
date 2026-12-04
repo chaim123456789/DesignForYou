@@ -1,0 +1,494 @@
+DESIGN FOR YOU — PROMPT 6, PHASE 2, BATCH 3
+CATEGORY: 20 Smart Home — 20 skills
+SOURCE MAP: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+("## 20. Smart Home", lines 618-637)
+SKILL COUNT CHECK: exactly 20 skills found in the map — matches the brief. No discrepancy.
+FILE 05 IS DEAD — not used as a source list. No Meta AI used.
+RESEARCH DATE: 2026-12-03
+LINK-CHECK NOTE: Every link below was submitted to the text fetcher (browser.open). ALL fetches failed with an upstream 429 rate-limit error ("You have exceeded the maximum number of requests allowed within a given time frame"), including after a 90-second wait and retry. No link is therefore marked FOUND or NOT FOUND. All are marked UNCONFIRMED — blocked to fetcher, NOT dead. No link was replaced with a guessed link; every URL below is copied verbatim from a search-result full-URL listing. Teaching points below come ONLY from the search-result excerpts of each resource's own page (the search engine's crawl of that page); where the excerpt supported fewer than 5 points, the remaining bullets say so explicitly rather than inventing content. A live-browser re-check of these links is still needed before use in the app.
+
+================================================================
+THE 20 PHASE 1 SKILLS (exact titles from the map)
+================================================================
+1. Smart home acceptance — do you want it, and what for
+   (Subcategory: Smart home / technology acceptance)
+2. Usefulness vs complexity — what tech actually helps daily life
+   (Subcategory: Smart home / technology acceptance)
+3. Smart lighting — scenes, dimming, DALI
+   (Subcategory: Smart lighting / locks / automation)
+4. Smart locks, access and security
+   (Subcategory: Smart lighting / locks / automation)
+5. Shading and HVAC automation — blinds, heating, ventilation
+   (Subcategory: Smart lighting / locks / automation)
+6. Storage and organisation systems — see also Lifestyle
+   (Subcategory: Storage / organisation systems)
+7. Outdoor space — balcony, garden, terrace — see also Psychology
+   (Subcategory: Balcony / garden / outdoor space)
+8. Indoor–outdoor transition and prospect–refuge — see also Psychology
+   (Subcategory: Indoor–outdoor transition / prospect–refuge)
+9. Privacy, security and scepticism about smart tech
+   (Subcategory: Privacy / security / smart-home concerns)
+10. Smart-home concerns by age and household
+    (Subcategory: Privacy / security / smart-home concerns)
+11. Wired protocols — KNX and DALI
+    (Subcategory: Protocols)
+12. Wireless protocols — Zigbee, Z-Wave, Thread, Bluetooth, Wi-Fi
+    (Subcategory: Protocols)
+13. Matter — cross-platform interoperability
+    (Subcategory: Protocols)
+14. Early planning — cabling, network and control points
+    (Subcategory: Integration / design)
+15. Scenes and automation logic — schedules, sensors, presence
+    (Subcategory: Integration / design)
+16. Energy management — monitoring, solar, battery, EV charging
+    (Subcategory: Integration / design)
+17. Assistive tech for ageing in place — see also Ergonomics
+    (Subcategory: Ageing-in-place tech)
+18. Voice, app and switch control — accessibility of controls
+    (Subcategory: Ageing-in-place tech)
+19. Data privacy — cloud vs local control
+    (Subcategory: Privacy / security / data)
+20. Cybersecurity, updates and system longevity
+    (Subcategory: Privacy / security / data)
+
+================================================================
+RESOURCES
+================================================================
+
+----------------------------------------------------------------
+RESOURCE 1
+----------------------------------------------------------------
+Course / Paper / Book Name: ETS eCampus — Free online training (KNX)
+Type: Course
+Platform / Publisher: KNX Association (knx.org)
+Link: https://www.knx.org/professionals/free-online-training
+Price: Free
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Wired protocols — KNX and DALI
+- Early planning — cabling, network and control points
+- Scenes and automation logic — schedules, sensors, presence
+What it teaches (5 bullets, from the resource's own page/text only):
+- KNX fundamentals and the ETS workflow through short lessons and interactive exercises.
+- How to apply what is learned directly in ETS using guided steps and sample projects.
+- The basics of KNX, completable in a few hours, at the learner's own pace with progress saved.
+- Prepares learners for the KNX Basic Course at an accredited training centre.
+- Gives access to a temporary ETS6 Lite licence to practise the basics, and a completion certificate (not a KNX Partner certificate).
+What our agent must learn from it: KNX is the wired open standard for whole-home control and ETS is its programming tool; the agent must know that KNX basics (topology, addressing, ETS workflow) are learnable free online, and that early planning and scene logic in KNX start in ETS at concept stage, not as an afterthought.
+
+----------------------------------------------------------------
+RESOURCE 2
+----------------------------------------------------------------
+Course / Paper / Book Name: KNX Advanced Course (Theben Academy)
+Type: Course
+Platform / Publisher: Theben Academy (Theben Automation Ltd, UK) — official KNX Training Centre
+Link: https://theben.co.uk/knx-advanced-certification-course/
+Price: Paid — £700 (as listed on the course page)
+Level: Advanced (prerequisite: KNX Basic Course)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Smart lighting — scenes, dimming, DALI
+- Shading and HVAC automation — blinds, heating, ventilation
+- Wired protocols — KNX and DALI
+What it teaches (5 bullets, from the resource's own page/text only):
+- Topology reviewed in depth, including working with multiple lines using TP and RF.
+- Integration of weather stations and wind safety for outdoor awnings, with theory and practical exercises.
+- Logic integrated into KNX, starting with the simplest actuator solutions.
+- DALI and lighting scenes: DALI as the most important lighting bus system and go-to dimming technology since LED lighting, integrated with KNX via gateways, with countless lighting moods created through switching actuators, dimming actuators and DALI gateways.
+- All topics covered both theoretically and through intensive hands-on practice; successful participants receive a recognised KNX Advanced certificate.
+What our agent must learn from it: DALI is the lighting-control bus (IEC 62386) that pairs with KNX for addressable dimming and scenes, and HVAC/shading integration is an advanced KNX skill; the agent must know scenes are built from actuators and gateways, and that wind safety and logic are part of a professionally specified system.
+
+----------------------------------------------------------------
+RESOURCE 3
+----------------------------------------------------------------
+Course / Paper / Book Name: Specifying with DALI — A Lighting Designer's Guide (DiiA(SE)001a)
+Type: Book / Guide (official PDF guide)
+Platform / Publisher: DALI Alliance (Digital Illumination Interface Alliance, DiiA)
+Link: https://www.dali-alliance.org/data/downloadables/4/3/6/diiase001a-specifying-with-dali-a-lighting-designers-guide.pdf
+Price: Free
+Level: Advanced (professional lighting designers / specifiers)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Smart lighting — scenes, dimming, DALI
+- Wired protocols — KNX and DALI
+What it teaches (5 bullets, from the resource's own page/text only):
+- Components in a DALI system and wiring in a DALI system.
+- The DALI protocol: DALI version-1, DALI-2, mixed systems, DALI-2 colour control, DALI-2 data, self-contained emergency, input devices and application controllers.
+- The DALI product database and how to use it.
+- Designing a DALI-2 lighting control system, including DALI-2-specific and general lighting design considerations.
+- How to specify DALI lighting control systems, from getting started through specifying DALI control gear.
+What our agent must learn from it: DALI is the standardised wired lighting-control language under IEC 62386, with DALI-2 adding control devices (sensors, application controllers) and multi-vendor interoperability; the agent must know how DALI is specified — components, wiring, colour control and the certified product database — so lighting scenes and dimming are specified correctly, not guessed.
+
+----------------------------------------------------------------
+RESOURCE 4
+----------------------------------------------------------------
+Course / Paper / Book Name: CEDIA Online Learning — Smart Home Online Learning (incl. Cybersecurity for Integrators; Design Documentation)
+Type: Course (online learning portal, self-paced)
+Platform / Publisher: CEDIA — the Association for Smart Home Professionals
+Link: https://cedia.org/smart-home-professionals/education/online-learning/
+Price: Price not listed on page (courses added to a basket; membership upgrade mentioned for unlimited access)
+Level: Level not stated (courses for every learning need and career stage, beginner to advanced)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Cybersecurity, updates and system longevity
+- Early planning — cabling, network and control points
+- Data privacy — cloud vs local control (via networking modules: 'Cloud' operations vs. direct remote access — see Resource 5)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Cybersecurity for Integrators: an introduction to cybersecurity, the threats to clients' and business systems' security, key areas to improve current security, and a basic knowledge of the NIST Cybersecurity Framework (modules: Introduction to Cybersecurity for Integrators; Cybersecurity Basics for Integrators; The NIST Cybersecurity Framework).
+- Design Documentation: accurate and complete design documentation for communication between stakeholders, precise billing and job costing, and as a guide to installation; covers architectural drawings, system design and engineering documents.
+- Cable Construction & Wiring: a comprehensive understanding of the physical infrastructure critical for electronic systems in residential and commercial settings.
+- Programming Specialist Pathway: essential knowledge and skills to excel in systems programming, regardless of specific hardware or software platforms.
+- World-recognised ANSI-accredited certifications plus hundreds of lessons to build skill in smart home systems and the integrations between them.
+What our agent must learn from it: Professional smart-home work is documented, cabled and secured to a standard: the agent must know that design documentation, structured cabling and NIST-based cybersecurity are part of specifying a system, and that security and longevity are designed in, not added after installation.
+
+----------------------------------------------------------------
+RESOURCE 5
+----------------------------------------------------------------
+Course / Paper / Book Name: CEDIA UK In-Person Training — Smart Home Lighting Design & Control; Smart Home Networking; Smart Home Project Design & Integration
+Type: Course (in-person training programme)
+Platform / Publisher: CEDIA (UK)
+Link: https://cedia.org/smart-home-professionals/education/in-person-training/uk-home-automation-training/
+Price: Price not listed on page
+Level: Level not stated (pathways from essential skills to advanced design)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Smart lighting — scenes, dimming, DALI
+- Early planning — cabling, network and control points
+- Scenes and automation logic — schedules, sensors, presence
+- Wireless protocols — Zigbee, Z-Wave, Thread, Bluetooth, Wi-Fi (via networking pathway: wireless networking hardware and operations)
+- Data privacy — cloud vs local control (via networking pathway: 'Cloud' operations vs. direct remote access)
+- Cybersecurity, updates and system longevity (via networking pathway: network security and performance)
+- Shading and HVAC automation — blinds, heating, ventilation (via Sub Systems Integration: motorisation elements)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Smart Home Lighting Design & Control (three-day course): a complete understanding of how to design lighting for the integrated home.
+- Smart Home Networking pathway: standards and the OSI model, network hardware, network configuration, wireless networking hardware and operations, network design, planning and troubleshooting, and network security and performance.
+- Key networking skills: the 7-layer OSI model, recognising/selecting/configuring basic network hardware, wireless network configuration and testing, 'Cloud' operations vs. direct remote access, remote access techniques including Dynamic DNS and VPN, and reasons and methods for network segmentation.
+- Smart Home Project Design & Integration: the role of a project manager on a custom-installation project and the key elements to deliver on time, on budget and within scope; sub-systems integration covering design fundamentals by sub-system, communications protocols, third-party integration, smart home and IoT devices, motorisation elements and system commissioning.
+- Designing Ethernet and Wireless Networks: modern network topology including traffic flow, infrastructure planning, connectivity options and planned redundancy, plus security considerations.
+What our agent must learn from it: A smart home is a designed network, not a pile of gadgets: the agent must know that lighting design, wired/wireless network topology, segmentation, remote-access choices (cloud vs direct/VPN) and sub-system integration with motorisation are all planned at design stage, and that security and redundancy are part of that plan.
+
+----------------------------------------------------------------
+RESOURCE 6
+----------------------------------------------------------------
+Course / Paper / Book Name: Smart Home Integration & Automation Diploma
+Type: Course (online diploma, 12 modules)
+Platform / Publisher: Open Learning College
+Link: https://www.openlearningcollege.ac/courses/smart-home-integration-automation-diploma
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Wireless protocols — Zigbee, Z-Wave, Thread, Bluetooth, Wi-Fi
+- Smart lighting — scenes, dimming, DALI
+- Shading and HVAC automation — blinds, heating, ventilation
+- Smart locks, access and security
+- Energy management — monitoring, solar, battery, EV charging
+- Early planning — cabling, network and control points
+- Scenes and automation logic — schedules, sensors, presence
+What it teaches (5 bullets, from the resource's own page/text only):
+- Foundations of smart home technology: core concepts and terminology, evolution, benefits, components, communication protocols and architectural models of contemporary smart home environments.
+- Network infrastructure: home networking principles, IP addressing, Wi-Fi optimisation, and the role of routers and switches in creating a reliable backbone for connected devices.
+- Smart lighting and power management: lighting technologies, energy monitoring and automated power solutions; designing and implementing systems that enhance comfort, security and energy efficiency through intelligent control of electrical loads.
+- Environmental control and HVAC integration: smart thermostats, zone control, air quality monitoring and humidity management, for energy-efficient and comfortable indoor environments through sensor-driven control.
+- Smart security and access control systems, plus evaluating automation protocols like Zigbee, Z-Wave and Wi-Fi, and implementing advanced lighting and climate control schedules to optimise energy efficiency and user comfort.
+What our agent must learn from it: This is the broadest single grounding course for the agent's smart-home knowledge: protocols compared side by side, lighting and climate scheduled for comfort and efficiency, and security/access treated as a designed system on a reliable network backbone — the agent must learn to compare protocols and schedule systems rather than treat each device in isolation.
+
+----------------------------------------------------------------
+RESOURCE 7
+----------------------------------------------------------------
+Course / Paper / Book Name: G4 — Smart Home Tutorials
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/g4-smart-home-tutorials/
+Price: Price not listed on page (Udemy pricing varies)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Early planning — cabling, network and control points
+- Scenes and automation logic — schedules, sensors, presence
+- Smart lighting — scenes, dimming, DALI
+- Shading and HVAC automation — blinds, heating, ventilation
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to design a smart home system starting from getting client requirements, through device selection, to making a wiring plan and starting installation.
+- Programming different devices in the system.
+- Configuring a mobile app to control the system.
+- The basics of automation and control systems, including the three main units, input-to-output processing, and how relays, sensors and switches enable smart home control.
+- Controlling lighting, air conditioning, curtains, sound system, TV and different appliances, and maintaining security, energy management and luxury — described as the core of the course.
+What our agent must learn from it: Smart-home design starts from client requirements and ends in a wiring plan: the agent must learn the sequence — requirements, device selection, wiring plan, programming, app configuration — and that lighting, climate, shading (curtains) and security are one integrated design, not separate purchases.
+
+----------------------------------------------------------------
+RESOURCE 8
+----------------------------------------------------------------
+Course / Paper / Book Name: Learn Step-by-Step How to Build a Smart Home System (Home Automation 2.0)
+Type: Course (video programme, 40 video modules over 8 weeks)
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/learn-step-by-step-how-to-build-a-home-automation-20-system/?couponCode=half-off-for-blog&tc=blog.firewallbypass
+Price: Price not listed on page (Udemy pricing varies)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Early planning — cabling, network and control points
+- Wireless protocols — Zigbee, Z-Wave, Thread, Bluetooth, Wi-Fi (Z-Wave)
+- Smart locks, access and security
+- Smart lighting — scenes, dimming, DALI
+- Energy management — monitoring, solar, battery, EV charging
+What it teaches (5 bullets, from the resource's own page/text only):
+- The benefits of structured wiring systems and how to design a wiring plan for a home or extension.
+- The benefits of wireless home control systems; explaining Z-Wave, describing Z-Wave network architecture, and planning the install of a Z-Wave network.
+- Planning and installing a home automation alarm and fire detection system, outdoor and IP cameras, and a home automation access control system.
+- The benefits of a lighting control system, and planning and installing both a wired and a wireless lighting control system, choosing between wired or wireless to suit requirements.
+- Using the system to monitor energy use every month, installing energy-saving devices, installing smart thermostats and interfacing them with the controller, and monitoring electricity usage in real time.
+What our agent must learn from it: Wired vs wireless is a real design choice with trade-offs, and structured wiring must be planned before walls close; the agent must know how Z-Wave networks are planned, how alarm/access/lighting systems are installed as one system, and that energy monitoring and smart thermostats are part of the same controller.
+
+----------------------------------------------------------------
+RESOURCE 9
+----------------------------------------------------------------
+Course / Paper / Book Name: Learn the A-Z of Access Control System (Access Control System Installation Training: Mastering Magnetic Locks, Smart Locks, and More)
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/how-to-install-access-control/?couponCode=EMANCIPATION
+Price: Price not listed on page (Udemy pricing varies)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Smart locks, access and security
+What it teaches (5 bullets, from the resource's own page/text only):
+- The fundamentals of access control system installation, configuration and operation, covering magnetic locks, turnstiles, smart locks, motorized gates and biometric access control systems (fingerprint and card readers).
+- Hands-on experience with popular access control brands including Tuya, Hikvision, Dahua and ZKTeco.
+- Installing and configuring standalone and central control access control systems, and understanding the difference between normally open and normally closed circuits.
+- Configuring access control systems using computers and software, and troubleshooting common issues with access control systems.
+- Designing and implementing secure access control systems for various applications.
+What our agent must learn from it: Smart locks are only one part of access control: the agent must know locks need reliable power, fallback access and clear user control (the Phase 1 point), and that magnetic locks, biometrics, wiring logic (normally open vs closed) and troubleshooting are part of specifying entry and security properly.
+
+----------------------------------------------------------------
+RESOURCE 10
+----------------------------------------------------------------
+Course / Paper / Book Name: Safely and Actively Aging in Place: Older Adults' Attitudes and Intentions Toward Smart Home Technologies — Tural, Lu & Cole, 2021
+Type: Paper
+Platform / Publisher: Gerontology & Geriatric Medicine (SAGE); free full text via Virginia Tech repository (VTechWorks)
+Link: https://vtechworks.lib.vt.edu/items/5ffec878-e686-4504-81d0-0fc844ab44bf/full
+Price: Free
+Level: Advanced (academic paper)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Smart home acceptance — do you want it, and what for
+- Usefulness vs complexity — what tech actually helps daily life
+- Privacy, security and scepticism about smart tech
+- Smart-home concerns by age and household
+- Smart lighting — scenes, dimming, DALI (smart lighting was one of the four technologies studied)
+- Smart locks, access and security (smart door locks were one of the four technologies studied)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Older adults' intentions to use and attitudes toward four representative technologies: smart lighting, smart door locks, smart fire prevention devices, and smart home systems/home automation (sequential mixed-methods study: surveys n = 129, focus group n = 15, adults aged 50+).
+- Perceived usefulness consistently predicts older adults' attitudes and willingness to use smart home products.
+- Smart fire prevention devices were viewed most favourably due to their potential safety benefits, while perceived affordability significantly influenced intentions to use them.
+- Focus-group themes: technology scepticism (e.g. "What if the battery goes down?" for a smart door lock), privacy concerns, and financial concerns / return on investment.
+- Privacy concerns relate to informational privacy — the right to control access to personal data — with participants citing privacy breaches by major companies and one retired engineer saying "Until they get industry standards for security systems, I will run the other way."
+What our agent must learn from it: This is the core evidence paper for this category: acceptance varies by usefulness, privacy, cost and scepticism, exactly as the Phase 1 map states; the agent must ask about usefulness and concerns before specifying any system, must explain fallback (e.g. a lock battery dying), and must treat affordability and privacy as decision factors, not afterthoughts.
+
+----------------------------------------------------------------
+RESOURCE 11
+----------------------------------------------------------------
+Course / Paper / Book Name: Motivations, barriers and risks of smart home adoption: From systematic literature review to conceptual framework — Li, Yigitcanlar, Erol & Liu, 2021
+Type: Paper
+Platform / Publisher: Energy Research & Social Science (Elsevier); record via Griffith University Research Repository
+Link: https://research-repository.griffith.edu.au/items/c90a9be7-fffc-4ef4-adc3-58059c09c076
+Price: Free (repository record / abstract; journal full text may be paywalled — not verified)
+Level: Advanced (academic paper)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Smart home acceptance — do you want it, and what for
+- Usefulness vs complexity — what tech actually helps daily life
+- Privacy, security and scepticism about smart tech
+What it teaches (5 bullets, from the resource's own page/text only):
+- Prominent smart home technology services are associated with healthcare, energy efficiency and home security.
+- Primary motivations to adopt include efficient energy management, better home-based healthcare services, potential financial savings and benefits, and enhanced quality of life.
+- Main barriers to adoption include distrust and resistance, limited perception of smart home, concerns of financial issues, privacy and security concerns, technology anxiety and negative social influences.
+- Main risks include privacy and security threats, energy rebounds and wasteful consumption, difficulty in the domestication of technology, and destructiveness in domestic life.
+- The paper reviews the literature and builds a conceptual framework of smart home adoption from a consumer perspective.
+What our agent must learn from it: Adoption is driven by energy, health, security and quality of life, and blocked by distrust, cost, privacy/security fears and technology anxiety; the agent must frame every smart-home suggestion in terms of a real daily benefit and must anticipate resistance and the risk of wasteful consumption or domestic disruption.
+
+----------------------------------------------------------------
+RESOURCE 12
+----------------------------------------------------------------
+Course / Paper / Book Name: Matter Fundamentals
+Type: Course (free, hands-on, 6–8 hours)
+Platform / Publisher: Nordic Developer Academy (Nordic Semiconductor)
+Link: https://academy.nordicsemi.com/courses/matter-fundamentals/lessons/lesson-1-matter-introduction/
+Price: Free
+Level: Level not stated (aimed at engineers/developers; hands-on with Nordic hardware and nRF Connect SDK)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Matter — cross-platform interoperability
+- Wireless protocols — Zigbee, Z-Wave, Thread, Bluetooth, Wi-Fi (Thread, Wi-Fi, Bluetooth LE transports)
+What it teaches (5 bullets, from the resource's own page/text only):
+- What Matter is and its role in smart device ecosystems: an industry-unifying smart home connectivity standard developed by the Connectivity Standards Alliance (CSA).
+- The Matter architecture and how its components interact: nodes, endpoints, clusters, attributes, commands, device types, the data model and the interaction model, plus commissioning and network topology.
+- The four transport technologies Matter supports: Thread, Wi-Fi, Bluetooth LE (used during commissioning) and Ethernet; most Matter samples can be built for either Thread or Wi-Fi, with Bluetooth LE for commissioning.
+- The Matter device lifecycle, device onboarding, typical smart home topologies, and the secure process of adding a device to a Matter fabric (commissioning), including multiple fabrics and administrators.
+- Hands-on practice: flashing a Matter sample application to a Nordic device, commissioning it using a Matter-compatible controller, and interacting with basic device capabilities such as toggling lights or reading sensor values.
+What our agent must learn from it: Matter is the cross-vendor application layer over Thread, Wi-Fi and Ethernet — not a radio itself — that lets devices from different makers work together; the agent must know Matter runs on IP, uses Bluetooth LE only for setup, needs a border router for Thread, and that commissioning/security (fabrics, attestation) is part of specifying an interoperable home.
+
+----------------------------------------------------------------
+RESOURCE 13
+----------------------------------------------------------------
+Course / Paper / Book Name: Home Assistant Documentation (official docs)
+Type: Course / Documentation (official, free, open-source platform)
+Platform / Publisher: Home Assistant (Open Home Foundation)
+Link: https://www.home-assistant.io/docs
+Price: Free
+Level: Beginner (most of it can be done through the user interface without writing any code)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Data privacy — cloud vs local control
+- Cybersecurity, updates and system longevity
+- Scenes and automation logic — schedules, sensors, presence
+- Voice, app and switch control — accessibility of controls
+- Wireless protocols — Zigbee, Z-Wave, Thread, Bluetooth, Wi-Fi
+What it teaches (5 bullets, from the resource's own page/text only):
+- Home Assistant is the open smart home platform that runs on the user's own hardware and works with thousands of devices and brands, covering everything from first install to a well-rounded smart home setup.
+- Automations: automatically responding to things that happen in and around the home, running for the whole household so day-to-day comfort happens in the background.
+- Voice control through Home Assistant Voice Preview Edition, Apple Home, Google Home or Amazon Alexa, so anyone can control devices by speaking with no app needed; plus the Companion app for Android and iOS and per-user accounts with dashboards.
+- Local operation: Home Assistant runs on the user's own hardware in the home, keeps working when the internet is down, and devices using local protocols (Zigbee, Z-Wave, Matter, Thread, ESPHome) need no internet connection at all.
+- Security and maintenance: remote access and security, securing Home Assistant, authentication including multi-factor authentication, backups, and a new version released on the first Wednesday of every month with smaller fix releases between.
+What our agent must learn from it: Cloud vs local is the central privacy and reliability choice: local control keeps data at home and keeps automations working without internet, while cloud systems send data off-site; the agent must know scenes/automations, voice/app/switch control and monthly updates with backups are how a system stays usable and supported over time.
+
+----------------------------------------------------------------
+RESOURCE 14
+----------------------------------------------------------------
+Course / Paper / Book Name: Developing Independent Living Support for Older Adults Using Internet of Things and AI-Based Systems: Co-Design Study — Timon et al., 2024
+Type: Paper
+Platform / Publisher: JMIR Aging; free full text via PubMed Central (PMC11527418)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC11527418/
+Price: Free (open access, CC BY 4.0)
+Level: Advanced (academic paper)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Assistive tech for ageing in place — see also Ergonomics
+- Voice, app and switch control — accessibility of controls
+- Smart-home concerns by age and household
+What it teaches (5 bullets, from the resource's own page/text only):
+- Stakeholders' perceptions of independent living and technology solutions, and how technology could assist older adults to live independently, tested with a prototype IoT solution (the NEX system).
+- Co-design with 380 stakeholders (older adults, family caregivers, health care professionals, home care support staff) plus a predesign phase revealing themes of loneliness and technology, ageing and technology, and adopting and using technology.
+- Key areas where technology could assist independent living: home security, falls and loneliness, remote monitoring by family members, and communication.
+- Prototype testing: acceptability varied across technology types; ambient sensors and voice-activated assistants were described as the most acceptable technology by participants.
+- Ambient sensors have potential for automatic detection of activities of daily living, and smart home devices and AI-powered digital assistants can mitigate risks by detecting hazards like fires and intruders, alleviating loneliness, and managing chronic conditions.
+What our agent must learn from it: For ageing in place, the most acceptable tech is ambient sensors and voice-activated assistants, and the priorities are security, falls, loneliness and remote monitoring by family; the agent must co-design with the older person and family, not impose tech, and must know voice control and passive sensing are the least intrusive ways to keep someone safe at home longer.
+
+----------------------------------------------------------------
+RESOURCE 15
+----------------------------------------------------------------
+Course / Paper / Book Name: Harnessing Voice-Assisted Technology and In-Home Sensors to Manage Older Adult Health: A User Preference Study — Park et al., 2019
+Type: Paper
+Platform / Publisher: Innovation in Aging (Oxford University Press); free full text via PubMed Central (PMC6844827)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6844827/
+Price: Free (open access, CC BY 4.0)
+Level: Advanced (academic paper)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Assistive tech for ageing in place — see also Ergonomics
+- Voice, app and switch control — accessibility of controls
+What it teaches (5 bullets, from the resource's own page/text only):
+- Voice-assisted technologies (Amazon Echo Show, Google Home) harnessed to help older adults manage their health, combined with in-home sensor systems to support ageing in place.
+- User preferences explored through 17 dyad interviews with older adults (mean age 75) and a designated family member/friend, on using voice-assisted tech to retrieve in-home sensor-generated health information such as fall risk and early indicators of health changes.
+- Overall acceptance of the technology was high, and participants believed using voice-assisted technologies to retrieve sensor-generated health information would be beneficial in managing their health or providing care to a family member/friend.
+- Advantages and disadvantages exist with each device, and Google Home generally performed better on the speech recognition test for each dyad pair.
+- Could not verify further teaching points — page fetch blocked (rate limit); no further teaching points confirmed.
+What our agent must learn from it: Voice control plus in-home sensors (fall risk, early health-change indicators) is acceptable to older adults and their families when it helps them manage health at home; the agent must know voice is the key accessible control method for ageing in place, while recognising devices differ in speech-recognition performance.
+
+----------------------------------------------------------------
+RESOURCE 16
+----------------------------------------------------------------
+Course / Paper / Book Name: Evidence for prospect-refuge theory: a meta-analysis of the findings of environmental preference research — Stamps, 2016
+Type: Paper
+Platform / Publisher: City, Territory and Architecture (Springer Nature, open access journal)
+Link: https://link.springer.com/article/10.1186/s40410-016-0033-1
+Price: Free (open access article)
+Level: Advanced (academic paper)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Indoor–outdoor transition and prospect–refuge — see also Psychology
+What it teaches (5 bullets, from the resource's own page/text only):
+- Prospect-refuge theory, originally developed by Appleton (1975) for explaining preferences for certain landscapes, argues that we derive feelings of safety and pleasure from inhabiting environments that offer both views and a sense of enclosure.
+- The paper revisits the key quantitative evidence available for prospect-refuge theory and its associated theories, to collectively assess findings and relevance to the design of landscapes, cities, buildings and interiors.
+- It summarises and classifies the results of 34 studies that used quantitative means (surveys, interviews, computational and mathematical analysis) to examine prospect, refuge, mystery and complexity as part of spatial preference theory.
+- Enclosure appears primarily significant in natural and urban settings, and the evidence for refuge is far weaker than for prospect, especially for interiors; the same volume of outlook and enclosure in an interior overlooking a city skyline triggers a different psychological reaction than in a landscape.
+- Results for complexity confirm that a degree of complexity in interior space is preferred, but are unclear about how much or where it should be.
+What our agent must learn from it: Prospect (view out) and refuge (shelter/enclosure) must be balanced at the indoor–outdoor transition, but the agent must be honest about the evidence: prospect is well supported, refuge — especially indoors — is much weaker, so it should not be presented as a hard rule; mystery and complexity also shape preference, and the Peters & Masoudinejad 2022 paper cited in the Phase 1 map was not found as a free accessible copy in this research (this Stamps 2016 meta-analysis is the verified substitute for the prospect–refuge evidence base).
+
+----------------------------------------------------------------
+RESOURCE 17
+----------------------------------------------------------------
+Course / Paper / Book Name: Introduction to Solar PV, Battery Storage & EV Integration
+Type: Course (one-day introductory course, approx. 6–7 hours, part-time)
+Platform / Publisher: Grŵp Llandrillo Menai (Coleg Llandrillo / Centre for Infrastructure Skills and Technology, Wales)
+Link: https://www.gllm.ac.uk/courses/introduction-to-solar-pv-battery-storage-ev-integration
+Price: Price not listed on page
+Level: Beginner (introductory course)
+Link check (text fetcher): UNCONFIRMED — fetcher returned upstream 429 rate-limit; page existence and content confirmed via search-result excerpt only, direct fetch not completed.
+Covers these Phase 1 skills:
+- Energy management — monitoring, solar, battery, EV charging
+What it teaches (5 bullets, from the resource's own page/text only):
+- Solar PV basics: how solar panels generate electricity and are installed.
+- Battery storage: how batteries store solar energy and manage demand.
+- EV charging: how chargers work, installation considerations, and system types.
+- System integration: how PV, batteries and EVs combine to form smart energy systems.
+- A practical overview of how these technologies work together to form efficient, smart, low-carbon energy systems for homes and small businesses.
+What our agent must learn from it: Solar, battery storage and EV charging are one integrated home energy system, not three separate purchases; the agent must know how generation, storage, demand management and charging combine, so energy management can be specified as part of the same home system.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND
+================================================================
+- Storage and organisation systems — see also Lifestyle
+  (Subcategory: Storage / organisation systems)
+  Reason: The Phase 1 map itself cross-refers this skill to Lifestyle ("detail is in Lifestyle"). No smart-home-specific course, paper or book was found that teaches storage/organisation as a smart-home topic; it is a furniture/interior-layout topic, not a technology topic. It should be covered by the Lifestyle category's resources, not duplicated here.
+- Outdoor space — balcony, garden, terrace — see also Psychology
+  (Subcategory: Balcony / garden / outdoor space)
+  Reason: The Phase 1 map itself cross-refers this skill to Psychology. No smart-home-specific course, paper or book was found that teaches balconies/gardens/terraces as a smart-home topic; it is an outdoor-design/psychology topic. It should be covered by the Psychology category's resources, not duplicated here.
+
+================================================================
+COVERAGE — ALL 20 SKILLS
+================================================================
+1. Smart home acceptance — do you want it, and what for — COVERED (Resources 10, 11)
+2. Usefulness vs complexity — what tech actually helps daily life — COVERED (Resources 10, 11)
+3. Smart lighting — scenes, dimming, DALI — COVERED (Resources 1, 2, 3, 5, 6, 7, 8)
+4. Smart locks, access and security — COVERED (Resources 6, 8, 9, 10)
+5. Shading and HVAC automation — blinds, heating, ventilation — COVERED (Resources 2, 5, 6, 7)
+6. Storage and organisation systems — see also Lifestyle — NO RESOURCE FOUND
+7. Outdoor space — balcony, garden, terrace — see also Psychology — NO RESOURCE FOUND
+8. Indoor–outdoor transition and prospect–refuge — see also Psychology — COVERED (Resource 16)
+9. Privacy, security and scepticism about smart tech — COVERED (Resources 10, 11)
+10. Smart-home concerns by age and household — COVERED (Resources 10, 14)
+11. Wired protocols — KNX and DALI — COVERED (Resources 1, 2, 3)
+12. Wireless protocols — Zigbee, Z-Wave, Thread, Bluetooth, Wi-Fi — COVERED (Resources 5, 6, 8, 12, 13)
+13. Matter — cross-platform interoperability — COVERED (Resource 12)
+14. Early planning — cabling, network and control points — COVERED (Resources 1, 4, 5, 6, 7, 8)
+15. Scenes and automation logic — schedules, sensors, presence — COVERED (Resources 1, 5, 6, 7, 13)
+16. Energy management — monitoring, solar, battery, EV charging — COVERED (Resources 6, 8, 17)
+17. Assistive tech for ageing in place — see also Ergonomics — COVERED (Resources 14, 15)
+18. Voice, app and switch control — accessibility of controls — COVERED (Resources 13, 14, 15)
+19. Data privacy — cloud vs local control — COVERED (Resources 4, 5, 13)
+20. Cybersecurity, updates and system longevity — COVERED (Resources 4, 5, 13)
+
+COVERAGE TOTAL: 18 of 20 skills covered; 2 with NO RESOURCE FOUND.
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://www.knx.org/professionals/free-online-training
+https://theben.co.uk/knx-advanced-certification-course/
+https://www.dali-alliance.org/data/downloadables/4/3/6/diiase001a-specifying-with-dali-a-lighting-designers-guide.pdf
+https://cedia.org/smart-home-professionals/education/online-learning/
+https://cedia.org/smart-home-professionals/education/in-person-training/uk-home-automation-training/
+https://www.openlearningcollege.ac/courses/smart-home-integration-automation-diploma
+https://www.udemy.com/course/g4-smart-home-tutorials/
+https://www.udemy.com/course/learn-step-by-step-how-to-build-a-home-automation-20-system/?couponCode=half-off-for-blog&tc=blog.firewallbypass
+https://www.udemy.com/course/how-to-install-access-control/?couponCode=EMANCIPATION
+https://vtechworks.lib.vt.edu/items/5ffec878-e686-4504-81d0-0fc844ab44bf/full
+https://research-repository.griffith.edu.au/items/c90a9be7-fffc-4ef4-adc3-58059c09c076
+https://academy.nordicsemi.com/courses/matter-fundamentals/lessons/lesson-1-matter-introduction/
+https://www.home-assistant.io/docs
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11527418/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6844827/
+https://link.springer.com/article/10.1186/s40410-016-0033-1
+https://www.gllm.ac.uk/courses/introduction-to-solar-pv-battery-storage-ev-integration

@@ -1,0 +1,306 @@
+28 Fire Safety / Fire Engineering — Phase 2 (Batch 3)
+Design for You — Prompt 6, PHASE 2 BATCH 3 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Category verified: exactly 12 skills extracted from "## 28. Fire Safety / Fire Engineering" (count matches the task: 12).
+Date researched: 2026-12-03
+File 05 is DEAD — not used as a source list. No Meta AI used.
+Jurisdiction note: all resources below are UK-based (England Building Regulations, Approved Document B, British Standards). Do NOT mix with US codes (NFPA etc.) without checking.
+
+PHASE 1 SKILLS (12):
+1. Fire strategy — B1–B5 overview (Fire strategy and compartmentation)
+2. Compartmentation — walls, floors, fire stopping (Fire strategy and compartmentation)
+3. Fire resistance of structure — Part A / B interface (Fire strategy and compartmentation)
+4. External fire spread and materials — Regulation 7 (Fire strategy and compartmentation)
+5. Escape routes and protected stairs (Escape)
+6. Fire doors — ratings, self-closers (Escape)
+7. Means of warning — alarms, BS 5839-6 (Escape)
+8. Emergency lighting and signage (Escape)
+9. Sprinklers and suppression (Active systems and materials)
+10. Smoke ventilation and control (Active systems and materials)
+11. Materials fire ratings — reaction to fire classes (Active systems and materials)
+12. Fire service access — B5 (Active systems and materials)
+
+RESEARCH QUESTION USED (once per skill group): "Find the best real, legal, official courses / papers / books for [Fire Safety / Fire Engineering - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+LINK-CHECK NOTE: browser.open hit an upstream 429 rate limit twice during this task. Five links could NOT be re-checked (re-checking a failed request was not permitted), so they are marked UNCONFIRMED — blocked to fetcher, NOT dead. Search-indexed text confirms each of those five pages exists and covers the stated topic; the direct link check still needs a live-browser pass. No link is marked NOT FOUND.
+CIBSE links below are the dev-cibse.uksouth01.umbraco.io URLs returned by search; a live-browser pass should confirm the production cibse.org equivalents before use in the app.
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Approved Document B Volume 1: Dwellings (2019 edition incorporating 2020 and 2022 amendments, collated with 2025, 2026 and 2029 amendments)
+Type: Book (official statutory guidance document, PDF)
+Platform / Publisher: GOV.UK / HM Government (assets.publishing.service.gov.uk)
+Link: https://assets.publishing.service.gov.uk/media/67d0230974b001c38a0287ad/Approved_Document_B_volume_1_-_Dwellings_2019_edition_incorporating_2020_and_2022_amendments_collated_with_2025_2026_and_2029_amendments.pdf
+Price: Free
+Level: Level not stated (statutory guidance; written for designers, building control and fire professionals — Advanced in practice)
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate limit, not retried; search-indexed text confirms the document exists with sections B1–B5, sprinkler trigger height reduced to 11m, wayfinding signage, and the combustible-materials ban. NOT dead.
+Covers these Phase 1 skills: Fire strategy — B1–B5 overview; Compartmentation — walls, floors, fire stopping; Fire resistance of structure — Part A / B interface; External fire spread and materials — Regulation 7; Escape routes and protected stairs; Fire doors — ratings, self-closers; Means of warning — alarms, BS 5839-6; Emergency lighting and signage; Sprinklers and suppression; Smoke ventilation and control; Materials fire ratings — reaction to fire classes; Fire service access — B5
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+Note from search-indexed text only: the document's own contents list B1 means of warning and escape, B2 internal fire spread (linings), B3 internal fire spread (structure), B4 external fire spread, B5 access and facilities for the fire service, and Regulations 6(3), 7(2) and 38.
+What our agent must learn from it: This is the single core source for all 12 skills in this category — the statutory guidance behind every fire-safety decision in a dwelling design. The agent must learn to map any design question to the correct B1–B5 requirement and to Regulation 7, and to know that ADB is guidance showing one way to comply, not the law itself.
+
+Course / Paper / Book Name: Fire Stopping and Compartmentation
+Type: Course
+Platform / Publisher: BRE Academy (bre.ac)
+Link: https://bre.ac/course/fire-stopping-and-compartmentation/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate limit, not retried; search-indexed text confirms the course exists and is for those involved in design, construction, inspection, maintenance and repair. NOT dead.
+Covers these Phase 1 skills: Compartmentation — walls, floors, fire stopping
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+Note from search-indexed text only: the course explores relevant legislation, certification and testing, common products and applications, and the risks posed by poor installation or retrofit works.
+What our agent must learn from it: The agent must learn that compartmentation only works if every penetration through a fire-resisting wall or floor is sealed, and that product choice, certification and inspection matter as much as the wall itself. This is the dedicated deep source for skill 2.
+
+Course / Paper / Book Name: Level 3 Award in Fire Door Inspection
+Type: Course (qualification, ABBE)
+Platform / Publisher: BRE Academy (bre.ac)
+Link: https://bre.ac/course/fire-door-inspection-level-3/
+Price: Price not listed on page
+Level: Level not stated (Level 3 qualification; restricted to age 18+; portfolio over up to 12 months after a 2-day classroom course)
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate limit, not retried; search-indexed text confirms the course exists, is awarded by ABBE, and covers inspection procedures, fire door types and components, and pass/fail criteria. NOT dead.
+Covers these Phase 1 skills: Fire doors — ratings, self-closers
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+Note from search-indexed text only: learning outcomes listed in search text are a thorough understanding of the standards applying to fire doors, knowledge of different fire door types, an appreciation of critical components such as door closers and hinges, and a clear understanding of the inspection procedure and pass/fail criteria.
+What our agent must learn from it: The agent must learn that a fire door is a tested assembly — leaf, frame, seals, hinges and self-closer together — and that its rating (e.g. FD30) must match the wall it sits in. This is the dedicated deep source for skill 6; note BRE's own warning that attending training alone is not evidence of competency.
+
+Course / Paper / Book Name: BS 5839-6 Fundamentals in Fire Detection Systems (Unit 11: Fire Detection and Alarm Systems for Dwellings, BS 5839-6)
+Type: Course (1 day, classroom or online, with exam)
+Platform / Publisher: Fire Industry Association (FIA)
+Link: https://fia-portaluat.smartmembership.net/industry-fire-safety-training/training-course-catalogue/bs-5839-6-fundamentals-in-fire-detection-systems/
+Price: Price not listed on page
+Level: Level not stated (prerequisite: FIA Fundamentals course Units 1 & 2 covering BS 5839-1 — so Advanced relative to a beginner)
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate limit, not retried; search-indexed text confirms the course exists and covers BS 5839-6 scope, grades and categories, detector locations, false-alarm limitation and audibility. NOT dead.
+Covers these Phase 1 skills: Means of warning — alarms, BS 5839-6
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+Note from search-indexed text only: the course takes delegates through the scope of BS 5839-6 and premises covered, the balance between fire risk, system reliability and success rate, the different grades and categories of system, a guide to minimum grade and categories for typical premises, detector and manual call point locations for domestic premises, false-alarm limitation, audibility requirements, and installation, commissioning and certification.
+What our agent must learn from it: The agent must learn the BS 5839-6 grade/category system (e.g. Grade D, Category LD3 minimum in ADB) and where alarms must go in a dwelling, so it never specifies a standalone battery alarm where mains-powered interlinked alarms are required. This is the dedicated deep source for skill 7. Caution: the link is an FIA portal ("uat") URL as returned by search — confirm the live FIA training catalogue URL before use in the app.
+
+Course / Paper / Book Name: Fire Safety Construction
+Type: Course (1 day, live online via Microsoft Teams or face-to-face, CPD certificate)
+Platform / Publisher: CIBSE
+Link: https://dev-cibse.uksouth01.umbraco.io/training/search-courses/fire-safety-construction/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full course description and learning outcomes read.
+Covers these Phase 1 skills: Fire strategy — B1–B5 overview; Compartmentation — walls, floors, fire stopping; External fire spread and materials — Regulation 7; Escape routes and protected stairs; Means of warning — alarms, BS 5839-6; Emergency lighting and signage; Fire service access — B5
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- To identify the various methods which can be used to fulfil the requirements of the building regulations
+- To identify the basic principles of means of escape
+- To consider the use, size and occupation of the building in relation to means of escape provision
+- To identify the requirements for internal and external limitation of the fire spread
+- To identify the requirements for means of giving warning and emergency lighting, and for the fire service access and facilities
+What our agent must learn from it: This is the best single taught course for the broad fire-strategy picture: it ties means of escape, compartmentation, internal and external fire spread, warning, emergency lighting and fire-service access together under Approved Document B. The agent must learn to reason across all of these together, not as isolated checklist items.
+
+Course / Paper / Book Name: Fire Safety Use in the Design, Management and Use of Buildings: BS 9999 (course code A1528)
+Type: Course (1 day, 09:30–17:00)
+Platform / Publisher: CIBSE
+Link: https://cibse.my.site.com/EventApi__simple_event?id=a1E0O00001YNTb9UAH
+Price: Paid — Members £336 (£280 ex VAT); Standard £372 (£310 ex VAT) (price as listed in search-indexed course page text; direct page read failed, so confirm before quoting)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned upstream 429 rate limit, not retried; search-indexed text confirms the course exists and covers BS 9999 risk profiles, means of escape design, travel distances and exit capacities. NOT dead.
+Covers these Phase 1 skills: Escape routes and protected stairs
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+Could not verify — no teaching points confirmed
+Note from search-indexed text only: the course covers the background and development of BS 9999, its position among fire safety codes, risk profiles (occupancy characteristics, fire growth rate, effect of sprinklers, management levels), supporting provisions for means of escape, travel distances, exit capacities, facilities for fire fighting, and structural fire protection; learning outcomes include defining the risk profile, determining appropriate travel distances and exit widths, and understanding compartmentation and fire resistance of structure.
+What our agent must learn from it: The agent must learn the risk-profile method of BS 9999 — how occupancy type, fire growth rate and management level change the escape design — so it knows when a design can go beyond the prescriptive ADB route and what trade-offs (e.g. sprinklers extending travel distance) are legitimate. This is the dedicated deep source for skill 5 beyond ADB.
+
+Course / Paper / Book Name: Structural Fire Engineering (annual MEng/MSc/CPD course)
+Type: Course (3 days, face-to-face in Sheffield and online; IFE-accredited CPD)
+Platform / Publisher: University of Sheffield, Department of Civil and Structural Engineering
+Link: https://structuralfire.sites.sheffield.ac.uk/courses
+Price: Price not listed on page (fees pro rata per day; registration via the University online store)
+Level: Advanced (MEng/MSc module; for structural engineers, building control authorities and others involved in ensuring fire resistance of buildings)
+Link check (text fetcher): FOUND — page fetched 2026-12-03, programme read in full.
+Covers these Phase 1 skills: Fire resistance of structure — Part A / B interface; Fire strategy — B1–B5 overview; Compartmentation — walls, floors, fire stopping
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- UK legal requirements and fire strategies, and building fires and introduction to Eurocode structural fire engineering
+- Fire testing and protection, and design fires, with hands-on sessions on standard, parametric and travelling fires
+- Eurocode 3 fire design of steel structures, Eurocode 4 fire design of composite structures, and Eurocode 2 fire design of concrete structures
+- Timber in fire, and fire engineering design in practice, with hands-on Eurocode fire-resistant design of steel and composite structures
+- The Cardington full-scale fire tests and whole structure behaviour, post-Cardington design guidance and performance-based design, including the collapse of Seven World Trade Center as a case study
+What our agent must learn from it: The agent must learn that fire resistance of structure is about how long steel, concrete, composite and timber elements keep carrying load in a fire — not just a minutes rating on a drawing — and that the Part A/B interface is where structural design meets fire strategy. This is the dedicated deep source for skill 3.
+
+Course / Paper / Book Name: Structural fire engineering design: fire and thermal response (BRE Digest)
+Type: Book (BRE Digest, 8 pages)
+Platform / Publisher: BRE Group / BRE Bookshop (bregroup.com)
+Link: https://bregroup.com/store/bookshop/structural-fire-engineering-design-fire-and-thermal-response
+Price: Paid — £15.00 (list price on page)
+Level: Advanced
+Link check (text fetcher): FOUND — page fetched 2026-12-03, description and price read.
+Covers these Phase 1 skills: Fire resistance of structure — Part A / B interface
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- General overview of methods for predicting the thermal response of structures to fire
+- How those methods link the heating conditions due to the fire itself with the structural performance of building components
+- The common structural materials are considered — steel, concrete, masonry and timber — including the effects of typical protection materials
+- The main analysis concerns heat transfer within solid phase materials
+- Methods for describing the thermal exposure boundary conditions at the surface of structural members are also addressed
+What our agent must learn from it: The agent must learn the chain from fire to heat to structure: fire severity sets the temperature, heat transfer sets member temperature, and member temperature sets whether the structure stands long enough for escape. A short, cheap, official reference for skill 3.
+
+Course / Paper / Book Name: Design for fire safety: Fire safety engineering and Approved Document B (EP 36)
+Type: Book (guide, 36 pages)
+Platform / Publisher: BREPress (BRE Bookshop); authors P. Stollard, L. Johnston
+Link: https://bregroup.com/store/bookshop/design-for-fire-safety-fire-safety-engineering-and-approved-document-b-ep-36-
+Price: Paid — £22.50 (list price on page)
+Level: Advanced
+Link check (text fetcher): FOUND — page fetched 2026-12-03, description and price read.
+Covers these Phase 1 skills: Fire strategy — B1–B5 overview
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Developed to assist architects, building control officers and other professionals considering a fire safety engineering alternative to the precise requirements set out in the Approved Document to Part B of the Building Regulations
+- (Only one teaching point is stated on the page itself; no further bullets are given on the page, so none are invented here.)
+What our agent must learn from it: The agent must learn the difference between following ADB prescriptively and justifying a fire-engineered alternative — when an alternative is legitimate and what it must demonstrate. CAUTION: published 01-Jan-1995, so it predates the current ADB editions; use only for the fire-engineering concept, never for current numbers or requirements.
+
+Course / Paper / Book Name: Fire Safety Practitioner Certificate (IFE-accredited, 5-day course)
+Type: Course (5-day certificate course in two blocks; requires passing a final assessment; new entrants must complete the Principles of Fire Safety course first)
+Platform / Publisher: Chartered Association of Building Engineers (CABE), delivered by Part B fire engineers
+Link: https://cbuilde.com/events/EventDetails.aspx?id=2097349&group=
+Price: Paid — CABE Members £578 excl. VAT; Non-Members £765 excl. VAT
+Level: Advanced (aimed at learners who already have a base level understanding of fire safety, fire science, fire behaviour and human behaviour in fire)
+Link check (text fetcher): FOUND — page fetched 2026-12-03, course contents, modules, outcomes and price read.
+Covers these Phase 1 skills: Fire strategy — B1–B5 overview; Escape routes and protected stairs; Materials fire ratings — reaction to fire classes; Fire service access — B5
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Introduction to ADB and B1 means of warning and escape, including means of warning, horizontal and vertical means of escape in commercial premises
+- B2 internal fire spread (linings), including classification of linings systems (BS 13501) and ADB recommendations on limitations of materials on walls and ceilings
+- B5 access and facilities for the fire service, including access for fire service vehicles and personnel, provisions for fire mains and hydrants, and venting of heat and smoke for basements
+- To interpret regulatory requirements and guidance, apply the principles of fire safety, and design and check that designs are in accordance with the key legislation
+- To explain the impact of human responses, fire science and fire behaviour in buildings, and describe why key building components are essential to good fire safety design
+What our agent must learn from it: The agent must learn to interpret and apply Part B as a whole — escape, linings classifications, and fire-service access — and to check a design against the legislation rather than just describe it. Note: this course is about ADB Volumes 1 and 2 and is NOT a fire risk assessment course for existing buildings.
+
+Course / Paper / Book Name: External Wall Systems
+Type: Course (1 day, 5 modules)
+Platform / Publisher: Kiwa
+Link: https://www.kiwa.com/en/services/training/external-wall-systems/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, course introduction, takeaways and all 5 modules read.
+Covers these Phase 1 skills: External fire spread and materials — Regulation 7; Materials fire ratings — reaction to fire classes; Compartmentation — walls, floors, fire stopping
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- An understanding of how fire moves around buildings and the different techniques used to contain fires
+- Cladding systems that are in use today, the materials that they are made from and how to identify systems installed on buildings
+- The different types of cavity barriers used and how to check if they are installed correctly
+- The current legislation and guidance related to external wall systems including Regulation 7 and PAS 9980
+- System testing and classification, including a run through of the BS 8414 test and BR135 classification
+What our agent must learn from it: The agent must learn that external fire spread is a system problem — cladding, insulation, cavity barriers and fixings together — and that Regulation 7 controls which materials may form part of an external wall on taller relevant buildings. This is the dedicated deep source for skill 4, and it also reinforces cavity barriers (skill 2) and classification (skill 11).
+
+Course / Paper / Book Name: CPD 15 2025: Fire safety and the building envelope (Rockwool CPD, published on Housing Today)
+Type: Course (CPD article)
+Platform / Publisher: Housing Today (housingtoday.co.uk)
+Link: https://www.housingtoday.co.uk/cpd/cpd-15-2025-fire-safety-and-the-building-envelope/5138153.article
+Price: Free (article freely readable on the page)
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full article read.
+Covers these Phase 1 skills: External fire spread and materials — Regulation 7; Materials fire ratings — reaction to fire classes
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- The Euroclass system EN 13501-1 standardises fire performance assessment: A1 and A2-s1, d0 are non-combustible, classes B to F are combustible with varying contribution to fire and smoke, and suffixes s1/s2 (smoke) and d0/d1 (droplets) further classify performance
+- Regulation 7(2) prohibits combustible materials in the external walls of certain "relevant buildings" more than 18m in height, where all materials must achieve at least Euroclass A2-s1, d0 or A1, with exceptions for certain ancillary components
+- The 2022 update to ADB requires a minimum Euroclass A2-s1, d0 for insulation in residential buildings (purpose groups 1 and 2) more than 11m in height, while retaining BS 8414 as an alternative route
+- Requirement B4 states the external walls of a building shall adequately resist the spread of fire over the walls and from one building to another, having regard to the height, use and position of the building
+- Fire resistance of roof systems should consider loadbearing capacity, integrity and insulation, and non-combustible materials (A1 or A2-s1, d0) help reduce external fire spread and support compliance with ADB
+What our agent must learn from it: The agent must learn the Euroclass ladder A1–F plus smoke/droplet suffixes, the 18m Regulation 7(2) ban and the 11m insulation rule, and that old Class 0 (BS 476) does not assess combustibility. CAUTION: this is a manufacturer-sponsored CPD (Rockwool, a stone-wool maker) — the regulatory facts check out against ADB, but the product preference for stone wool is the sponsor's position, not neutral guidance.
+
+Course / Paper / Book Name: BS9251 Automatic Water Suppression Systems Basic Overview
+Type: Course (CIBSE training; also delivered by PartB)
+Platform / Publisher: CIBSE
+Link: https://dev-cibse.uksouth01.umbraco.io/training/search-courses/bs9251-automatic-water-suppression-systems-overview/
+Price: Price not listed on page
+Level: Level not stated (delegates should be familiar with basic concepts of fire safety, e.g. the triangle of fire and methods of fire spread)
+Link check (text fetcher): FOUND — page fetched 2026-12-03, breakdown and learning outcomes read.
+Covers these Phase 1 skills: Sprinklers and suppression
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Clause 5 of BS 9251, specifically covering the design aspects on sprinkler heads, water supply duration and intensity
+- Clause 4.2.3 recommendations on system variations, and discussion on BS 9991 table 2
+- Clause 5.10 and 5.11.4.2 hydraulic calculations method overview, with reference to appendix B (delegates are not expected to undertake full hydraulic calculations)
+- How to locate, understand and apply the recommendations for sprinkler specification, water supply duration and power supplies contained in BS 9251
+- How to use the guidance in BS 9251 to amend general recommendations in line with the guidance on enhancements in section 4, and to explain the use of table 2 in BS 9991 to extend travel distances
+What our agent must learn from it: The agent must learn that residential sprinklers follow BS 9251 (not the commercial BS EN 12845 route), what drives a sprinkler design — heads, water supply duration, coverage — and that sprinklers can be a legitimate trade-off, e.g. extending travel distances under BS 9991. This is the dedicated deep source for skill 9.
+
+Course / Paper / Book Name: Smoke Control Systems: Principles, Pitfalls & Protection (CPD)
+Type: Course (CPD seminar, 1 hour, online, CPD Certification Service certificate; also FIA-certified)
+Platform / Publisher: Advanced (advancedco.com)
+Link: https://www.advancedco.com/product-attributes/cpd-smoke-control-systems-principles-pitfalls-protection/
+Price: Free
+Level: Level not stated (suitable for fire engineers, consultants, system designers, contractors, installers, facilities and building managers, duty holders and responsible persons)
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full module description read.
+Covers these Phase 1 skills: Smoke ventilation and control
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Why smoke control is required and how smoke moves within buildings
+- Main types of smoke control systems and their application by building and fire strategy
+- Key system components and cause-and-effect operation, including critical system interfaces
+- Primary smoke control methods, including pressurisation, smoke exhaust and compartmentation
+- Common design, installation, commissioning and maintenance pitfalls affecting system performance, plus key UK legislation and standards governing smoke control design and compliance
+What our agent must learn from it: The agent must learn that smoke ventilation exists to keep escape routes clear and aid firefighting — by natural or mechanical means, pressurisation or exhaust — and that the common failures are in design, installation and maintenance, not just in the choice of system. This is the dedicated deep source for skill 10, and it is free.
+
+Course / Paper / Book Name: Emergency Lighting to Comply with Fire Safety Requirements
+Type: Course (CIBSE training, full day; CPD certificate, PDF course materials)
+Platform / Publisher: CIBSE
+Link: https://dev-cibse.uksouth01.umbraco.io/training/search-courses/emergency-lighting-to-comply-with-fire-safety-requirements/
+Price: Price not listed on page
+Level: Level not stated (aimed at engineers with a basic knowledge of lamps and light fittings, and for more experienced engineers who already have knowledge in this field)
+Link check (text fetcher): FOUND — page fetched 2026-12-03, topics and learning outcomes read.
+Covers these Phase 1 skills: Emergency lighting and signage
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Regulations, standards and when emergency lighting is needed
+- Types of emergency lighting
+- Exit sign formats, luminance and viewing distances
+- Spacing data for escape routes and open areas
+- High risk task area suggestions, central safety power systems, and the compliant documentation process
+What our agent must learn from it: The agent must learn when emergency lighting is required, how exit signs and spacing are worked out for escape routes and open areas, and that the system must keep working on power failure — so it never treats emergency lighting as ordinary lighting. Based on BS 5266-1:2016 as stated on the page; note BS 5266-1 has since been revised, so confirm the current edition before use.
+
+Course / Paper / Book Name: Emergency Lighting Requirements of BS5266
+Type: Course (1 day; 20-question multiple-choice assessment; FITA accredited certificate)
+Platform / Publisher: Fire Industry Training Academy (FITA)
+Link: https://fita.org.uk/course/emergency-lighting-requirements-of-bs5266/
+Price: Paid — £250.00
+Level: Beginner (course is designed to enable the learner to gain a basic understanding; no formal entry requirements)
+Link check (text fetcher): FOUND — page fetched 2026-12-03, overview, learning objectives, price and assessment read.
+Covers these Phase 1 skills: Emergency lighting and signage
+What it teaches (5 bullets, from the resource's own page/text only; if the page could not be read, say "Could not verify — no teaching points confirmed" and do NOT invent bullets):
+- Legislation and the need for emergency lighting
+- BS 5266 Parts 1 & 8
+- Design of emergency lighting systems
+- Installation of emergency lighting systems
+- Maintenance and testing of emergency lighting systems
+What our agent must learn from it: The agent must learn the full lifecycle of an emergency lighting system — design, installation, maintenance and testing to BS 5266 — so it knows the system is only compliant if it is tested and maintained, not just installed. The cheaper, beginner-level alternative to the CIBSE course for skill 8, with a stated price.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 12 skills have at least one resource)
+
+================================================================
+COVERAGE — ALL 12 SKILLS:
+1. Fire strategy — B1–B5 overview — COVERED (Approved Document B Vol 1; CIBSE Fire Safety Construction; CABE Fire Safety Practitioner Certificate; BRE EP 36)
+2. Compartmentation — walls, floors, fire stopping — COVERED (Approved Document B Vol 1; BRE Fire Stopping and Compartmentation; CIBSE Fire Safety Construction; Kiwa External Wall Systems)
+3. Fire resistance of structure — Part A / B interface — COVERED (Approved Document B Vol 1; University of Sheffield Structural Fire Engineering; BRE Digest — Structural fire engineering design: fire and thermal response)
+4. External fire spread and materials — Regulation 7 — COVERED (Approved Document B Vol 1; Kiwa External Wall Systems; Housing Today CPD 15 2025; CIBSE Fire Safety Construction)
+5. Escape routes and protected stairs — COVERED (Approved Document B Vol 1; CIBSE Fire Safety Construction; CABE Fire Safety Practitioner Certificate; CIBSE BS 9999)
+6. Fire doors — ratings, self-closers — COVERED (Approved Document B Vol 1; BRE Level 3 Award in Fire Door Inspection)
+7. Means of warning — alarms, BS 5839-6 — COVERED (Approved Document B Vol 1; FIA BS 5839-6 Fundamentals; CIBSE Fire Safety Construction)
+8. Emergency lighting and signage — COVERED (Approved Document B Vol 1; CIBSE Emergency Lighting to Comply with Fire Safety Requirements; FITA Emergency Lighting Requirements of BS5266; CIBSE Fire Safety Construction)
+9. Sprinklers and suppression — COVERED (Approved Document B Vol 1; CIBSE BS9251 Automatic Water Suppression Systems Basic Overview)
+10. Smoke ventilation and control — COVERED (Approved Document B Vol 1; Advanced Smoke Control Systems CPD — free)
+11. Materials fire ratings — reaction to fire classes — COVERED (Approved Document B Vol 1; Housing Today CPD 15 2025; Kiwa External Wall Systems; CABE Fire Safety Practitioner Certificate)
+12. Fire service access — B5 — COVERED (Approved Document B Vol 1; CIBSE Fire Safety Construction; CABE Fire Safety Practitioner Certificate)
+
+================================================================
+ALL LINKS (one per line):
+https://assets.publishing.service.gov.uk/media/67d0230974b001c38a0287ad/Approved_Document_B_volume_1_-_Dwellings_2019_edition_incorporating_2020_and_2022_amendments_collated_with_2025_2026_and_2029_amendments.pdf
+https://bre.ac/course/fire-stopping-and-compartmentation/
+https://bre.ac/course/fire-door-inspection-level-3/
+https://fia-portaluat.smartmembership.net/industry-fire-safety-training/training-course-catalogue/bs-5839-6-fundamentals-in-fire-detection-systems/
+https://dev-cibse.uksouth01.umbraco.io/training/search-courses/fire-safety-construction/
+https://cibse.my.site.com/EventApi__simple_event?id=a1E0O00001YNTb9UAH
+https://structuralfire.sites.sheffield.ac.uk/courses
+https://bregroup.com/store/bookshop/structural-fire-engineering-design-fire-and-thermal-response
+https://bregroup.com/store/bookshop/design-for-fire-safety-fire-safety-engineering-and-approved-document-b-ep-36-
+https://cbuilde.com/events/EventDetails.aspx?id=2097349&group=
+https://www.kiwa.com/en/services/training/external-wall-systems/
+https://www.housingtoday.co.uk/cpd/cpd-15-2025-fire-safety-and-the-building-envelope/5138153.article
+https://dev-cibse.uksouth01.umbraco.io/training/search-courses/bs9251-automatic-water-suppression-systems-overview/
+https://www.advancedco.com/product-attributes/cpd-smoke-control-systems-principles-pitfalls-protection/
+https://dev-cibse.uksouth01.umbraco.io/training/search-courses/emergency-lighting-to-comply-with-fire-safety-requirements/
+https://fita.org.uk/course/emergency-lighting-requirements-of-bs5266/

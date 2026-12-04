@@ -1,0 +1,234 @@
+DESIGN FOR YOU — PROMPT 6, PHASE 2, BATCH 3
+Category: 29 Building Regulations and Compliance — 16 skills
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+("## 29. Building Regulations and Compliance")
+Skills verified against the map: exactly 16 — count matches. No discrepancy.
+Subcategories: Approved Documents map (13 skills) + Process (3 skills).
+File 05 is DEAD — not used as a source list. No Meta AI used.
+Research date: 2026-12-03.
+NOTE ON LINK CHECKS: browser.open (text fetcher) was rate-limited (HTTP 429) at the time of this research and could not be retried, so every link below is marked UNCONFIRMED — blocked to fetcher, NOT dead. No link was replaced with a guessed link; all links are copied verbatim from search results. Teaching points below are taken only from the retrieved search-result text of each resource's own official page (the page text the search index returned), not invented. A live-browser pass is still needed to confirm each link opens and each price/level.
+
+================================================================
+RESOURCE 1
+================================================================
+Course / Paper / Book Name: Approved Documents (Building Regulations A to T + Document 7) — GOV.UK collection
+Type: Paper (official government guidance collection — the Approved Documents themselves)
+Platform / Publisher: GOV.UK / Ministry of Housing, Communities and Local Government (MHCLG)
+Link: https://www.gov.uk/government/collections/approved-documents
+Price: Free
+Level: Level not stated (official reference guidance for professionals and householders)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) at time of check; NOT dead. Search result confirms the live GOV.UK collection page exists and lists the full Approved Documents index.
+Covers these Phase 1 skills:
+- Building Regulations 2010 and Approved Documents A–T + Document 7
+- Part A — Structure
+- Part B — Fire safety, Vols 1–2
+- Part C — Site preparation and moisture
+- Part E — Resistance to sound
+- Part F — Ventilation
+- Part G — Sanitation, hot water safety, water efficiency
+- Part H — Drainage and waste disposal
+- Part J — Combustion appliances and fuel storage
+- Part K — Protection from falling, collision and impact
+- Part L — Conservation of fuel and power / energy
+- Part O — Overheating
+- Part Q Security, Part R Comms, Part S EV, Part T Toilets
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Approved Documents are MHCLG guidance on ways to meet the Building Regulations, and the collection indexes every document from A to T plus Document 7.
+- Structure: Approved Document A; Fire safety: Approved Document B (in two volumes, dwellings and other buildings).
+- Site preparation and resistance to contaminants and moisture (C), Toxic substances (D), Resistance to sound (E), Ventilation (F), Sanitation, hot water safety and water efficiency (G), Drainage and waste disposal (H).
+- Combustion appliances and fuel storage systems (J), Protection from falling, collision and impact (K), Conservation of fuel and power (L), Access to and use of buildings (M).
+- Overheating (O), Electrical safety (P), Security in dwellings (Q), Infrastructure for electronic communications (R), Infrastructure for charging electric vehicles (S), Toilet accommodation (T), and Material and workmanship (Document 7); a fully searchable PDF of the complete Approved Documents is available to download.
+What our agent must learn from it: This is the single authoritative source for all 13 Approved Documents skills — the agent must treat the Approved Documents as practical guidance on meeting the Building Regulations 2010, not the law itself, and must always point to the current edition of each document (editions change, e.g. Part L retitled and Part O added in 2021/2022) before giving design advice.
+
+================================================================
+RESOURCE 2
+================================================================
+Course / Paper / Book Name: UK Building Regulations 2026
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/uk-building-regulations-2026/
+Price: Price not listed on page (no price shown in the retrieved course text; Udemy prices vary by sale — check the live page)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) at time of check; NOT dead. Search result confirms the live Udemy course page exists, published 2026-06-02.
+Covers these Phase 1 skills:
+- Building Regulations 2010 and Approved Documents A–T + Document 7
+- Part A — Structure
+- Part B — Fire safety, Vols 1–2
+- Part C — Site preparation and moisture
+- Part E — Resistance to sound
+- Part F — Ventilation
+- Part G — Sanitation, hot water safety, water efficiency
+- Part H — Drainage and waste disposal
+- Part J — Combustion appliances and fuel storage
+- Part K — Protection from falling, collision and impact
+- Part L — Conservation of fuel and power / energy
+- Part O — Overheating
+- Part Q Security, Part R Comms, Part S EV, Part T Toilets
+- Building control — approval, inspection, completion
+What it teaches (5 bullets, from the resource's own page/text only):
+- The legal framework behind the Building Regulations 2010 and how Approved Documents work as a means of compliance, covering the entire suite of Approved Documents in England in 20 focused video modules, one per Approved Document.
+- Part A — Structure: loading requirements, foundations, and structural stability; Part B — Fire Safety: fire detection, means of escape, compartmentation, and spread of fire (Volumes 1 and 2).
+- Part C — Site Preparation: resistance to contaminants, moisture, and ground gases including radon; Part D — Toxic Substances: cavity fill insulation and formaldehyde risk.
+- Part L — Conservation of Fuel and Power: U-values, airtightness, SAP, SBEM, and the 2021 uplift towards the Future Homes Standard; Part O — Overheating: the 2022 requirement for new residential buildings, solar gain, and free cooling strategies.
+- Part T — Toilet Provisions for Non-Domestic Buildings: the 2023 Approved Document covering sanitary provision; the course is up to date with the 2021 Part L and F updates, the 2022 Part O and S requirements, and the 2023 Part T introduction, and includes 2 full practice tests with 250 questions each.
+What our agent must learn from it: This is the best single taught course for the whole Approved Documents map — one module per document, grounded in real projects with practical examples — so the agent should use it to learn how each Part applies in day-to-day design work, and to test itself with the practice questions; note it covers England only, not Wales, Scotland or Northern Ireland.
+
+================================================================
+RESOURCE 3
+================================================================
+Course / Paper / Book Name: Building regulations approval — GOV.UK
+Type: Paper (official government guidance)
+Platform / Publisher: GOV.UK
+Link: https://www.gov.uk/building-regulations-approval
+Price: Free
+Level: Level not stated (official public guidance)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) at time of check; NOT dead. Search result confirms the live GOV.UK page exists and returns its full guidance text.
+Covers these Phase 1 skills:
+- Building control — approval, inspection, completion
+- Planning vs Building Regulations — separate consents
+- Competent person schemes and self-certification
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Building Regulations 2010 cover the construction and extension of buildings, and you must check if you need approval before you construct or change buildings in certain ways.
+- Building regulations approval is different from planning permission, and you might need both.
+- For work that is not higher-risk, you can apply to your local authority's building control department or a private registered building control approver; for higher-risk buildings you need Building Safety Regulator approval before starting.
+- Application types: Full plans (decision within 5 weeks, or 2 months with your consent; completion certificate usually within 8 weeks of completion if the work complies), Building notice (smaller projects only, work can start 2 days after the notice, no formal approval), and Regularisation (retrospective approval from a local authority only, for work carried out after 11 November 1985).
+- You do not need to get approval yourself if you use someone registered with a competent person scheme; a registered installer can self-certify that their work complies, notify the local authority on your behalf, and give you a certificate within 8 weeks of completion.
+What our agent must learn from it: This is the authoritative process source — the agent must learn the three application routes, who the building control body is, when a completion certificate is issued, and that planning permission and Building Regulations approval are separate consents that may both be needed; it must never tell a homeowner that one approval implies the other.
+
+================================================================
+RESOURCE 4
+================================================================
+Course / Paper / Book Name: Competent person scheme — current schemes and how schemes are authorised — GOV.UK
+Type: Paper (official government guidance)
+Platform / Publisher: GOV.UK / Ministry of Housing, Communities and Local Government (MHCLG)
+Link: https://www.gov.uk/guidance/competent-person-scheme-current-schemes-and-how-schemes-are-authorised
+Price: Free
+Level: Level not stated (official public guidance)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) at time of check; NOT dead. Search result confirms the live GOV.UK guidance page exists with the current schemes table.
+Covers these Phase 1 skills:
+- Competent person schemes and self-certification
+What it teaches (5 bullets, from the resource's own page/text only):
+- You can join a competent person scheme to self-certify certain types of building work if you work in the building trade as an installer, instead of getting building regulations approval.
+- Current schemes are listed alphabetically in a table (including ATTMA, APHC, ASSURE, Blue Flame Certification, BBA, BESCA, Gas Safe Register, CERTASS, Certsure/NICEIC, EAS, FENSA, HETAS, IAA, NAPIT, CompetentRoofer, OFTEC), with contact details for joining.
+- The page sets out the types of work you can self-certify under each scheme, e.g. air pressure testing of buildings (ATTMA, iATS) and cavity and solid wall insulation in an existing building.
+- The Gas Safe Register is not technically a competent person scheme, but in practice its installers have the same responsibilities for complying with building regulations.
+- If you join an electrical scheme you are included in the electrical competent person register, a single place for householders to find registered electricians in their area.
+What our agent must learn from it: The agent must learn exactly which trades and work types can be self-certified and which scheme covers each (e.g. electrics, gas, replacement windows/doors, insulation), that registration is per work type not general, and that a registered installer notifies the local authority and issues a compliance certificate — so it can tell a homeowner when no separate building control application is needed.
+
+================================================================
+RESOURCE 5
+================================================================
+Course / Paper / Book Name: The Building Regulations 2010: 2026 Updates
+Type: Course
+Platform / Publisher: CIOB Academy (Chartered Institute of Building)
+Link: https://www.ciobacademy.org/courses/the-building-regulations-2010-a-contractors-guide-to-their-requirements-and-application/
+Price: Paid — £321.00
+Level: Level not stated (designed for supervisors and managers working for contractors and Principal Contractors; 6 hours, online)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) at time of check; NOT dead. Search result confirms the live CIOB Academy course page exists, with dates 20 January 2027 and 21 April 2027 and price £321.00.
+Covers these Phase 1 skills:
+- Building Regulations 2010 and Approved Documents A–T + Document 7
+- Building control — approval, inspection, completion
+- Competent person schemes and self-certification
+What it teaches (5 bullets, from the resource's own page/text only):
+- A clear, contractor-focused understanding of the Building Regulations 2010 and how they apply in practice, with references to both England and Wales where procedures, guidance or regulatory roles differ.
+- Introduction to the Building Regulations 2010 and the strengthened dutyholder regime, and the practical steps contractors and Principal Contractors should take to discharge their duties.
+- Building Control routes and procedural requirements, including Local Authority Building Control, Registered Building Control Approvers, Registered Building Inspectors, Full Plans, Building Notices, Competent Person Schemes, lapse of approval, completion notices, completion declarations and regularisation.
+- The Building Regulations 2010 have been revised, imposing significant duties with criminal liabilities on those involved in building works, including contractors and principal contractors.
+- The course is online, 6 hours, and is designed for supervisors and managers working for contractors and Principal Contractors.
+What our agent must learn from it: This is the best professional taught course for the process side — the agent should learn the current (2026) dutyholder regime, the full menu of building control routes including competent person schemes, and the consequences of non-compliance, so it can flag when a design decision triggers a dutyholder or approval obligation rather than treating compliance as paperwork.
+
+================================================================
+RESOURCE 6
+================================================================
+Course / Paper / Book Name: Building Regulations in Brief, 10th Edition — Ray Tricker and Samantha Alford
+Type: Book
+Platform / Publisher: Routledge (Taylor & Francis)
+Link: https://www.routledge.com/Building-Regulations-in-Brief/Tricker-Alford/p/book/9780367774233?source=shoppingads&locale=en-GBP
+Price: Paid — £54.99 paperback (Routledge page also shows £41.24; check live page for current price). ISBN 9780367774233, 1146 pages, published 31 May 2022.
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) at time of check; NOT dead. Search result confirms the live Routledge book page exists with edition, ISBN, page count and price.
+Covers these Phase 1 skills:
+- Building Regulations 2010 and Approved Documents A–T + Document 7
+- Part A — Structure
+- Part B — Fire safety, Vols 1–2
+- Part C — Site preparation and moisture
+- Part E — Resistance to sound
+- Part F — Ventilation
+- Part G — Sanitation, hot water safety, water efficiency
+- Part H — Drainage and waste disposal
+- Part J — Combustion appliances and fuel storage
+- Part K — Protection from falling, collision and impact
+- Part L — Conservation of fuel and power / energy
+- Part O — Overheating
+- Part Q Security, Part R Comms, Part S EV, Part T Toilets
+- Planning vs Building Regulations — separate consents
+What it teaches (5 bullets, from the resource's own page/text only):
+- The tenth edition of the most popular and trusted guide reflects all the latest amendments to the Building Regulations, planning permission and the Approved Documents in England and Wales.
+- Provides background to the Building Act 1984 and its associated Building Regulations, and explains the meaning of the Building Regulations and their requirements.
+- Explains requirements including those for planning permission and Building Regulations approval, and discusses meeting the requirements of the Building Regulations for both dwellings and buildings other than dwellings.
+- Includes coverage of Approved Document Q on security and amendments to Approved Document M (per the 9th-edition abstract; the 10th edition updates this to the latest amendments).
+- The book's contents cover, among others, Part J combustion appliances, Part K protection from falling, Part L conservation of fuel, foundations and structural topics, ventilation, damp-proof membranes, and means of escape.
+What our agent must learn from it: This is the standard single-volume reference for the whole regulations system — the agent should use it as its background reference for how the Building Act 1984, the 2010 Regulations, planning permission and the Approved Documents fit together, and note the 10th edition is from 2022, so it must be checked against the current GOV.UK Approved Documents for later amendments (e.g. Part O, Part S, Part T updates).
+
+================================================================
+RESOURCE 7
+================================================================
+Course / Paper / Book Name: Building Regulations 2010 Awareness Training
+Type: Course
+Platform / Publisher: Human Focus (IIRSM-approved)
+Link: https://humanfocus.co.uk/e-learning/building-regulations-2010-awareness-training/
+Price: Paid — £25.00 + VAT
+Level: Level not stated (awareness/introductory course, 30+ minutes, fully online)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (429) at time of check; NOT dead. Search result confirms the live Human Focus course page exists with price £25.00 + VAT and IIRSM approval.
+Covers these Phase 1 skills:
+- Building Regulations 2010 and Approved Documents A–T + Document 7
+- Building control — approval, inspection, completion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Introduces the Building Regulations 2010 and their key requirements, helping learners manage and deliver compliant construction projects.
+- When and how the Building Regulations 2010 apply to construction work.
+- The awareness to identify common compliance risks and understand what Building Control expects.
+- How to maintain building safety after completion.
+- The course is 100% online with full audio voiceover and a fully online multiple-choice assessment (80% to pass), with an IIRSM-approved same-day digital certificate valid for 3 years.
+What our agent must learn from it: This is the cheapest, fastest entry point for the agent's baseline awareness — when the regulations apply, the common compliance risks, and what Building Control expects — but it is only an awareness course, so the agent must not treat it as a substitute for the Approved Documents themselves or for the deeper Udemy/CIOB courses.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 16 skills have at least one resource)
+
+================================================================
+COVERAGE — ALL 16 PHASE 1 SKILLS:
+1. Building Regulations 2010 and Approved Documents A–T + Document 7 — COVERED (Resources 1, 2, 5, 6, 7)
+2. Part A — Structure — COVERED (Resources 1, 2, 6)
+3. Part B — Fire safety, Vols 1–2 — COVERED (Resources 1, 2, 6)
+4. Part C — Site preparation and moisture — COVERED (Resources 1, 2, 6)
+5. Part E — Resistance to sound — COVERED (Resources 1, 2, 6)
+6. Part F — Ventilation — COVERED (Resources 1, 2, 6)
+7. Part G — Sanitation, hot water safety, water efficiency — COVERED (Resources 1, 2, 6)
+8. Part H — Drainage and waste disposal — COVERED (Resources 1, 2, 6)
+9. Part J — Combustion appliances and fuel storage — COVERED (Resources 1, 2, 6)
+10. Part K — Protection from falling, collision and impact — COVERED (Resources 1, 2, 6)
+11. Part L — Conservation of fuel and power / energy — COVERED (Resources 1, 2, 6)
+12. Part O — Overheating — COVERED (Resources 1, 2, 6)
+13. Part Q Security, Part R Comms, Part S EV, Part T Toilets — COVERED (Resources 1, 2, 6)
+14. Building control — approval, inspection, completion — COVERED (Resources 2, 3, 5, 7)
+15. Planning vs Building Regulations — separate consents — COVERED (Resources 3, 6)
+16. Competent person schemes and self-certification — COVERED (Resources 3, 4, 5)
+
+================================================================
+ALL LINKS (one per line):
+https://www.gov.uk/government/collections/approved-documents
+https://www.udemy.com/course/uk-building-regulations-2026/
+https://www.gov.uk/building-regulations-approval
+https://www.gov.uk/guidance/competent-person-scheme-current-schemes-and-how-schemes-are-authorised
+https://www.ciobacademy.org/courses/the-building-regulations-2010-a-contractors-guide-to-their-requirements-and-application/
+https://www.routledge.com/Building-Regulations-in-Brief/Tricker-Alford/p/book/9780367774233?source=shoppingads&locale=en-GBP
+https://humanfocus.co.uk/e-learning/building-regulations-2010-awareness-training/
+
+================================================================
+TALLY:
+Skills covered: 16 / 16
+Resources found: 7
+Unique links: 7
+Link check (text fetcher): FOUND 0 / NOT FOUND 0 / UNCONFIRMED 7
+Reason for UNCONFIRMED: text fetcher (browser.open) returned HTTP 429 rate-limit at the time of research and could not be retried; all 7 links are copied verbatim from search results and each page's existence/content is evidenced by the search-result text. A live-browser pass is still needed to confirm each link opens and each price/level.
+Skills with no resource: none.

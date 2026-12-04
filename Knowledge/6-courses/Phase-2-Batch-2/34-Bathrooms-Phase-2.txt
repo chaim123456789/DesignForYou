@@ -1,0 +1,208 @@
+PHASE 2 — BATCH 2 — 34. BATHROOMS
+Design for You — Prompt 6, Phase 2 Batch 2 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section verified: "## 34. Bathrooms", lines 865-875 of the map.
+Skill count verified: EXACTLY 11 skills — matches the task brief. No discrepancy.
+
+RESEARCH QUESTION (used once per subcategory/skill group):
+"Find the best real, legal, official courses / papers / books for [Bathrooms - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+File 05 is DEAD — it was NOT used as a source list. No Meta AI was used. No Sci-Hub, LibGen, z-library, torrents or pirated PDFs.
+
+THE 11 PHASE 1 SKILLS (exact titles from the map):
+1. Bathroom layout by soil-pipe position (Layout & Wet Zones)
+2. Wet zones and shower types (Layout & Wet Zones)
+3. Waterproofing / tanking (Waterproofing & Drainage)
+4. Drainage and falls (Waterproofing & Drainage)
+5. Bathroom ventilation and condensation control (Ventilation & Heating)
+6. Underfloor heating in bathrooms (Ventilation & Heating)
+7. Sanitaryware specification (Sanitaryware & Accessibility)
+8. Accessible bathrooms — PRACTICE / REGULATION GUIDANCE (Sanitaryware & Accessibility)
+9. Bathroom lighting and mirrors — BS 7671 Section 701 (Lighting & Mirrors)
+10. Slip, scald and electrical safety (Safety & Storage)
+11. Bathroom storage and moisture-proofing (Safety & Storage)
+
+METHOD / LINK-CHECK NOTE:
+- Every link below was checked with the text fetcher (browser.open) on 2026-12-03.
+- 5 links returned FOUND (page text read and quoted below).
+- 5 links returned UNCONFIRMED: the fetcher hit its rate limit (HTTP 429, "exceeded the maximum number of requests") part-way through checking, and those fetches were NOT retried, per instruction. UNCONFIRMED means blocked to the fetcher, NOT dead and NOT disproven. For those 5, no teaching bullets are given ("Could not verify — no teaching points confirmed"), no price or level is invented, and only the search-result evidence that the page exists and covers the topic is recorded.
+- 0 links returned NOT FOUND.
+- One resource may cover several skills; each entry lists exactly which Phase 1 skills it covers.
+- Caveat on Approved Document F: the 2026 edition linked below takes effect 24 March 2027 for most building work in England; the 2021 edition is the one currently in force. The extract rates are the same in both editions (bathroom 15 l/s intermittent, 8 l/s continuous high rate).
+
+================================================================
+
+Course / Paper / Book Name: Bathroom Installation Specialist
+Type: Course
+Platform / Publisher: Open Learning College (OLC)
+Link: https://www.openlearningcollege.ac/courses/bathroom-installation-specialist
+Price: Paid — £476 pay-in-full (£595 list price, per OLC course finder)
+Level: Advanced
+Link check (text fetcher): FOUND — page text read 2026-12-03; all 15 modules listed, including Modules 2, 3, 4, 6, 7, 8, 10, 12 and 13 quoted below.
+Covers these Phase 1 skills: Bathroom layout by soil-pipe position; Wet zones and shower types; Waterproofing / tanking; Drainage and falls; Bathroom ventilation and condensation control; Underfloor heating in bathrooms; Sanitaryware specification; Accessible bathrooms — PRACTICE / REGULATION GUIDANCE; Bathroom lighting and mirrors — BS 7671 Section 701; Slip, scald and electrical safety; Bathroom storage and moisture-proofing
+What it teaches (5 bullets, from the resource's own page/text only):
+- Module 2 covers building regulations and British Standards for wet areas, including sanitation, water efficiency, ventilation, electrical safety and accessibility.
+- Module 3 covers domestic hot and cold water systems, gravity drainage principles, system design, and waste and vent pipe configurations.
+- Module 4 covers bathroom design, layout optimisation, ergonomic principles, fixture selection and space planning, with an introduction to CAD tools.
+- Module 6 covers waterproofing and tanking: substrate preparation, liquid, sheet and cementitious membranes, detailing around penetrations and junctions, and testing/inspection protocols.
+- Module 7 covers bathroom electrics, lighting and underfloor heating: zoning, IP ratings, RCD protection, safe installation of lighting, extractor fans and electric showers, plus electric and wet underfloor heating including thermostat controls.
+What our agent must learn from it: This is the single broadest verified resource for this category — one course whose modules map onto all 11 skills. The agent must learn the regulatory spine (Docs F, G and P, British Standards) and the practical sequence (layout first, then drainage, tanking before tiling, electrics zoned to Section 701) rather than treating each skill as a separate decoration choice. Note it is a trade-installation course, so design intent must be separated from installer-only detail.
+
+Course / Paper / Book Name: How to Design Your Dream Bathroom
+Type: Course
+Platform / Publisher: Udemy (instructor Erikka Fogleman, interior designer)
+Link: https://www.udemy.com/course/how-to-design-your-dream-bathroom/?couponCode=KEEPLEARNING
+Price: Price not listed on page (Udemy prices vary by sale; the fetched page showed no price)
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read 2026-12-03; course description and topic list quoted below; rated 5.0/5 (257 reviews), published 2024-08-27, 4h 17m.
+Covers these Phase 1 skills: Bathroom layout by soil-pipe position; Wet zones and shower types; Bathroom ventilation and condensation control; Underfloor heating in bathrooms; Sanitaryware specification; Accessible bathrooms — PRACTICE / REGULATION GUIDANCE; Bathroom lighting and mirrors — BS 7671 Section 701; Bathroom storage and moisture-proofing
+What it teaches (5 bullets, from the resource's own page/text only):
+- Covers the full A-Z of bathroom design, including layouts, tile selections, heat sources, bathtubs, showers, exhaust fans, toilets, vanities, cabinetry, mirrors, countertops, sinks, faucets, lighting, flooring and outlets.
+- Teaches realistic bathroom remodelling budgets and timelines and the correct order of a bathroom remodel.
+- Teaches what to ask contractors to avoid costly mistakes.
+- Teaches how Universal Design can be applied in the bathroom, plus a special lecture on kids' bathrooms and fixture/finish selection.
+- Provides downloadable resources: a "Customized Bathroom Design Planner" and an "Ultimate Bathroom Design Style Guide".
+What our agent must learn from it: This is the design-side complement to the OLC trade course — the agent must learn how layout, fixture choice, lighting, mirrors and storage are decided together as a user-facing design, including budget/order-of-works discipline and Universal Design thinking. It does NOT teach UK regulation figures (soil-pipe falls, Doc F rates, Section 701 zones), so it must be paired with the regulatory sources below, never used alone for those numbers.
+
+Course / Paper / Book Name: Approved Document F, Volume 1: Dwellings (2026 edition) — Ventilation
+Type: Book (official statutory guidance document)
+Platform / Publisher: GOV.UK / Ministry of Housing, Communities and Local Government (assets.publishing.service.gov.uk)
+Link: https://assets.publishing.service.gov.uk/media/69c12224d588c92c483e4b6a/ADF1_2026.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — PDF text read 2026-12-03 (5,457 lines); confirmed as "Ventilation F, Approved Document, Volume 1: Dwellings, Requirement F1: Means of ventilation", 2026 edition for England.
+Covers these Phase 1 skills: Bathroom ventilation and condensation control
+What it teaches (5 bullets, from the resource's own page/text only):
+- Approved documents give practical guidance on how to meet the Building Regulations 2010 for England; complying with the guidance does not by itself guarantee compliance — those responsible must consider whether it meets the requirement in their circumstances.
+- Requirement F1(1) is "There shall be adequate means of ventilation provided for people in the building"; fixed mechanical ventilation systems and controls must be commissioned by testing and adjusting.
+- The document sets out the ventilation strategy, performance-based guidance, and practical examples/solutions for common building situations, including extract, whole-dwelling and purge ventilation.
+- It covers the interaction of ventilation with other parts of the Building Regulations and gives design flow rates, controls, and cleaning/maintenance guidance for systems and filters.
+- The 2026 edition takes effect 24 March 2027 for most building work in England (24 September 2027 for higher-risk building work); transitional arrangements are in Circular Letter 01/2026 on gov.uk.
+What our agent must learn from it: This is the authoritative source for the ventilation skill — the agent must learn the exact extract rates and the commissioning duty from this document, not from secondary summaries, and must know which edition applies by application date (2021 in force now, 2026 from 24 March 2027). The Phase 1 figures (bathroom 15 l/s intermittent; 8 l/s continuous high rate) are the Table 1.1 / Table 1.2 rates; the "boost to 15 l/s" wording in the map should be checked against the continuous-system tables in this document before being stated as a rule.
+
+Course / Paper / Book Name: Bathroom Waste Layout: Planning Pipe Runs
+Type: Course (free online guide)
+Platform / Publisher: Kalsi Plastics (manufacturer guide, Soil & Waste)
+Link: https://www.kalsiplastics.co.uk/blog/bathroom-waste-pipe-layout/
+Price: Free to read
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read 2026-12-03; published 16 April 2025, 8 min read; branch-length table and priority order quoted below.
+Covers these Phase 1 skills: Bathroom layout by soil-pipe position; Drainage and falls
+What it teaches (5 bullets, from the resource's own page/text only):
+- Position the WC as close to the soil stack as possible (ideally within 1.5 m); priority order is WC first, then bath/shower, then basin (most flexible).
+- Run 32 mm pipe from the basin and 40 mm from bath/shower, maintain a gradient of 18-90 mm per metre (1:12 to 1:50), and ensure every fixture has a trapped connection.
+- Approved Document H maximum branch lengths: WC 110 mm up to 6 m at 1:50 minimum; bath/shower 40 mm up to 3 m; basin 32 mm up to 1.7 m; combined waste 50 mm up to 4 m.
+- Layout options: all fixtures direct to stack, shared waste run, combined single-stack system, or stub stack with an air admittance valve.
+- Joist constraints: notches only in the first quarter of span (max 0.125 x joist depth), holes only in the middle third at mid-depth (max 0.25 x joist depth); a 110 mm soil pipe cannot be drilled through most domestic joists.
+What our agent must learn from it: This is the most precise verified source for the soil-pipe skill — the agent must learn that layout is decided by waste, not by looks: WC position is fixed first by the 110 mm soil run and its fall, and every other fitting is placed within its maximum branch length and gradient. It must also learn the failure modes (WC too far, insufficient fall, too many bends, shower trap height) rather than only the ideal layout.
+
+Course / Paper / Book Name: Wet Rooms: What's Involved
+Type: Course (free online guide)
+Platform / Publisher: DIY Guides (diyguides.co.uk)
+Link: https://www.diyguides.co.uk/projects/bathrooms/wet-rooms-what-is-involved/
+Price: Free to read
+Level: Level not stated
+Link check (text fetcher): FOUND — page text read 2026-12-03; published 2025-12-13; tanking, falls and drainage sections quoted below.
+Covers these Phase 1 skills: Wet zones and shower types; Waterproofing / tanking; Drainage and falls; Bathroom ventilation and condensation control; Underfloor heating in bathrooms; Slip, scald and electrical safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- A wet room is a bathroom where the floor itself is the shower area, draining to a gully, with no tray and often no enclosure; it needs complete waterproofing, falls to the drain, a drainage point with adequate capacity, structural provision, and good ventilation.
+- Falls are made with floor formers (rigid pre-sloped panels) or formed in screed; the fall must be enough to move water, typically 1 in 50 to 1 in 80 depending on the system, and consistent across the whole wet area.
+- Tanking: the whole floor and lower walls waterproofed as a continuous membrane with no break at any junction, using a single manufacturer's system, taping every junction and bonding the membrane to the gully flange; test by flooding before tiling.
+- Drainage: the gully must have the flow rate to take the shower output; a linear channel drain handles more flow than a centre gully; the trap must be accessible for cleaning.
+- Underfloor heating is close to essential in a wet room, both for comfort and to dry the floor; slip resistance matters more than in a normal bathroom, so choose a suitably rated tile.
+What our agent must learn from it: This is the clearest verified source for the wet-room vs walk-in vs tray distinction and for falls — the agent must learn that a wet room has no margin for error (a failure floods the structure, not a tray), that falls of about 1:50-1:80 must be consistent, and that tanking, falls, drainage capacity and ventilation must all be right together. Note its fall figures are system-dependent ranges, while the Phase 1 map gives 1:60-1:40 (1.5-2.5%); the agent must not present either range as universal without the system/manufacturer context.
+
+Course / Paper / Book Name: Bathroom Tanking Explained: Where, How & Cost (UK)
+Type: Course (free online guide)
+Platform / Publisher: Bowmans (bowmanbathrooms.co.uk)
+Link: https://www.bowmanbathrooms.co.uk/inspiration/waterproofing/what-is-bathroom-tanking/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03; page NOT read, NOT dead. Search result confirmed the page exists and covers tanking as a bonded waterproof layer behind tiles, liquid vs sheet vs tanking-board systems, where to tank, and UK rules (LABC Warranty / NHBC references).
+Covers these Phase 1 skills: Waterproofing / tanking
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Supplementary depth on tanking only — the agent should use this guide (once re-checked live) for the practical choice between liquid membrane, sheet membrane (e.g. Schluter-KERDI) and tanking board, and for where tanking is required vs optional. Until re-checked, rely on the OLC Module 6 and DIY Guides entries above for tanking; do not quote Bowmans figures.
+
+Course / Paper / Book Name: Bathroom Electrical Regulations: Zones, IP Ratings & Requirements
+Type: Course (free online guide)
+Platform / Publisher: Total Skills UK (totalskills.co.uk)
+Link: https://www.totalskills.co.uk/guides/bathroom-electrical-regulations
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03; page NOT read, NOT dead. Search result confirmed the page exists and covers BS 7671 Section 701 zones, IP ratings and RCD protection in detail.
+Covers these Phase 1 skills: Bathroom lighting and mirrors — BS 7671 Section 701; Slip, scald and electrical safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Supplementary depth on Section 701 only — the agent should use this guide (once re-checked live) for the zone-by-zone equipment and IP rules, including shaver supply units to BS EN 61558-2-5 in Zone 2. Until re-checked, rely on OLC Module 7 for zones/IP/RCD; do not quote Total Skills figures. Note: this guide covers the electrical-safety side of the lighting skill, not mirror-light placement or colour temperature — those come from the Enso and Udemy entries.
+
+Course / Paper / Book Name: Warmup Pro Training
+Type: Course
+Platform / Publisher: Warmup (pro.warmup.co.uk / warmup.co.uk)
+Link: https://pro.warmup.co.uk/training/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03; page NOT read, NOT dead. Search result confirmed the programme exists: Level 1 online training (under an hour, four modules with tests) and Level 2 in-person installation training, for electric and hydronic (wet) underfloor heating.
+Covers these Phase 1 skills: Underfloor heating in bathrooms
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Supplementary depth on underfloor heating only — the agent should use this manufacturer training (once re-checked live) for how electric mats/cables vs wet pipe systems are actually installed, including insulation, heat-loss prevention, thermal blocking, floor coverings and thermostats. Until re-checked, rely on OLC Module 7 and the DIY Guides wet-room entry for UFH principles; do not quote Warmup course content. Note it is installer training aimed at qualified electricians/tilers/plumbers, not a design course.
+
+Course / Paper / Book Name: How to Light a Bathroom Mirror: Heights & Spacing (UK)
+Type: Course (free online guide)
+Platform / Publisher: Enso Lighting (ensolighting.com)
+Link: https://ensolighting.com/blogs/journal/how-to-light-a-bathroom-mirror
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03; page NOT read, NOT dead. Search result confirmed the page exists and covers mirror lighting: wall lights either side of the mirror at face height, 2700-3000K, CRI 90+, IP44/IPX4 in zones 1-2.
+Covers these Phase 1 skills: Bathroom lighting and mirrors — BS 7671 Section 701
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Supplementary depth on the mirror-lighting half of the lighting skill only — the agent should use this guide (once re-checked live) for the placement rule (light the face from the sides at face height, not from above the mirror) and the 2700-3000K warm-white choice. Until re-checked, rely on OLC Module 7 and Udemy for lighting/mirrors; do not quote Enso heights or spacings. The IPX4/zone rules in this skill still come from Section 701 sources, not from this guide alone.
+
+Course / Paper / Book Name: Family-Friendly Bathroom Design: Safety, Storage and Style
+Type: Course (free online guide)
+Platform / Publisher: Builders Squad (builderssquad.co.uk)
+Link: https://builderssquad.co.uk/blog/creating-a-harmonious-haven-family-friendly-bathroom-design/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03; page NOT read, NOT dead. Search result confirmed the page exists and covers anti-scald protection (Part G, TMV, 48°C bath limit) and slip-resistant flooring (PTV 36, R10/R11/R12).
+Covers these Phase 1 skills: Slip, scald and electrical safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Supplementary depth on slip and scald only — the agent should use this guide (once re-checked live) for the two numbers that matter most here: thermostatic mixing (TMV2, Part G 48°C bath limit) and slip ratings (PTV 36 minimum, R11 recommended for family bathroom floors, R12 for wet rooms). Until re-checked, the OLC course and the DIY Guides entry cover slip only in general terms; do not quote Builders Squad figures. This guide does not cover the electrical-safety half of the skill (zones, sockets, RCD) — that comes from OLC Module 7.
+
+================================================================
+
+SKILLS WITH NO RESOURCE FOUND:
+None. All 11 skills have at least one resource above.
+
+COVERAGE — ALL 11 SKILLS:
+1. Bathroom layout by soil-pipe position — COVERED (OLC Specialist; Udemy Dream Bathroom; Kalsi Waste Layout)
+2. Wet zones and shower types — COVERED (OLC Specialist; Udemy Dream Bathroom; DIY Guides Wet Rooms)
+3. Waterproofing / tanking — COVERED (OLC Specialist; DIY Guides Wet Rooms; Bowman Tanking — UNCONFIRMED, supplementary)
+4. Drainage and falls — COVERED (OLC Specialist; Kalsi Waste Layout; DIY Guides Wet Rooms)
+5. Bathroom ventilation and condensation control — COVERED (OLC Specialist; Udemy Dream Bathroom; Approved Document F Vol 1 2026; DIY Guides Wet Rooms)
+6. Underfloor heating in bathrooms — COVERED (OLC Specialist; Udemy Dream Bathroom; DIY Guides Wet Rooms; Warmup Pro Training — UNCONFIRMED, supplementary)
+7. Sanitaryware specification — COVERED (OLC Specialist; Udemy Dream Bathroom)
+8. Accessible bathrooms — PRACTICE / REGULATION GUIDANCE — COVERED (OLC Specialist Module 13; Udemy Dream Bathroom — Universal Design)
+9. Bathroom lighting and mirrors — BS 7671 Section 701 — COVERED (OLC Specialist Module 7; Udemy Dream Bathroom; Total Skills Section 701 — UNCONFIRMED, supplementary; Enso Mirror Lighting — UNCONFIRMED, supplementary)
+10. Slip, scald and electrical safety — COVERED (OLC Specialist; DIY Guides Wet Rooms; Total Skills Section 701 — UNCONFIRMED, supplementary; Builders Squad Safety — UNCONFIRMED, supplementary)
+11. Bathroom storage and moisture-proofing — COVERED, THINNEST COVERAGE (OLC Specialist Module 12 bespoke joinery/fitted furniture; Udemy Dream Bathroom — vanities/cabinetry). No dedicated verified resource was confirmed for the ventilated, moisture-resistant storage aspect specifically (a vanity-cabinet anti-mould guide was found in search but its page could not be fetched before the fetcher rate limit, so it is NOT listed as a resource and its claims are NOT used). Recommend a live-browser re-check for a dedicated storage/moisture resource before this skill is treated as fully taught.
+
+CAVEATS / CONFLICTS TO RESOLVE BEFORE USE IN THE APP:
+- Fall figures differ by source and system: Phase 1 map says floor fall 1:60-1:40 (1.5-2.5%); DIY Guides says typically 1:50-1:80 depending on the system; Kalsi waste-pipe gradients are 1:12-1:50 for branch pipes (a different thing — pipe fall, not floor fall). Do not conflate floor fall with pipe fall.
+- Approved Document F 2026 edition is published but not yet in force (takes effect 24 March 2027); use the 2021 edition for work under current applications, and re-check the "boost to 15 l/s" wording in the map against the continuous-system tables.
+- OLC is a trade-installation course and Udemy is a US-oriented design course; neither alone gives UK regulation figures. The agent must take numbers only from the UK regulatory/manufacturer sources (Docs F/H, Section 701 guides, Kalsi), not from Udemy.
+- The 5 UNCONFIRMED resources need a live-browser re-check (not a text-fetcher retry while rate-limited) before any of their figures are quoted in the app.
+
+ALL LINKS (one per line):
+https://www.openlearningcollege.ac/courses/bathroom-installation-specialist
+https://www.udemy.com/course/how-to-design-your-dream-bathroom/?couponCode=KEEPLEARNING
+https://assets.publishing.service.gov.uk/media/69c12224d588c92c483e4b6a/ADF1_2026.pdf
+https://www.kalsiplastics.co.uk/blog/bathroom-waste-pipe-layout/
+https://www.diyguides.co.uk/projects/bathrooms/wet-rooms-what-is-involved/
+https://www.bowmanbathrooms.co.uk/inspiration/waterproofing/what-is-bathroom-tanking/
+https://www.totalskills.co.uk/guides/bathroom-electrical-regulations
+https://pro.warmup.co.uk/training/
+https://ensolighting.com/blogs/journal/how-to-light-a-bathroom-mirror
+https://builderssquad.co.uk/blog/creating-a-harmonious-haven-family-friendly-bathroom-design/

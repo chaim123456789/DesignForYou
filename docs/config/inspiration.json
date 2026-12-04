@@ -1,0 +1,10 @@
+[
+  { "id": "warm-minimal", "label": "Warm minimal", "text": "Few things, soft light, natural wood and warm neutral colours." },
+  { "id": "calm-nordic", "label": "Calm Nordic", "text": "Light walls, pale wood, simple shapes and a lot of daylight." },
+  { "id": "modern-dark", "label": "Modern dark", "text": "Deep walls, dark stone, low light and a few bright accents." },
+  { "id": "japandi", "label": "Japandi", "text": "Low furniture, quiet colours, natural materials and clear floor space." },
+  { "id": "industrial-loft", "label": "Industrial loft", "text": "Grey tile or stone, dark metal tones and plain, hard-wearing surfaces." },
+  { "id": "coastal-light", "label": "Coastal light", "text": "Sand and white tones, light wood and an airy, open feel." },
+  { "id": "classic-elegant", "label": "Classic elegant", "text": "Balanced layout, rich wood floors, deep wall colours and formal seating." },
+  { "id": "layered-cosy", "label": "Layered and cosy", "text": "Rugs, soft seating, warm walls and many small personal touches." }
+]

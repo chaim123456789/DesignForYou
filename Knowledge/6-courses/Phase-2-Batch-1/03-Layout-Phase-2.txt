@@ -1,0 +1,370 @@
+PHASE 2 — BATCH 1 — LAYOUT / SPACE PLANNING
+================================================
+
+Category: Layout / Space Planning
+Skills in this category: 19
+Resources found: 18
+Link check tally: FOUND 17 / NOT FOUND 0 / UNCONFIRMED 1
+
+Notes:
+- File 05 is DEAD and was NOT used as a source list. No resource below comes from File 05.
+- No Meta AI was used. No Phase 3 downloads.
+- Studio Matrx Academy lessons state on their pages that the Academy is "free, forever".
+- Several Studio Matrx lessons use Indian context and figures (National Building Code of India, Indian body data, mm dimensions). The agent must confirm any code figure against the local standard before using it structurally.
+- The one UNCONFIRMED link (Ching, Wiley) returned HTTP 403 to the text fetcher. It is blocked to the fetcher, NOT dead. Do not replace it with a guessed link.
+
+LINKS TO CHECK LIVE:
+https://openlibrary.org/books/OL30399064M/Space_planning_basics
+https://www.wiley.com/en-us/Problem+Seeking:+An+Architectural+Programming+Primer,+5th+Edition-p-9781118084144
+https://www.google.com.au/books/edition/_/sEugDwAAQBAJ?hl=en&sa=X&ved=2ahUKEwi5vqevndCWAxVoF2IAHXXCLcQQ7_IDegQIERAE
+https://www.google.cz/books/edition/Time_Saver_Standards_for_Interior_Design/pSjbAgAAQBAJ?sa=X&ved=2ahUKEwi7spiz2_yWAxUyLFkFHVfsIkoQiqUDegQICRAC
+https://www.wiley.com/en-us/Architecture%3A+Form%2C+Space%2C+and+Order%2C+4th+Edition-p-9781118745083
+https://www.studiomatrx.org/students/architectural-design-6/programming-and-planning
+https://www.studiomatrx.org/students/interior-design-studio-2/space-planning-fundamentals
+https://www.studiomatrx.org/students/interior-design-foundations/space-planning-room-layouts-india
+https://www.studiomatrx.org/students/home-renovation-and-remodelling/reconfiguring-and-opening-up-space
+https://www.studiomatrx.org/students/small-space-design/zoning-a-small-home
+https://www.studiomatrx.org/for-designers/furniture-for-interior-design/human-dimensions
+https://www.studiomatrx.org/students/interior-design-special-needs/spatial-relationship-circulation
+https://www.studiomatrx.org/students/smart-responsive-and-kinetic-architecture/flexible-buildings-over-time
+https://www.studiomatrx.org/students/theory-of-architecture/design-principles
+https://nkba-ps.com/images/downloads/Awards/nkba_kitchen_planning_guidelines_pre_2023.pdf
+https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2025.1677525/full
+https://hsmuniversity.org/us/course/con-140-building-codes-and-regulations-in-the-us/lesson-7-means-of-egress-occupant-load-exits-and-travel-distance
+https://www.udemy.com/course/interior-designing-and-decoration/?couponCode=ST21MT61124
+
+================================================================
+RESOURCES
+================================================================
+
+---
+Course / Paper / Book Name: Space Planning Basics, 4th edition (Mark Karlen, with Rob Fleming)
+Type: Book
+Platform / Publisher: Wiley (record via Open Library)
+Link: https://openlibrary.org/books/OL30399064M/Space_planning_basics
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — Open Library record loads: 4th edition, 2016, Wiley, 256 pages, ISBN 9781118882009. Note the copy is currently unavailable to borrow on Open Library. (A 5th edition, 2026, exists per publisher material; this record is the 4th edition.)
+Covers these Phase 1 skills: Programming; Relationship diagrams; Space standards; Furniture layout / arrangement; Furniture planning; Adaptability / flexibility over time
+What it teaches (5 bullets, from the resource's own page/text only):
+- Presents all the necessary tools and know-how to effectively create design programming for both small and large space planning projects
+- A step-by-step approach to developing preliminary floor plans for commercial spaces
+- Programming techniques including matrices, bubble diagrams, CAD templates and block plans
+- Coverage of every consideration designers need to address at each phase, such as building code requirements and environmental controls
+- An instructional method for developing interior space planning skills for typical building uses in spaces up to 4,000 square feet
+What our agent must learn from it: Treat programming as a written, auditable method before drawing anything: build the brief into a criteria matrix, map relationships with bubble diagrams and adjacency matrices, then develop preliminary plans from standards rather than guesswork, keeping flexibility and multi-use in the plan from the start.
+
+---
+Course / Paper / Book Name: Problem Seeking: An Architectural Programming Primer, 5th Edition (William M. Pena, Steven A. Parshall)
+Type: Book
+Platform / Publisher: Wiley
+Link: https://www.wiley.com/en-us/Problem+Seeking:+An+Architectural+Programming+Primer,+5th+Edition-p-9781118084144
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — Wiley page loads with full description and author details.
+Covers these Phase 1 skills: Programming; Relationship diagrams
+What it teaches (5 bullets, from the resource's own page/text only):
+- A five-step procedure teams can follow when programming any building or series of buildings, from a small house to a hospital complex
+- How architectural programming is a team effort requiring close cooperation between architects and their clients
+- Guidance on incorporating the latest technological tools when programming, including new material on BIM, integrated practice and sustainable design
+- A primer on discounted cash flow analysis and net present value analysis
+- Project statement examples organised by project phase and building type, plus techniques for data management and functional relationship analysis
+What our agent must learn from it: Programming is a separate step before design, done with the client: run the five-step procedure, organise the information, analyse functional relationships, and only then turn the quantified programme into a plan. The agent must be able to turn a brief into a project statement and a relationship analysis, not jump straight to rooms.
+
+---
+Course / Paper / Book Name: Architects' Data, 5th English edition (Ernst Neufert, Peter Neufert)
+Type: Book
+Platform / Publisher: Wiley (via Google Books)
+Link: https://www.google.com.au/books/edition/_/sEugDwAAQBAJ?hl=en&sa=X&ved=2ahUKEwi5vqevndCWAxVoF2IAHXXCLcQQ7_IDegQIERAE
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — Google Books page loads with publisher description.
+Covers these Phase 1 skills: Space standards; Anthropometrics
+What it teaches (5 bullets, from the resource's own page/text only):
+- User requirements, planning criteria, basic dimensions, and considerations of function and siting for a new building project
+- Over 6,200 dimensioned illustrations and tables giving a mass of data on spatial requirements
+- Plans, sections, site layouts and design details for each building type
+- Design styles and specifications for residential, religious, cultural, sports, medical and other occupancies
+- An extensive bibliography and a detailed set of metric/imperial conversion tables
+What our agent must learn from it: This is the agent's dimensional reference of last resort: when it needs a room size, a clearance or a furniture dimension, it should look it up in Neufert by building type and function instead of inventing a number, and it must cite the figure's source rather than presenting it as its own judgement.
+
+---
+Course / Paper / Book Name: Time-Saver Standards for Interior Design and Space Planning, Second Edition (Joseph DeChiara, Julius Panero, Martin Zelnik)
+Type: Book
+Platform / Publisher: McGraw-Hill (via Google Books)
+Link: https://www.google.cz/books/edition/Time_Saver_Standards_for_Interior_Design/pSjbAgAAQBAJ?sa=X&ved=2ahUKEwi7spiz2_yWAxUyLFkFHVfsIkoQiqUDegQICRAC
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — Google Books page loads: 2nd edition, McGraw-Hill, 2001, 1,689 pages, ISBN 9780071704656.
+Covers these Phase 1 skills: Space standards; Anthropometrics; Furniture planning
+What it teaches (5 bullets, from the resource's own page/text only):
+- Standard furniture dimensions through to architectural woodwork details, as a vast array of time-saving data and details
+- Planning standards and reference data for use by architects, interior designers, space planners, facility managers, builders and design students
+- Details derived from actual designs and working drawings, showing solutions for typical design problems in interior architecture
+- Planning and design of interior spaces across types including hospitality, restaurants, retail, shops, department stores and health care spaces
+- Interior architectural details, planning standards and technical guidelines in one reference volume
+What our agent must learn from it: Use this as the companion standard to Neufert for interiors specifically: standard furniture dimensions, planning criteria and construction details taken from real working drawings, so the agent's layouts are dimensioned from published standards and it knows which standard each figure comes from.
+
+---
+Course / Paper / Book Name: Architecture: Form, Space, and Order, 4th Edition (Francis D. K. Ching)
+Type: Book
+Platform / Publisher: Wiley
+Link: https://www.wiley.com/en-us/Architecture%3A+Form%2C+Space%2C+and+Order%2C+4th+Edition-p-9781118745083
+Price: Price not listed on page
+Level: Level not stated
+Link check (live browser): UNCONFIRMED — live browser 2026-12-03: Cloudflare 'Just a moment / Verify you are human' only, checkbox tried 3 times, reset each time, no book title shown. NOT a 404, NOT a different book.
+Covers these Phase 1 skills: Plan composition; Proportions / room shape
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify from the publisher page (blocked to fetcher). The Studio Matrx "Principles of Design" lesson (resource below) cites this book as the source for Ching's ordering principles (axis, symmetry, hierarchy, rhythm, datum, transformation) — use that lesson for the teaching content until the Wiley page can be checked live.
+
+---
+Course / Paper / Book Name: Programming & Space Planning — Architectural Design VI (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/architectural-design-6/programming-and-planning
+Price: Free (Academy states it is "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loads.
+Covers these Phase 1 skills: Programming; Zoning / room separation; Relationship diagrams; Circulation hierarchy; Accessible routes; Egress; Universal design; Space standards
+What it teaches (5 bullets, from the resource's own page/text only):
+- Build a function-area schedule and size spaces from Time-Saver/Neufert standards, distinguishing net area from gross area with an honest net-to-gross factor of about 1.3–1.5
+- Zone public/private/service (and served/servant) before planning rooms, keeping public flow from crossing service flow
+- Convert relationships into an adjacency matrix and area-proportioned bubble diagrams — the last abstract step before geometry
+- Plan circulation as a legible hierarchy (primary public concourse, secondary corridors, tertiary access) wide enough for peak crowds, sized for daily use and emergency egress
+- Make the accessible route a primary line from the program — a 1:12 ramp, 1500 mm turning circles, accessible lifts and WCs reaching every public function
+What our agent must learn from it: The agent's core programming workflow: brief to function-area schedule sized from standards, net versus gross with a stated factor, zones before rooms, adjacency matrix and area-proportioned bubbles, then circulation as a designed hierarchy with the accessible route built in from the start rather than added later.
+
+---
+Course / Paper / Book Name: Space Planning Fundamentals — Interior Design Studio II (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/interior-design-studio-2/space-planning-fundamentals
+Price: Free (Academy states it is "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loads.
+Covers these Phase 1 skills: Zoning / room separation; Relationship diagrams; Circulation / flow / movement; Circulation hierarchy; Anthropometrics; Furniture planning; Furniture layout / arrangement; Universal design; Accessible routes
+What it teaches (5 bullets, from the resource's own page/text only):
+- Group a program's activities into zones (public/private, served/servant, wet/dry, active/quiet, day/night) before drawing any walls
+- Draw a bubble diagram and adjacency matrix of spatial relationships — the bubble diagram is a non-scaled map of relationships only
+- Route circulation efficiently — primary versus secondary, along edges, never through a functional zone — because corridor is unpaid floor area
+- Apply anthropometric clearances: clearances for the larger user (95th percentile), reaches for the smaller (5th percentile); plan every furniture footprint PLUS its activity/clearance zone
+- Apply universal-design basics, including a roughly 1500 mm-diameter wheelchair turning circle, as a baseline that benefits everyone
+What our agent must learn from it: This is the agent's day-to-day space planning method at room scale: zone first, map relationships with bubbles and a matrix, route circulation along edges as cheaply as possible, and size every piece of furniture as footprint plus its activity zone using 5th/95th percentile rules.
+
+---
+Course / Paper / Book Name: Planning the Rooms: Kitchen, Bath, Bed, Work (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/interior-design-foundations/space-planning-room-layouts-india
+Price: Free (Academy states it is "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loads.
+Covers these Phase 1 skills: Kitchen planning; Relationship diagrams; Furniture layout / arrangement; Anthropometrics; Zoning / room separation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Space planning begins with relationships: draw a bubble diagram first — kitchen wants to touch dining, the parents' bedroom wants to sit away from living-room noise
+- Size the kitchen work triangle: each leg roughly 1.2–2.7 m, the three legs totalling about 3.6–6.6 m, with nothing cutting through the triangle
+- Choose between single-wall, parallel/galley, L-shape, U-shape and island kitchen layouts, plus the ventilated wet kitchen / tidy dry kitchen split
+- Zone a bathroom into wet and dry areas and give fixtures breathing room — a WC wants roughly 350–400 mm clear each side and about 600 mm clear in front
+- Plan bedroom circulation (at least about 600 mm clear walking space at the sides of the bed) and workstation dimensions (about 750 mm desk height, 500–650 mm eye-to-screen)
+What our agent must learn from it: The agent must plan rooms in order — relationships first, then numbers: bubble diagram, then the kitchen triangle and layout type, then wet/dry zoning and fixture clearances, then bed and desk clearances, always checking door swings and wardrobe swing space against the plan.
+
+---
+Course / Paper / Book Name: Reconfiguring & Opening Up Space — Home Renovation & Remodelling (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/home-renovation-and-remodelling/reconfiguring-and-opening-up-space
+Price: Free (Academy states it is "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loads.
+Covers these Phase 1 skills: Open vs closed plan; Privacy / enclosure vs openness; Adaptability / flexibility over time; Proportions / room shape
+What it teaches (5 bullets, from the resource's own page/text only):
+- Weigh open-plan honestly: light, generosity and sociability against noise, smells, heat and the loss of anywhere to retreat
+- Use broken-plan — half-height walls, wide cased openings, level changes, glazed partitions, sliding or pocket doors, a snug off the main space — to keep connection with zoning
+- Reconfigure by three moves: combining rooms for generosity, splitting an over-large or awkward room to create what a changed family needs, and repurposing a room by changing only what it is for
+- Name the four things that change when a wall comes down: noise, smells and heat are design problems to manage; structure is a safety question only a structural engineer may answer
+- Exhaust reconfiguration before committing to an extension, working with the fixed points of drains, services, load-bearing walls and windows
+What our agent must learn from it: Open versus closed is a calibration, not a default: the agent must judge the degree of connection room by room, propose broken-plan devices where full openness would fail, and never treat a wall as removable without a structural engineer's determination.
+
+---
+Course / Paper / Book Name: Zoning Without Walls — Designing Small Spaces (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/small-space-design/zoning-a-small-home
+Price: Free (Academy states it is "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loads.
+Covers these Phase 1 skills: Zoning / room separation; Small-space layout / multifunctional; Privacy / enclosure vs openness; Open vs closed plan; Furniture layout / arrangement
+What it teaches (5 bullets, from the resource's own page/text only):
+- A wall costs floor, light, sightline and a door swing and is fixed; a zone costs none of those and can be re-zoned in an afternoon
+- Six zoning devices: rug, level change, half-height or open divider, light, ceiling and colour, furniture orientation — layer two or three together
+- Keep long sightlines: a home should read divided, never boxed
+- Know which functions still earn a real (often partial) wall: bathroom, night-time sleeping, heavy-cooking kitchen
+- Use partial enclosure — a wall that stops short of the ceiling, a sliding panel, a glass partition — to get separation where it is genuinely needed and zoning everywhere else
+What our agent must learn from it: In small and multifunctional spaces the agent should divide by suggestion before building anything: pick the cheapest zoning cue that works, layer cues, protect sightlines, and only spend a real wall (preferably partial) on the functions that genuinely need enclosure.
+
+---
+Course / Paper / Book Name: Human Dimensions — Furniture for Interior Design (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/for-designers/furniture-for-interior-design/human-dimensions
+Price: Free (Academy states it is "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loads.
+Covers these Phase 1 skills: Anthropometrics; Furniture planning; Furniture layout / arrangement
+What it teaches (5 bullets, from the resource's own page/text only):
+- Design to a percentile range: size reach and access to the small (5th percentile) user, and clearance and headroom to the large (95th percentile) user
+- Distinguish structural dimensions (the body at rest) from functional dimensions (the body in use — reach, rising, door swing)
+- Seat sizing: seat height about 400–450 mm, depth about 400–450 mm, with back angle and lumbar support tuned to the task
+- Surface heights: a seated dining or desk top about 720–750 mm, a standing kitchen worktop about 850–920 mm set to the elbow
+- Always draw the clearances that let furniture be used — the chair pulled out, the door opened, the diner passed — not just the furniture footprint
+What our agent must learn from it: The agent must size furniture from the body as a range, never from one "average" person: reach to the 5th percentile, clearance to the 95th, adjustability across both, and every furniture plan must show footprint plus the activity zone around it.
+
+---
+Course / Paper / Book Name: Spatial Relationship & Circulation — Interior Design for Special Needs (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/interior-design-special-needs/spatial-relationship-circulation
+Price: Free (Academy states it is "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loads.
+Covers these Phase 1 skills: Accessible routes; Universal design; Circulation / flow / movement; Zoning / room separation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Accessible circulation must be clear, step-free, connected (every room reachable) and wide enough — the same route everyone uses, with dignity, not a separate longer back way
+- The real clearances: a roughly 1500 mm turning circle, a roughly 900 mm door, a roughly 1:12 ramp — a door 50 mm too narrow excludes
+- Arrange rooms in a proper relationship — bedroom near the accessible bathroom, kitchen near dining — so daily journeys are short and easy
+- Remove barriers to movement: steps, narrow doors, high thresholds, steep ramps, clutter, poor light, slippery floors — fixing them usually helps everyone
+- Connect the interior step-free to the outdoors, so a person can reach a garden, terrace or entrance independently
+What our agent must learn from it: Accessibility is a layout decision, not an add-on: the agent must trace every journey room to room and inside to out, keep one clear step-free route that everyone uses, check the turning circle, door width and ramp gradient in millimetres, and arrange rooms so the journeys a person makes daily are short.
+
+---
+Course / Paper / Book Name: Flexible Buildings Over Time — Smart, Responsive & Kinetic Architecture (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/smart-responsive-and-kinetic-architecture/flexible-buildings-over-time
+Price: Free (Academy states it is "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loads.
+Covers these Phase 1 skills: Adaptability / flexibility over time
+What it teaches (5 bullets, from the resource's own page/text only):
+- Separate daily transformation (mechanisms, timescale of a day) from long-term adaptability (foresight, decades, almost no mechanisms) — they need opposite means
+- Apply "long life, loose fit, low energy": build generous, robust and undemanding shells so many uses can move through the same building
+- Use open building: separate a long-life support (structure, main circulation, primary services) from a changeable infill (partitions, finishes, internal services)
+- Keep shearing layers loosely coupled — Site, Structure, Skin, Services, Space plan, Stuff — so fast layers can change without disturbing slow ones, and never bury fast-wearing services in slow structure
+- Treat adaptability as a sustainability move: the most sustainable building is very often the one that adapts and endures rather than the one demolished and rebuilt
+What our agent must learn from it: The agent must design for change it cannot predict: keep options open with loose fit, separate support from infill, keep layers loosely coupled, and judge flexibility over decades, not just by moving partitions — while deferring any structural or safety change to qualified engineers under the governing codes.
+
+---
+Course / Paper / Book Name: The Principles of Design — Theory of Architecture (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/theory-of-architecture/design-principles
+Price: Free (Academy states it is "free, forever")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loads.
+Covers these Phase 1 skills: Plan composition; Proportions / room shape
+What it teaches (5 bullets, from the resource's own page/text only):
+- Balance comes in three kinds: symmetrical (equal weight either side of an axis), asymmetrical (different weights balanced off-centre), or radial (about a centre)
+- Use rhythm, scale, emphasis and hierarchy to guide the eye and order a composition, with one dominant element commanding attention
+- Apply Ching's ordering principles: axis (a line about which forms are arranged), symmetry, hierarchy, rhythm, datum and transformation
+- Treat proportion systems — the classical orders, Le Corbusier's Modulor, the golden ratio (phi, about 1.618) — as influential ideas, not universal laws
+- Judge golden-ratio claims critically: the claim that the Parthenon was designed on the golden ratio is historically unsupported
+What our agent must learn from it: The agent must compose a plan with explicit ordering devices — an axis, a datum, a clear hierarchy with one dominant element — and use proportion systems as tools while being honest about their limits, never dressing a golden-ratio claim up as historical fact.
+
+---
+Course / Paper / Book Name: Kitchen Planning Guidelines With Access Standards (National Kitchen & Bath Association, NKBA)
+Type: Paper (industry planning guidelines document)
+Platform / Publisher: National Kitchen & Bath Association (NKBA) — PDF hosted by NKBA Puget Sound chapter
+Link: https://nkba-ps.com/images/downloads/Awards/nkba_kitchen_planning_guidelines_pre_2023.pdf
+Price: Free (freely readable PDF)
+Level: Level not stated
+Link check (text fetcher): FOUND — full guidelines document loads (31 guidelines with access standards).
+Covers these Phase 1 skills: Kitchen planning; Accessible routes; Anthropometrics
+What it teaches (5 bullets, from the resource's own page/text only):
+- Work triangle: the three legs between cooking, cleanup/prep sink and refrigeration total no more than 26 ft, no leg shorter than 4 ft or longer than 9 ft, and no leg intersects an island or peninsula by more than 12 in
+- No major traffic pattern should cross through the basic work triangle, and no full-height, full-depth tall obstacle should separate two primary work centres
+- Work aisle at least 42 in for one cook and 48 in for multiple cooks; walkway at least 36 in
+- Landing areas: at least 24 in of landing on one side of the sink and 18 in on the other; a continuous countertop at least 36 in wide by 24 in deep next to a sink for the primary preparation area
+- Access standards throughout: 30 x 48 in clear floor space at each kitchen appliance, a 60 in wheelchair turning space, and knee and toe clearances at sinks and work areas
+What our agent must learn from it: Kitchen planning is a numbered discipline, not taste: the agent must check every kitchen plan against the NKBA triangle, aisle, landing-area and access figures, and must state which guideline each dimension follows rather than asserting a clearance from memory.
+
+---
+Course / Paper / Book Name: Designing for change: performative and flexible approaches to contemporary housing (Frontiers in Built Environment, 2025)
+Type: Paper
+Platform / Publisher: Frontiers (open access journal)
+Link: https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2025.1677525/full
+Price: Free (open access)
+Level: Advanced (peer-reviewed academic paper)
+Link check (text fetcher): FOUND — full article text loads.
+Covers these Phase 1 skills: Adaptability / flexibility over time
+What it teaches (5 bullets, from the resource's own page/text only):
+- A four-lens framework: flexibility (design method), adaptability (long-term functional capacity), performativity (environmental interaction) and calibrated incompleteness (resident agency)
+- Open Building: long-life supports (frame/services) plus user-modifiable infills, tested through comparative case studies
+- Calibrated incompleteness: an intentionally unfinished scaffold — a code-compliant structure with a kitchen/bath wet core, sized foundations and clear rights-of-way for later rooms — so growth unfolds in phases
+- Case evidence from Elemental's incremental housing, Doshi's Aranya housing, BaityKool, Masdar Eco-Villa, Dubai's Home First initiatives and Saudi developments such as ROSHN Sedra
+- An agenda for measurement: post-occupancy adaptability metrics, governance and codes that normalise change, and time-based design rehearsal in teaching
+What our agent must learn from it: Adaptability is a system, not a feature: the agent must think in supports versus infills, leave a serviced core and clear rights-of-way for future rooms, and judge a layout by how it can change over a household's life — including multigenerational change and accessibility as standard — rather than by how well it fits the first brief only.
+
+---
+Course / Paper / Book Name: Means of egress: occupant load, exits and travel distance (HSM University, CON-140 Building Codes and Regulations in the US, Lesson 7)
+Type: Course
+Platform / Publisher: HSM University
+Link: https://hsmuniversity.org/us/course/con-140-building-codes-and-regulations-in-the-us/lesson-7-means-of-egress-occupant-load-exits-and-travel-distance
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text loads, including worked problems.
+Covers these Phase 1 skills: Egress
+What it teaches (5 bullets, from the resource's own page/text only):
+- The means of egress has three parts: exit access (rooms, aisles, corridors), exit (protected path), and exit discharge (path to a public way)
+- Occupant load — floor area divided by the IBC Table 1004.5 factor — is the starting point for every other egress calculation
+- Number of exits: at least two for 1–500 occupants, three for 501–1,000, four above; exits must be separated by at least half the maximum diagonal (one-third if sprinklered)
+- Travel distance is measured along the natural path from the most remote point: for example Group B, 200 ft unsprinklered and 300 ft sprinklered; common path of egress travel has its own limits
+- Exit capacity: 0.3 in per occupant for stairways and 0.2 in for other components, with minimums of 44 in for stairs serving 50 or more and 32 in clear for doors
+What our agent must learn from it: The agent must be able to run the egress chain for a plan — occupant load, number of exits, exit separation, travel distance and common path, then width — and must measure travel distance along the actual path, never in a straight line; it must also flag that these are IBC figures and the adopted local code governs.
+
+---
+Course / Paper / Book Name: Interior Design for Beginners: Plan & Transform Any Room (Anjali Nandkumar)
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/interior-designing-and-decoration/?couponCode=ST21MT61124
+Price: Paid — $11.99 as listed on CourseDuck; price not shown on the fetched Udemy page (Udemy prices vary by sale/coupon)
+Level: All Levels (as listed on CourseDuck; not stated on the fetched Udemy page)
+Link check (text fetcher): FOUND — Udemy course page loads with full description; rated 4.5/5 (180 reviews), published 2026-08-11.
+Covers these Phase 1 skills: Furniture layout / arrangement; Anthropometrics; Kitchen planning
+What it teaches (5 bullets, from the resource's own page/text only):
+- Space planning and layout design, applied to real spaces rather than theory alone
+- Furniture arrangement and styling, including arranging furniture for comfort, flow and visual balance
+- Ergonomics and anthropometry as part of the complete foundation in interior design
+- Functional design for kitchens, bedrooms and living areas, step by step
+- Principles and elements of interior design, plus colour, lighting and materials, building materials, finishes and services
+What our agent must learn from it: This is the beginner-level grounding course for the category: the agent should be able to explain space planning, furniture arrangement and ergonomics in plain language for a real room, and to plan a kitchen, bedroom or living area as a functional layout before styling it.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 19 skills have at least one resource above.
+
+================================================================
+SKILL COVERAGE (all 19 Phase 1 skills):
+================================================================
+1. Open vs closed plan — Covered (Reconfiguring & Opening Up Space; Zoning Without Walls)
+2. Zoning / room separation — Covered (Space Planning Fundamentals; Programming & Space Planning; Zoning Without Walls; Spatial Relationship & Circulation)
+3. Circulation / flow / movement — Covered (Space Planning Fundamentals; Spatial Relationship & Circulation)
+4. Privacy / enclosure vs openness — Covered (Reconfiguring & Opening Up Space; Zoning Without Walls)
+5. Adaptability / flexibility over time — Covered (Flexible Buildings Over Time; Designing for change, Frontiers 2025; Space Planning Basics; Reconfiguring & Opening Up Space)
+6. Proportions / room shape — Covered (The Principles of Design; Architecture: Form, Space, and Order — link UNCONFIRMED, see resource note; Reconfiguring & Opening Up Space)
+7. Furniture layout / arrangement — Covered (Space Planning Fundamentals; Human Dimensions; Planning the Rooms; Zoning Without Walls; Interior Design for Beginners, Udemy)
+8. Small-space layout / multifunctional — Covered (Zoning Without Walls; Space Planning Basics)
+9. Programming — Covered (Problem Seeking; Programming & Space Planning; Space Planning Basics)
+10. Relationship diagrams — Covered (Programming & Space Planning; Space Planning Fundamentals; Problem Seeking; Space Planning Basics; Planning the Rooms)
+11. Anthropometrics — Covered (Human Dimensions; Space Planning Fundamentals; Neufert Architects' Data; Time-Saver Standards; NKBA Kitchen Planning Guidelines; Planning the Rooms; Interior Design for Beginners, Udemy)
+12. Accessible routes — Covered (Spatial Relationship & Circulation; Programming & Space Planning; Space Planning Fundamentals; NKBA Kitchen Planning Guidelines)
+13. Egress — Covered (Means of egress, HSM University; Programming & Space Planning)
+14. Circulation hierarchy — Covered (Programming & Space Planning; Space Planning Fundamentals)
+15. Plan composition — Covered (The Principles of Design; Architecture: Form, Space, and Order — link UNCONFIRMED, see resource note)
+16. Furniture planning — Covered (Human Dimensions; Space Planning Fundamentals; Time-Saver Standards; Space Planning Basics)
+17. Universal design — Covered (Spatial Relationship & Circulation; Space Planning Fundamentals; Programming & Space Planning)
+18. Space standards — Covered (Space Planning Basics; Neufert Architects' Data; Time-Saver Standards; Programming & Space Planning)
+19. Kitchen planning — Covered (NKBA Kitchen Planning Guidelines; Planning the Rooms; Interior Design for Beginners, Udemy)
+
+— End of file. Researched 2026-12-03. File 05 not used. No Meta AI. —

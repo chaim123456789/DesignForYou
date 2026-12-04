@@ -1,0 +1,240 @@
+17. HISTORY — PHASE 2 (BATCH 3)
+Design for You — Prompt 6, Phase 2, Batch 3 ONLY
+Date: 2026-12-03
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+("## 17. History" — verified: exactly 9 skills, 3 subcategories. Count matches the map; no discrepancy.)
+File 05 is DEAD and was NOT used as a source list. No Meta AI used.
+Research question (per subcategory/skill group): "Find the best real, legal, official courses / papers / books for [History - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+No Sci-Hub, LibGen, z-library, torrents or pirated PDFs used. Summaries only; no full course downloaded.
+
+LINK-CHECK NOTE — IMPORTANT: The text fetcher (browser.open) worked for the first 3 links, then began returning 429 "Too Many Requests" and stayed rate-limited (including after a 60-second wait). The remaining links are therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. Do NOT treat UNCONFIRMED as dead and do NOT replace those links with guessed links. A live-browser pass is still needed for the 6 UNCONFIRMED links. For UNCONFIRMED resources, no teaching bullets are given (page could not be read) and price/level are given only where a search-result snippet stated them, flagged as such.
+
+================================================================
+PHASE 1 SKILLS (exact titles from the map)
+================================================================
+Subcategory: Periods
+1. Ancient, Classical and Renaissance interiors
+2. Georgian, Victorian and Edwardian interiors
+3. Modernist, Bauhaus and Mid-Century Modern
+4. Postmodern and Contemporary
+
+Subcategory: Heritage / conservation
+5. Listed buildings and conservation principles
+6. Restoration vs conservation — Viollet-le-Duc vs Ruskin/Morris
+7. Period details — mouldings, joinery, fireplaces, staircases
+
+Subcategory: Adaptive reuse
+8. Adaptive reuse strategies — typological, architectural, technical, programmatic, interior
+9. Working with existing fabric and retaining character
+
+================================================================
+RESOURCES
+================================================================
+
+----------------------------------------------------------------
+RESOURCE 1
+----------------------------------------------------------------
+Course / Paper / Book Name: History of Style, Decoration and Architecture: Module 2 (The Interior Design Course, Diploma of Interior Design MSF50222)
+Type: Course
+Platform / Publisher: The Interior Design Institute
+Link: https://www.theinteriordesigninstitute.com/us/en/outline/module/module-2/history-of-style-decoration-and-architecture
+Price: Price not listed on page (module is part of the Diploma; no module price shown on the page)
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full 2026-12-03; topics list runs from Ancient Greece and Rome through Renaissance, Georgian, Victorian, Bauhaus, Mid-Century Modern, Postmodernism and Contemporary
+Covers these Phase 1 skills:
+- Ancient, Classical and Renaissance interiors
+- Georgian, Victorian and Edwardian interiors
+- Modernist, Bauhaus and Mid-Century Modern
+- Postmodern and Contemporary
+What it teaches (5 bullets, from the resource's own page/text only):
+- A guided tour from Ancient Greece through to Contemporary and Minimalist trends, including Classical, Ancient Greece (1000-100 BC) and Ancient Rome (500 BC-500 AD)
+- Renaissance (1400-1600), Baroque, Rococo, Neoclassical, Palladianism, Georgian / Colonial (1714-1830) and Victorian (1837-1901) interiors and furniture, including Gothic Revival, Italianate and Queen Anne
+- Modernism (1917-33), De Stijl, Bauhaus (1919-33), Le Corbusier, the International Style and Post-World War II / Mid-Century Modern (1940s-60s)
+- Postmodernism (1970s-90s), Minimalism (1990s to Today), Contemporary and sustainable architecture and design
+- How to analyse historical styles, recognise characteristic features (form, ornament, proportion, cornices, motifs), and apply historical references thoughtfully in contemporary design projects
+What our agent must learn from it: The full period sweep in one place, so it can place any interior in its period and name the defining order, symmetry, proportion and ornament. It must learn to distinguish the four Phase 1 period groups — Classical/Renaissance, Georgian/Victorian/Edwardian, Modernist/Bauhaus/Mid-Century, Postmodern/Contemporary — and to use historical motifs as informed reference in new work, not as pastiche.
+
+----------------------------------------------------------------
+RESOURCE 2
+----------------------------------------------------------------
+Course / Paper / Book Name: A History of Interior Design, Fifth Edition — John Pile, Judith Gura, Drew Plunkett (2024)
+Type: Book
+Platform / Publisher: Wiley (via Google Books)
+Link: https://www.google.bs/books/edition/A_History_of_Interior_Design/lgPvEAAAQBAJ?sa=X&ved=2ahUKEwjwmvfmq5-YAxXLFlkFHTabBawQiqUDegQIERAI
+Price: Price not verified — page could not be opened (see link-check note)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 (rate-limited); page not read. NOT dead. Evidence from search result only: Wiley, 5th edition 2024, 496 pages, ISBN 9781119638865; described as telling "the story of 6,000 years of domestic and public space", from cave dwellings and temple architecture through Gothic cathedrals and Renaissance palaces to nineteenth-century civic spaces and modern skyscrapers.
+Covers these Phase 1 skills:
+- Ancient, Classical and Renaissance interiors
+- Georgian, Victorian and Edwardian interiors
+- Modernist, Bauhaus and Mid-Century Modern
+- Postmodern and Contemporary
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Based only on the search-result description, not a verified page read: this is the standard one-volume survey history of interiors from prehistory to the present, so the agent should use it as its reference backbone for period identification across all four period skills. A live-browser pass should confirm contents and price before the agent relies on it.
+
+----------------------------------------------------------------
+RESOURCE 3
+----------------------------------------------------------------
+Course / Paper / Book Name: Western Architecture: The Modern Era (short online course)
+Type: Course
+Platform / Publisher: University of Oxford, Department for Continuing Education (Oxford Lifelong Learning)
+Link: http://lifelong-learning.ox.ac.uk/courses/western-architecture-the-modern-era-online?code=O24P373HCV
+Price: Paid — £430.00 (as listed in the search result; page could not be opened to re-verify)
+Level: Beginner — FHEQ level 4 (first-year undergraduate level); "open to all, and no prior knowledge is required" (as listed in the search result)
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 (rate-limited); page not read. NOT dead. Evidence from search result only: 10 units over 10 weeks, online; traces late Victorian structural innovation, the rise and spread of Modernism, Le Corbusier, US Brutalism, Post-Modernism (Unit 9: Philip Johnson and Robert Venturi, "Learning from Main Street", revival of colour), and contemporary architecture (Unit 10: CAD, Rogers, Foster, Gehry).
+Covers these Phase 1 skills:
+- Modernist, Bauhaus and Mid-Century Modern
+- Postmodern and Contemporary
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Based only on the search-result description, not a verified page read: how Modernism arose from late Victorian structure and ornament debates, how it spread, and how Postmodernism answered it — Venturi, Johnson, Graves and the deliberate return of colour, pattern and historical reference — and why Contemporary is current practice, not a fixed style. A live-browser pass should confirm dates, fee and availability before the agent relies on it.
+
+----------------------------------------------------------------
+RESOURCE 4
+----------------------------------------------------------------
+Course / Paper / Book Name: Mid-Century Modern Design — 5-week online course (via free taster lecture, V&A Academy Online)
+Type: Course
+Platform / Publisher: V&A (Victoria and Albert Museum), V&A Academy
+Link: https://www.vam.ac.uk/event/26EYrqdLPd/o25105-mid-century-modern-taster-lecture
+Price: Free (taster lecture); price of the full 5-week course not listed on this page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 (rate-limited); page not read. NOT dead. Evidence from search result only: free online taster lecture with course director Lis Darby; the period 1940-1965, new forms helped by material and technical innovations, plastics in particular offering new possibilities for furniture and domestic items; full 5-week online course "Mid-Century Modern Design" with live lectures and catch-up.
+Covers these Phase 1 skills:
+- Modernist, Bauhaus and Mid-Century Modern
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Based only on the search-result description, not a verified page read: what made Mid-Century Modern distinct — post-war material innovation (especially plastics), new furniture and domestic forms, and how it softened strict Modernism. NOTE: the dates listed in the search result (taster Friday 13 February 2026; full course from 21 April 2026) are in the past relative to 2026-12-03, so check for a current rerun before using this; it is included as a supplementary resource only, not the main cover for this skill, and the agent must not present those dates as current.
+
+----------------------------------------------------------------
+RESOURCE 5
+----------------------------------------------------------------
+Course / Paper / Book Name: Conservation Principles, Policies and Guidance for the Sustainable Management of the Historic Environment (English Heritage / Historic England, 2008)
+Type: Book (official guidance document — free publication, downloadable)
+Platform / Publisher: Historic England (formerly English Heritage)
+Link: https://historicengland.org.uk/advice/constructive-conservation/conservation-principles/
+Price: Free (free to read on the page; document downloadable)
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full 2026-12-03; sets out the six high-level principles and the four heritage values, and notes the document is being reviewed for a revised version
+Covers these Phase 1 skills:
+- Listed buildings and conservation principles
+What it teaches (5 bullets, from the resource's own page/text only):
+- Six high-level principles: the historic environment is a shared resource; everyone should be able to participate in sustaining it; understanding significance is vital; significant places should be managed to sustain their values; decisions about change must be reasonable, transparent and consistent; documenting and learning from decisions is essential
+- Significance is the sum of all heritage values attached to a place, grouped into four categories: evidential value, historical value, aesthetic value and communal value
+- A method for thinking systematically and consistently about the heritage values ascribed to a place, whether a building, archaeological site or whole village/landscape
+- A recommended approach to assessing significance and applying the principles and policies in practice
+- Detailed interpretation of policies on repair, intervention for research, restoration, new work and alteration, and enabling development
+What our agent must learn from it: That listed and conservation-area work is legally and philosophically constrained, and every proposal must start from assessed significance and heritage values, not from taste. It must learn the four values and six principles as its decision framework, and that change must sustain values, be reasonable and transparent, and be documented — and note the document is under review, so the agent should check for the revised version before treating it as current.
+
+----------------------------------------------------------------
+RESOURCE 6
+----------------------------------------------------------------
+Course / Paper / Book Name: Introduction to Heritage and Conservation (three days)
+Type: Course
+Platform / Publisher: Nottingham Trent University (NTU), short courses / CPD Built Environment
+Link: https://www.ntu.ac.uk/course/short-courses/adbe/Introduction-to-Heritage-and-Conservation
+Price: Price not listed on page (booking is via the NTU online store; no fee shown in the page text read)
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full 2026-12-03; next listed dates 17-19 May 2027, Monday to Wednesday 10 am-4 pm, three days; certificate of attendance and digital badge on completion
+Covers these Phase 1 skills:
+- Listed buildings and conservation principles
+- Adaptive reuse strategies — typological, architectural, technical, programmatic, interior
+- Working with existing fabric and retaining character
+What it teaches (5 bullets, from the resource's own page/text only):
+- Selecting and using appropriate heritage materials in the repair, care, maintenance and upgrading of heritage buildings and assets
+- The legal framework in the UK, so repairs are appropriate and proportionate and meet the requirements of the local authority and Historic England
+- Identifying, recording and evaluating different architectural periods and styles within their social, economic and physical contexts
+- Heritage construction techniques and materials, and the sustainable reuse and adaptation of heritage buildings and assets
+- Retrofitting heritage buildings and assets for climate change without compromising their heritage aesthetic and character
+What our agent must learn from it: The practical constraints on listed and historic buildings — what the law controls, what counts as sympathetic repair, conversion and retrofitting, and how to judge appropriate advice. It must learn that reuse and adaptation are legitimate conservation strategies when they respect character, and that new work must be judged against significance and original fabric, not convenience.
+
+----------------------------------------------------------------
+RESOURCE 7
+----------------------------------------------------------------
+Course / Paper / Book Name: Adaptive Reuse as a Strategy towards Conservation of Cultural Heritage: A Survey of 19th and 20th Century Theories — Bie Plevoets and Koenraad Van Cleempoel (conference paper, Ravensbourne, Reinventing Architecture and Interiors, 28-29 March 2012)
+Type: Paper
+Platform / Publisher: ResearchGate (conference paper; authors: PHL University College & Hasselt University)
+Link: https://www.researchgate.net/publication/263124836_Adaptive_Reuse_as_a_Strategy_towards_Conservation_of_Cultural_Heritage_a_Survey_of_19th_and_20th_Century_Theories
+Price: Free to view (abstract/full text on ResearchGate); full-text access not verified — page could not be opened
+Level: Advanced (academic conference paper)
+Link check (text fetcher): UNCONFIRMED — link check not completed; fetcher rate-limited (429) before this link could be opened. NOT dead. Evidence from search result only: full abstract and extended extracts, covering Viollet-le-Duc, Ruskin, Morris, Riegl and Boito.
+Covers these Phase 1 skills:
+- Restoration vs conservation — Viollet-le-Duc vs Ruskin/Morris
+- Adaptive reuse strategies — typological, architectural, technical, programmatic, interior
+- Working with existing fabric and retaining character
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Based only on the search-result abstract/extracts, not a verified page read: the core 19th-century debate — Viollet-le-Duc's stylistic restoration to an ideal finished state that may never have existed, and his view that the best way to preserve a building is to find it a use; against Ruskin and Morris's anti-restoration position that restoration is destruction with false description and destroys authenticity; then Riegl's use-value and Boito's old/new relationship as the bridge to modern practice. This is the single best source found for skill 6 and a key source for skills 8 and 9. A live-browser pass should confirm the full text is freely readable (and ideally find the Hasselt University repository copy as the primary source) before the agent relies on it.
+
+----------------------------------------------------------------
+RESOURCE 8
+----------------------------------------------------------------
+Course / Paper / Book Name: Period Joinery Mouldings (in-depth course, plus related courses: History of the English Door, History of Domestic Timber Staircases, History of the Coal-burning Fire-grate)
+Type: Course
+Platform / Publisher: Charles Brooking Museum of Architectural Detail / CBAH (Charles Brooking Architectural Detail — teaching gallery, Cranleigh, Surrey)
+Link: https://cbah.uk/courses/period-joinery-mouldings/
+Price: Paid — £85 per person for a two-hour in-depth course; £45 per person for a shorter one-hour overview course (2026 prices, as listed in the search result; page could not be opened to re-verify)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 (rate-limited); page not read. NOT dead. Evidence from search result only: covers a wide range of architraves, skirting, dado and picture-rail profiles; related courses cover doors c.1550-1970, timber staircases c.1690-1970 including hand-rail profiles and baluster designs, and coal-burning fire-grates c.1700-1950.
+Covers these Phase 1 skills:
+- Period details — mouldings, joinery, fireplaces, staircases
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Based only on the search-result description, not a verified page read: how to read period detail by profile — architrave, skirting, dado and picture-rail mouldings, door and staircase forms and fire-grate designs — as the dating and character evidence of a historic interior, and that profile, scale and material must be read before any change. A live-browser pass should confirm current prices, dates and booking (phone/email booking) before the agent relies on it.
+
+----------------------------------------------------------------
+RESOURCE 9
+----------------------------------------------------------------
+Course / Paper / Book Name: Toward the Adaptive Reuse of Vernacular Architecture: Practices from the School of Porto — David Ordóñez-Castañón and Teresa Cunha Ferreira (Heritage, 2024, 7, 1826-1849; DOI 10.3390/heritage7030087)
+Type: Paper
+Platform / Publisher: MDPI, Heritage (open access journal)
+Link: https://mdpi-res.com/d_attachment/heritage/heritage-07-00087/article_deploy/heritage-07-00087.pdf
+Price: Free (Open Access, per search result)
+Level: Advanced (academic journal article)
+Link check (text fetcher): UNCONFIRMED — link check not completed; fetcher rate-limited (429) before this link could be opened. NOT dead. Evidence from search result only: open access article examining design strategies of adaptive reuse in three Porto School cases (Além House 1956-1967 by Fernando Távora; Alcino Cardoso House 1971-1973/1988-1991 by Álvaro Siza; House in Gerês 1980-1982 by Eduardo Souto de Moura), documenting the whole intervention process (before, during, after) and using a demolitions/additions colour code on plans, sections and elevations.
+Covers these Phase 1 skills:
+- Adaptive reuse strategies — typological, architectural, technical, programmatic, interior
+- Working with existing fabric and retaining character
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Based only on the search-result abstract, not a verified page read: how adaptive reuse strategies differ case by case — reactivating obsolete rural buildings with new functions compatible with preserving historical, landscape, constructive, social and aesthetic values — and how to document and communicate old-vs-new legibly (for example the demolitions/additions colour code). A live-browser pass should confirm the article is freely readable at the MDPI article page before the agent relies on it; the link above is the publisher's PDF attachment, not the article landing page.
+
+================================================================
+NOTES / GAPS
+================================================================
+- SPAB (Society for the Protection of Ancient Buildings) Repair of Old Buildings Course was considered for skills 5, 6 and 9 — its philosophy of conservative repair was established by William Morris in 1877 and directly covers the Ruskin/Morris side of skill 6. It was NOT used as a resource because the official pages found were old-dated (2018 and 2022 course instances) with no current price or dates, and the fetcher rate limit prevented verifying a current instance. Worth a live-browser check for a current course before Phase 3.
+- Alison "Phases of Post Modern Architecture" free course was found only via a secondary listing (for9a.com), with no direct Alison link obtained; the search for its direct link was blocked by the 429 rate limit and was not retried. It is NOT included — no guessed link. Worth a live-browser check; it would be a free supplementary resource for skill 4.
+- No dedicated resource was found that teaches Georgian/Victorian/Edwardian interiors alone, or Postmodern/Contemporary alone, at the same depth as the survey resources; both skills are covered by the survey course (Resource 1) and survey book (Resource 2), plus Oxford (Resource 3) for skill 4.
+- Resource 4 (V&A) dates listed are in the past (Feb/Apr 2026); check for a rerun.
+- Resource 5 (Historic England Conservation Principles, 2008) is under review for a revised version — check for the revision before treating it as current.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+(none — all 9 skills have at least one resource)
+
+================================================================
+COVERAGE — ALL 9 SKILLS
+================================================================
+1. Ancient, Classical and Renaissance interiors — COVERED (Resources 1, 2)
+2. Georgian, Victorian and Edwardian interiors — COVERED (Resources 1, 2)
+3. Modernist, Bauhaus and Mid-Century Modern — COVERED (Resources 1, 2, 3, 4)
+4. Postmodern and Contemporary — COVERED (Resources 1, 2, 3)
+5. Listed buildings and conservation principles — COVERED (Resources 5, 6)
+6. Restoration vs conservation — Viollet-le-Duc vs Ruskin/Morris — COVERED (Resource 7)
+7. Period details — mouldings, joinery, fireplaces, staircases — COVERED (Resource 8)
+8. Adaptive reuse strategies — typological, architectural, technical, programmatic, interior — COVERED (Resources 6, 7, 9)
+9. Working with existing fabric and retaining character — COVERED (Resources 6, 7, 9)
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://www.theinteriordesigninstitute.com/us/en/outline/module/module-2/history-of-style-decoration-and-architecture
+https://www.google.bs/books/edition/A_History_of_Interior_Design/lgPvEAAAQBAJ?sa=X&ved=2ahUKEwjwmvfmq5-YAxXLFlkFHTabBawQiqUDegQIERAI
+http://lifelong-learning.ox.ac.uk/courses/western-architecture-the-modern-era-online?code=O24P373HCV
+https://www.vam.ac.uk/event/26EYrqdLPd/o25105-mid-century-modern-taster-lecture
+https://historicengland.org.uk/advice/constructive-conservation/conservation-principles/
+https://www.ntu.ac.uk/course/short-courses/adbe/Introduction-to-Heritage-and-Conservation
+https://www.researchgate.net/publication/263124836_Adaptive_Reuse_as_a_Strategy_towards_Conservation_of_Cultural_Heritage_a_Survey_of_19th_and_20th_Century_Theories
+https://cbah.uk/courses/period-joinery-mouldings/
+https://mdpi-res.com/d_attachment/heritage/heritage-07-00087/article_deploy/heritage-07-00087.pdf

@@ -1,0 +1,245 @@
+21 LIFESTYLE — PHASE 2 BATCH 3
+Design for You — Prompt 6, Phase 2, Batch 3 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 21. Lifestyle"
+Skills extracted from the map: exactly 10 — count verified, matches the task.
+File 05 NOT used as a source list (File 05 is DEAD). No Meta AI used.
+
+IMPORTANT NOTE ON LINK CHECKS: The text fetcher (browser.open) became rate-limited (HTTP 429) part-way through this batch. 4 links were read directly and are marked FOUND with evidence. The other 7 links are marked UNCONFIRMED — blocked to fetcher / not read, NOT dead — with price and topic details taken only from the search-result crawl of the provider's own page, flagged as such. For UNCONFIRMED resources the teaching bullets are NOT given, per the task rule ("Could not verify — no teaching points confirmed"). A live-browser pass is still needed for the 7 UNCONFIRMED links, as was done for Batch 1.
+
+RESEARCH QUESTION USED (once per subcategory/skill group): "Find the best real, legal, official courses / papers / books for [Lifestyle - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+THE 10 PHASE 1 SKILLS (exact titles from the map):
+1. Household — family, children, pets
+2. Daily routines and use patterns
+3. Work-from-home setup — see also Ergonomics
+4. Entertaining and social use
+5. Storage needs and possessions — see also Smart Home / Technology
+6. Needs elicitation and hidden requirements
+7. Brief writing and prioritisation — must-haves vs nice-to-haves
+8. Household composition
+9. Work-from-home / study needs
+10. Storage needs and possessions
+
+================================================================
+RESOURCE 1
+================================================================
+Course / Paper / Book Name: Certificate Programme in Designing Multi-Generational Homes
+Type: Course
+Platform / Publisher: LCFT (London College of Foreign Trade / lcft.org.uk)
+Link: https://www.lcft.org.uk/Home/CourseDetail?courseId=132983
+Price: Paid — £149 (1 month fast-track mode) / £99 (2 months standard mode); page states "This programme does not have any additional costs."
+Level: Level not stated
+Link check (text fetcher): FOUND — page read directly; overview, course structure, duration and fees all present on the page.
+Covers these Phase 1 skills: Household — family, children, pets; Household composition
+What it teaches (5 bullets, from the resource's own page/text only):
+- Understanding the needs and preferences of different generations
+- Design principles for multi-generational living spaces
+- Universal design concepts for accessibility and safety
+- Creating flexible and adaptable living spaces
+- Incorporating technology and smart home features
+What our agent must learn from it: Who lives in a home — children through seniors — changes safety, accessibility and storage needs in every room, and universal design plus flexible, adaptable layouts are the way to serve several generations under one roof without rebuilding. The agent must ask about the age mix of the household first, then apply those principles rather than designing for a generic adult household.
+
+================================================================
+RESOURCE 2
+================================================================
+Course / Paper / Book Name: Child-Friendly Interiors Without Compromise
+Type: Course
+Platform / Publisher: Nordics Design Agency (nordicsdesignagency.com, Copenhagen)
+Link: https://www.nordicsdesignagency.com/child-friendly-interiors-without-compromise
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): FOUND — page read directly; description, "What you'll learn" list and "Who it's for" all present on the page. Course duration stated as 3 hours.
+Covers these Phase 1 skills: Household — family, children, pets; Daily routines and use patterns; Household composition
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to design family-friendly layouts that support daily routines
+- Safe and durable material choices that still look refined
+- Smart storage solutions to reduce clutter
+- Creating flexible spaces that adapt as children grow
+- Balancing play, function, and calm within one home
+What our agent must learn from it: Family homes must be designed around real daily routines and children who grow, so layouts, materials and storage have to be safe, durable and flexible while still looking calm and refined. The agent must treat child and family needs as design inputs that shape layout and material choice, not as styling afterthoughts.
+
+================================================================
+RESOURCE 3
+================================================================
+Course / Paper / Book Name: Certificate Programme in Pet-Friendly Home Design
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://level8.lsib.co.uk/2022/course-details.aspx?id=375857&CourseTitle=Certificate+Programme+in+Pet-Friendly+Home+Design&Subject=&Award=
+Price: Paid — £140 (1 month fast-track mode) / £90 (2 months standard mode), per the search-result crawl of the provider page; NOT verified by a direct page read.
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (HTTP 429) when this link was checked; page not read directly, NOT dead. Search-result crawl of the provider page lists pet-safe materials, space planning for pets, pet-friendly home safety and durable easy-to-clean flooring.
+Covers these Phase 1 skills: Household — family, children, pets
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Pets are household members whose needs change material, layout and safety choices — pet-safe materials, durable easy-to-clean surfaces, dedicated pet zones and hazard removal — so the agent must ask whether pets live in the home and design for them from the start. (Teaching points not verified by direct page read; confirm in the live-browser pass.)
+
+================================================================
+RESOURCE 4
+================================================================
+Course / Paper / Book Name: On the Design of Residential Spaces: Exploring the Influence of Daily Activities on Residential Space Design (Patil & Singh, 2025)
+Type: Paper
+Platform / Publisher: Springer Nature Link — ICoRD 2025, Responsible and Resilient Design for Society, Volume 3, Lecture Notes in Mechanical Engineering
+Link: https://link.springer.com/chapter/10.1007/978-981-96-5491-8_17
+Price: Paid — chapter USD 29.95; eBook USD 229.00; hardcover USD 299.99 (prices as listed on the Springer page; abstract itself is free to read)
+Level: Advanced (academic conference paper)
+Link check (text fetcher): FOUND — page read directly; full abstract, authors (Renuka M. Patil & Vishal Singh, Indian Institute of Science Bengaluru), publication date 02 September 2025 and chapter price all present on the page.
+Covers these Phase 1 skills: Daily routines and use patterns
+What it teaches (5 bullets, from the resource's own page/text only):
+- Residential layouts are still anchored to traditional fixed rooms and walled enclosures, while commercial office design has moved on
+- Daily routines should shape living spaces, but most reported studies focus only on women's (especially homemakers') activities in and around the kitchen
+- The study asks whether routine activities shape living spaces, or the design of spaces shapes day-to-day activities
+- The study uses a survey and digital form built on a detailed 24-hour timeline of the individual's daily activities
+- Inputs include age, gender, occupation, and preferences about space and storage, analysed qualitatively to align spaces with occupants' needs and behaviours
+What our agent must learn from it: Layout must follow a household's real 24-hour routine — mornings, evenings, weekends — rather than inherited room labels, and the agent should map that routine hour by hour (who does what, where, when) before fixing a layout. This is the academic grounding for the daily-routines skill: routines decide layout, storage and lighting far more than style.
+
+================================================================
+RESOURCE 5
+================================================================
+Course / Paper / Book Name: Professional Certificate in Home Office Interior Design
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://level6.lsib.co.uk/2022/course-details.aspx?id=13391&CourseTitle=Professional+Certificate+in+Home+Office+Interior+Design&Subject=&Award=
+Price: Paid — £140 (1 month fast-track mode) / £90 (2 months standard mode)
+Level: Level not stated
+Link check (text fetcher): FOUND — page read directly; overview, full course content, duration and fees all present on the page. Page notes the programme is not accredited by a recognised awarding body.
+Covers these Phase 1 skills: Work-from-home setup — see also Ergonomics; Work-from-home / study needs
+What it teaches (5 bullets, from the resource's own page/text only):
+- Home office space planning and design principles
+- Ergonomics and healthy home office setup (ergonomic furniture, posture)
+- Lighting design for productivity and well-being (ambient, task, accent lighting)
+- Technology integration and cable management in home office design
+- Home office storage solutions and organisation (decluttering, maximising space)
+What our agent must learn from it: A work-from-home setup is a system — space planning, ergonomic furniture and posture, task lighting, technology and cable management, and storage — not just a desk in a corner. The agent must ask whether the client needs a separate room, a nook or a moveable setup, then design separation, ergonomics and noise control around that answer.
+
+================================================================
+RESOURCE 6
+================================================================
+Course / Paper / Book Name: Masterclass Certificate in Home Office Design for Small Spaces
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=341888&CourseTitle=Masterclass+Certificate+in+Home+Office+Design+for+Small+Spaces&Subject=&Award=
+Price: Paid — £140 (1 month fast-track mode) / £90 (2 months standard mode), per the search-result crawl of the provider page; NOT verified by a direct page read.
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (HTTP 429) when this link was checked; page not read directly, NOT dead. Search-result crawl of the provider page lists space planning for small home offices, ergonomics, storage, decluttering and space-saving furniture.
+Covers these Phase 1 skills: Work-from-home setup — see also Ergonomics; Work-from-home / study needs
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: When there is no spare room, the work-from-home answer is a flexible nook or moveable setup using space-saving furniture, clever storage and ergonomics in a small footprint — so the agent must offer room, nook and moveable options rather than assuming a dedicated office. (Teaching points not verified by direct page read; confirm in the live-browser pass.)
+
+================================================================
+RESOURCE 7
+================================================================
+Course / Paper / Book Name: Design Interiors for Entertaining (Amanda Lindroth)
+Type: Course
+Platform / Publisher: Create Academy (createacademy.com)
+Link: https://www.createacademy.com/online-courses/interior-design/amanda-lindroth/design-interiors-for-entertaining
+Price: Paid — $21/month billed annually for unlimited access to all courses; single-course one-time purchase is offered but its price was not stated in the search-result crawl of the page. Price NOT verified by a direct page read.
+Level: Level not stated (page states no formal training is required)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (HTTP 429) when this link was checked; page not read directly, NOT dead. Search-result crawl of the provider page lists 24 lessons / 4 hours, furniture plans and room layouts, guest experience, and a five-stage decorating process.
+Covers these Phase 1 skills: Entertaining and social use
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Hosting frequency and group size decide dining, seating, circulation and kitchen openness, so the agent must ask how often and how many people the client entertains and design furniture plans, layouts and guest flow around that before choosing style. (Teaching points not verified by direct page read; confirm in the live-browser pass.)
+
+================================================================
+RESOURCE 8
+================================================================
+Course / Paper / Book Name: Too Much 'Stuff' and the Wrong Space: A Conceptual Framework of Material Possessions (Marco, Williams & Oliveira, 2020)
+Type: Paper
+Platform / Publisher: Interiority, 2020, Vol. 3, No. 2, pp. 219-242 — open-access copy via Strathprints, University of Strathclyde institutional repository (DOI: 10.7454/in.v3i2.78)
+Link: https://strathprints.strath.ac.uk/84712/
+Price: Free — repository page lists a free PDF download (671 kB, final published version, CC BY-NC 4.0 licence)
+Level: Advanced (academic journal paper)
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (HTTP 429) when this link was checked; page not read directly, NOT dead. Search-result crawl of the repository page gives the full abstract and confirms the free PDF. This is the paper cited in the Phase 1 map itself ("per Marco et al. 2020").
+Covers these Phase 1 skills: Storage needs and possessions — see also Smart Home / Technology; Storage needs and possessions
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Every possession can be classified by three characteristics — value, temporality (how often it is used) and visibility — and those three decide what storage it needs and where it belongs in the home, so the agent must sort what is owned, displayed, hidden or used daily before designing any storage. (Teaching points not verified by direct page read; confirm in the live-browser pass. The abstract as crawled supports this summary.)
+
+================================================================
+RESOURCE 9
+================================================================
+Course / Paper / Book Name: Graduate Certificate in Home Organization and Decluttering for Home Decor
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=285515&CourseTitle=Graduate+Certificate+in+Home+Organization+and+Decluttering+for+Home+Decor&Subject=&Award=
+Price: Paid — £140 (1 month fast-track mode) / £90 (2 months standard mode), per the search-result crawl of the provider page; NOT verified by a direct page read.
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — not attempted: the text fetcher was already rate-limited (HTTP 429) before this link could be checked; page not read directly, NOT dead. Search-result crawl of the provider page lists decluttering strategies, space planning, effective storage solutions, the psychology of clutter, and client communication.
+Covers these Phase 1 skills: Storage needs and possessions — see also Smart Home / Technology; Storage needs and possessions
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Storage design starts with decluttering and organisation — what stays, what goes, and where each thing lives — and the psychology of clutter matters, so the agent must help the client sort possessions before specifying storage type and volume. (Teaching points not verified by direct page read; confirm in the live-browser pass.)
+
+================================================================
+RESOURCE 10
+================================================================
+Course / Paper / Book Name: The Brief (Craft & Build / Design Key course)
+Type: Course
+Platform / Publisher: Craft & Build (craftnbuild.com) — part of the Design Key Interior Design Master Programme
+Link: https://craftnbuild.com/fr/courses/the-brief
+Price: Paid — $62.30 (Black Week −30%, was $89) as listed in the search-result crawl of the course page; a second listing showed $111.25 USD, so the price is NOT confirmed — verify by direct page read. Price NOT verified by a direct page read.
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (HTTP 429) when this link was checked; page not read directly, NOT dead. Search-result crawl of the provider page lists 6 modules / 32 lessons, self-paced online, lifetime access, available in English and 5 other languages.
+Covers these Phase 1 skills: Needs elicitation and hidden requirements; Brief writing and prioritisation — must-haves vs nice-to-haves
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: A great brief is built in the first client conversation by listening past what the client says to what they actually need, separating the non-negotiable from the merely nice, and naming constraints early — and the written brief then governs every later design decision. (Teaching points not verified by direct page read; confirm in the live-browser pass.)
+
+================================================================
+RESOURCE 11
+================================================================
+Course / Paper / Book Name: Briefing, Research and Design Programming (Chapter 4, Space Planning & Design — ISBM Library open textbook)
+Type: Book
+Platform / Publisher: ISBM Library (isbmlibrary.com) — free open textbook chapter
+Link: https://www.isbmlibrary.com/books/space-planning-design/chapter/briefing-research-and-design-programming
+Price: Free — open textbook chapter, no price listed in the search-result crawl
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — not attempted: the text fetcher was already rate-limited (HTTP 429) before this link could be checked; page not read directly, NOT dead. Search-result crawl of the chapter lists learning objectives including planning interviews, observations and surveys, distinguishing wants, needs, constraints and performance requirements, and applying evidence-based prioritisation when requirements conflict.
+Covers these Phase 1 skills: Needs elicitation and hidden requirements; Brief writing and prioritisation — must-haves vs nice-to-haves
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Briefing is a connected process — discover needs through interviews, observation and surveys, test assumptions with research, then convert findings into measurable requirements and a prioritised brief — and clients rarely state all needs upfront, so structured questions must uncover hidden, conflicting and future needs. (Teaching points not verified by direct page read; confirm in the live-browser pass.)
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 10 skills have at least one resource.
+
+================================================================
+COVERAGE — ALL 10 SKILLS:
+================================================================
+1. Household — family, children, pets — COVERED (Resources 1, 2, 3)
+2. Daily routines and use patterns — COVERED (Resources 2, 4)
+3. Work-from-home setup — see also Ergonomics — COVERED (Resources 5, 6)
+4. Entertaining and social use — COVERED (Resource 7)
+5. Storage needs and possessions — see also Smart Home / Technology — COVERED (Resources 8, 9)
+6. Needs elicitation and hidden requirements — COVERED (Resources 10, 11)
+7. Brief writing and prioritisation — must-haves vs nice-to-haves — COVERED (Resources 10, 11)
+8. Household composition — COVERED (Resources 1, 2)
+9. Work-from-home / study needs — COVERED (Resources 5, 6)
+10. Storage needs and possessions — COVERED (Resources 8, 9)
+
+================================================================
+LINK-CHECK TALLY:
+================================================================
+FOUND: 4
+NOT FOUND: 0
+UNCONFIRMED: 7
+Total resources: 11
+Unique links: 11
+
+================================================================
+ALL LINKS (one per line):
+================================================================
+https://www.lcft.org.uk/Home/CourseDetail?courseId=132983
+https://www.nordicsdesignagency.com/child-friendly-interiors-without-compromise
+https://level8.lsib.co.uk/2022/course-details.aspx?id=375857&CourseTitle=Certificate+Programme+in+Pet-Friendly+Home+Design&Subject=&Award=
+https://link.springer.com/chapter/10.1007/978-981-96-5491-8_17
+https://level6.lsib.co.uk/2022/course-details.aspx?id=13391&CourseTitle=Professional+Certificate+in+Home+Office+Interior+Design&Subject=&Award=
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=341888&CourseTitle=Masterclass+Certificate+in+Home+Office+Design+for+Small+Spaces&Subject=&Award=
+https://www.createacademy.com/online-courses/interior-design/amanda-lindroth/design-interiors-for-entertaining
+https://strathprints.strath.ac.uk/84712/
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=285515&CourseTitle=Graduate+Certificate+in+Home+Organization+and+Decluttering+for+Home+Decor&Subject=&Award=
+https://craftnbuild.com/fr/courses/the-brief
+https://www.isbmlibrary.com/books/space-planning-design/chapter/briefing-research-and-design-programming

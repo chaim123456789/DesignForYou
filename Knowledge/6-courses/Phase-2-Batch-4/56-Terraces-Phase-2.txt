@@ -1,0 +1,385 @@
+56. TERRACES — PHASE 2 (BATCH 4)
+Design for You — Prompt 6, Phase 2, Batch 4 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Category extracted: "## 56. Terraces" — 13 skills verified, 5 subcategories. Count matches the map (13 titles/skills). File 05 is DEAD — not used as a source list. No Meta AI used.
+Research date: 2026-12-03
+Note on link checks: browser.open was rate-limited (429) during this work. Five links in one parallel batch failed with 429 and were NOT retried, per the rate-limit instruction — they are marked UNCONFIRMED — blocked to fetcher, NOT dead. One further link (StoveWise) also failed with 429 and was not retried. Those UNCONFIRMED entries carry no teaching bullets, per the task rule ("Could not verify — no teaching points confirmed"). All other links were checked singly with browser.open and are marked FOUND with evidence from the page text itself. No resource, link, price or level was invented. Prices/levels are "not listed" where the source page does not state them — these are guides/papers, not priced courses, so most are Free.
+
+PHASE 1 SKILLS (13) — exact titles from the map:
+Terrace & Roof Terrace Design:
+1. Terrace vs roof terrace vs balcony
+2. Roof terrace design & layout
+3. Terrace surfaces — paving, decking, pedestals
+Waterproofing & Drainage:
+4. Waterproofing — warm, cold & inverted roofs
+5. Terrace drainage — falls, outlets & thresholds
+Structure & Weight:
+6. Structural & weight limits
+7. Terrace guarding, parapets & safety
+8. Planning & neighbour privacy for terraces
+Outdoor Kitchens & Shelter:
+9. Outdoor kitchens on terraces
+10. Terrace shelter — pergolas, canopies & pavilions
+Pergolas & Shading:
+11. Pergolas & shading systems
+12. Terrace heating & all-season use
+13. Terrace planting & green roofs
+
+================================================================
+RESOURCES
+================================================================
+
+---
+Course / Paper / Book Name: The Terrace Roof Design Guide
+Type: Guide (online guide, not a priced course)
+Platform / Publisher: Studio Matrx — Roofing Knowledge Hub
+Link: https://www.studiomatrx.org/guides/terrace-roof-design-guide-india
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03; full guide text read, covering accessible vs non-accessible roofs, waterproofing, floor build-up, parapets, zoning and loads.
+Covers these Phase 1 skills: Terrace vs roof terrace vs balcony; Roof terrace design & layout; Terrace surfaces — paving, decking, pedestals; Waterproofing — warm, cold & inverted roofs; Terrace drainage — falls, outlets & thresholds; Structural & weight limits; Terrace guarding, parapets & safety; Terrace shelter — pergolas, canopies & pavilions; Terrace planting & green roofs
+What it teaches (5 bullets, from the resource's own page/text only):
+- Decide accessible vs non-accessible first: a non-accessible roof is for occasional maintenance only, an accessible terrace is walked on daily and carries a higher imposed load, with a proper access stair, safe parapet and robust flooring.
+- A terrace floor is a build-up, not a finish: structural slab, sloping screed for the fall (typically 1 in 100 to 1 in 80), waterproofing membrane, protective/separation screed, then the wearing course (tiles, china-mosaic, IPS or deck).
+- Protect the membrane: foot traffic, dragged furniture and planters attack the waterproofing, so it must be buried under screed and flooring and never walked on exposed; outlets must be generous, reachable and never blocked by planters.
+- Guard the edge: a parapet is a code safety matter, commonly around 1.0–1.2 m above the finished terrace floor (not the bare slab), with no climbable gaps or footholds and a weathered coping throwing water back onto the terrace.
+- Zone the terrace like a room — garden/green zone, sit-out/social zone, utility/service zone and water-tank zone — and place a pergola to shade the sit-out, remembering it also imposes load and wind force.
+What our agent must learn from it: A terrace is a flat roof deliberately designed to be used, which raises the stakes on waterproofing, drainage, flooring and edges; the agent must zone the surface, specify the layered build-up with a hidden fall, and hand every load, barrier and waterproofing detail to a structural engineer and licensed roofing contractor. Note: this guide uses Indian codes (National Building Code, IS 875); UK figures (1100 mm guarding, BS 6229) must come from the UK sources below, not from this guide.
+
+---
+Course / Paper / Book Name: NHBC Standards 2023, Chapter 7.1 — Flat roofs, terraces and balconies
+Type: Book / Standards chapter (PDF)
+Platform / Publisher: NHBC (National House Building Council) — copy hosted on oatking.co.uk
+Link: https://oatking.co.uk/wp-content/uploads/NHBC-Standards-2023-7.pdf
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — PDF opened 2026-12-03; contents, definitions and sections 7.1.1–7.1.3 read, including warm/cold/inverted roof definitions and green-roof sections.
+Covers these Phase 1 skills: Terrace vs roof terrace vs balcony; Waterproofing — warm, cold & inverted roofs; Terrace drainage — falls, outlets & thresholds; Structural & weight limits; Terrace guarding, parapets & safety; Terrace planting & green roofs
+What it teaches (5 bullets, from the resource's own page/text only):
+- Definitions that settle the vocabulary: a terrace is an external surface for amenity use above an internal space, above ground level, with direct access from a building, and for waterproofing and thermal purposes a terrace is treated as a flat roof; a balcony is an accessible external amenity platform over an open space above ground level.
+- Warm roof: insulation placed directly below the waterproofing layer; cold roof: insulation below the deck with a ventilated void; inverted warm roof: insulation placed directly above the waterproofing layer.
+- Design information must include extent and direction of falls and position of outlets to provide effective drainage with no back falls, plus deflection analysis for medium to large or complex roofs.
+- Where a flat roof or terrace is above another home, it should provide satisfactory acoustic performance under the relevant building regulations, and meet the relevant fire protection requirements.
+- Green roofs are covered in section 7.1.12 (extensive = shallow growing medium, sedums/grasses/wildflowers, low maintenance; intensive = deeper medium supporting trees, shrubs, lawns and hard landscaping, used as amenity space), and blue roofs in 7.1.13.
+What our agent must learn from it: This is the authoritative UK warranty standard for terraces: the agent must use its definitions, its warm/cold/inverted build-ups, its drainage and structural-design requirements (7.1.4–7.1.5), and its parapet/guarding and accessible-threshold sections (7.1.16–7.1.17) as the compliance spine, citing BS 6229 and BS 8579 as the underlying standards.
+
+---
+Course / Paper / Book Name: Sunken Balcony Drainage & Pedestal Decking
+Type: Guide (online technical guide)
+Platform / Publisher: London Professional
+Link: https://londonprofessional.com/roofing/flat-roof-sunken-balcony-decking-systems
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03; full text read on inverted warm roofs, pedestals, thresholds and fire rules.
+Covers these Phase 1 skills: Terrace surfaces — paving, decking, pedestals; Waterproofing — warm, cold & inverted roofs; Terrace drainage — falls, outlets & thresholds; Terrace guarding, parapets & safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- In an inverted warm roof the waterproofing membrane is bonded directly to the structural deck and the insulation (rigid XPS to BS EN 13164) sits on top of it, so the membrane is protected from foot traffic, UV and temperature swings.
+- Adjustable pedestals give a flat, level walking surface while keeping the statutory 1:80 drainage fall on the deck below: threaded collars adjust from 15 mm to 500 mm, self-levelling heads compensate for slopes up to 5%, and spacer tabs support 20 mm exterior porcelain pavers, granite slabs or aluminium joists.
+- Open, un-grouted joints let rain drop through the pavers into the void beneath and flow across the waterproofed deck to perimeter outlets, with airflow under the pavers speeding drying.
+- Flush level thresholds are reconciled with the 150 mm waterproofing upstand by a linear stainless-steel drainage channel immediately outside the door, with the membrane dressed up 150 mm inside the wall cavity.
+- On buildings over 11 m, combustible timber decking is prohibited under Approved Document B; use Class A1/A2-s1, d0 porcelain pavers or aluminium decking, and balustrades must resist at least 0.74 kN/m under BS 6180.
+What our agent must learn from it: For a walkable terrace, specify an inverted warm roof with XPS over the membrane and porcelain on adjustable pedestals, keep the 1:80 fall under a level walking surface, and solve the level-threshold problem with a drainage channel — never by dropping the upstand.
+
+---
+Course / Paper / Book Name: Turning a flat roof into a terrace or roof garden
+Type: Guide (online guide)
+Platform / Publisher: Watertight Worthing Roofing
+Link: https://www.watertightworthingroofing.co.uk/services/flat-roofing/flat-roof-terrace/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03; full text read on planning, structure, guarding, falls, membranes and roof gardens.
+Covers these Phase 1 skills: Terrace vs roof terrace vs balcony; Roof terrace design & layout; Terrace surfaces — paving, decking, pedestals; Waterproofing — warm, cold & inverted roofs; Terrace drainage — falls, outlets & thresholds; Structural & weight limits; Terrace guarding, parapets & safety; Planning & neighbour privacy for terraces; Terrace planting & green roofs
+What it teaches (5 bullets, from the resource's own page/text only):
+- Ask planning first: under the General Permitted Development Order, Class B says development is not permitted if it includes a verandah, balcony or raised platform, so turning a roof into a terrace normally means applying for planning permission; flats have no householder rights and a lease may forbid roof use.
+- Neighbours' privacy is usually the point planning officers weigh first, because a person standing on a roof sees into windows and gardens that a person at ground level does not.
+- Structure second: most flat roofs are designed for maintenance access, not a crowd; joists sized for a ceiling and light covering may not suit a terrace, and wet soil is far heavier than it looks — a structural engineer must assess it before pricing.
+- Falls and drainage: BS 6229 recommends a minimum fall of 1:80 on a flat roof, designed at 1:40 so tolerances and sag cannot eat the slope; paving on adjustable pedestals works with that fall, water running through gaps below, and slabs can be lifted to clear an outlet.
+- Guarding: a parapet raised to a safe height avoids puncturing the membrane; posts bolted through the membrane are a hole that will open up, so mount posts on an upstand or sleeve the membrane is dressed up and over.
+What our agent must learn from it: The correct order of work is planning, then structure, then watertightness and edge safety; the agent must never present a terrace as a simple decking job, and must flag privacy, engineer assessment, the 1:80/1:40 falls, and membrane-safe guarding fixings in that order.
+
+---
+Course / Paper / Book Name: Can You Walk On A Flat Roof? Terraces, Balconies And What Actually Has To Change
+Type: Guide (online guide)
+Platform / Publisher: RPS Flat Roofing
+Link: https://www.rpsflatroofing.co.uk/blog/can-you-walk-on-a-flat-roof-terraces-and-balconies/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03; full text read on loads, coverings, doorway, guarding and planning.
+Covers these Phase 1 skills: Terrace vs roof terrace vs balcony; Terrace surfaces — paving, decking, pedestals; Structural & weight limits; Terrace guarding, parapets & safety; Planning & neighbour privacy for terraces
+What it teaches (5 bullets, from the resource's own page/text only):
+- Three separate questions, in order: can it take the weight (structure), will the surface survive being walked on (covering), and is anyone allowed to use it as a terrace (planning permission and building control).
+- Loads in round numbers: a maintenance-only roof is checked at roughly 0.6 kN/m² (about 60 kg per m²), a domestic floor at 1.5 kN, and a balcony serving a dwelling at 2.5 kN — so a terrace asks a roof to carry three to four times what it was drawn for, before paving, planters and snow.
+- Keep waterproofing and wearing surface as separate layers: paving on adjustable pedestals or decking on rubber pads, with a gap so water runs underneath to the outlet and the surface lifts off in sections for inspection.
+- The doorway is the hardest 600 mm: waterproofing wants a 150 mm upstand, terrace use wants a level threshold, and the resolution is a grated drainage channel immediately outside the door, tied into the roof outlet.
+- Guarding: Approved Document K sets guarding at 1100 mm for an external balcony or the edge of a roof, measured from the finished surface, gaps must not let a 100 mm sphere through, and guarding must resist a horizontal load along the top, fixed into something structural.
+What our agent must learn from it: The agent must separate structure, covering and permission, quote the load jump (0.6 → 2.5 kN/m²) as the reason an engineer is needed first, and apply the 1100 mm / 100 mm sphere guarding rules and the threshold-channel detail as non-negotiable.
+
+---
+Course / Paper / Book Name: What's the Difference Between a Balcony and a Terrace?
+Type: Guide (online article)
+Platform / Publisher: The Spruce
+Link: https://www.thespruce.com/terrace-vs-balcony-differences-5208170
+Price: Free
+Level: Beginner
+Link check (text fetcher): FOUND — page opened 2026-12-03; full text read on terrace vs balcony characteristics, location, size and construction.
+Covers these Phase 1 skills: Terrace vs roof terrace vs balcony
+What it teaches (5 bullets, from the resource's own page/text only):
+- Terraces are larger, often open areas adjacent to or on top of buildings; balconies are smaller, elevated platforms attached to a building's facade.
+- A terrace is a paved or tiled outdoor area next to or at the top of a building, open, flat and slightly raised when not on a rooftop, and not necessarily attached to a building — it can be completely free-standing.
+- A terrace can span almost the entire surface of a rooftop, is often used as a garden or entertaining space, and does not need to be entered through a room inside the house.
+- A balcony is a raised outdoor platform attached to the side of a building, enclosed by a low railing or wall, accessible from an upper floor, usually through a single door, and generally only has one access point.
+- Construction differs: a terrace is often built from the ground up with a paved, tiled or wood-planked surface, while a balcony is elevated and must be attached to the building using support structures such as joists fastened to the building's beams.
+What our agent must learn from it: Use this plain-language distinction as the first check with a homeowner — terrace = large, on top of / beside the building, often not entered through a room; balcony = small, projecting from the facade, entered through a room — because the two carry different structural and planning rules, as the UK sources above confirm.
+
+---
+Course / Paper / Book Name: Planning Permission for Roof Terraces
+Type: Guide (online guide)
+Platform / Publisher: APN Lofts
+Link: https://www.apnlofts.co.uk/planning-permission-for-roof-terraces
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03; full text read on permission, privacy, noise, flats, conservation areas and screening.
+Covers these Phase 1 skills: Planning & neighbour privacy for terraces; Terrace vs roof terrace vs balcony
+What it teaches (5 bullets, from the resource's own page/text only):
+- A usable roof terrace will normally require a planning application; balconies and raised platforms are excluded from the standard permitted-development route for loft enlargements, and planning permission and Building Regulations approval are separate matters.
+- A roof terrace normally includes a door or opening onto an external platform plus railings, parapets or other guarding, and may include decking, paving, planters, screening and external lighting.
+- Privacy is usually one of the most important planning considerations: the council looks at distance to neighbouring windows, whether the terrace overlooks bedrooms or living rooms, height and position of the platform, direction of views, and whether screening could reduce the impact.
+- Noise and disturbance matter too: a terrace may be used for sitting outside, talking and entertaining in the evening, so a small bedroom terrace is viewed differently from a large platform designed for regular social use.
+- Flats and maisonettes have no householder permitted-development rights, so a planning application will normally be required, and ownership of the roof, the lease wording, freeholder consent, access, maintenance and insurance must be checked separately.
+What our agent must learn from it: The agent must treat planning as normally required, frame the case around privacy/overlooking, noise, position and screening, and never assume an existing flat roof can automatically be used — especially for flats, where freeholder consent comes before anything else.
+
+---
+Course / Paper / Book Name: Understanding the specification requirements for increased height Balustrades
+Type: Guide (online article)
+Platform / Publisher: BA Systems
+Link: https://www.basystems.co.uk/blog/understanding-the-specification-requirements-for-increased-height-balustrades/
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — page opened 2026-12-03; full text read on Document K heights, care-sector heights and load requirements.
+Covers these Phase 1 skills: Terrace guarding, parapets & safety
+What it teaches (5 bullets, from the resource's own page/text only):
+- Approved Document K states balustrades should generally be a minimum of 1100 mm from finished floor level, but larger heights should be considered in relation to the environment.
+- In care settings, non-climbable guarding to at least 1.8 m, preferably glass, may be required for roof gardens, because residents with dementia attempting to climb over balustrading are harder to manage in a roof garden than on a private balcony.
+- Glass balustrade in a care home must comply with BS 6180, with some care providers specifying up to 2 m high glass balustrade on upper floors to maintain views with enhanced safety.
+- The three main uniformly distributed line loads for barriers are 0.74 kN/m, 1.5 kN/m and 3 kN/m; balustrades on balconies or terraces must support 0.74 kN/m, or 1.5 kN/m for a communal terrace in some instances.
+- A frameless glass balustrade cannot be specified at 1800 mm or 2 m height because it cannot support the minimum 0.74 kN/m load; posts must form part of the system's structure.
+What our agent must learn from it: Guarding is height plus load plus climbability together: 1100 mm is the normal minimum, 0.74 kN/m the normal terrace load, taller guarding needs posts and project-specific structural calculations, and vulnerable users need taller, non-climbable guarding.
+
+---
+Course / Paper / Book Name: THE GRO GREEN ROOF CODE — Green Roof Code of Best Practice incorporating Blue Roofs and BioSolar Applications, Anniversary Edition 2021 (incorporating June 2023 amendments)
+Type: Book / Code of practice (PDF)
+Platform / Publisher: Green Roof Organisation (GRO), via Radmat
+Link: https://radmat.com/wp-content/uploads/2025/09/The-GRO_Green-Roof-Code_Sept-26.pdf
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — PDF opened 2026-12-03; foreword, contents and sections 1–3 read, including roof types, configuration, structural design, waterproofing, drainage, fire and irrigation.
+Covers these Phase 1 skills: Terrace planting & green roofs; Waterproofing — warm, cold & inverted roofs; Terrace drainage — falls, outlets & thresholds; Structural & weight limits
+What it teaches (5 bullets, from the resource's own page/text only):
+- Green roofs are a nature-based solution: they prolong the lifespan of waterproof layers by protecting them from sun and rain, assist flood reduction through absorption and evaporation, and offer air cooling, air cleaning, insulation and biodiversity value.
+- Roof types are defined as extensive, extensive wild/meadow flower, biodiverse, semi-intensive, intensive and blue roofs, each with different growing-medium depths and uses.
+- A green roof configuration is layered: root-resistant material, protection/moisture-retention layer, drainage/reservoir layer, filter layer, growing medium (substrate) and vegetation.
+- Structural design must cover wind loads, dead loads and shear forces, and the Code does not itself give guidance on waterproofing, falls and drainage or thermal performance except where directly related to green or blue roofing.
+- The Code covers drainage, fire (including fire breaks and substrate), irrigation, and safety and access, and recommends the FLL Guidelines for greater technical detail.
+What our agent must learn from it: For any planted terrace or green roof, the agent must use the GRO Code as the UK best-practice spine — choose the roof type by depth and use, specify the full layered build-up, check wind/dead/shear loads with an engineer, and plan drainage, fire breaks and irrigation from the start, not as add-ons.
+
+---
+Course / Paper / Book Name: Complete Guide to Outdoor Kitchen Materials: How to Choose the Best Option
+Type: Guide (online guide)
+Platform / Publisher: Decoora
+Link: https://www.decoora.com/en/Complete-guide-to-materials-for-outdoor-kitchens%3A-how-to-choose-the-best-option/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03; full text read on worktops, cabinets, layout and equipment.
+Covers these Phase 1 skills: Outdoor kitchens on terraces; Terrace shelter — pergolas, canopies & pavilions
+What it teaches (5 bullets, from the resource's own page/text only):
+- Choose materials for durability first: thermal shock, UV, humidity and frost matter, and a poor choice gives cracks and stains quickly, while a good choice ages gracefully.
+- Porcelain stoneware is a strong worktop choice because it can mimic cement, marble, metal or stone without inheriting their flaws; granite and natural stone are safe bets for moisture resistance, and mineral surfaces (MDi) are non-porous and resist scratches, impacts and sudden temperature changes.
+- Avoid resin-bound quartz outdoors (Silestone/Compac) because resins do not withstand heat well and a hot pan can burn them; avoid natural marble because calcium carbonate reacts badly to acidic foods, and concrete/microcement because they are porous and stain and scratch easily.
+- For cabinets and structures, stainless steel is the most logical choice because it does not rust, is easy to clean and meets high hygiene standards; outdoor-treated cedar or teak can add warmth but needs maintenance typically every six months.
+- Layout: L-shaped or U-shaped configurations are most convenient where space allows, a straight line with compact modules suits a small patio, and a pergola or roof should be considered to shield materials from direct sun and heavy rain; include a quality barbecue, waterproof cabinets, a stainless-steel sink and warm LED lighting.
+What our agent must learn from it: On a terrace, an outdoor kitchen must be specified in weatherproof materials only — porcelain or granite worktops, stainless-steel cabinets and sink, no resin quartz or marble — with gas/water/electric services protected outdoors, and the cooking zone sheltered by a pergola or roof. Note: this guide does not cover gas/water/electric servicing rules in detail; those must be checked against local regulations and a qualified installer.
+
+---
+Course / Paper / Book Name: Pergola Roof Types Compared: Which Is Best for Your Garden?
+Type: Guide (online guide)
+Platform / Publisher: London Essex Outdoor Living
+Link: https://londonessexoutdoorliving.co.uk/pergola-roof-types-compared-which-is-best-for-your-garden/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03; full comparison text read on louvred, bioclimatic, retractable, glass and solid roofs, sides, heating and automation.
+Covers these Phase 1 skills: Terrace shelter — pergolas, canopies & pavilions; Pergolas & shading systems; Terrace heating & all-season use
+What it teaches (5 bullets, from the resource's own page/text only):
+- The roof determines how much natural light enters, how shade and ventilation are controlled, how protected the space is from British weather, and how the pergola feels throughout the year; there is no single best roof for every garden.
+- Louvered roof pergola: adjustable aluminium louvres tilt to regulate sunlight, shade and ventilation, with sun tracking and rain detection that can close the roof when necessary.
+- Bioclimatic roof pergola: fixed blades plus movable aluminium blades that slide and overlap, creating different levels and patterns of sunlight and shade, with weather sensors, lighting, heating and smart-home controls.
+- Retractable roof canopy: a motorised fabric canopy extends when shelter or shade is needed and retracts to open the sky above; fixed glass gives very high natural light, while an insulated solid roof gives the highest insulation and no light through the roof.
+- Sides matter as much as the roof: sliding glass walls, motorised fabric screens, fixed glazing, insulated or wooden walls and outdoor curtains change wind protection, privacy and views, and a pergola need not have the same treatment on every side.
+What our agent must learn from it: Match the shelter system to the terrace's use — louvred for adjustable shade and rain protection, bioclimatic for architectural light control, retractable fabric for a true open sky, glass for daylight, solid insulated roof for an outdoor room — and specify sides, integrated drainage, infrared heating and automation together, not as afterthoughts. Note: this is a supplier guide; structural fixing, wind loading and planning status of a pergola on a roof terrace must still be checked with an engineer and the council.
+
+---
+Course / Paper / Book Name: How to Extend Your Garden Season with Outdoor Heating
+Type: Guide (online guide)
+Platform / Publisher: Ember Spot
+Link: https://www.emberspot.co.uk/how-to-extend-your-garden-season-with-outdoor-heating/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03; full text read on heating layers, wind, heat traps, month-by-month use and safety.
+Covers these Phase 1 skills: Terrace heating & all-season use; Terrace shelter — pergolas, canopies & pavilions
+What it teaches (5 bullets, from the resource's own page/text only):
+- Think in layers, not appliances: outdoors, radiation and conduction do the heavy lifting, because convection is largely lost — warm air rises and the breeze carries it off.
+- Layer one, a radiant heat source: infrared patio heaters, electric or gas, warm people and objects in front of them rather than the air; position one facing the seating, not the middle of the patio, and two modest heaters aimed at opposite sides of a table usually beat one large one.
+- Layer two, a focal fire: a wood-burning fire pit, chiminea or brazier gives radiant heat at close range to the two or three people nearest it, so arrange seating in a tight arc; a chiminea near a wall bounces some warmth back, a fire pit in open ground gives most of its heat to the sky.
+- Block the wind before buying another heater: wind steals more warmth than a small heater can add, so slow it with slatted screens, trellis with climbers or hedges, and use a pergola with a slatted or polycarbonate roof or a shade sail overhead — but never fully enclose a space containing a fire or gas heater.
+- Safety: only use appliances designed for outdoor use, never bring a gas, charcoal or wood heater into an enclosed tent, gazebo, conservatory, garage or shed because of carbon monoxide; plug electric heaters into RCD-protected outdoor sockets, and permanent outdoor gas or electrical installations are a job for a suitably qualified engineer or electrician.
+What our agent must learn from it: All-season terrace use is layered — shelter and windbreak first, then infrared heat aimed at people, then a focal fire, then warm seating and textiles — and the agent must never propose an enclosed heated space with a combustion heater, and must route permanent gas/electric heating to a qualified installer. Note: the guide's March–November season is for a UK garden; a roof terrace is more exposed to wind, so shelter matters even more there.
+
+---
+Course / Paper / Book Name: How to Plan and Design Your Terrace Garden
+Type: Guide (online guide)
+Platform / Publisher: Agriculture.Institute
+Link: https://agriculture.institute/floriculture-and-landscaping/plan-design-terrace-garden/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened 2026-12-03; full text read on load capacity, waterproofing, layout, containers, vertical gardening, plant choice and irrigation.
+Covers these Phase 1 skills: Terrace planting & green roofs; Roof terrace design & layout; Structural & weight limits; Waterproofing — warm, cold & inverted roofs; Terrace drainage — falls, outlets & thresholds
+What it teaches (5 bullets, from the resource's own page/text only):
+- Assessing load-bearing capacity is the most critical first step: hire a structural engineer, account for wet weight (a cubic foot of wet growing medium can weigh up to 45 kg), and distribute weight smartly — heaviest planters near walls and corners, lighter containers in central areas.
+- Waterproofing is non-negotiable before any terrace garden: install a quality waterproof membrane extending up adjacent walls or parapets, add a root barrier above the drainage layer because roots can penetrate asphaltic roofing and felt, and ensure drainage with a slight slope of about 1–2% towards drainage points.
+- Zone the layout by sunlight and use, with pathways of at least 60–90 cm between major planted areas, and choose lightweight containers (fibreglass, HDPE grow bags, fabric) over concrete or ceramic to reduce roof load.
+- Use vertical gardening to maximise space: trellises and climbing supports, living walls and green screens, tiered shelving and ladder planters, and hanging baskets — climbers also act as natural screens for privacy and wind protection.
+- Choose plants for rooftop conditions: wind is typically the biggest challenge, so use Mediterranean herbs (rosemary, thyme, oregano, lavender), ornamental grasses and succulents in exposed spots, and install drip irrigation or soaker hoses on a timer, since carrying water cans across a rooftop gets old quickly.
+What our agent must learn from it: Terrace planting is a structural and waterproofing decision first and a planting decision second — engineer check, wet-weight calculation, membrane plus root barrier, 1–2% drainage fall, lightweight containers, exposure-tolerant species and drip irrigation — with vertical planting used to save floor space and add privacy and wind shelter.
+
+================================================================
+LINKS THAT COULD NOT BE CHECKED — UNCONFIRMED, NOT DEAD
+================================================================
+These six links were returned by web search with relevant content in the search snippets, but browser.open failed for all of them with a 429 rate-limit error during this work and, per the rate-limit instruction, they were NOT retried. They are therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. Per the task rule, no teaching points are confirmed for them and no bullets are given. Do NOT treat them as dead or replace them with guessed links.
+
+---
+Course / Paper / Book Name: Flat Roof Upstand Best Practice
+Type: Guide (online article)
+Platform / Publisher: The Building Centre (SIG Design & Technology)
+Link: https://www.buildingcentre.co.uk/news/articles/flat-roof-upstand-best-practice
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (429 rate limit, not retried), NOT dead
+Covers these Phase 1 skills: Terrace drainage — falls, outlets & thresholds
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify — no teaching points confirmed. Search snippet indicated it covers BS 6229's 150 mm upstand rule and the 75 mm threshold exception, but that was not verified by opening the page.
+
+---
+Course / Paper / Book Name: Balustrade Building Regulations & Compliance UK
+Type: Guide (online guide)
+Platform / Publisher: The Outdoor Look
+Link: https://www.theoutdoorlook.co.uk/pages/balustrade-building-regulations-and-compliance-uk
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (429 rate limit, not retried), NOT dead
+Covers these Phase 1 skills: Terrace guarding, parapets & safety
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify — no teaching points confirmed. Search snippet indicated 1100 mm guarding, 100 mm sphere rule and 0.74 kN/m load, but that was not verified by opening the page.
+
+---
+Course / Paper / Book Name: How to Get Planning Permission for a Roof Terrace or Balcony
+Type: Guide (online guide)
+Platform / Publisher: Andrew Ransome (planning consultant)
+Link: https://www.andrewransome.co.uk/how-to-get-planning-permission-for-a-roof-terrace-or-balcony
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (429 rate limit, not retried), NOT dead
+Covers these Phase 1 skills: Planning & neighbour privacy for terraces
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify — no teaching points confirmed. Search snippet indicated GPDO Class A/B/E exclusions and privacy/overlooking as the decisive issue, but that was not verified by opening the page.
+
+---
+Course / Paper / Book Name: Weather-Resistant Outdoor Kitchen: Smart Design Ideas
+Type: Guide (online guide)
+Platform / Publisher: Arch2O
+Link: https://www.arch2o.com/smart-outdoor-kitchen-design-ideas/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (429 rate limit, not retried), NOT dead
+Covers these Phase 1 skills: Outdoor kitchens on terraces
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify — no teaching points confirmed. Search snippet indicated climate-first design and weatherproof materials, but that was not verified by opening the page.
+
+---
+Course / Paper / Book Name: Outdoor Kitchen Under a Covered Patio: Layout Guide
+Type: Guide (online guide)
+Platform / Publisher: GRV Outdoor
+Link: https://grv-outdoor.co.uk/blogs/news/outdoor-kitchen-under-a-covered-patio-plan-your-space-and-layout
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (429 rate limit, not retried), NOT dead
+Covers these Phase 1 skills: Outdoor kitchens on terraces; Terrace shelter — pergolas, canopies & pavilions
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify — no teaching points confirmed. Search snippet indicated louvred-roof and weatherproof-cabinetry planning, but that was not verified by opening the page.
+
+---
+Course / Paper / Book Name: How To Weatherproof An Outdoor Patio Kitchen
+Type: Guide (online guide)
+Platform / Publisher: StoveWise
+Link: https://stovewise.com/how-to-weatherproof-an-outdoor-patio-kitchen/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher (429 rate limit, not retried), NOT dead
+Covers these Phase 1 skills: Outdoor kitchens on terraces
+What it teaches (5 bullets, from the resource's own page/text only):
+Could not verify — no teaching points confirmed
+What our agent must learn from it: Could not verify — no teaching points confirmed. Search snippet indicated marine-grade polymer/HDPE cabinets, 304/316 stainless steel and outdoor-rated refrigeration, but that was not verified by opening the page.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+(none — all 13 skills have at least one FOUND resource)
+
+================================================================
+COVERAGE — ALL 13 PHASE 1 SKILLS
+================================================================
+1. Terrace vs roof terrace vs balcony — COVERED (Studio Matrx; NHBC 7.1; Watertight Worthing; RPS Flat Roofing; The Spruce; APN Lofts)
+2. Roof terrace design & layout — COVERED (Studio Matrx; Watertight Worthing; Agriculture.Institute)
+3. Terrace surfaces — paving, decking, pedestals — COVERED (Studio Matrx; London Professional; Watertight Worthing; RPS Flat Roofing; NHBC 7.1)
+4. Waterproofing — warm, cold & inverted roofs — COVERED (NHBC 7.1; London Professional; Watertight Worthing; Studio Matrx; GRO Green Roof Code; Agriculture.Institute)
+5. Terrace drainage — falls, outlets & thresholds — COVERED (NHBC 7.1; London Professional; Watertight Worthing; Studio Matrx; GRO Green Roof Code; Agriculture.Institute)
+6. Structural & weight limits — COVERED (NHBC 7.1; Studio Matrx; Watertight Worthing; RPS Flat Roofing; GRO Green Roof Code; Agriculture.Institute)
+7. Terrace guarding, parapets & safety — COVERED (NHBC 7.1; BA Systems; Studio Matrx; Watertight Worthing; RPS Flat Roofing; London Professional)
+8. Planning & neighbour privacy for terraces — COVERED (APN Lofts; Watertight Worthing; RPS Flat Roofing)
+9. Outdoor kitchens on terraces — COVERED (Decoora)
+10. Terrace shelter — pergolas, canopies & pavilions — COVERED (London Essex Outdoor Living; Studio Matrx; Decoora; Ember Spot)
+11. Pergolas & shading systems — COVERED (London Essex Outdoor Living)
+12. Terrace heating & all-season use — COVERED (Ember Spot; London Essex Outdoor Living)
+13. Terrace planting & green roofs — COVERED (GRO Green Roof Code; Agriculture.Institute; Studio Matrx; NHBC 7.1; Watertight Worthing)
+
+Coverage: 13 / 13 skills covered. 0 skills with NO RESOURCE FOUND.
+
+================================================================
+ALL LINKS (one per line)
+================================================================
+https://www.studiomatrx.org/guides/terrace-roof-design-guide-india
+https://oatking.co.uk/wp-content/uploads/NHBC-Standards-2023-7.pdf
+https://londonprofessional.com/roofing/flat-roof-sunken-balcony-decking-systems
+https://www.watertightworthingroofing.co.uk/services/flat-roofing/flat-roof-terrace/
+https://www.rpsflatroofing.co.uk/blog/can-you-walk-on-a-flat-roof-terraces-and-balconies/
+https://www.thespruce.com/terrace-vs-balcony-differences-5208170
+https://www.apnlofts.co.uk/planning-permission-for-roof-terraces
+https://www.basystems.co.uk/blog/understanding-the-specification-requirements-for-increased-height-balustrades/
+https://radmat.com/wp-content/uploads/2025/09/The-GRO_Green-Roof-Code_Sept-26.pdf
+https://www.decoora.com/en/Complete-guide-to-materials-for-outdoor-kitchens%3A-how-to-choose-the-best-option/
+https://londonessexoutdoorliving.co.uk/pergola-roof-types-compared-which-is-best-for-your-garden/
+https://www.emberspot.co.uk/how-to-extend-your-garden-season-with-outdoor-heating/
+https://agriculture.institute/floriculture-and-landscaping/plan-design-terrace-garden/
+https://www.buildingcentre.co.uk/news/articles/flat-roof-upstand-best-practice
+https://www.theoutdoorlook.co.uk/pages/balustrade-building-regulations-and-compliance-uk
+https://www.andrewransome.co.uk/how-to-get-planning-permission-for-a-roof-terrace-or-balcony
+https://www.arch2o.com/smart-outdoor-kitchen-design-ideas/
+https://grv-outdoor.co.uk/blogs/news/outdoor-kitchen-under-a-covered-patio-plan-your-space-and-layout
+https://stovewise.com/how-to-weatherproof-an-outdoor-patio-kitchen/
+
+TALLY: Resources listed 19; unique links 19; FOUND 13; NOT FOUND 0; UNCONFIRMED 6 (all 429 rate-limit, not retried, NOT dead).
+CAVEATS: No priced formal course was found for any skill — all FOUND resources are free guides / standards / codes of practice, which is what exists for this niche; prices are therefore Free and levels are as stated or "Level not stated". Studio Matrx uses Indian codes (IS 875, National Building Code) — UK figures must be taken from NHBC / Approved Document K / BS 6229 / BS 8579 sources in this file. The GRO Code PDF link is the Radmat-hosted copy of the GRO 2021 code (amended 2023); the GRO downloads page is https://www.greenrooforganisation.org/downloads/ — that page itself was not opened, so it is not listed as a separate resource.
+END OF FILE

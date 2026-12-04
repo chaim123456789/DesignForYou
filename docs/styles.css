@@ -1,6 +1,6 @@
 /*
-  Layout and shape of the page. It holds no colour, no font name and no fixed size of its own: every one of those comes from theme.css
-  through var(--name). To restyle the page, change theme.css.
+  Layout and shape of the page. It holds no colour, no font name and no fixed size of its own: every one of those comes from tokens.css
+  through var(--name). To restyle the page, change tokens.css.
 */
 * { box-sizing: border-box; }
 html, body { height: 100%; margin: 0; }
@@ -176,7 +176,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); }
 .confirm-row p { flex: 1 1 100%; }
 
 .image-entry { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2); }
-.image-preview { display: block; max-width: 100%; max-height: 12rem; height: auto; justify-self: start; border: var(--line-width) solid var(--line); border-radius: var(--radius-sm); }
+.image-preview { display: block; max-width: 100%; max-height: 12rem; height: auto; justify-self: start; border: var(--line-width) solid var(--line); border-radius: var(--img-radius); box-shadow: var(--img-shadow); filter: var(--img-tone); }
 .image-info { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: baseline; }
 
 .brief-input { display: block; resize: vertical; min-height: 11rem; line-height: var(--leading-text); }
@@ -214,7 +214,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); }
 .tag { padding: var(--space-1) var(--space-3); border: var(--line-width) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); }
 .mood-board { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: var(--space-2); }
 .mood-item { display: grid; gap: var(--space-1); align-content: start; min-width: 0; }
-.mood-image { display: block; width: 100%; height: 8rem; object-fit: cover; border: var(--line-width) solid var(--line); border-radius: var(--radius-sm); }
+.mood-image { display: block; width: 100%; height: 8rem; object-fit: cover; border: var(--line-width) solid var(--line); border-radius: var(--img-radius); box-shadow: var(--img-shadow); filter: var(--img-tone); }
 .mood-caption { overflow-wrap: anywhere; }
 .report-line { list-style: none; }
 @media (max-width: 40rem) {

@@ -1,0 +1,349 @@
+13 Psychology — PHASE 2 (Batch 3) — Design for You — Prompt 6
+Date: 2026-12-03
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 13. Psychology"
+Skill count check: EXACTLY 21 skills verified in the map (grep count of "Psychology →" rows under section 13, lines 460-480 = 21). No discrepancy.
+Scope: Category 13 ONLY. Batch 3 only. No other category, no Batch 1/2/4, no Phase 3. No Meta AI used. File 05 is DEAD and was NOT used as a source list.
+Research question per subcategory/skill group: "Find the best real, legal, official courses / papers / books for [Psychology - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+Sources used: official publisher pages, PubMed / PubMed Central (open access), university repositories (University of Minnesota, University of Mainz, Archaeology Data Service), Open Library (legal borrow), BSI (official press release), Urban Design Group library pages. No Sci-Hub, LibGen, z-library, torrents, pirated PDFs.
+
+IMPORTANT — LINK-CHECK LIMIT (read before using this file):
+The browser text fetcher was rate-limited (HTTP 429) during this task. 7 of the 17 links below were verified FOUND by direct fetch. The other 10 are marked UNCONFIRMED — blocked to the fetcher, NOT dead — and were NOT re-tried after a failed attempt, per instruction. For those 10, the "What it teaches" bullets are taken ONLY from the provider's own page text as returned in web-search results (search-index excerpts of the provider page); nothing was invented. Prices and levels for those 10 are likewise only as shown in the retrieved search text. A live-browser re-check of the 10 UNCONFIRMED links is recommended before the agent relies on them (same as the Batch 1 live-browser pass). Do NOT treat UNCONFIRMED as dead and do NOT replace any link with a guessed link.
+Two honest gaps flagged inside entries: (a) no verified publisher link was obtained for Kaplan & Kaplan's 1989 book "The Experience of Nature" itself — the open-access 2025 Nature paper below cites it and explains its four preference dimensions in full, and is used as the verified source for that skill; (b) no verified publisher link was obtained for Kellert's "Biophilic Design" book itself — the free Terrapin "14 Patterns" paper below covers Kellert's domains and is used as the verified source for that skill. The Terrapin official site link returned by search carried another person's email in a tracking parameter, so it was NOT used; the University of Minnesota-hosted copy of the same official paper is linked instead.
+
+Subcategories in the map (9): Environmental psychology foundations; Colour-emotion; Spatial perception; Prospect-refuge / biophilia; Place attachment / identity; Wellbeing / stress / restoration; Privacy / territoriality / wayfinding; Neurodiversity / sensory. (Note: the map lists 9 subcategory headings under Psychology; "Privacy / territoriality / wayfinding" is one heading covering three skill groups.)
+
+================================================================================
+RESOURCES (each listed once, in full format; "Covers these Phase 1 skills" lists every skill it serves)
+================================================================================
+
+Course / Paper / Book Name: An Approach to Environmental Psychology (Mehrabian & Russell, 1974)
+Type: Book
+Platform / Publisher: MIT Press (record via APA PsycNet)
+Link: https://psycnet.apa.org/record/1974-22049-000
+Price: Price not listed on page (PsycNet record shows no price; the book is a paid MIT Press title)
+Level: Level not stated (academic book — advanced material)
+Link check (text fetcher): FOUND — PsycNet record fetched 2026-12-03; citation and abstract confirmed.
+Covers these Phase 1 skills: PAD — Pleasure, Arousal, Dominance
+What it teaches (5 bullets, from the resource's own page/text only):
+- Identifies and measures relevant variables (e.g. color, heat, light, and sound) involved in environmental psychology and fits them into a systematic framework.
+- Proposes that environmental stimuli are linked to behavioral responses by the primary emotional responses of arousal, pleasure, and dominance.
+- Provides the PAD model: three dimensions — Pleasure, Arousal, Dominance — to describe and measure emotional states in response to environments.
+- Its core idea is that physical environments influence people through their emotional impact, with pleasure, arousal and dominance as the mediating emotional states.
+- The model links environment (stimulus) to emotional state (organism) to behaviour (response), including approach versus avoidance behaviour.
+What our agent must learn from it: Every room can be read on three emotional dials — how pleasant it feels, how energising or calming it is, and how much control or dominance the occupant feels — and dominance/control must never be dropped from the reading. The agent should use PAD to judge and explain a room's emotional effect, not just its look.
+
+Course / Paper / Book Name: Perceptual fluency and eye movements when viewing urban and natural scenes (Franěk & Petružálek, 2025)
+Type: Paper
+Platform / Publisher: Nature — Scientific Reports (open access)
+Link: https://www.nature.com/articles/s41598-025-07850-5?error=cookies_not_supported&code=15b87d82-2457-46d7-8c8f-b90471598c0c
+Price: Free (open access, Scientific Reports)
+Level: Level not stated (academic paper — advanced material)
+Link check (text fetcher): FOUND — Nature page fetched 2026-12-03; introduction and theory sections confirmed.
+Covers these Phase 1 skills: Kaplan preference — coherence, complexity, legibility, mystery; Attention restoration and cognitive performance
+What it teaches (5 bullets, from the resource's own page/text only):
+- Kaplan and Kaplan proposed four basic spatio-cognitive dimensions of environmental preference: (1) coherence — the degree to which elements of environments are related and logically organized, the more coherent the greater the preference; (2) legibility — the degree to which elements allow an observer to understand the environment and its content; (3) complexity — the number or variety of elements in the environment; and (4) mystery — the degree to which the environment contains hidden information.
+- Attention Restoration Theory argues that living in an information-rich urban environment exhausts directed attention, while natural environments gently capture attention in a bottom-up mode and replenish it.
+- A restorative environment should contain four components: extent, being away, fascination, and compatibility; fascination is the central explanatory principle, and "soft" fascination (moderate, pleasant, effortless) is what restores.
+- Meta-analyses show working memory, cognitive flexibility and, less reliably, attentional control improve after exposure to the natural environment, with low to moderate effect sizes — and these benefits appear after exposure to simulations such as videos or images, not only real nature.
+- High-mystery images were rated as significantly more fascinating and were liked significantly more than low-mystery images, and mystery creates curiosity and a desire to explore further, with more information or interesting experiences imminent or hidden from immediate view.
+What our agent must learn from it: The Kaplan preference matrix in full — a room must be coherent and legible enough to understand, yet complex and mysterious enough to invite exploration — and the ART mechanism behind it: soft fascination, being away, extent and compatibility restore attention. The agent should design rooms that are easy to read but still promise more to discover, and use nature views and images as a real cognitive-restoration tool, not decoration.
+
+Course / Paper / Book Name: View through a window may influence recovery from surgery (Ulrich, 1984)
+Type: Paper
+Platform / Publisher: Science, via PubMed (abstract free; full paper via Science)
+Link: https://pubmed.ncbi.nlm.nih.gov/6143402/
+Price: Free abstract on PubMed; full paper via Science (paid — price not listed on page)
+Level: Level not stated (academic paper — advanced material)
+Link check (text fetcher): FOUND — PubMed page fetched 2026-12-03; abstract confirmed.
+Covers these Phase 1 skills: Ulrich stress reduction and Kaplan attention restoration; Stress, restoration and recovery in interiors
+What it teaches (5 bullets, from the resource's own page/text only):
+- Records on recovery after cholecystectomy of patients in a suburban Pennsylvania hospital between 1972 and 1981 were examined to determine whether assignment to a room with a window view of a natural setting might have restorative influences.
+- Twenty-three surgical patients assigned to rooms with windows looking out on a natural scene had shorter postoperative hospital stays (7.96 days compared with 8.70 days) than 23 matched patients in similar rooms with windows facing a brick building wall.
+- The tree-view patients received fewer negative evaluative comments in nurses' notes than the wall-view patients.
+- The tree-view patients took fewer potent analgesics than the wall-view patients.
+- The study's reasoning is that most natural views elicit positive feelings, reduce fear in stressed subjects, hold interest, and may block or reduce stressful thoughts, and so may foster restoration from anxiety or stress.
+What our agent must learn from it: The founding evidence for stress reduction theory — a nature view is not a luxury, it measurably shortens recovery, reduces pain medication and improves mood in stressed people. The agent must treat window views, natural elements and daylight as restorative design tools, and know that Ulrich's SRT (affective stress reduction) and Kaplan's ART (attention restoration) are two complementary mechanisms, not the same claim.
+
+Course / Paper / Book Name: Color Psychology: Effects of Perceiving Color on Psychological Functioning in Humans (Elliot & Maier, 2014)
+Type: Paper
+Platform / Publisher: Annual Review of Psychology (Annual Reviews)
+Link: https://www.annualreviews.org/content/journals/10.1146/annurev-psych-010213-115035
+Price: Paid — full text via Annual Reviews (price not listed on page); abstract free
+Level: Level not stated (academic review — advanced material)
+Link check (text fetcher): FOUND — Annual Reviews page fetched 2026-12-03; abstract confirmed.
+Covers these Phase 1 skills: Colour–emotion associations
+What it teaches (5 bullets, from the resource's own page/text only):
+- Color is a ubiquitous perceptual stimulus often considered in terms of aesthetics; this review looks beyond aesthetics to the link between color and psychological functioning in humans.
+- It sets a historical context for research in this area, highlighting methodological issues that hampered earlier empirical work, then overviews theoretical and methodological advances of the past decade.
+- It presents color-in-context theory: a general model of color and psychological functioning, with empirical work starting from red in achievement contexts, then red in affiliation contexts, then other colors in other contexts.
+- Its empirical review focuses especially on color in achievement and affiliation/attraction contexts, and also covers consumer behavior and food and beverage evaluation and consumption.
+- The review clearly shows that color can carry important meaning and can have an important impact on people's affect, cognition, and behavior — but the literature remains at a nascent stage, and considerable work on boundary conditions, moderators, and real-world generalizability is needed before strong recommendations for application are warranted.
+What our agent must learn from it: Colour effects on emotion are real but context-dependent — they vary with hue, lightness, saturation, task and cultural meaning, and saturation/brightness matter more than hue alone. The agent must never apply fixed "red = energising, blue = calm" rules as certainties; it must ask about the room's use and the occupant, and treat colour-emotion claims as tendencies with limits, exactly as this review warns.
+
+Course / Paper / Book Name: Surface lightness influences perceived room height (Oberfeld, Hecht & Gamer, 2010)
+Type: Paper
+Platform / Publisher: The Quarterly Journal of Experimental Psychology (author PDF hosted by Johannes Gutenberg-Universität Mainz)
+Link: https://www.staff.uni-mainz.de/oberfeld/downloads/oberfeld_hecht_gamer_2010.pdf
+Price: Free (author-hosted PDF on a university site)
+Level: Level not stated (academic paper — advanced material)
+Link check (text fetcher): UNCONFIRMED — direct fetch not attempted; browser service rate-limited (HTTP 429) at check time. Link NOT dead. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: Colour, light and perceived spaciousness
+What it teaches (5 bullets, from the resource's own page/text only):
+- Surprisingly little scientific research has been conducted on the effects of colour and lightness on the perception of spaciousness, although practitioners typically suggest a room's ceiling appears higher when painted lighter than the walls, while darker ceilings appear lower.
+- Using a virtual reality setting, the authors studied the effects of the lightness of different room surfaces on perceived height in two psychophysical experiments, with observers judging the height of rooms varying in physical height and in the lightness of ceiling, floor, and walls.
+- Experiment 1 showed the expected increase of perceived height with increases in ceiling lightness, and unexpectedly the perceived height additionally increased with wall lightness, with the effects of wall lightness and ceiling lightness roughly additive.
+- Experiment 2 demonstrated that floor lightness has no significant effect on perceived height, and that the total brightness of the room is not the critical factor influencing perceived height.
+- The results cannot be explained by previously reported effects of brightness on apparent depth or perceived distance.
+What our agent must learn from it: Lightness — not just colour — changes perceived room size: lighter ceilings and lighter walls each make a room feel taller, and their effects add up, while floor lightness does not matter and total brightness is not the deciding factor. The agent should use ceiling and wall lightness deliberately to lift a low room, and know this is tested evidence, not a decorator's rule of thumb.
+
+Course / Paper / Book Name: Exploring sense of spaciousness in interior settings: Screen-based assessments with eye tracking, and virtual reality evaluations (Frontiers in Psychology, 2024)
+Type: Paper
+Platform / Publisher: Frontiers in Psychology (open access)
+Link: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1473520/full
+Price: Free (open access, Frontiers)
+Level: Level not stated (academic paper — advanced material)
+Link check (text fetcher): FOUND — Frontiers page fetched 2026-12-03; abstract and literature review confirmed.
+Covers these Phase 1 skills: Perception of spaciousness; Colour, light and perceived spaciousness
+What it teaches (5 bullets, from the resource's own page/text only):
+- The study investigates the perception of spaciousness in interior environments using screen-based assessments with eye tracking and virtual reality, testing four key design elements: view access, view content, materiality, and ceiling geometry, with 35 college students rating 16 photorealistic interior settings.
+- View access significantly affected perceived spaciousness in both screen and VR conditions, with larger windows correlating to higher spaciousness ratings.
+- Materiality also demonstrated significant effects, with natural and textured materials perceived as more spacious than concrete surfaces.
+- View content and ceiling geometry showed trends towards influencing spaciousness perception but did not reach statistical significance; VR presentations generally yielded higher spaciousness ratings than screen-based presentations.
+- Its literature review records that horizontal areas have the strongest effect on sense of spaciousness compared to height (Stamps, 2009; 2011); that opening size relates to perceived spaciousness and view area in solid angles correlates better than window area alone; and that sense of spaciousness was influenced by the intensity, uniformity, and arrangement of lighting (Flynn et al., 1973, 1979), with higher light levels confirmed to increase spaciousness in later studies.
+What our agent must learn from it: Spaciousness is judged from ceiling height, openness, light, texture and view — not floor area alone — and the strongest levers are bigger window/view access, natural textured materials over bare concrete, and well-arranged lighting. The agent should design for perceived volume (windows, view, light, material) rather than only adding square metres, and know that horizontal extent matters more than height.
+
+Course / Paper / Book Name: The Influence of Ceiling Height: The Effect of Priming on the Type of Processing That People Use (Meyers-Levy & Zhu, 2007)
+Type: Paper
+Platform / Publisher: Journal of Consumer Research (author PDF hosted by University of Minnesota, Carlson School of Management)
+Link: http://assets.csom.umn.edu/assets/71190.pdf
+Price: Free (author-hosted PDF on a university site)
+Level: Level not stated (academic paper — advanced material)
+Link check (text fetcher): UNCONFIRMED — direct fetch failed, browser service rate-limited (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: Ceiling height and emotion
+What it teaches (5 bullets, from the resource's own page/text only):
+- Variations in ceiling height can prime concepts that, in turn, affect how consumers process information: when reasonably salient, a high versus low ceiling can prime the concepts of freedom versus confinement, respectively.
+- These primed concepts prompt consumers' use of predominantly relational versus item-specific processing; three studies found support for this theorizing.
+- On a variety of measures, ceiling height-induced relational or item-specific processing was indicated by people's reliance on integrated and abstract versus discrete and concrete ideation.
+- In the experiments, participants in rooms with ten-foot ceilings engaged more in relational, abstract processing, while those in rooms with eight-foot ceilings favored item-specific, concrete processing.
+- The effect depends on the ceiling being noticeable: the categorising differences appeared only when the ceiling was made salient and disappeared when it was not.
+What our agent must learn from it: High ceilings favour abstract, creative, free feeling and relational thinking; low ceilings favour focused, intimate, detail-oriented feeling and item-specific thinking — but only when the height is actually noticed. The agent should match ceiling treatment to the room's purpose (taller, airier feel for creative/social rooms; lower, cosier feel for focused/intimate rooms) and know the mechanism is priming — freedom versus confinement — not the height alone.
+
+Course / Paper / Book Name: Impact of contour on aesthetic judgments and approach-avoidance decisions in architecture (Vartanian et al., 2013)
+Type: Paper
+Platform / Publisher: Proceedings of the National Academy of Sciences (PNAS), via PubMed Central (open access)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3690611/?term=%22Proc%20Natl%20Acad%20Sci%20U%20S%20A%22%5Bjour%5D
+Price: Free (open access via PMC)
+Level: Level not stated (academic paper — advanced material)
+Link check (text fetcher): UNCONFIRMED — direct fetch failed, browser service rate-limited (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: Contour, curvature and approach behaviour
+What it teaches (5 bullets, from the resource's own page/text only):
+- In an fMRI study, systematic variation in contour was tested for its impact on aesthetic judgments and approach-avoidance decisions in architecture.
+- As predicted, participants were more likely to judge spaces as beautiful if they were curvilinear than rectilinear.
+- When contemplating beauty, curvilinear contour activated the anterior cingulate cortex exclusively, a region strongly responsive to the reward properties and emotional salience of objects.
+- Pleasantness — the valence dimension of the affect circumplex — accounted for nearly 60% of the variance in beauty ratings, and activation in a distributed brain network underlying aesthetic evaluation covaried with beauty ratings.
+- In contrast, contour did not affect approach-avoidance decisions, although curvilinear spaces activated the visual cortex; the well-established effect of contour on aesthetic preference can be extended to architecture.
+What our agent must learn from it: Curved contours increase liking and approach feeling, angular contours increase tension and formality — and this is brain-level evidence, not taste: curves activate reward-related cortex when people judge beauty. The agent should use curves for warmth, welcome and relaxation and angles for formality and tension, while remembering the study found contour changed beauty judgments but did not by itself change whether people decided to enter a space.
+
+Course / Paper / Book Name: The Experience of Landscape (Appleton, 1975; revised 1996)
+Type: Book
+Platform / Publisher: John Wiley (described via Urban Design Group library page)
+Link: https://www.udg.org.uk/publications/udlibrary/experience-landscape
+Price: Price not listed on page (book; no price shown in retrieved text)
+Level: Level not stated (academic book — advanced material)
+Link check (text fetcher): UNCONFIRMED — direct fetch not attempted; browser service rate-limited (HTTP 429) at check time. Link NOT dead. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: Prospect–refuge theory (Appleton)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The book opens with the question "what do we like about the landscape and why do we like it?" and argues our evolutionary history as a species has hardwired us to identify and react emotionally to different landscapes.
+- Its first hypothesis, "habitat theory", relates pleasurable sensations in the experience of a place to environmental conditions favourable to biological survival.
+- Its second hypothesis, "prospect-refuge theory", assists the ability to analyse a landscape for an opportunity to have a view (prospect) whilst being located in a safe position (refuge), and how humans would favour such positions.
+- Prospect is the open view — the vantage, the long sightline, the sense of command over a scene; refuge is the shelter — the enclosure, the cover, the defended position with your back protected; the configuration the body keeps choosing is the compound of the two, ideally seeing without being seen.
+- Appleton added a third term, hazard — a visible danger viewed from safety, which is why a cliff-edge overlook with a solid railing thrills rather than frightens.
+What our agent must learn from it: People prefer places offering both outlook (prospect) and shelter (refuge), ideally seeing without being seen — so a room needs a protected, backed seat with a long view out, not just an open plan or just a cosy corner. The agent should design seating and layout as prospect-plus-refuge compounds, and use hazard carefully: a dramatic view is thrilling only when the occupant feels safely protected.
+
+Course / Paper / Book Name: 14 Patterns of Biophilic Design (Browning, Ryan & Clancy, 2014)
+Type: Paper
+Platform / Publisher: Terrapin Bright Green (copy hosted by University of Minnesota, Biophilic Design / Net Positive)
+Link: https://biophilicdesign.umn.edu/sites/biophilic-net-positive.umn.edu/files/2022-05/Terrapin%20_%2014-Patterns-of-Biophilic-Design-Terrapin-2014p.pdf
+Price: Free — the paper itself states: "This article is available to the general public without fee or other access control" (personal or academic use; no commercial use without written permission)
+Level: Level not stated (professional guidance — advanced material)
+Link check (text fetcher): UNCONFIRMED — direct fetch failed, browser service rate-limited (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: Biophilia — Kellert's three domains and Terrapin's 14 patterns; Prospect–refuge theory (Appleton); Stress, restoration and recovery in interiors
+What it teaches (5 bullets, from the resource's own page/text only):
+- Biophilic design can reduce stress, enhance creativity and clarity of thought, improve our well-being and expedite healing; as the world population continues to urbanize these qualities are ever more important.
+- The paper articulates the relationships between nature, human biology and the design of the built environment so that we may experience the human benefits of biophilia in our design applications, moving from research on biophilic responses to design application.
+- The 14 patterns are grouped as Nature in the Space (1. Visual Connection with Nature, 2. Non-Visual Connection with Nature, 3. Non-Rhythmic Sensory Stimuli, 4. Thermal & Airflow Variability, 5. Presence of Water, 6. Dynamic & Diffuse Light, 7. Connection with Natural Systems); Natural Analogues (8. Biomorphic Forms & Patterns, 9. Material Connection with Nature, 10. Complexity & Order); and Nature of the Space (11. Prospect, 12. Refuge, 13. Mystery, 14. Risk/Peril).
+- Each pattern is laid out with the roots of the science behind it, then metrics, strategies and considerations for how to use it.
+- The intended audiences are interior designers, architects, landscape architects, urban designers, planners, health professionals, employers and developers, as well as anyone wanting to better understand the patterns of biophilia.
+What our agent must learn from it: Biophilic design covers direct nature, indirect nature and spatial nature — Kellert's three domains in Terrapin's working form — including prospect, refuge, complexity and dynamic light as named, usable patterns. The agent should use the 14 patterns as a checklist for every room (view, sound, smell, water, light, materials, mystery, refuge), and know each pattern carries its own science, metrics and strategies rather than being a styling idea.
+
+Course / Paper / Book Name: On The Evolution of Human Aesthetic Preferences (Chamberlain)
+Type: Paper
+Platform / Publisher: Assemblage (University of Sheffield), via Archaeology Data Service
+Link: https://archaeologydataservice.ac.uk/archives/view/assemblage/html/5/chamberl.html
+Price: Free (open access on the Archaeology Data Service)
+Level: Level not stated (academic paper — advanced material)
+Link check (text fetcher): UNCONFIRMED — direct fetch not attempted; browser service rate-limited (HTTP 429) at check time. Link NOT dead. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: Savanna and nature preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- The paper reviews human visual aesthetic preferences that may have originated in our species' distant evolutionary past, including evolved responses to natural landscapes.
+- An innate human preference for visual landscapes resembling savanna habitats (low-relief, sparsely-wooded tropical grasslands) has been attributed to selection pressures operating during early human evolution (Balling & Falk, 1982; Orians & Heerwagen, 1992).
+- According to Orians and Heerwagen, present-day humans express a rapid and often unconscious affective response to those general properties of a landscape that are perceived on initial visual encounter.
+- Preferred landscapes are those containing features indicative of environmental conditions favourable for survival, such as an abundance of subsistence resources or a minimal threat from predators.
+- The preference for savanna-style visual landscapes is most strongly expressed in children (Balling & Falk, 1982), and is also manifest in the deliberate design of artificial landscapes as exemplified by modern ornamental parks and gardens.
+What our agent must learn from it: Humans show an evolved preference for savanna-like openness — scattered trees, water, varied planting, open grass with cover nearby — because it signals resources and safety at a glance. The agent should use savanna cues in views, planting and garden outlooks (openness plus scattered trees and water, not dense forest and not bare open ground), while noting the paper itself cautions the simple savanna story is over-simplified and the preference is debated, so it must not be presented as settled fact.
+
+Course / Paper / Book Name: Defining place attachment: A tripartite organizing framework (Scannell & Gifford, 2010)
+Type: Paper
+Platform / Publisher: Journal of Environmental Psychology (Elsevier), via APA PsycNet
+Link: https://psycnet.apa.org/record/2009-18980-001
+Price: Paid — journal paper via Elsevier (price not listed on page); abstract free on PsycNet
+Level: Level not stated (academic paper — advanced material)
+Link check (text fetcher): FOUND — PsycNet record fetched 2026-12-03; citation and abstract confirmed.
+Covers these Phase 1 skills: Place attachment, identity and dependence
+What it teaches (5 bullets, from the resource's own page/text only):
+- Place attachment has been researched quite broadly and defined in a variety of ways; the various definitions are reviewed and synthesized into a three-dimensional, person–process–place organizing framework.
+- The person dimension refers to its individually or collectively determined meanings — who is attached, through personal experience or through meanings shared by a group or culture.
+- The psychological (process) dimension includes the affective, cognitive, and behavioral components of attachment — emotion, memories and meanings, and actions such as returning, maintaining and caring for the place.
+- The place dimension emphasizes the place characteristics of attachment, including spatial level, specificity, and the prominence of social or physical elements.
+- The framework organizes related place attachment concepts and thus clarifies the term, and may be used to stimulate new research, create operational definitions, guide semi-structured interviews, and assist in conflict resolution for land-use management.
+What our agent must learn from it: Attachment grows from identity, familiarity and functional fit — person, process and place together — and personal objects strengthen it. The agent must design for the occupant's own identity and history (their objects, memories, routines) and for how well the place actually serves their life, not for a generic "homely" look; identity and dependence are distinct parts of the bond and both must be asked about.
+
+Course / Paper / Book Name: Psychological and neural responses to architectural interiors (Coburn et al., 2020)
+Type: Paper
+Platform / Publisher: Cortex (Elsevier), via PubMed (abstract free; full paper via Elsevier)
+Link: https://pubmed.ncbi.nlm.nih.gov:443/32092492/
+Price: Free abstract on PubMed; full paper via Cortex/Elsevier (paid — price not listed on page)
+Level: Level not stated (academic paper — advanced material)
+Link check (text fetcher): FOUND — PubMed page fetched 2026-12-03; abstract confirmed.
+Covers these Phase 1 skills: Personalisation and hominess
+What it teaches (5 bullets, from the resource's own page/text only):
+- In Experiment 1, participants (n = 798) rated 200 images of architectural interiors on 16 aesthetic response measures; using Psychometric Network Analysis and Principal Components Analysis, three components explained 90% of the variance in ratings: coherence (ease with which one organizes and comprehends a scene), fascination (a scene's informational richness and generated interest), and hominess (extent to which a scene reflects a personal space).
+- Whereas coherence and fascination are well-established dimensions in response to natural scenes and visual art, hominess emerged as a new dimension related to architectural interiors.
+- In Experiment 2 (n = 614), the PCA results were replicated in an independent sample, indicating the robustness of these three dimensions.
+- In Experiment 3 (n = 18, fMRI), fascination covaried with neural activity in the right lingual gyrus regardless of task; coherence covaried with activity in the left inferior occipital gyrus only when participants judged beauty; hominess covaried with activity in the left cuneus only when they made approach-avoidance decisions.
+- These results suggest the visual brain harbors sensitivities to psychological dimensions of coherence, fascination, and hominess in the context of architectural interiors, and valuation of architectural processing in visual cortices varies by dimension and task.
+What our agent must learn from it: A room feels like home when it shows the owner's identity and history, not when it looks like a showroom — hominess is a real, measurable dimension of interior response, distinct from coherence and fascination, and it specifically drives whether people want to enter and stay. The agent must test every room against all three dimensions (is it coherent, is it fascinating, does it feel personal) and know hominess is the one that makes a space feel lived-in rather than staged.
+
+Course / Paper / Book Name: Light Exposure as a Modifiable Determinant of Mental Health (Spitschan, 2026)
+Type: Paper
+Platform / Publisher: Current Psychiatry Reports (Springer), via PubMed Central (open access)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC13124800/
+Price: Free (open access via PMC)
+Level: Level not stated (academic review — advanced material)
+Link check (text fetcher): UNCONFIRMED — direct fetch failed, browser service rate-limited (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: Sleep, circadian rhythm and mood
+What it teaches (5 bullets, from the resource's own page/text only):
+- Light is a fundamental environmental signal that shapes human physiology, behaviour, and mental health; beyond vision, light exposure regulates circadian rhythms, sleep, neuroendocrine function, arousal, and brain circuits implicated in emotional regulation.
+- Exposure to light in the evening and at night can reduce or fully suppress production of the endogenous hormone melatonin and delay the circadian clock, while light exposure during the day can boost alertness and offset the negative effects of light on melatonin production.
+- Higher daytime light exposure is generally associated with better mood and lower depressive symptomatology, whereas greater exposure to light at night is linked to increased risk of depression, anxiety, and sleep disturbance.
+- Recent randomized controlled trials using light therapy, large-scale epidemiological studies, and neurophysiological investigations demonstrate that habitual patterns of daytime and nighttime light exposure are associated with a broad range of mental health outcomes.
+- Converging evidence positions light exposure as a biologically potent and highly modifiable determinant of mental health operating across multiple temporal scales, from acute alerting effects to longer-term circadian and behavioural adaptation.
+What our agent must learn from it: Daylight and evening light timing affect circadian alignment, sleep and mood — bright, blue-enriched light in the day and dim, warm light in the evening is the pattern that protects sleep and mood, while bright light at night suppresses melatonin and delays the clock. The agent must design lighting by time of day (daylight-first living spaces, warm dim evening lighting, dark bedrooms), not just by brightness, and treat light as a health intervention with real mental-health consequences.
+
+Course / Paper / Book Name: The Environment and Social Behavior: Privacy, Personal Space, Territory, Crowding (Altman, 1975)
+Type: Book
+Platform / Publisher: Brooks/Cole Publishing Co. (record via Open Library — legal borrow)
+Link: https://openlibrary.org/books/OL17758712M/The_environment_and_social_behavior
+Price: Free to borrow on Open Library (physical book also sold second-hand; no price listed on the Open Library page)
+Level: Level not stated (academic book — advanced material)
+Link check (text fetcher): UNCONFIRMED — direct fetch failed, browser service rate-limited (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: Privacy regulation — Altman; Territoriality and personal space; Crowding, density and overstimulation
+What it teaches (5 bullets, from the resource's own page/text only):
+- The book presents an analysis of the concepts of privacy, crowding, territory, and personal space, with regard to human behavior; its subtitle names its four topics: privacy, personal space, territory and crowding.
+- Altman defined privacy as the "selective control of access to the self or one's group" — privacy is a boundary regulation process in which people try to achieve their ideal privacy state using mechanisms to regulate interaction with others.
+- Personal-space regulation is a "too-much" or "too-little" problem where optimal distance varies by situation and relationship; people are sensitive to others' personal-space zones, avoid penetrating those boundaries, and respond apologetically or deferentially when intrusion occurs inadvertently.
+- Both groups and individuals preserve boundaries, and mechanisms like flight and nonverbal behaviors are used to restore desired privacy levels when boundaries are violated.
+- The book covers crowding as one of its four core topics alongside privacy, personal space and territory, treating crowding as a psychological experience of too much unwanted interaction and lost control, not merely a headcount.
+What our agent must learn from it: Privacy is regulated by boundaries, doors, glazing and layout, and needs vary by room, activity and household — the agent must give occupants control over access to themselves, not just visual screening. Territory and personal space must be respected in seating, storage and thresholds, with clear ownership and control. And perceived crowding depends on density, control and stimulation, not headcount alone — refuge spaces and control reduce it even when the number of people does not change.
+
+Course / Paper / Book Name: The Image of the City (Lynch, 1960)
+Type: Book
+Platform / Publisher: MIT Press (described via Urban Design Group library page)
+Link: https://www.udg.org.uk/publications/udlibrary/image-city
+Price: Price not listed on page (book; no price shown in retrieved text)
+Level: Level not stated (academic book — advanced material)
+Link check (text fetcher): UNCONFIRMED — direct fetch not attempted; browser service rate-limited (HTTP 429) at check time. Link NOT dead. Teaching points below are from the provider page text returned in search results only.
+Covers these Phase 1 skills: Wayfinding, legibility and orientation
+What it teaches (5 bullets, from the resource's own page/text only):
+- The book is the result of a five-year study of Boston, Jersey City and Los Angeles on how observers take in information about the city and use it to make mental maps; people form mental maps of their surroundings consisting of five basic elements.
+- Lynch's conclusion was that people form mental maps from five elements: Paths (the streets, sidewalks, trails and other channels in which people travel, which arrange space and movement); Edges (boundaries, real or perceived, such as walls, buildings and shorelines); Districts (medium-to-large areas with common identifying characteristics, which a person enters into and out of); Nodes (large areas you can enter, the foci of the city, neighborhood or district); and Landmarks (points of reference a person cannot enter into, such as buildings, signs, stores, mountains and public art).
+- Lynch's theory is imageability — the capacity of a physical environment to evoke a strong, structured mental picture — formulated as a criterion for design, with legibility (or visibility) as the ease with which a place can be read.
+- The legibility of place was explored through questionnaire surveys and interviews with inhabitants, and the five components are mixed and connected with one another; the same feature can reappear with different meanings (for example, a motorway is a path to a driver but an edge to a pedestrian).
+- The book has influenced the fields of environmental psychology and environmental behavior as well as a generation of researchers working within them.
+What our agent must learn from it: Clear sightlines, landmarks and layout logic help people navigate and feel in control, especially in larger homes — the agent should design every home as a legible mental map with clear paths, distinct districts (rooms/zones with their own character), memorable nodes (entries, junctions) and landmarks (a distinctive stair, fireplace, artwork or view) to orient by. Legibility is not just convenience; it is a precondition for feeling secure and free in a space.
+
+Course / Paper / Book Name: PAS 6463:2022 Design for the mind — Neurodiversity and the built environment — Guide (BSI, 2022)
+Type: Book (standard / guide)
+Platform / Publisher: BSI (British Standards Institution) — official press release page announcing the standard
+Link: https://v1.bsigroup.com/en-GB/insights-and-media/media-centre/press-releases/2022/october/building-for-neurodiversity-guidelines-for-inclusive-design/
+Price: Free — BSI states the PAS is "open-access", freely available to everyone involved in the design and management of buildings and public spaces (full PAS downloadable from the BSI website; this press-release page itself carries no price)
+Level: Level not stated (professional guidance — advanced material)
+Link check (text fetcher): UNCONFIRMED — direct fetch failed, browser service rate-limited (HTTP 429); link NOT dead, not re-tried. Teaching points below are from the provider page text returned in search results only. NOTE: this link is the official BSI announcement page, not the PAS download page itself; the agent should follow it to the BSI download.
+Covers these Phase 1 skills: Sensory sensitivity and neurodiversity — PAS 6463 clarity, control, calm
+What it teaches (5 bullets, from the resource's own page/text only):
+- PAS 6463 is the first building design standard produced by a national standards body to specifically address the needs of people who are neurodivergent and have sensory processing differences; neurodivergence includes autism, ADHD, dyslexia and dyspraxia, and neurodegenerative conditions such as dementia and Parkinson's are also covered.
+- Around 1 in 7 people in the UK are neurodivergent in some form, and the guidance applies to buildings and external spaces for public and commercial use as well as residential accommodation for independent or supported living.
+- Neurodivergent and neurodegenerative people can frequently experience "sensory overload" — overstimulation of the body's senses leading to a feeling of being overwhelmed — and the increased cognitive load can lead to increased anxiety, fatigue and, in some cases, poor mental health.
+- PAS 6463 aims to assist building designers in mitigating and eliminating these negative impacts, with guidance on lighting, décor, acoustics, and layout to support neurodiverse users of buildings and infrastructure.
+- Its content includes information on lighting, acoustics, decor, flooring, layout, wayfinding, familiarity, clarity and other sensory considerations, and it defines personal, social and public space values per person to help developers understand appropriate interpersonal distances in their buildings.
+What our agent must learn from it: Neurodivergent occupants need clarity, control and calm — the PAS 6463 principles — with reduced overload from light, sound and clutter. The agent must design for sensory load as a core requirement (clear wayfinding, familiar layouts, controllable light and sound, quiet refuge spaces, choice and flexibility), not as an add-on, and must ask about sensory needs rather than assume them.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================================
+None. All 21 skills have at least one resource above.
+
+================================================================================
+COVERAGE — ALL 21 PHASE 1 SKILLS (from "## 13. Psychology" in PHASE-1-FULL-MAP.txt)
+================================================================================
+1. PAD — Pleasure, Arousal, Dominance — COVERED (Mehrabian & Russell 1974)
+2. Kaplan preference — coherence, complexity, legibility, mystery — COVERED (Franěk & Petružálek 2025)
+3. Ulrich stress reduction and Kaplan attention restoration — COVERED (Ulrich 1984)
+4. Colour–emotion associations — COVERED (Elliot & Maier 2014)
+5. Colour, light and perceived spaciousness — COVERED (Oberfeld, Hecht & Gamer 2010; Frontiers in Psychology 2024)
+6. Perception of spaciousness — COVERED (Frontiers in Psychology 2024)
+7. Ceiling height and emotion — COVERED (Meyers-Levy & Zhu 2007)
+8. Contour, curvature and approach behaviour — COVERED (Vartanian et al. 2013)
+9. Prospect–refuge theory (Appleton) — COVERED (Appleton 1975; Terrapin 14 Patterns 2014)
+10. Biophilia — Kellert's three domains and Terrapin's 14 patterns — COVERED (Terrapin 14 Patterns 2014)
+11. Savanna and nature preference — COVERED (Chamberlain, On The Evolution of Human Aesthetic Preferences)
+12. Place attachment, identity and dependence — COVERED (Scannell & Gifford 2010)
+13. Personalisation and hominess — COVERED (Coburn et al. 2020)
+14. Stress, restoration and recovery in interiors — COVERED (Ulrich 1984; Terrapin 14 Patterns 2014)
+15. Attention restoration and cognitive performance — COVERED (Franěk & Petružálek 2025)
+16. Sleep, circadian rhythm and mood — COVERED (Spitschan 2026)
+17. Privacy regulation — Altman — COVERED (Altman 1975)
+18. Territoriality and personal space — COVERED (Altman 1975)
+19. Wayfinding, legibility and orientation — COVERED (Lynch 1960)
+20. Sensory sensitivity and neurodiversity — PAS 6463 clarity, control, calm — COVERED (BSI PAS 6463:2022)
+21. Crowding, density and overstimulation — COVERED (Altman 1975)
+
+================================================================================
+ALL LINKS (one per line)
+================================================================================
+https://psycnet.apa.org/record/1974-22049-000
+https://www.nature.com/articles/s41598-025-07850-5?error=cookies_not_supported&code=15b87d82-2457-46d7-8c8f-b90471598c0c
+https://pubmed.ncbi.nlm.nih.gov/6143402/
+https://www.annualreviews.org/content/journals/10.1146/annurev-psych-010213-115035
+https://www.staff.uni-mainz.de/oberfeld/downloads/oberfeld_hecht_gamer_2010.pdf
+https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1473520/full
+http://assets.csom.umn.edu/assets/71190.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3690611/?term=%22Proc%20Natl%20Acad%20Sci%20U%20S%20A%22%5Bjour%5D
+https://www.udg.org.uk/publications/udlibrary/experience-landscape
+https://biophilicdesign.umn.edu/sites/biophilic-net-positive.umn.edu/files/2022-05/Terrapin%20_%2014-Patterns-of-Biophilic-Design-Terrapin-2014p.pdf
+https://archaeologydataservice.ac.uk/archives/view/assemblage/html/5/chamberl.html
+https://psycnet.apa.org/record/2009-18980-001
+https://pubmed.ncbi.nlm.nih.gov:443/32092492/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13124800/
+https://openlibrary.org/books/OL17758712M/The_environment_and_social_behavior
+https://www.udg.org.uk/publications/udlibrary/image-city
+https://v1.bsigroup.com/en-GB/insights-and-media/media-centre/press-releases/2022/october/building-for-neurodiversity-guidelines-for-inclusive-design/
+
+================================================================================
+TALLY
+================================================================================
+Skills covered: 21 / 21
+Resources found: 17
+Unique links: 17
+Link check (text fetcher): FOUND 7 / NOT FOUND 0 / UNCONFIRMED 10
+Skills with no resource: none (0)

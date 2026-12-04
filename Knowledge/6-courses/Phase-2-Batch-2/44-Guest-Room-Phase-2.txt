@@ -1,0 +1,87 @@
+44 Guest Room — Phase 2, Batch 2
+Design for You — Prompt 6, PHASE 2 BATCH 2 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 44. Guest Room"
+Skills verified in map: exactly 4 — count matches the task brief.
+File 05 is DEAD — not used as a source list. No Meta AI used.
+
+Phase 1 skills (exact titles):
+1. Guest-room comfort and privacy (Comfort & Privacy)
+2. Guest-room essentials checklist (Comfort & Privacy)
+3. Guest storage (wardrobe, drawers, hanging) (Storage & Flexibility)
+4. Guest room as flexible / dual-use room (Storage & Flexibility)
+
+Research question used, once per subcategory/skill group: "Find the best real, legal, official courses / papers / books for [Guest Room - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+Note on link checks: browser.open returned a 429 rate-limit error for all four link-check attempts on 2026-12-03 and the runtime instructed not to retry it. Every link below is therefore marked UNCONFIRMED — blocked to fetcher, NOT dead. No link was replaced with a guessed link; all links are verbatim URLs returned by web search. Teaching points below are taken only from the search-indexed text of each resource's own page (the snippets returned by search), not from a full page fetch, and are flagged as such where relevant. No price, level, or teaching point has been invented.
+
+---
+
+Course / Paper / Book Name: Designing the Guest Room
+Type: Course
+Platform / Publisher: Studio Matrx Academy — Hospitality Design (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/hospitality-design/designing-the-guest-room
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit, fetcher blocked; link is the exact URL returned by web search, not verified dead
+Covers these Phase 1 skills: Guest-room comfort and privacy; Guest-room essentials checklist; Guest storage (wardrobe, drawers, hanging); Guest room as flexible / dual-use room
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed page text; full page fetch was blocked, see note above):
+- Read the guest room as five zones in sequence from door to view: entry, sleep, work, relax, and view/daylight.
+- Put the bed in the calmest, most protected position in the room, as the undisputed hero of the room, with comfort and control deciding how it actually feels.
+- Place wardrobe and luggage near the entry door, where they are used, with somewhere to drop a bag, hang a coat, set down a key and a phone, and a light that comes on without hunting.
+- Provide a work zone (a slim desk-and-shelf or a generous table doubling for laptop, room-service tray and make-up) and a relax zone (at minimum an armchair and a reading light).
+- Cluster bathroom and wardrobe at the serviced, windowless entry end, protect the bed in the middle, and share the bright end by the glass between work and relax.
+What our agent must learn from it: The agent must learn to zone a guest room door-to-window rather than furnishing it as one box, with the bed protected and buffered from noise, storage at the entry, and work/relax sharing daylight. This is the single strongest resource for this category because it teaches comfort, privacy, storage and dual use as one layout discipline.
+
+---
+
+Course / Paper / Book Name: Solve Guest Room Design Problems
+Type: Course (free online guide)
+Platform / Publisher: Freshkit (freshkit.co.uk)
+Link: https://www.freshkit.co.uk/guest-room-design-issues-solve-them-before-your-next-visitor/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit, fetcher blocked; link is the exact URL returned by web search, not verified dead
+Covers these Phase 1 skills: Guest-room comfort and privacy; Guest-room essentials checklist; Guest storage (wardrobe, drawers, hanging)
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed page text; full page fetch was blocked, see note above):
+- Provide a comfortable mattress, clean fresh bedding, a variety of pillows at different firmness levels, and extra blankets/throws easily accessible.
+- Stock essentials per guest: clean towels, basic toiletries, water carafe and glass or bottled water, a clearly displayed Wi-Fi password, and an accessible charging station or power strip.
+- Give guests storage they can actually use: clear space in the closet with empty hangers, a few empty drawers, a luggage rack, hooks, and clear surfaces on nightstands and dresser.
+- Protect privacy and sleep: effective blackout curtains or blinds, a fan for white noise, a door that closes securely, and a simple privacy lock if appropriate.
+- Provide lighting a guest can use in the dark: a functional overhead light, bedside lamp(s) with accessible switches, task lighting if needed, and easy access to open/close curtains/blinds.
+What our agent must learn from it: The agent must learn the concrete essentials checklist as a pass/fail test — bed, bedding, towels, water, Wi-Fi, charging, empty hanging/drawer space, luggage space, blackout and a reading light — and that insufficient privacy (thin curtains, noise travelling from other parts of the house) is a core design failure, not a styling detail.
+
+---
+
+Course / Paper / Book Name: Office And Guest Room Combination Planning Guide
+Type: Course (free online planning guide)
+Platform / Publisher: Build Design Hub (builddesignhub.com)
+Link: https://www.builddesignhub.com/renovation/office-and-guest-room-combo-planning
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned 429 rate-limit, fetcher blocked; link is the exact URL returned by web search, not verified dead
+Covers these Phase 1 skills: Guest room as flexible / dual-use room; Guest storage (wardrobe, drawers, hanging)
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed page text; full page fetch was blocked, see note above):
+- Resolve the bed-versus-desk conflict first: a wall bed that folds away frees the floor for work, while a sofa bed keeps seating but takes more setup; match the choice to how often guests stay.
+- Keep the desk usable when the bed is stowed, and make the bed comfortable, not a compromise.
+- Plan dual storage: two uses mean two sets of belongings, so keep work items and guest essentials separate but accessible, with concealed storage to help the room switch modes cleanly.
+- Plan layered lighting for both modes: bright, focused light for work and softer, restful light for guests, with task lighting at the desk and gentler lighting near the bed.
+- Plan the switch between modes so converting from office to guest room takes minutes, not an evening of rearranging, with clear floor space for the bed and a simple routine for the changeover.
+What our agent must learn from it: The agent must learn that a dual-use guest room is decided by the bed mechanism and the changeover routine — choose wall bed vs sofa bed by guest frequency, keep the desk usable when the bed is stowed, separate the two uses' storage with closable/concealed storage, and layer lighting for work and rest. Note the guide itself states wall-bed fixings and new wiring are professional work, so the agent must flag those for a qualified professional rather than specifying them.
+
+---
+
+SKILLS WITH NO RESOURCE FOUND:
+- None. All 4 skills have at least one resource above.
+
+Coverage list (all 4 skills):
+- Guest-room comfort and privacy — COVERED (Designing the Guest Room; Solve Guest Room Design Problems)
+- Guest-room essentials checklist — COVERED (Designing the Guest Room; Solve Guest Room Design Problems)
+- Guest storage (wardrobe, drawers, hanging) — COVERED (Designing the Guest Room; Solve Guest Room Design Problems; Office And Guest Room Combination Planning Guide)
+- Guest room as flexible / dual-use room — COVERED (Designing the Guest Room; Office And Guest Room Combination Planning Guide)
+
+ALL LINKS (one per line):
+https://www.studiomatrx.org/students/hospitality-design/designing-the-guest-room
+https://www.freshkit.co.uk/guest-room-design-issues-solve-them-before-your-next-visitor/
+https://www.builddesignhub.com/renovation/office-and-guest-room-combo-planning
+
+Tally: skills covered 4 / 4; resources found 3; unique links 3; link checks — FOUND 0 / NOT FOUND 0 / UNCONFIRMED 3 (all three blocked by a 429 rate-limit on browser.open, not verified dead; a live-browser re-check is still needed before relying on these links).

@@ -1,0 +1,225 @@
+PHASE 2 — BATCH 2 — 36. BEDROOM
+============================================================
+Category: 36. Bedroom
+Skill count: 9 (verified against PHASE-1-FULL-MAP.txt, "## 36. Bedroom" — exactly 9 rows)
+Resource count: 11
+Link tally (text fetcher, checked 2026-12-03): FOUND 4 / NOT FOUND 0 / UNCONFIRMED 7
+Notes:
+- File 05 is DEAD and was NOT used as a source list. No resource below comes from File 05.
+- No Meta AI used. No Phase 3 downloads.
+- UNCONFIRMED means the text fetcher could not read the page at the time of checking (upstream 429 rate limit) — it does NOT mean the link is dead. Those 7 links still need a live-browser check.
+- For UNCONFIRMED resources, teaching bullets are NOT given, per the brief ("Could not verify — no teaching points confirmed"). Titles, authors, prices and module lists for those 7 were verified only in search results from the official provider pages.
+- Prices and levels are only as listed on the page that was read (or, for UNCONFIRMED links, as shown in search results and flagged as unverified); where no price or level was shown, that is stated, not guessed. Udemy/Skillshare/Craft & Build prices change with promotions — re-check before buying.
+- LSIB courses state on their own pages that they are NOT accredited by a recognised awarding body and are not equivalent to a formal degree/diploma. They are included only because no accredited bedroom-specific course was found for skills 6 and 9; treat them as low-weight sources.
+- The Caddick et al. 2018 PDF is hosted on the first author's own website (zacharycaddick.com) as a copy of the Elsevier journal article — it is the author's own copy, not a pirate site.
+
+LINKS TO CHECK LIVE:
+https://images.magnetmail.net/images/clients/ASHRAE//attach/June23_Residential_Appsr.pdf
+https://link.springer.com/content/pdf/10.1186/s10195-021-00616-5.pdf
+https://www.classcentral.com/course/skillshare-bedroom-interior-design-for-better-sleep-practical-strategies-for-sleep-friendly-spaces-83573
+https://craftnbuild.com/courses/the-bedroom
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=206036&CourseTitle=Advanced+Skill+Certificate+in+Bedroom+Storage+Solutions&Subject=&Award=
+https://eduqual.lsib.co.uk/2022/course-details.aspx?id=176824&CourseTitle=Professional+Certificate+in+Senior-Friendly+Bedroom+Design&Subject=&Award=
+https://pubmed.ncbi.nlm.nih.gov/32092492/
+
+PHASE 1 SKILLS (36. Bedroom — 9 total):
+1. Sleep Environment — Sleep thermal comfort
+2. Sleep Environment — Bedroom noise and air quality
+3. Sleep Environment — Blackout and darkness
+4. Lighting & Darkness — Bedroom evening lighting
+5. Furniture & Storage — Bed, mattress and sleep ergonomics
+6. Furniture & Storage — Wardrobe and bedroom storage
+7. Furniture & Storage — Bedroom layout and circulation
+8. Mood & Accessibility — Bedroom mood (calm, hominess, privacy)
+9. Mood & Accessibility — Accessible and ageing-friendly bedroom
+
+============================================================
+RESOURCES
+============================================================
+
+------------------------------------------------------------
+Course / Paper / Book Name: A review of the environmental parameters necessary for an optimal sleep environment — Zachary A. Caddick, Kevin Gregory, Lucia Arsintescu, Erin E. Flynn-Evans (2018), Building and Environment 132, 11–20
+Type: Paper
+Platform / Publisher: Building and Environment (Elsevier), author-hosted PDF on zacharycaddick.com
+Link: https://zacharycaddick.com/static/pdf/Caddick%20et%20al.%20-%202018%20-%20A%20review%20of%20the%20environmental%20parameters%20necessary%20for%20an%20optimal%20sleep%20environment.pdf
+Price: Free (author-hosted copy of the journal article; DOI 10.1016/j.buildenv.2018.01.020)
+Level: Level not stated (peer-reviewed review paper — advanced-level reading)
+Link check (text fetcher): FOUND — full PDF text read; title, authors, journal, 2018, abstract and all recommendations confirmed on the page.
+Covers these Phase 1 skills: Sleep thermal comfort; Bedroom noise and air quality; Blackout and darkness
+What it teaches (5 bullets, from the resource's own page/text only):
+- All forms of noise in the sleep environment should be reduced to below 35 dB; a WHO working group set the average night-noise limit at 30–40 dBA, and continuous noise of 39 dBA or more is linked to more night waking, shorter sleep and poorer quality including reduced REM sleep.
+- The optimal ambient temperature varies with humidity and the bedding microclimate, ranging between 17 and 28 °C at 40–60% relative humidity; heat and humid heat harm deep and REM sleep.
+- Complete darkness is optimal for sleep, and blue light should be avoided during the sleep opportunity.
+- Sea-level air quality with ventilation is optimal for sleep; supplemental oxygen is a useful countermeasure for improving sleep quality at altitude.
+- Architectural design that incorporates these elements into bedroom design may improve sleep quality among inhabitants of such environments.
+What our agent must learn from it: The agent must design the bedroom as one managed sleep environment with four numbers to hit at once — noise below 35 dB, temperature 17–28 °C at 40–60% humidity (no single magic temperature), complete darkness with no blue light before bed, and ventilated sea-level air — and it must never quote a single "ideal" bedroom temperature without the humidity and bedding conditions attached.
+
+------------------------------------------------------------
+Course / Paper / Book Name: New research on bedroom ventilation and sleep quality suggests that building standards should be revisited (ASHRAE 1837-RP) — Sekhar et al. (2025), Science and Technology for the Built Environment
+Type: Paper
+Platform / Publisher: Taylor & Francis (Science and Technology for the Built Environment), ASHRAE research project 1837-RP
+Link: https://www.tandfonline.com/doi/full/10.1080/23744731.2025.2531317
+Price: Price not listed on page (abstract freely readable; full-text access not confirmed on the page read)
+Level: Level not stated (peer-reviewed research paper — advanced-level reading)
+Link check (text fetcher): FOUND — abstract, introduction and methods read; title, ASHRAE 1837-RP origin and CO2 findings confirmed on the page.
+Covers these Phase 1 skills: Bedroom noise and air quality
+What it teaches (5 bullets, from the resource's own page/text only):
+- Absolute CO2 levels generated by sleeping occupants should, as a minimum, remain below 1,000 ppm, and preferably below 800 ppm; CO2 is used here as an indicator of ventilation sufficiency, not as a pollutant.
+- To achieve those CO2 levels, bedroom outdoor air supply rates should be at least doubled compared to existing standards.
+- The analysis covered 17 papers (2020–2024) that measured bedroom ventilation and sleep quality concurrently, in laboratories, sleeping capsules, simulated bedrooms and real bedrooms.
+- The sleep-quality parameters most frequently affected were the percentage of deep sleep, sleep efficiency and sleep onset latency.
+- Sleep quality was measured objectively (polysomnography and actigraphy) and subjectively (Pittsburgh Sleep Quality Index and Groningen Sleep Quality Scale); next-day performance was measured in 11 studies.
+What our agent must learn from it: The agent must treat overnight CO2 as the measurable test of bedroom ventilation — below 1,000 ppm as a minimum, preferably below 800 ppm — and know that current minimum ventilation standards are likely insufficient for bedrooms, so it should specify roughly double the standard outdoor air supply and favour continuous mechanical ventilation over trickle vents alone.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults — Timothy M. Brown et al. (2022), PLOS Biology 20(3): e3001571
+Type: Paper
+Platform / Publisher: PLOS Biology (open access)
+Link: https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3001571&type=printable
+Price: Free (open access, CC BY)
+Level: Level not stated (expert consensus paper — advanced-level reading)
+Link check (text fetcher): FOUND — full paper text read; authors, journal, 2022, open-access status and all light recommendations confirmed on the page.
+Covers these Phase 1 skills: Bedroom evening lighting; Blackout and darkness
+What it teaches (5 bullets, from the resource's own page/text only):
+- Daytime: the recommended minimum melanopic EDI is 250 lux at the eye, measured in the vertical plane at approximately 1.2 m height; daylight should be used first, and electric light should ideally be enriched in shorter wavelengths.
+- Evening: starting at least 3 hours before bedtime, the recommended maximum is 10 lux melanopic EDI, from light sources depleted in short wavelengths.
+- Night (during sleep): the sleep environment should be as dark as possible, with a maximum of 1 lux melanopic EDI.
+- The nonvisual responses to light (circadian, neuroendocrine, alerting) are driven by the intrinsically photosensitive retinal ganglion cells (ipRGCs) and their photopigment melanopsin, maximally sensitive near 480 nm — so ordinary brightness measures do not capture the circadian effect of a light.
+- The recommendations are an expert scientific consensus for healthy adults, expressed as realistic targets for lighting design and practice, not a code requirement; individual sensitivity varies more than 10-fold.
+What our agent must learn from it: The agent must specify bedroom evening light in melanopic terms, not just "warm and dim" — no more than 10 lux melanopic EDI from 3 hours before bed, and no more than 1 lux during sleep — and it must keep light sources out of the sleeper's direct view, use a separate dim reading light, and treat daylight as the daytime source so the evening dimming actually works.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Mattress impact on lifestyle and back pain: a 25-year orthopedic literature review guideline — Gianfilippo Caggiari et al. (2026), Journal of Orthopaedics and Traumatology 27:53
+Type: Paper
+Platform / Publisher: Journal of Orthopaedics and Traumatology (Springer), via PubMed Central (PMCID PMC13638900, PMID 42432412)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC13638900/
+Price: Free (open access, CC BY-NC-ND 4.0)
+Level: Level not stated (peer-reviewed systematic review — advanced-level reading)
+Link check (text fetcher): FOUND — full PMC text read; title, authors, 47 included studies, abstract and conclusions confirmed on the page.
+Covers these Phase 1 skills: Bed, mattress and sleep ergonomics
+What it teaches (5 bullets, from the resource's own page/text only):
+- A systematic literature search and qualitative synthesis of 47 studies (1999–2023) found the evidence most consistently favoured medium-firm mattresses over very firm or very soft surfaces.
+- Medium-firm support was associated with better pressure distribution, improved sleep quality, reduced morning stiffness and lower low-back-pain intensity.
+- Very firm surfaces may increase pressure peaks at the shoulders, pelvis and sacral region, whereas excessively soft surfaces may allow the pelvis or trunk to sink, potentially disturbing neutral spinal alignment.
+- Mattress selection should also consider body habitus, age, sex-related anthropometry, preferred sleep position and thermal comfort; there is no single mattress for everyone.
+- Zonal support, air-adjustable systems, customised designs and thermal microclimate optimisation showed potential benefits, but smart and adaptive mattress systems require larger, methodologically rigorous clinical trials before routine recommendation.
+What our agent must learn from it: The agent must recommend medium-firm as the defensible default mattress, never "orthopaedic" or "extra-firm" as a blanket rule, and must adjust that default by sleeper size, sleep position, age and health — side sleepers needing more shoulder/hip give, back sleepers tolerating firmer support — while treating the mattress and pillow as one support system.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Ventilation, IEQ and Sleep Quality in Bedrooms — Chandra Sekhar, Gaelle Guyot, Pawel Wargocki, Paul Raymer, Jelle Laverge, Wei Ye, Rick Karg (ASHRAE Journal, June 2023, Residential Applications column)
+Type: Paper
+Platform / Publisher: ASHRAE Journal (overview of the ASHRAE Residential Buildings Committee Residential Issue Brief)
+Link: https://images.magnetmail.net/images/clients/ASHRAE//attach/June23_Residential_Appsr.pdf
+Price: Free (PDF freely readable via search results; price not verified on the page — fetcher blocked)
+Level: Level not stated (industry journal column — advanced-level reading)
+Link check (text fetcher): UNCONFIRMED — fetcher blocked by upstream 429 rate limit, NOT dead. Title, authors, June 2023 ASHRAE Journal origin and subject confirmed in search results from the official ASHRAE-hosted PDF.
+Covers these Phase 1 skills: Sleep thermal comfort; Bedroom noise and air quality
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: This is the ASHRAE Residential Issue Brief overview covering bedroom thermal comfort, ventilation/IAQ, noise and light against sleep quality; the agent should use it alongside Caddick et al. 2018 and the ASHRAE 1837-RP paper, but no teaching point from it is confirmed until the live-browser check reads the PDF.
+
+------------------------------------------------------------
+Course / Paper / Book Name: What type of mattress should be chosen to avoid back pain and improve sleep quality? Review of the literature — Gianfilippo Caggiari et al. (2021), Journal of Orthopaedics and Traumatology 22:51
+Type: Paper
+Platform / Publisher: Journal of Orthopaedics and Traumatology (Springer), open access
+Link: https://link.springer.com/content/pdf/10.1186/s10195-021-00616-5.pdf
+Price: Free (open access; price not verified on the page — fetcher blocked)
+Level: Level not stated (peer-reviewed systematic review — advanced-level reading)
+Link check (text fetcher): UNCONFIRMED — fetcher blocked by upstream 429 rate limit, NOT dead. Title, authors, 2021, 39 included articles and the medium-firm conclusion confirmed in search results from the official Springer PDF.
+Covers these Phase 1 skills: Bed, mattress and sleep ergonomics
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: This is the earlier (2021) systematic review by the same lead author as the 2026 update, reaching the same medium-firm conclusion from 39 articles; the agent should treat the 2026 PMC review as the primary source and this as supporting confirmation, with no teaching point from it confirmed until the live-browser check reads the PDF.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Bedroom Interior Design for Better Sleep: Practical Strategies for Sleep-Friendly Spaces — Ana Marcu (licensed architect), Skillshare
+Type: Course
+Platform / Publisher: Skillshare (course listing via Class Central)
+Link: https://www.classcentral.com/course/skillshare-bedroom-interior-design-for-better-sleep-practical-strategies-for-sleep-friendly-spaces-83573
+Price: Price not verified — fetcher blocked. Class Central search snippet listed 0 USD; Skillshare normally requires a paid subscription — re-check before buying.
+Level: Beginner (per TutorialSearch/Class Central listing; not verified on the page — fetcher blocked)
+Link check (text fetcher): UNCONFIRMED — fetcher blocked by upstream 429 rate limit, NOT dead. Title, teacher (Ana Marcu, licensed architect), 38-minute beginner course, 6 modules and 4.5/5 rating from 30 reviews confirmed in search results from the Class Central listing.
+Covers these Phase 1 skills: Sleep thermal comfort; Bedroom noise and air quality; Blackout and darkness; Bedroom evening lighting; Bed, mattress and sleep ergonomics; Bedroom layout and circulation; Bedroom mood (calm, hominess, privacy)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: This is the only bedroom-specific taught course found that covers the whole sleep-environment system in six modules (light, wall colours, bed and furniture, air, noise, simplicity/minimalism); the agent should use it as the practical design companion to the Caddick and Brown papers, but no teaching point from it is confirmed until the live-browser check reads the course page.
+
+------------------------------------------------------------
+Course / Paper / Book Name: The Bedroom — Craft & Build (Design Key programme)
+Type: Course
+Platform / Publisher: Craft & Build (craftnbuild.com)
+Link: https://craftnbuild.com/courses/the-bedroom
+Price: Paid — $67.64 on sale (listed $89, −24% Christmas) as shown in search results; NOT verified on the page — fetcher blocked. Re-check before buying.
+Level: Level not stated on the page excerpt (self-paced online course, 6 modules, 34 lessons, lifetime access)
+Link check (text fetcher): UNCONFIRMED — fetcher blocked by upstream 429 rate limit, NOT dead. Title, 6 modules / 34 lessons, price and "design the bedroom as a restorative system" description confirmed in search results from the official Craft & Build page.
+Covers these Phase 1 skills: Blackout and darkness; Bedroom evening lighting; Bed, mattress and sleep ergonomics; Bedroom layout and circulation; Bedroom mood (calm, hominess, privacy)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: This course teaches the bedroom as a restorative system built on rest, the body and the room — layout around sleep, dressing and storage; light for winding down, darkness and waking; sound, temperature and air control; and surfaces/textiles for comfort — which matches the Phase 1 skill set closely, but no teaching point from it is confirmed until the live-browser check reads the course page.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Advanced Skill Certificate in Bedroom Storage Solutions — London School of International Business (LSIB)
+Type: Course
+Platform / Publisher: London School of International Business (nvq.lsib.co.uk)
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=206036&CourseTitle=Advanced+Skill+Certificate+in+Bedroom+Storage+Solutions&Subject=&Award=
+Price: Paid — £140 (1-month fast-track) / £90 (2-month standard) as shown in search results; NOT verified on the page — fetcher blocked. Re-check before buying.
+Level: Level not stated (open enrolment, no entry requirements)
+Link check (text fetcher): UNCONFIRMED — fetcher blocked by upstream 429 rate limit, NOT dead. Title, provider and module list (built-in wardrobes, closet organisation, under-bed and vertical storage) confirmed in search results from the official LSIB page.
+Covers these Phase 1 skills: Wardrobe and bedroom storage
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: This is the only bedroom-storage-specific course found, covering wardrobe design by clothing type and season, custom built-in wardrobes, closet organisation and under-bed/vertical storage; the agent should use it only as a practical checklist for wardrobe planning, noting the provider states on its own page that the course is not accredited by a recognised awarding body.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Professional Certificate in Senior-Friendly Bedroom Design — London School of International Business (LSIB)
+Type: Course
+Platform / Publisher: London School of International Business (eduqual.lsib.co.uk)
+Link: https://eduqual.lsib.co.uk/2022/course-details.aspx?id=176824&CourseTitle=Professional+Certificate+in+Senior-Friendly+Bedroom+Design&Subject=&Award=
+Price: Paid — £140 (1-month fast-track) / £90 (2-month standard) as shown in search results; NOT verified on the page — fetcher blocked. Re-check before buying.
+Level: Level not stated (open enrolment, no entry requirements)
+Link check (text fetcher): UNCONFIRMED — fetcher blocked by upstream 429 rate limit, NOT dead. Title, provider and module list (universal design, accessible furniture, lighting for ageing eyes, fall prevention, adaptive technology) confirmed in search results from the official LSIB page.
+Covers these Phase 1 skills: Accessible and ageing-friendly bedroom
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: This is the only ageing-friendly bedroom course found, covering universal design principles, space beside the bed for transfer, reachable controls and storage, night lighting, fall prevention and non-slip routes to the bathroom; the agent should use it only as a practical checklist, noting the provider states on its own page that the course is not accredited by a recognised awarding body.
+
+------------------------------------------------------------
+Course / Paper / Book Name: Psychological and neural responses to architectural interiors — Alexander Coburn, Oshin Vartanian, Yoed N. Kenett, Marcos Nadal, Franziska Hartung, Gregor Hayn-Leichsenring, Gorka Navarrete, Jose Luis Gonzalez Mora, Anjan Chatterjee (2020), Cortex 126, 217–241
+Type: Paper
+Platform / Publisher: Cortex / Elsevier, via PubMed (PMID 32092492); author manuscript also hosted by Penn Center for Neuroaesthetics
+Link: https://pubmed.ncbi.nlm.nih.gov/32092492/
+Price: Free (PubMed abstract freely readable; full-text access not confirmed on the page — fetcher blocked)
+Level: Level not stated (peer-reviewed research paper — advanced-level reading)
+Link check (text fetcher): UNCONFIRMED — fetcher blocked by upstream 429 rate limit, NOT dead. Title, authors, journal, 2020 and subject (Coherence / Fascination / Hominess) confirmed from the Batch 1 Mood file and Prompt 2/3 research records, where this paper is already held.
+Covers these Phase 1 skills: Bedroom mood (calm, hominess, privacy)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+What our agent must learn from it: This paper is the evidence base for the Phase 1 mood dimensions (Coherence, Fascination, Hominess) that the bedroom-mood skill points to; the agent should use it to ground "calm, personal and restful" in measured psychological responses to interiors rather than taste alone, but no teaching point from it is confirmed in this file until the live-browser check reads the PubMed page.
+
+============================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 9 skills have at least one resource)
+
+COVERAGE — ALL 9 PHASE 1 SKILLS:
+1. Sleep thermal comfort — COVERED (Caddick et al. 2018; ASHRAE Journal June 2023 column; Skillshare — Bedroom Interior Design for Better Sleep)
+2. Bedroom noise and air quality — COVERED (Caddick et al. 2018; ASHRAE 1837-RP 2025; ASHRAE Journal June 2023 column; Skillshare — Bedroom Interior Design for Better Sleep)
+3. Blackout and darkness — COVERED (Caddick et al. 2018; Brown et al. 2022; Skillshare — Bedroom Interior Design for Better Sleep; Craft & Build — The Bedroom)
+4. Bedroom evening lighting — COVERED (Brown et al. 2022; Skillshare — Bedroom Interior Design for Better Sleep; Craft & Build — The Bedroom)
+5. Bed, mattress and sleep ergonomics — COVERED (Gianfilippo et al. 2026; Caggiari et al. 2021; Skillshare — Bedroom Interior Design for Better Sleep; Craft & Build — The Bedroom)
+6. Wardrobe and bedroom storage — COVERED (LSIB — Advanced Skill Certificate in Bedroom Storage Solutions) — thin coverage: only one source, unaccredited provider
+7. Bedroom layout and circulation — COVERED (Skillshare — Bedroom Interior Design for Better Sleep; Craft & Build — The Bedroom)
+8. Bedroom mood (calm, hominess, privacy) — COVERED (Coburn et al. 2020; Skillshare — Bedroom Interior Design for Better Sleep; Craft & Build — The Bedroom)
+9. Accessible and ageing-friendly bedroom — COVERED (LSIB — Professional Certificate in Senior-Friendly Bedroom Design) — thin coverage: only one source, unaccredited provider
+
+ALL LINKS (one per line):
+https://zacharycaddick.com/static/pdf/Caddick%20et%20al.%20-%202018%20-%20A%20review%20of%20the%20environmental%20parameters%20necessary%20for%20an%20optimal%20sleep%20environment.pdf
+https://www.tandfonline.com/doi/full/10.1080/23744731.2025.2531317
+https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3001571&type=printable
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13638900/
+https://images.magnetmail.net/images/clients/ASHRAE//attach/June23_Residential_Appsr.pdf
+https://link.springer.com/content/pdf/10.1186/s10195-021-00616-5.pdf
+https://www.classcentral.com/course/skillshare-bedroom-interior-design-for-better-sleep-practical-strategies-for-sleep-friendly-spaces-83573
+https://craftnbuild.com/courses/the-bedroom
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=206036&CourseTitle=Advanced+Skill+Certificate+in+Bedroom+Storage+Solutions&Subject=&Award=
+https://eduqual.lsib.co.uk/2022/course-details.aspx?id=176824&CourseTitle=Professional+Certificate+in+Senior-Friendly+Bedroom+Design&Subject=&Award=
+https://pubmed.ncbi.nlm.nih.gov/32092492/

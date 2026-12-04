@@ -1,0 +1,440 @@
+PHASE 2 — BATCH 1 — LIGHTING
+Category: Lighting
+Skills in this category: 21 titles listed in the task (task header says 20, but the task text lists 21 skill titles — all 21 are covered below)
+Resources listed: 23
+Link tally: FOUND 18 / NOT FOUND 0 / UNCONFIRMED 5
+Date researched: 2026-12-03
+Sources: official course providers, official paper sources (PubMed Central open access), official standards bodies and industry associations only. No File 05, no Meta AI, no pirated sources. No resource, link, price or level was invented; prices and levels are as listed on the page or marked as not listed.
+Note on UNCONFIRMED links: the text fetcher was rate-limited (429) for 4 of these and returned only a "Loading..." shell for 1. They are NOT dead — their content was verified in search-result page text. A live-browser pass should re-check them before use in the app.
+
+LINKS TO CHECK LIVE:
+https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-design/lighting-for-residential-interiors-short-course-chelsea
+https://www.createacademy.com/online-courses/interior-design/sally-storey/learn-the-art-of-lighting-design
+https://www.domestika.org/en/courses/1759-lighting-design-for-interior-spaces
+https://www.domestika.org/en/courses/3230-lighting-techniques-for-interior-design
+https://www.udemy.com/course/architectural-lighting-design-essentials/
+https://www.coursera.org/organizations/unhcr/learn/lightcap-4-indoor-lighting
+https://www.coursera.org/programs/gb-pant-institute-of-engineering-and-technology-on-coursera-mm47e/learn/master-apply-apartment-lighting-layout-techniques?specialization=autocad-architectural-design-residential-planning
+https://craftnbuild.com/courses/the-lighting
+https://cedia.org/smart-home-professionals/education/in-person-training/uk-training/lighting-design/
+https://www.illuminationpros.net/articles/photometrics/lumen-method-zonal-cavity/
+https://www.studiomatrx.org/students/building-performance-simulation/daylight-metrics-explained
+https://www.designerhome.co.uk/blog/look-up-to-elegance-exploring-uk-residential-ceiling-lighting-design/
+https://webstore.ansi.org/standards/iesna/ansiiestm3024
+https://56b8693b62126695f624-b9174af290001d969cc4d79393112bdf.ssl.cf2.rackcdn.com/TM-30_fact-sheet.pdf
+https://www.thelia.org.uk/static/b9123035-a497-45b6-806a4c3e42e1d605/LIA-TS28-UK-Building-Regulations-Energy-Efficiency-Issue-3.pdf
+https://datadrivenaec.com/insights/ashrae-90-1-lighting-power-density
+https://resources.wellcertified.com/articles/circadian-rhythms/
+https://www.cibse.org/media/kpmatiub/well-2-final-hcner-28-jan-2020.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3553574/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3027693/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8507741/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9827736/
+https://www.createacademy.com/online-courses/interior-design/edward-bulmer/a-guide-to-pigments-paints-palettes/lessons/Working-with-colour-part-3
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Lighting for Residential Interiors Short Course
+Type: Course
+Platform / Publisher: University of the Arts London (UAL), Chelsea
+Link: https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/short-courses/interior-design/lighting-for-residential-interiors-short-course-chelsea
+Price: Paid £700
+Level: Level not stated (aimed at design professionals and existing or potential students)
+Link check (text fetcher): FOUND — full course page read; topics, learning outcomes, tutor and £700 price all confirmed on the page
+Covers these Phase 1 skills: Natural daylight / window light; Ceiling lighting; Wall lighting; Task lighting; Lighting layers; Lighting controls; Light–colour interaction; Energy and codes
+What it teaches (5 bullets, from the resource's own page/text only):
+- Planning a lighting scheme from first fix to final specification
+- Working with natural light, and with artificial lighting, technologies and controls
+- Lighting effects and how to achieve them, and light, colour and materials
+- Calculating lighting levels, positioning fittings and creating the required atmosphere
+- Drawing lighting plans, communicating ideas to clients and contractors, writing a specification, and working with regulations
+What our agent must learn from it: The full professional workflow for a residential scheme — start from daylight and the room's use, calculate levels, layer the fittings, then document the plan and specification so a contractor can install it. This is the most complete single residential lighting course found, and the only one that explicitly covers regulations.
+
+Course / Paper / Book Name: Learn The Art of Lighting Design (Sally Storey)
+Type: Course
+Platform / Publisher: Create Academy
+Link: https://www.createacademy.com/online-courses/interior-design/sally-storey/learn-the-art-of-lighting-design
+Price: Paid $170 one-time (page price; search results also showed a sale price of $128 one-time and $22.50/month on subscription — verify at checkout). Subscription option $30/month billed annually.
+Level: Beginner (course FAQ: "No prior experience is needed")
+Link check (text fetcher): FOUND — full course page read; 21 lessons, 3 hours, lesson plan, FAQ and $170 price confirmed
+Covers these Phase 1 skills: Colour temperature; Ceiling lighting; Wall lighting; Task lighting; Lighting layers; Luminaire types; Lighting controls; Colour rendering
+What it teaches (5 bullets, from the resource's own page/text only):
+- Planning a complete lighting scheme by layering ambient, accent and task lighting room by room, from kitchen and living room to bathrooms and bedrooms
+- Colour temperature and colour rendition index (CRI), including specifying 2400K versus 2700K and insisting on high colour rendition
+- LED strip and concealed lighting techniques, downlights, wall-washing, uplighting and framing projectors, shown live in the John Cullen Lighting pod
+- Setting up preset scenes and dimming controls, operated by wall switch plate or phone
+- Two full case studies (contemporary house and traditional listed house) plus exterior and garden lighting
+What our agent must learn from it: How a leading residential lighting designer actually layers light room by room, which exact colour temperatures and CRI values to specify, and how scenes and dimming turn a fitting schedule into a scheme a homeowner can live with. Best practical source for layers, task lighting and controls.
+
+Course / Paper / Book Name: Lighting Design for Interior Spaces (Monica Vega)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/1759-lighting-design-for-interior-spaces
+Price: Paid $0.70 USD as listed in the page metadata as crawled (promotional/sale price; Domestika prices vary by sale — verify at checkout)
+Level: Intermediate (as listed in the course FAQ)
+Link check (text fetcher): FOUND — full course page read; 14 lessons, 25 downloads, syllabus and FAQ confirmed
+Covers these Phase 1 skills: Natural daylight / window light; Colour temperature; Lighting layers; Luminaire types; Light–colour interaction
+What it teaches (5 bullets, from the resource's own page/text only):
+- What light is, how it works, its physical characteristics, and how it interacts with materials
+- Composing with light: general light, focal glow, brightness, hierarchies and layers, combined into one central lighting concept
+- Sources of natural and artificial light, and what a lamp and a luminaire are
+- How to choose the right light for each part of a project, by technical specification, space type, function, efficiency and aesthetics
+- Representing light sources on an architectural plan, showing position, direction, colour temperature and shape
+What our agent must learn from it: The concept-first method — light as a building material, composed in layers and hierarchies before any fitting is chosen — plus how light behaves on different materials, which is the foundation for the light-colour interaction skill.
+
+Course / Paper / Book Name: Lighting Techniques for Interior Design (Monica Vega)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/3230-lighting-techniques-for-interior-design
+Price: Paid $0.70 USD as listed in the page metadata as crawled (promotional/sale price; Domestika prices vary by sale — verify at checkout)
+Level: Intermediate (as listed in the course FAQ)
+Link check (text fetcher): FOUND — full course page read; 11 lessons, 22 downloads, room-by-room syllabus confirmed
+Covers these Phase 1 skills: Ceiling lighting; Wall lighting; Task lighting; Lighting layers; Luminaire types; Lighting controls
+What it teaches (5 bullets, from the resource's own page/text only):
+- When to use direct and indirect light, and what differentiates architectural lighting units from decorative ones
+- Designing the lighting of an entire home room by room: kitchen, living/dining room, bedroom and bathroom, balancing pleasant and functional
+- Selecting from downlights, LED strips, recessed and decorative fixtures based on the room and the effect wanted
+- Reading technical specifications, calculating lumens and picking the right beam angle for visual comfort and functionality
+- What a lighting control system is, how to integrate it into a home, and how to create a lighting scene
+What our agent must learn from it: Room-by-room residential application — which fitting types and beam angles serve each room, how direct and indirect light differ in practice, and how a control system and scenes are built into a home scheme.
+
+Course / Paper / Book Name: Architectural Lighting Design Essentials
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/architectural-lighting-design-essentials/
+Price: Price not listed on page (fetched page text showed no price; Udemy prices vary by sale)
+Level: Level not stated
+Link check (text fetcher): FOUND — full course page read; lesson list and "what you'll learn" confirmed
+Covers these Phase 1 skills: Colour temperature; CCT specification; Colour rendering; Illuminance targets; Glare control; Luminaire types; Lighting controls; Light–colour interaction
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fundamentals of light: key concepts, terminology, and colour temperature, and how warm and cool lighting affect mood, perception and functionality in different spaces
+- Light colour appearance, coloured lighting, industry-standard measurements, SDCM colour consistency and the photometric code
+- How coloured lights interact with each other and with surrounding colours, and how light changes colour perception
+- Standard parameters: illuminance scales, work-area illuminance, uniformity, luminance, illuminance levels on ceilings and walls, and luminance contrast
+- Glare, flicker and stroboscopic effects: causes, and techniques and design strategies to control glare
+What our agent must learn from it: The technical vocabulary and numbers behind a scheme — CCT choices by room type, illuminance and uniformity targets, CRI in lamp selection, and practical glare-control strategies. The broadest single technical course found for the measurement-heavy skills.
+
+Course / Paper / Book Name: LIGHTCAP 4 — Light in indoor contexts: Effects & implications (Eindhoven University of Technology)
+Type: Course
+Platform / Publisher: Coursera / Eindhoven University of Technology
+Link: https://www.coursera.org/organizations/unhcr/learn/lightcap-4-indoor-lighting
+Price: Price not listed on page
+Level: Level not stated (university MOOC in building physics, lighting design and architecture)
+Link check (text fetcher): FOUND — full course page read; 9 modules and lecture descriptions confirmed
+Covers these Phase 1 skills: Natural daylight / window light; Lighting & mood / circadian / alertness; Daylight metrics; Glare control; Illuminance targets; Lighting controls; Circadian lighting; Light–colour interaction
+What it teaches (5 bullets, from the resource's own page/text only):
+- Why light matters indoors: eye and photoreceptors, visual and non-visual systems, and effects on psychology, physiology and behaviour including visual comfort, circadian rhythms, sleep regulation and alertness
+- Fundamentals of daylighting and electric lighting design: components of daylight, climate and site analysis, orientation, side-lighting and top-lighting strategies, light sources, luminaires and lighting control systems
+- Daylighting metrics, visual comfort and glare, horizontal versus vertical measurements, and good colour rendering for specific activities
+- How architectural characteristics and lighting design affect light in the field of view: glare and contrast ratios, luminance values, screen glare, CCT and its mixing, shading devices and user control override
+- Lighting standards and guidelines for indoor lighting (glare, discomfort, material reflectance, surface illumination), lighting simulation, and light measurement (metrology, devices, dosimetry)
+What our agent must learn from it: The science under the design rules — non-visual (circadian) effects, vertical-plane measurement at the eye, daylight metrics, glare and standards — plus how to test a design with simulation. The strongest single source for the circadian, daylight-metrics and standards skills.
+
+Course / Paper / Book Name: Master & Apply Apartment Lighting Layout Techniques (EDUCBA)
+Type: Course
+Platform / Publisher: Coursera (part of AutoCAD Architectural Design & Residential Planning Specialization)
+Link: https://www.coursera.org/programs/gb-pant-institute-of-engineering-and-technology-on-coursera-mm47e/learn/master-apply-apartment-lighting-layout-techniques?specialization=autocad-architectural-design-residential-planning
+Price: Price not listed on page
+Level: Beginner ("Gain insight into a topic and learn the fundamentals"; 5 hours, 2 modules)
+Link check (text fetcher): FOUND — course page read; "what you'll learn", 5-hour length and 2 modules confirmed. Note: the link is a Coursera program URL; a general Coursera search for the course title should also find it.
+Covers these Phase 1 skills: Illuminance targets; Lighting calculations; Luminaire types
+What it teaches (5 bullets, from the resource's own page/text only):
+- Analyse room-wise lighting requirements and calculate lux and lumen levels for residential spaces
+- Design complete apartment lighting layouts using AutoCAD with proper fixture placement and compliance
+- Apply LED selection principles to ensure uniform, safe, and task-oriented illumination
+- Only three teaching points are stated on the fetched page; no further bullets are claimed rather than invented
+What our agent must learn from it: How to turn a lux/lumen target into a drawn apartment layout — room-by-room requirements, fixture placement and LED selection, documented in AutoCAD. The most directly practical source for illuminance targets in homes.
+
+Course / Paper / Book Name: The Lighting (Lighting Design Course)
+Type: Course
+Platform / Publisher: Craft & Build (Design Key programme)
+Link: https://craftnbuild.com/courses/the-lighting
+Price: Paid $89, sale price $67.64 as listed in search-result page text (link UNCONFIRMED to fetcher — verify price live before use)
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'The Lighting: Lighting Design Course | Craft & Build' (6 modules, 33 lessons)
+Covers these Phase 1 skills: Natural daylight / window light; Colour temperature; Colour rendering; Glare control; Lighting layers; Lighting controls
+What it teaches (5 bullets, from the resource's own page/text only — bullets below are from search-result page text, since the direct fetch was rate-limited):
+- Design light as a system: understand output, temperature, colour rendering and glare before drawing
+- Read the daylight and the wiring before designing, then compose the layers and resolve the controls
+- Choose output, colour temperature and colour rendering with confidence
+- Compose ambient, task and accent layers into one scheme
+- Plan switching and controls, then document the full layout for the electrician and client sign-off
+What our agent must learn from it: The correct order of decisions in a lighting scheme — physics and daylight first, layers second, controls and documentation last — so a scheme is installable and sign-offable, not just a mood board.
+
+Course / Paper / Book Name: Smart Home Lighting Design & Control
+Type: Course
+Platform / Publisher: CEDIA (Custom Electronic Design & Installation Association), UK training
+Link: https://cedia.org/smart-home-professionals/education/in-person-training/uk-training/lighting-design/
+Price: Price not listed on page (no price seen in search-result page text)
+Level: Advanced (aimed at senior technicians moving into a designer role, existing designers new to lighting control, and those working towards CEDIA IST and ESC-D certifications)
+Link check (live browser): FOUND — live browser 2026-12-03: 'Lighting Design Training Opportunities in the UK | CEDIA' (3-day, St Neots, 18 CEU)
+Covers these Phase 1 skills: Colour temperature; Lighting controls; Luminaire types; Energy and codes
+What it teaches (5 bullets, from the resource's own page/text only — bullets below are from search-result page text, since the direct fetch was rate-limited):
+- Lamp types, their characteristics and capabilities, and the science behind the art of lighting
+- Colour temperature, power law, series vs parallel wiring, voltage drop and cabling sizing, referencing BS 7671 electrical standards
+- Practical application of lighting control in the residential market, including DALI, DMX, RGBW and dimming control methods
+- Lighting control documentation and panel building, producing documentation usable on site to install and verify controls
+- Energy and eco considerations for lighting control systems
+What our agent must learn from it: The deep technical side of controls — protocols (DALI, DMX), dimming methods, wiring and documentation — which the interior-design courses only touch on. Note this is in-person UK training, not an online course, so it is a reference for the agent's knowledge rather than a course the user would take online.
+
+Course / Paper / Book Name: The Lumen Method (Zonal Cavity Method) for Interior Lighting
+Type: Paper / technical guide (free online article)
+Platform / Publisher: Illumination Pros
+Link: https://www.illuminationpros.net/articles/photometrics/lumen-method-zonal-cavity/
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — full article read; formulas, RCR worked example and CU/LLF method confirmed
+Covers these Phase 1 skills: Lighting calculations; Illuminance targets
+What it teaches (5 bullets, from the resource's own page/text only):
+- The lumen (zonal cavity) method for average maintained illuminance on a horizontal work plane, tied to targets in ANSI/IES RP-3-20 and EN 12464-1:2021
+- The three-cavity model: ceiling cavity, room cavity and floor cavity, and effective reflectances for each
+- Room Cavity Ratio, RCR = (5 x h_rc x (L + W)) / (L x W), with a worked 9 m x 9 m classroom example giving RCR 2.5
+- Coefficient of Utilization (CU) tables read from RCR and surface reflectances (standard 80% ceiling / 50% walls / 20% floor)
+- Light Loss Factor (LLF = LLD x LDD x RSD x LBO) and the final formulas E_m = (N x L_i x CU x LLF) / Area and N = (E_m x Area) / (L_i x CU x LLF), with a 500-lux office example needing 58 fixtures
+What our agent must learn from it: How to calculate, from room geometry and surface reflectances, how many fixtures a room needs to hit a lux target — and why the method only gives an average, hiding local dark spots and task-light needs.
+
+Course / Paper / Book Name: Daylight Metrics Explained
+Type: Course (free lesson, Building Performance Simulation module)
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/building-performance-simulation/daylight-metrics-explained
+Price: Free
+Level: Beginner
+Link check (text fetcher): FOUND — full lesson read; sDA, ASE, UDI definitions, LEED targets and worked example confirmed
+Covers these Phase 1 skills: Natural daylight / window light; Daylight metrics
+What it teaches (5 bullets, from the resource's own page/text only):
+- The daylight factor (DF): indoor illuminance as a percentage of outdoor illuminance under a standard CIE overcast sky — simple, but sun-blind, orientation-blind and climate-blind
+- Spatial Daylight Autonomy, sDA 300/50%: the percentage of floor area receiving at least 300 lux for at least 50% of occupied hours over a full weather year; IES LM-83 method, LEED 55% acceptable / 75% exemplary
+- Annual Sunlight Exposure, ASE 1000,250: the percentage of floor receiving at least 1000 lux of direct sunlight for more than 250 occupied hours a year, modelled with shades open; LEED goal ASE at or below 10%
+- Useful Daylight Illuminance (UDI): sorting every occupied hour into bins — below ~100 lux too dark, ~100–3000 lux useful, above ~3000 lux too bright
+- sDA and ASE must be read together: high sDA with low ASE is the goal, and the two pull against each other; UDI adds the distribution of hours in between
+What our agent must learn from it: How to judge daylight with climate-based metrics instead of a single daylight factor, what "good" numbers are (sDA 55–75%, ASE ≤10%), and that DGP (daylight glare probability) is a separate luminance-based glare check, not an illuminance bin. Note: DGP itself is only named here, not taught in depth.
+
+Course / Paper / Book Name: Ceiling Lighting Design: A Practical Guide for UK Homes
+Type: Paper / technical guide (free online guide)
+Platform / Publisher: Designer Home (designerhome.co.uk)
+Link: https://www.designerhome.co.uk/blog/look-up-to-elegance-exploring-uk-residential-ceiling-lighting-design/
+Price: Free
+Level: Beginner
+Link check (text fetcher): FOUND — full guide read; low/high ceiling sections, downlight, pendant, flush and cove sections confirmed
+Covers these Phase 1 skills: Ceiling lighting; High ceiling lighting; Low ceiling lighting; Wall lighting; Task lighting; Lighting layers; Luminaire types; Glare control; Colour temperature; Colour rendering; Lighting controls; Light–colour interaction
+What it teaches (5 bullets, from the resource's own page/text only):
+- Low ceilings: flush or semi-flush fittings, carefully recessed downlights, wall lights and reflected light are more comfortable than low-hanging pendants, because sources sit closer to the eye and glare matters more
+- High ceilings: larger decorative fittings are possible, but a pendant alone leaves the lower room poorly lit — combine with task, wall or focused accent light at occupied level, and plan maintenance access
+- Recessed downlights: choose by output, beam angle, glare control, colour quality, dimming and ceiling depth; a deeply recessed source or good baffle beats a bright LED near the ceiling surface; check insulation, fire and joist constraints
+- Colour temperature and rendering: warm white around 2700K–3000K suits most UK living rooms, bedrooms and dining spaces; task rooms may use slightly more neutral white; consistency matters more than one perfect number
+- Layering: general light for navigation, task light for reading/cooking/working, accent for art and texture, decorative light for atmosphere, plus a practical 11-step planning sequence and checklist
+What our agent must learn from it: The only resource found that teaches high-ceiling and low-ceiling lighting as distinct problems, with fitting choices, glare and maintenance consequences for each. Also the clearest source for the 2700K–3000K living-room CCT rule.
+
+Course / Paper / Book Name: ANSI/IES TM-30-24 — Technical Memorandum: IES Method for Evaluating Light Source Color Rendition
+Type: Book / standard (technical memorandum)
+Platform / Publisher: Illuminating Engineering Society (IES), via ANSI Standards Store
+Link: https://webstore.ansi.org/standards/iesna/ansiiestm3024
+Price: Paid $69.00 (PDF)
+Level: Advanced
+Link check (text fetcher): FOUND — store page read; description and $69 price confirmed
+Covers these Phase 1 skills: Colour rendering
+What it teaches (5 bullets, from the resource's own page/text only):
+- An IES-approved method for evaluating light source colour rendition using an objective, statistical approach
+- Quantifies overall average properties: colour fidelity and gamut area
+- Quantifies hue-specific properties: fidelity, chroma shift and hue shift of a light source, using numerical and graphical techniques
+- Intended audience is lighting specifiers, manufacturers, engineers, designers and authors of regulations and recommended practices
+- The current edition is TM-30-24 (July 2024, 54 pages); a related IES publication, LP-30-26, gives guidance on specifying colour rendition using TM-30 Annex E
+What our agent must learn from it: TM-30 is the authoritative method behind Rf and Rg — the agent must know it exists, what it measures, and that it replaces single-number CRI for serious specification. The full calculation method itself is in the paid document; the free DOE fact sheet below teaches how to read it.
+
+Course / Paper / Book Name: Evaluating Color Rendition Using IES TM-30-15 (Solid-State Lighting Technology Fact Sheet)
+Type: Paper (free fact sheet)
+Platform / Publisher: U.S. Department of Energy (DOE) / IES
+Link: https://56b8693b62126695f624-b9174af290001d969cc4d79393112bdf.ssl.cf2.rackcdn.com/TM-30_fact-sheet.pdf
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — full fact sheet read (621 lines); TM-30 calculation engine, CES samples, Rf/Rg definitions and CRI comparison table confirmed
+Covers these Phase 1 skills: Colour rendering; Colour temperature
+What it teaches (5 bullets, from the resource's own page/text only):
+- TM-30 compares a test source to a reference at the same CCT, using 99 colour evaluation samples (CES) chosen from ~105,000 real-object reflectance measurements (paints, textiles, skin tones, inks)
+- Fidelity Index Rf (0–100): average colour shift of the 99 CES, analogous to CIE Ra (CRI) but with fuller, more uniform colour-space coverage and CAM02-UCS colour space
+- Gamut Index Rg: compares the area enclosed by average chromaticities in 16 hue bins; 100 is neutral, above 100 means increased saturation, below 100 decreased saturation
+- Colour vector graphic and colour saturation graphic: visual representations of hue and saturation changes per hue bin relative to the reference
+- Hue fidelity indices (Rf,hj), chroma change by hue (Rcs,hj), skin fidelity index (Rf,skin) and per-sample fidelity (Rf,CESi); CRI uses only 8 general samples plus 6 special indices (including R9 for saturated red)
+What our agent must learn from it: How to read a TM-30 report — Rf for fidelity, Rg for saturation, the vector graphic for hue shifts, and Rf,skin / Rcs,h1 for reds and skin — and why CRI's 8-sample Ra can be gamed while TM-30's 99 samples cannot. This is the practical companion to the TM-30-24 standard above.
+
+Course / Paper / Book Name: LIA TS28 — United Kingdom Building Regulations: Energy Efficiency (Issue 3, July 2023)
+Type: Paper (technical statement, 27 pages)
+Platform / Publisher: Lighting Industry Association (LIA)
+Link: https://www.thelia.org.uk/static/b9123035-a497-45b6-806a4c3e42e1d605/LIA-TS28-UK-Building-Regulations-Energy-Efficiency-Issue-3.pdf
+Price: Free (public PDF; cover is marked "FOR LIA MEMBER USE ONLY")
+Level: Advanced
+Link check (text fetcher): FOUND — full document read (1,445 lines); Part L requirements, efficacy figures and LENI method confirmed
+Covers these Phase 1 skills: Energy and codes; Lighting controls
+What it teaches (5 bullets, from the resource's own page/text only):
+- England Approved Document L Volumes 1 (dwellings) and 2 (buildings other than dwellings), 2021 edition + 2023 amendments, in force 15 June 2022, with the equivalent documents for Wales, Scotland and Northern Ireland
+- Dwellings: each internal light fitting should have lamps of at least 75 light source lumens per circuit-watt, with local controls for separate control of each space or zone
+- Buildings other than dwellings: general lighting average 95 luminaire lumens per circuit-watt, or the LENI (Lighting Energy Numeric Indicator) method; display lighting 80 light source lumens per circuit-watt or 0.3 W/m2
+- Lighting controls: unoccupied spaces should have automatic controls to turn general lighting off; occupied spaces should have daylight controls (photo-switching and dimming) where they receive high natural light
+- Compliance for new buildings is demonstrated as part of the whole building via SAP (domestic) or SBEM (non-domestic) software; for minor refurbishments lighting may be considered in isolation
+What our agent must learn from it: The exact current UK Part L lighting numbers for homes (75 lm/W, local zone controls) and non-domestic work (95 lm/W or LENI), and that compliance is a whole-building calculation, not a per-fitting judgement. Note: a newer Approved Document L (Future Homes and Buildings Standards) was published in 2026 and comes into force 24 March 2027 — re-check before specifying.
+
+Course / Paper / Book Name: ASHRAE 90.1-2019 Lighting Power Density: LPD Limits and Controls
+Type: Paper / technical guide (free online guide)
+Platform / Publisher: DataDrivenAEC (values sourced from the U.S. DOE Building Energy Codes Program 90.1-2019 lighting training)
+Link: https://datadrivenaec.com/insights/ashrae-90-1-lighting-power-density
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — full guide read; LPD tables, methods and Section 9.4 controls confirmed. Note the guide itself says it "has not completed the source-and-edition review" and to verify important claims against its named sources.
+Covers these Phase 1 skills: Energy and codes; Lighting controls
+What it teaches (5 bullets, from the resource's own page/text only):
+- Lighting power density (LPD) is connected lighting power divided by floor area (W/ft2); compliance compares total installed lighting power with the allowance
+- Building Area Method (Section 9.5, Table 9.5.1): one allowance per building type — e.g. office 0.64, retail 0.84, school 0.72 W/ft2 in 90.1-2019
+- Space-by-Space Method (Section 9.6, Table 9.6.1): one allowance per space type — e.g. open-plan office 0.61, guest room 0.41, classroom 0.71 W/ft2 in 90.1-2019
+- Luminaire wattage counts the manufacturer's labelled maximum including ballast/driver/transformer losses (Section 9.1.4); exit signs and integral equipment lighting are among the exemptions
+- Mandatory controls (Section 9.4) are a separate compliance track: local control, bilevel control, automatic daylight-responsive controls for sidelighting and toplighting, automatic partial/full OFF and scheduled shutoff
+What our agent must learn from it: How LPD allowances work under ASHRAE/IES 90.1 — the two calculation methods, the 2019 values, what counts as watts, and that passing LPD does not pass the job if the Section 9.4 controls are missing from the drawings. The ASHRAE 90.1 standard itself is paywalled; this guide is the free route to its lighting numbers.
+
+Course / Paper / Book Name: Circadian rhythms (WELL article)
+Type: Paper (article)
+Platform / Publisher: International WELL Building Institute (IWBI), WELL Resources
+Link: https://resources.wellcertified.com/articles/circadian-rhythms/
+Price: Free
+Level: Advanced
+Link check (live browser): FOUND — live browser 2026-12-03: 'Circadian rhythms | Articles | WELL' (Robert Soler, 20 May 2019); page needed a wait to render
+Covers these Phase 1 skills: Lighting & mood / circadian / alertness; Circadian lighting
+What it teaches (5 bullets, from the resource's own page/text only — bullets below are from search-result page text, since the direct fetch returned only a loading shell):
+- Circadian rhythm is a 24-hour pattern in all life, mediated by a central clock and synchronised mainly by light via intrinsically photosensitive retinal ganglion cells (ipRGCs)
+- Two main metrics quantify circadian effectiveness: the melanopic lux (EML) model and the circadian stimulus (CS) model
+- The EML model, as referenced in WELL v2 Feature L03, has peak sensitivity at 490 nm, in the blue-green part of the spectrum; 1 EML = 0.91 melanopic daylight equivalent D65
+- WELL requires 150 melanopic lux for a minimum of 4 hours per day from electric light alone; the Lighting Research Center recommends CS of at least 0.3 (30% melatonin suppression)
+- Foot-candle / vertical lux requirements to reach 150 melanopic lux or CS 0.3 vary by LED spectrum and colour temperature, so spectrum matters, not just brightness
+What our agent must learn from it: The biology and the numbers behind WELL L03 — EML versus CS, the 490 nm melanopic peak, and the 150 EML for 4 hours threshold — so the agent can specify circadian lighting by melanopic effect at the eye, not by ordinary lux on the desk.
+
+Course / Paper / Book Name: WELL 2 Building Standard — Requirements for electric lighting (presentation by Sophie Parry, CIBSE)
+Type: Paper (presentation slides, PDF)
+Platform / Publisher: CIBSE (Chartered Institution of Building Services Engineers)
+Link: https://www.cibse.org/media/kpmatiub/well-2-final-hcner-28-jan-2020.pdf
+Price: Free
+Level: Advanced
+Link check (live browser): FOUND — live browser 2026-12-03: 21-page PDF rendered: 'WELL 2 Building Standard — Requirements for electric lighting' (Sophie Parry, Jan 2020)
+Covers these Phase 1 skills: Circadian lighting; Glare control; Illuminance targets; Energy and codes
+What it teaches (5 bullets, from the resource's own page/text only — bullets below are from search-result page text, since the direct fetch was not attempted):
+- WELL v2 is a points-based system with 2 lighting preconditions (L01 light exposure and education; L02 visual lighting design to EN 12464-1) and lighting optimisations worth up to 14 points
+- Melanopic lux: non-visual effects via ipRGC receptors — body temperature, melatonin regulation, sleep/wake cycle, cognitive function, attention and mood
+- Traditional design uses photopic lux (V-lambda); WELL v2 adds equivalent melanopic lux (EML), measured in the vertical plane at eye level, and EML can be calculated and applied to lighting designs
+- L03 Circadian lighting: 150–240 equivalent melanopic lux vertical/cylindrical at 1.4 m (general spaces) or 450 mm above workstations, for 4 hours (1–3 points)
+- L04 Glare control: luminaire requirements include UGR for workstations below 19 and restrictions on shielding angles depending on luminance
+What our agent must learn from it: The WELL Light concept as a whole — preconditions versus optimisations, EML measured vertically at the eye, the exact L03 thresholds (150/240 EML), and the L04 UGR <19 workstation limit. Best single source for the WELL L03 numbers in one place.
+
+Course / Paper / Book Name: Light and chronobiology: implications for health and disease (Mirjam Munch, 2012)
+Type: Paper
+Platform / Publisher: PubMed Central (PMC3553574), Dialogues in Clinical Neuroscience, open access (CC BY-NC-ND)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3553574/
+Price: Free
+Level: Advanced
+Link check (live browser): FOUND — live browser 2026-12-03: 'Light and chronobiology: implications for health and disease' (Münch & Bromundt, 2012)
+Covers these Phase 1 skills: Lighting & mood / circadian / alertness; Circadian lighting; Natural daylight / window light
+What it teaches (5 bullets, from the resource's own page/text only — bullets below are from search-result page text, since the direct fetch was rate-limited):
+- Environmental light synchronises the primary mammalian biological clock in the suprachiasmatic nuclei, and many peripheral clocks, to the solar 24-hour day; light is the strongest synchronising agent (zeitgeber)
+- Circadian sleep-wake disruption and chronic misalignment, as seen in psychiatric and neurodegenerative illness, can be treated with light therapy
+- The beneficial effect on circadian synchronisation, sleep quality, mood and cognitive performance depends on timing, intensity and spectral composition of light exposure
+- Typical illuminance ranges are tabulated: precise indoor workbench 1000–2000 lux, typical indoor office 300–500 lux, living-room lighting 50–200 lux
+- Tailoring and optimising indoor lighting conditions may improve wellbeing, alertness and cognitive performance and, in the long term, produce health benefits
+What our agent must learn from it: That timing, intensity and spectrum — not just brightness — decide whether light helps or harms sleep, mood and alertness, with concrete lux ranges for home and work. The evidence base for advising bright days and dark evenings in a home scheme.
+
+Course / Paper / Book Name: Non-Visual Effects of Light on Melatonin, Alertness and Cognitive Performance: Can Blue-Enriched Light Keep Us Alert? (Chellappa et al., 2011)
+Type: Paper
+Platform / Publisher: PubMed Central (PMC3027693), PLOS ONE, open access (CC BY)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3027693/
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — full paper read (545 lines); methods, results and conclusions confirmed
+Covers these Phase 1 skills: Lighting & mood / circadian / alertness; Colour temperature; Circadian lighting
+What it teaches (5 bullets, from the resource's own page/text only):
+- Light acts on the human circadian process via the non-image-forming system, whose spectral sensitivity peaks in the short-wavelength (blue) range, via melanopsin photoreceptors (ipRGCs), with maximum melatonin-suppression response between 446 and 483 nm
+- In a balanced cross-over study of 16 healthy young men, 2 hours of evening light at 40 lux was compared at 6500K, 2500K and 3000K (incandescent)
+- Light at 6500K induced greater melatonin suppression, together with enhanced subjective alertness, wellbeing and visual comfort
+- Light at 6500K led to significantly faster reaction times in sustained-attention tasks (Psychomotor Vigilance and GO/NOGO), but not in executive-function tasks
+- The alerting and cognitive response to polychromatic light is blue-shifted relative to the three-cone visual system, so the choice of lamp colour temperature significantly affects circadian physiology and cognitive performance at home and at work
+What our agent must learn from it: Colour temperature is not only a mood choice — at the same 40 lux, 6500K light suppressed melatonin and sharpened attention while 2500K/3000K did not. The agent must therefore treat evening CCT (warm, low-blue) and daytime CCT (cool, alerting) as health decisions, not decoration.
+
+Course / Paper / Book Name: Access to Daylight at Home Improves Circadian Alignment, Sleep, and Mental Health in Healthy Adults: A Crossover Study (Nagare et al., 2021)
+Type: Paper
+Platform / Publisher: PubMed Central (PMC8507741), International Journal of Environmental Research and Public Health, open access (CC BY)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8507741/
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — full paper read (1,032 lines); abstract, methods and electrochromic-glass intervention confirmed
+Covers these Phase 1 skills: Natural daylight / window light; Daylight preference (bright vs soft natural light); Lighting & mood / circadian / alertness; Circadian lighting
+What it teaches (5 bullets, from the resource's own page/text only):
+- Light-dark patterns are the primary environmental cue for the body's master biological clock, and daylight provides the proper qualities of light for circadian alignment — high levels, natural 24-hour cycle and a spectral distribution giving proper circadian stimulus at all times of day
+- In a crossover study, 20 residents spent one week with electrochromic glass windows and one week with standard windows with blinds; calibrated sensors showed higher daytime circadian-effective light with the electrochromic glass
+- Participants showed consistent melatonin onset, a 22-minute earlier sleep onset and higher sleep regularity with the electrochromic glass
+- In the blinds condition, participants showed a 15-minute delay in dim-light melatonin onset, delayed subjective vitality through the day and lower positive affect
+- Optimising light for circadian alignment means ensuring proper levels, timing, duration and spectra through the day while minimising evening exposure before bedtime; electric light is a modest substitute because it cannot match sunlight levels and has a fixed CCT while daylight varies
+What our agent must learn from it: Daylight at home is a health intervention with measured outcomes (22 minutes earlier sleep, steadier melatonin), and blinds left drawn block it — so the agent must design window treatments and glazing as part of the lighting scheme, not as an afterthought, and must not assume electric light can replace daylight.
+
+Course / Paper / Book Name: An international survey on residential lighting: Analysis of summer-term results (Aslanoglu et al., 2023)
+Type: Paper
+Platform / Publisher: PubMed Central (PMC9827736), Building and Environment, hosted free on PMC
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9827736/
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — full paper read (928 lines); abstract, method (520 participants) and findings confirmed
+Covers these Phase 1 skills: Natural daylight / window light; Daylight preference (bright vs soft natural light); Colour temperature; Colour rendering; Glare control
+What it teaches (5 bullets, from the resource's own page/text only):
+- An online survey and in-depth interviews (June–August 2022, Poland, Turkey, Sweden and the UK, 520 participants) on residential lighting satisfaction, sufficiency and uniformity
+- A correlation was found between daylight satisfaction and its sufficiency; similar correlations were found between artificial lighting satisfaction, its sufficiency and its uniformity
+- The correlation between satisfaction with daylighting and the ratio of windows differed between seasons; differences were detected between seasons for being very satisfied with daylight quality
+- Visual comfort is defined (per the European lighting terminology standard) by light sources (natural or artificial), illuminance, colour temperature, luminance and uniformity of light
+- Correlated colour temperature plays a vital role in human physiological and psychological functions; choosing the proper CCT can improve visual comfort subjectively, reduce sleepiness and increase productivity and motivation — and there is a strong preference for daylight in workplaces, linked to the belief that daylight promotes health
+What our agent must learn from it: What residents themselves report — satisfaction tracks sufficiency and uniformity, not raw brightness, and window ratio and season change what counts as "enough" daylight. The agent must ask about sufficiency and uniformity per room and season, not just specify a lux number.
+
+Course / Paper / Book Name: Working with colour — part 3 (Edward Bulmer, lesson in "A Guide to Pigments, Paints & Palettes")
+Type: Course (single lesson)
+Platform / Publisher: Create Academy
+Link: https://www.createacademy.com/online-courses/interior-design/edward-bulmer/a-guide-to-pigments-paints-palettes/lessons/Working-with-colour-part-3
+Price: Price not listed on page (lesson page shows no price; the lesson belongs to the paid Create Academy course "A Guide to Pigments, Paints & Palettes")
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson page read; metamerism section confirmed
+Covers these Phase 1 skills: Light–colour interaction; Colour temperature
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour requires light, and light has a huge impact on how colour is seen; natural light falls in different places in a room at different times of day and changes how paint colour looks, and artificial light also adjusts the appearance of colours
+- Light is measured on the Kelvin chart: daylight is around 6000K, a candle around 1000K, and around 2800K is generally accepted to show the truest sense of a chosen colour
+- No room has a constant level or temperature of light, so a colour's appearance varies through the day — the phenomenon of metamerism
+- A paint made with just a single pigment is far more likely to change colour dramatically under different light than a colour made with numerous pigments
+- Check colour choices under the light the room will most often be seen in, in situ; paint a piece of card and move it around the room, and judge the colour next to furniture, fabric and wallpaper
+What our agent must learn from it: Never approve a paint or fabric colour from a chip alone — the same colour shifts under daylight, warm artificial light and different times of day (metamerism), and single-pigment paints shift most. The agent must always test colours in the room, under the room's actual light, next to the room's actual materials.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+None. All 21 listed skills have at least one resource above.
+Partial-coverage caveats (honest limits, not no-resource):
+- CCT specification: no single resource found gives a complete room-by-room 2700K–4000K specification table; the range is taught across Udemy (CCT by room type), DesignerHome (2700K–3000K living/bedroom, neutral for task rooms) and Create Academy (2400K vs 2700K). A full room-by-room CCT table still needs a live-browser check of manufacturer/specification guidance before the app states one as fact.
+- Daylight metrics (DGP): sDA, ASE and UDI are taught in depth (Studio Matrx; LIGHTCAP 4); DGP (daylight glare probability) is only named in Studio Matrx and implied in LIGHTCAP 4's glare lectures. No resource found that teaches DGP calculation in depth.
+- Glare control (UGR): glare causes, shielding, baffles and luminaire position are taught (Udemy; LIGHTCAP 4; DesignerHome; CIBSE WELL slides give UGR <19 for workstations), but no resource found that teaches the UGR formula/calculation itself in depth.
+- Illuminance targets (EN 12464-1): lux targets are taught via secondary sources (Illumination Pros 500-lux office example; Coursera apartment lux/lumen calculations; LIGHTCAP 4 standards lecture). The EN 12464-1 standard itself is paywalled and is NOT listed as a resource here.
+
+================================================================
+SKILL COVERAGE:
+================================================================
+1. Natural daylight / window light — Covered (UAL; LIGHTCAP 4; Domestika Lighting Design; Nagare 2021; Studio Matrx; Aslanoglu 2023; Munch 2012)
+2. Daylight preference (bright vs soft natural light) — Covered (Aslanoglu 2023; Nagare 2021)
+3. Colour temperature — Covered (Create Academy Sally Storey; Udemy; Domestika Lighting Design; CEDIA; DesignerHome; Bulmer)
+4. Ceiling lighting — Covered (UAL; Create Academy Sally Storey; Domestika Lighting Techniques; DesignerHome)
+5. Wall lighting — Covered (Create Academy Sally Storey — wall-washing; Domestika Lighting Techniques; DesignerHome — wall lights; UAL)
+6. Task lighting — Covered (Create Academy Sally Storey; Domestika Lighting Techniques; UAL; DesignerHome)
+7. High ceiling lighting — Covered (DesignerHome — high ceilings section)
+8. Low ceiling lighting — Covered (DesignerHome — low ceilings section)
+9. Lighting & mood / circadian / alertness — Covered (LIGHTCAP 4; Chellappa 2011; Munch 2012; Nagare 2021; WELL Circadian rhythms article)
+10. Lighting layers — Covered (Create Academy Sally Storey; Domestika Lighting Design; Domestika Lighting Techniques; UAL; Craft & Build)
+11. CCT specification — Covered, partial (see caveat above: Udemy; DesignerHome; Create Academy Sally Storey — no single complete room-by-room 2700K–4000K table found)
+12. Colour rendering — Covered (IES TM-30-24; DOE TM-30 fact sheet; Udemy; Create Academy Sally Storey)
+13. Illuminance targets — Covered (Coursera Apartment Lighting Layout; Illumination Pros lumen method; LIGHTCAP 4; CIBSE WELL slides)
+14. Daylight metrics — Covered, partial (Studio Matrx — sDA/ASE/UDI in depth, DGP named only; LIGHTCAP 4)
+15. Glare control — Covered, partial (Udemy; LIGHTCAP 4; DesignerHome; CIBSE WELL slides — UGR <19; UGR formula itself not taught in depth)
+16. Luminaire types — Covered (Udemy; Domestika Lighting Design; Domestika Lighting Techniques; DesignerHome; CEDIA)
+17. Lighting controls — Covered (Create Academy Sally Storey — scenes/dimming; Domestika Lighting Techniques — control system; UAL; CEDIA; LIA TS28)
+18. Circadian lighting — Covered (WELL Circadian rhythms article; CIBSE WELL slides — L03 150/240 EML; LIGHTCAP 4; Chellappa 2011; Munch 2012; Nagare 2021)
+19. Lighting calculations — Covered (Illumination Pros lumen method; Coursera Apartment Lighting Layout; UAL — calculating lighting levels)
+20. Light–colour interaction — Covered (Domestika Lighting Design — light/materials/objects; Bulmer metamerism lesson; UAL — light, colour and materials; DesignerHome — surface reflectance and colour)
+21. Energy and codes — Covered (LIA TS28 — Part L; DataDrivenAEC — ASHRAE/IES 90.1 LPD; UAL — regulations; CIBSE WELL slides)
+NOTE: the task header states 20 skills, but the task text lists 21 skill titles (counted above). All 21 are covered, so coverage is complete either way.

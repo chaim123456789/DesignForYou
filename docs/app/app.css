@@ -1,40 +1,49 @@
-/* B1 shell. Uses the colours and sizes from theme.css. One light fade between screens, off for "reduce motion". */
+/* The shell. Every colour, font, spacing, time and image treatment comes from tokens.css (loaded once, before this file).
+   This file says where things go. Look-only changes (design tokens task): soft tonal lines, calm headings, slow fade-and-rise, gentle hover, no layout change. */
 body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-text); line-height: var(--leading-text); }
-#honest-banner { position: sticky; top: 0; z-index: 20; margin: 0; padding: 0.5rem 1rem; background: var(--accent-soft); color: var(--text); border-bottom: var(--line-width-strong) solid var(--accent); font-size: var(--text-small); }
-#breadcrumb { padding: 0.75rem 1rem; border-bottom: var(--line-width) solid var(--line); background: var(--surface); }
-#breadcrumb ol { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
-#breadcrumb li + li::before { content: "/"; margin-right: 0.25rem; color: var(--text-faint); }
+#honest-banner { position: sticky; top: 0; z-index: 20; margin: 0; padding: var(--space-2) var(--space-4); background: var(--accent-soft); color: var(--text); border-bottom: var(--line-width-strong) solid var(--line); font-size: var(--text-small); }
+#breadcrumb { padding: var(--space-3) var(--space-4); border-bottom: var(--line-width) solid var(--line); background: var(--surface); }
+#breadcrumb ol { display: flex; flex-wrap: wrap; gap: var(--space-1); margin: 0; padding: 0; list-style: none; }
+#breadcrumb li + li::before { content: "/"; margin-right: var(--space-1); color: var(--text-faint); }
 #breadcrumb a, .app-button, .app-card { color: var(--accent); }
-#app-screen { padding: 1.5rem 1rem; max-width: var(--page-max); margin: 0 auto; }
-#app-screen.fade { animation: app-fade 150ms ease-out; }
-@keyframes app-fade { from { opacity: 0; } to { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { #app-screen.fade { animation: none; } }
-h1 { font-family: var(--font-display); font-weight: var(--weight-display); margin: 0 0 1rem; }
+#app-screen { padding: var(--space-5) var(--space-4); max-width: var(--page-max); margin: 0 auto; }
+/* Headings: calm. Light or regular weight, wide letters, a generous line. */
+h1 { font-family: var(--font-display); font-weight: var(--weight-display); letter-spacing: var(--tracking-heading); line-height: var(--leading-heading); margin: 0 0 var(--space-4); }
+#landing-heading { letter-spacing: var(--tracking-heading-long); }
+h2, h3 { font-weight: var(--weight-heading); letter-spacing: var(--tracking-heading); line-height: var(--leading-heading); }
 .lead { font-size: var(--text-lead); color: var(--text-muted); }
 .app-button { display: inline-flex; align-items: center; min-height: var(--control-height); padding: 0 1.25rem; border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: var(--weight-strong); }
-.app-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
-.app-card { display: flex; flex-direction: column; gap: 0.25rem; padding: 1.25rem; border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius); background: var(--surface); text-decoration: none; }
-.app-card strong { color: var(--text); font-size: var(--text-lead); }
+.app-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+.app-card { display: flex; flex-direction: column; gap: var(--space-1); padding: 1.25rem; border: var(--line-width-strong) solid var(--line); border-radius: var(--radius); background: var(--surface-2); text-decoration: none; box-shadow: var(--shadow-1); }
+.app-card strong { color: var(--text); font-size: var(--text-lead); font-weight: var(--weight-title); letter-spacing: var(--tracking-heading); }
 .app-card span { color: var(--text-muted); }
 a:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
 /* The width of the 2D/3D area in the normal view. Change this one value (60% to 70% is the plan). */
 :root { --view-width: 65%; --app-chrome: 17rem; --chat-width: 22rem; --chat-height: 18rem; }
 [hidden] { display: none !important; }
 .workspace-wrap { position: relative; }
-.ws-tools { margin-bottom: 0.5rem; }
-.workspace-grid { display: grid; gap: 0.75rem; grid-template-columns: 1fr; grid-template-areas: "ribbon" "steps" "view" "agents" "chat" "libraries"; }
-.ws-box { position: relative; border: var(--line-width-strong) dashed var(--line-control); border-radius: var(--radius-sm); padding: 0.75rem; background: var(--surface); min-height: 4rem; }
+/* C1: the chat dock. Closed at the start; the button stays bottom-right of the workspace on every step. */
+.workspace-wrap { padding-bottom: 3.5rem; }
+.chat-dock-toggle { position: absolute; right: 0.5rem; bottom: 0.5rem; z-index: 7; min-height: var(--control-height); padding: 0 1rem; border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-ink); font: inherit; font-weight: var(--weight-strong); cursor: pointer; }
+.workspace-wrap[data-chat="closed"] .ws-chat { display: none; }
+.step-frame { margin-top: 0.5rem; padding: 0.75rem; border: var(--line-width) dashed var(--line-control); border-radius: var(--radius-sm); }
+.step-frame h3 { margin: 0; font-size: var(--text-base); }
+.top-nav { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+.home-cards .app-card { min-height: 8rem; }
+.ws-tools { margin-bottom: var(--space-2); }
+.workspace-grid { display: grid; gap: var(--space-3); grid-template-columns: 1fr; grid-template-areas: "ribbon" "steps" "view" "agents" "chat" "libraries"; }
+.ws-box { position: relative; border: var(--line-width-strong) solid var(--line); border-radius: var(--radius-sm); padding: var(--space-3); background: var(--surface); min-height: 4rem; }
 .ws-box h2 { margin: 0; font-size: var(--text-base); }
-.ws-box p { margin: 0.25rem 0 0; color: var(--text-muted); }
+.ws-box p { margin: var(--space-1) 0 0; color: var(--text-muted); }
 .ws-ribbon, .ws-steps { border-style: solid; }
 .ws-ribbon { grid-area: ribbon; } .ws-steps { grid-area: steps; } .ws-view { grid-area: view; min-height: 14rem; }
 .workspace-grid[data-ribbon="hidden"] .ws-view { min-height: 20rem; }
 .ws-agents { grid-area: agents; } .ws-chat { grid-area: chat; } .ws-libraries { grid-area: libraries; }
-.ribbon-toggle, .ribbon-tab, .step, .view-expand, .view-close { min-height: var(--control-height); padding: 0 1rem; border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.ribbon-toggle, .ribbon-tab, .step, .view-expand, .view-close { min-height: var(--control-height); padding: 0 var(--space-4); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
 .ribbon-tab[aria-pressed="true"], .step.current { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: var(--weight-strong); }
-.ribbon-tabs, .steps, .ribbon-items { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0 0; padding: 0; list-style: none; }
-.ribbon-item { padding: 0.25rem 0.75rem; border: var(--line-width) solid var(--line-control); border-radius: var(--radius-sm); color: var(--text-muted); }
-.view-expand, .view-close { position: absolute; top: 0.5rem; right: 0.5rem; }
+.ribbon-tabs, .steps, .ribbon-items { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0 0; padding: 0; list-style: none; }
+.ribbon-item { padding: var(--space-1) var(--space-3); border: var(--line-width) solid var(--line); border-radius: var(--radius-sm); color: var(--text-muted); }
+.view-expand, .view-close { position: absolute; top: var(--space-2); right: var(--space-2); }
 button:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
 /* Expanded: the 2D/3D area covers the workspace area inside the page. It never uses the browser's full screen. */
 .ws-view[data-expanded="true"] { position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: 5; min-height: 0; background: var(--bg); }
@@ -43,15 +52,15 @@ button:focus-visible { outline: var(--focus-width) solid var(--accent); outline-
 .workspace-wrap[data-expanded="true"] .ws-view[data-expanded="true"] { bottom: var(--chat-height); }
 .workspace-wrap[data-expanded="true"] .ws-chat { position: absolute; right: 0; bottom: 0; left: 0; height: var(--chat-height); z-index: 6; }
 .ws-chat { display: flex; flex-direction: column; min-height: 16rem; }
-.chat-label { margin: 0.25rem 0; color: var(--text-muted); }
-.chat-list { flex: 1 1 auto; min-height: 3rem; overflow-y: auto; margin: 0.25rem 0; padding: 0; list-style: none; }
-.msg { padding: 0.25rem 0; overflow-wrap: anywhere; }
+.chat-label { margin: var(--space-1) 0; color: var(--text-muted); }
+.chat-list { flex: 1 1 auto; min-height: 3rem; overflow-y: auto; margin: var(--space-1) 0; padding: 0; list-style: none; }
+.msg { padding: var(--space-1) 0; overflow-wrap: anywhere; }
 .msg-chat { color: var(--text-muted); }
-.who { font-weight: var(--weight-strong); margin-right: 0.25rem; }
-.chat-mic-note { margin: 0 0 0.25rem; min-height: 1.5rem; color: var(--text); }
-.chat-form { display: flex; gap: 0.5rem; }
-.chat-form input { flex: 1 1 auto; min-width: 0; min-height: var(--control-height); padding: 0 0.75rem; border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font: inherit; }
-.chat-send, .chat-mic { min-height: var(--control-height); padding: 0 1rem; border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.who { font-weight: var(--weight-strong); margin-right: var(--space-1); }
+.chat-mic-note { margin: 0 0 var(--space-1); min-height: 1.5rem; color: var(--text); }
+.chat-form { display: flex; gap: var(--space-2); }
+.chat-form input { flex: 1 1 auto; min-width: 0; min-height: var(--control-height); padding: 0 var(--space-3); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font: inherit; }
+.chat-send, .chat-mic { min-height: var(--control-height); padding: 0 var(--space-4); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
 input:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
 @media (min-width: 56rem) {
   .workspace-grid { height: calc(100dvh - var(--app-chrome)); min-height: 32rem; grid-template-columns: minmax(0, 1fr) var(--view-width) minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 2fr) minmax(0, 1fr); grid-template-areas: "ribbon ribbon ribbon" "steps steps steps" "libraries view agents" "libraries chat agents"; }
@@ -61,10 +70,66 @@ input:focus-visible { outline: var(--focus-width) solid var(--accent); outline-o
   .ws-chat { min-height: 0; }
   .workspace-wrap[data-expanded="true"] .ws-view[data-expanded="true"] { bottom: 0; right: var(--chat-width); }
   .workspace-wrap[data-expanded="true"] .ws-chat { top: 0; left: auto; width: var(--chat-width); height: auto; }
+  .workspace-wrap[data-expanded="true"][data-chat="closed"] .ws-view[data-expanded="true"] { right: 0; }
 }
 
+/* Closed chat dock: the expanded view does not leave room for a hidden panel. */
+.workspace-wrap[data-expanded="true"][data-chat="closed"] .ws-view[data-expanded="true"] { bottom: 0; }
+
 /* Landing page */
-#landing { max-width: 40rem; margin: 0 auto; padding: 3rem 1rem; }
-.landing-choices { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
+#landing { max-width: 40rem; margin: 0 auto; padding: var(--space-7) var(--space-4); }
+.landing-choices { display: flex; flex-wrap: wrap; gap: var(--space-4); margin: var(--space-5) 0; }
 button.app-button { border: 0; font: inherit; font-weight: var(--weight-strong); cursor: pointer; }
 #landing-note { min-height: 1.5rem; color: var(--text); font-weight: var(--weight-strong); }
+
+/* ------------------------------------------------------------------ Imagery: warm, soft, sharp. The app has no pictures today; this is for the ones that come. */
+img { border-radius: var(--img-radius); box-shadow: var(--img-shadow); filter: var(--img-tone); }
+
+/* ------------------------------------------------------------------ Motion. Only opacity and transform move. Smooth and slow, never bouncy. */
+html { scroll-behavior: smooth; }
+@keyframes rise-in { from { opacity: 0; transform: translateY(var(--rise-distance)); } to { opacity: 1; transform: translateY(0); } }
+@keyframes reveal { from { opacity: 0; transform: translateY(var(--reveal-shift)); } to { opacity: 1; transform: translateY(0); } }
+
+/* Load: each piece fades in and rises a little, one after another. The fill mode is "backwards", so nothing is left transformed afterwards. */
+#app-screen.fade > h1, #app-screen.fade > .lead, #app-screen.fade > .app-button, #app-screen.fade > .app-cards > li,
+#landing > h1, #landing > .lead, #landing > .landing-choices, #landing > #landing-note { animation: rise-in var(--dur-slow) var(--ease-calm) backwards; }
+#app-screen.fade > .lead, #landing > .lead, #app-screen.fade > .app-cards > li:nth-child(1) { animation-delay: var(--stagger-calm); }
+#app-screen.fade > .app-button, #landing > .landing-choices, #app-screen.fade > .app-cards > li:nth-child(2) { animation-delay: calc(var(--stagger-calm) * 2); }
+#landing > #landing-note, #app-screen.fade > .app-cards > li:nth-child(3) { animation-delay: calc(var(--stagger-calm) * 3); }
+#app-screen.fade > .app-cards > li:nth-child(n + 4) { animation-delay: calc(var(--stagger-calm) * 4); }
+/* The workspace is drawn again after every click, so its boxes must not replay the rise. The whole screen fades in once, when the route changes. */
+@supports selector(:has(*)) {
+  #app-screen.fade:has(> .workspace-wrap) { animation: rise-in var(--dur-slower) var(--ease-calm) backwards; }
+}
+
+/* Hover (cards): a very slight zoom; in dark mode the card also drifts up a few pixels. No sudden pop. */
+.app-card { transition: transform var(--dur-slow) var(--ease-calm); }
+@media (hover: hover) {
+  .app-card:hover { transform: translateY(var(--hover-lift)) scale(var(--hover-zoom)); }
+}
+
+/* Scroll: a gentle reveal as the list comes into view (dark mode adds a few pixels of rise). Browsers without scroll-driven animation show it as it is. */
+@supports (animation-timeline: view()) {
+  .app-cards { animation: reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 40%; }
+}
+
+/* "Reduce motion", from the device or from Settings: no animation, no transition, no smooth scrolling, no hover movement. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .app-card:hover { transform: none; }
+}
+:root[data-reduce-motion="yes"] *, :root[data-reduce-motion="yes"] *::before, :root[data-reduce-motion="yes"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+:root[data-reduce-motion="yes"] .app-card:hover { transform: none; }
+
+/* M3: pointer drag must reach the page on touch screens, so the draggable parts opt out of scrolling and text selection. Nothing else. */
+.sticker, .plan-item, #build-3d-svg { touch-action: none; user-select: none; }
+
+/* M4: the three Materials regions sit side by side. Layout only; no look. */
+.materials-regions { display: flex; gap: var(--space-3); align-items: flex-start; }
+.materials-regions > [data-region] { flex: 0 1 auto; min-width: 0; }
+.materials-regions > [data-region="preview"] { flex: 1 1 auto; }
+
+/* M2: the three Plan regions sit side by side. Layout only; no look. */
+.plan-regions { display: flex; gap: var(--space-3); align-items: flex-start; }
+.plan-regions > [data-region] { flex: 0 1 auto; min-width: 0; }
+.plan-regions > [data-region="plan2d"] { flex: 1 1 auto; }

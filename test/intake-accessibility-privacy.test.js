@@ -159,7 +159,7 @@ test('Task 12 accessibility: the sample result shows the fixed sentence once, as
 });
 
 // ==== Contrast, computed from the colour values in the theme ====================================
-// Look-and-feel L1: every colour is written once, in docs/theme.css, for the dark and the light theme. The pairs below are the colours the
+// Look-and-feel L1: every colour is written once, in docs/tokens.css, for the dark and the light theme. The pairs below are the colours the
 // stylesheet puts on top of each other (a text colour on its background, a border on its surface). Both themes are checked.
 
 const channels = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
@@ -233,7 +233,7 @@ function checkContrast(theme, variables = themeVariables(theme)) {
 test('Task 12 accessibility: every text colour pair reaches 4.5 to 1 and every border and focus colour reaches 3 to 1, in the dark and the light theme (numbers printed)', () => {
   for (const theme of ['dark', 'light']) {
     const { rows, failures } = checkContrast(theme);
-    console.log(`Contrast in the ${theme} theme, computed from the colour values in docs/theme.css (needs: text 4.5, parts 3.0):`);
+    console.log(`Contrast in the ${theme} theme, computed from the colour values in docs/tokens.css (needs: text 4.5, parts 3.0):`);
     for (const r of rows) console.log(`  ${r.ratio.toFixed(2).padStart(5)} to 1  (needs ${r.min})  ${r.fg} on ${r.bg}  ${r.name}${r.ratio < r.min ? '   <-- BELOW' : ''}`);
     assert.ok(rows.length >= 55, 'the table is not empty');
     assert.deepEqual(failures.map((f) => f.name), [], `${theme}: no pair is below its limit; anything below is a new problem`);
@@ -485,13 +485,21 @@ const PRIVACY_RULES = [
 // Look-and-feel L5: browser storage is allowed in ONE file, docs/workspace/store.js, for the agent settings and the theme and nothing else.
 // A web request is allowed in one place only: docs/viewer.js asks for sample-run.json.
 const STORAGE_FILE = 'workspace/store.js';
+// C2: a second file may use browser storage: docs/app/project-store.js, for the saved projects only (key dfy.projects.v1, one write call).
+const PROJECT_STORE_FILE = 'app/project-store.js';
+// M5: and docs/app/profile-store.js, for the one profile record only (key dfy.profile.v1).
+const PROFILE_STORE_FILE = 'app/profile-store.js';
+// M6: and docs/app/template-store.js, for the saved templates only (key dfy.templates.v1).
+const TEMPLATE_STORE_FILE = 'app/template-store.js';
+// M7: and docs/app/chat-store.js, for the chat messages only (key dfy.chat.v1).
+const CHAT_STORE_FILE = 'app/chat-store.js';
 function privacyProblems(files) {
   const problems = [];
   for (const { name, text } of files) {
     const noComments = name.endsWith('.js') ? text.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1') : text;
     for (const [what, pattern] of PRIVACY_RULES) {
       // In the storage file only the word localStorage is allowed; sessionStorage, indexedDB, cookies and the rest are still searched for.
-      const searched = what === 'browser storage' && name === STORAGE_FILE ? noComments.replace(/\blocalStorage\b/g, '') : noComments;
+      const searched = what === 'browser storage' && (name === STORAGE_FILE || name === PROJECT_STORE_FILE || name === PROFILE_STORE_FILE || name === TEMPLATE_STORE_FILE || name === CHAT_STORE_FILE) ? noComments.replace(/\blocalStorage\b/g, '') : noComments;
       if (pattern.test(searched)) problems.push(`${name}: ${what}`);
     }
     if (name.endsWith('.js')) {
@@ -521,6 +529,12 @@ test('Task 12 privacy: no page file stores anything, sends anything, holds a web
   assert.deepEqual([...store.matchAll(/export const (\w+_KEY) = '([^']+)'/g)].map((m) => m[2]), ['designforyou.agent-settings', 'designforyou.theme', 'designforyou.preferences']);
   assert.equal((store.match(/\.setItem\(/g) || []).length, 3, 'three places write: the settings, the theme and the preferences');
   assert.doesNotMatch(store, /getState|appState|\.items\b|\.floors\b|\.brief\b|\.images\b/, 'nothing of the project is read in the storage file');
+  // C2: the project store file keeps one key and one write call, and the word localStorage is the only storage word it may hold.
+  assert.ok(names.includes(PROJECT_STORE_FILE), 'the project store file is searched too');
+  const projectStore = plainJs(readDoc(PROJECT_STORE_FILE));
+  assert.deepEqual([...projectStore.matchAll(/export const (\w+_KEY) = '([^']+)'/g)].map((m) => m[2]), ['dfy.projects.v1']);
+  assert.equal((projectStore.match(/\.setItem\(/g) || []).length, 1, 'one place writes: the saved projects');
+  assert.doesNotMatch(projectStore.replace(/\blocalStorage\b/g, ''), /sessionStorage|indexedDB|openDatabase|caches\.|cookieStore|\.cookie\b/);
   const viewer = files.find((f) => f.name === 'viewer.js').text;
   assert.match(viewer, /const SAMPLE_RUN_FILE = 'sample-run\.json'/);
   assert.equal((viewer.match(/\bfetch\(/g) || []).length, 1);

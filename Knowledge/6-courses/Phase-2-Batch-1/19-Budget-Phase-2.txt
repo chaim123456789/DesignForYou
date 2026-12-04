@@ -1,0 +1,304 @@
+Phase 2 — Batch 1 — Budget
+Category: 19-Budget
+Skill count: 16
+Resource count: 15
+Link tally: FOUND 14 / NOT FOUND 0 / UNCONFIRMED 1
+Skills covered: 15 / 16
+Skills with no resource found: 1
+
+Notes on method:
+- File 05 is DEAD and was not used as a source list. No resource below is listed because it was in File 05; every link was independently searched and checked now.
+- No Meta AI was used.
+- No Phase 3 downloads. Summaries only, in own words. No full course download.
+- Prices and levels are only as shown on the page fetched on 2026-12-03. Where the fetched page did not show a price, this file says "Price not listed on page" rather than inventing one. Udemy and Coursera prices vary by sale / enrolment route.
+- CONTINGENCY WARNING: "Contingency — proportion for unknowns" is a PRACTICE CONVENTION ONLY. No fixed percentage in this file is presented as a verified rule. The resources below describe contingency / risk reserves as a practice convention, and the working figures they give differ from each other and fall as design certainty grows. Do not teach a single fixed percentage as a rule.
+
+LINKS TO CHECK LIVE:
+https://www.coursera.org/learn/construction-cost-estimating
+https://www.coursera.org/learn/quality-take-off-and-estimating-trades
+https://www.udemy.com/course/cost-management/
+https://www.udemy.com/course/business-interactions-and-boq/
+https://www.udemy.com/course/quantity-surveying-building-estimate/
+https://www.udemy.com/course/fees-and-charging-for-residential-interior-designers/
+https://www.kiadesigns.co.uk/ask-an-expert/how-interior-designers-charge/
+https://www.info.buy.nsw.gov.au/resources/construction/construction-procurement-guide-contract-options
+https://iris.uniroma1.it/bitstream/11573/1757047/1/Dangelico_Merging_2025.pdf
+https://digitalcommons.usu.edu/eri/282/
+https://iopscience.iop.org/article/10.1088/1755-1315/323/1/012164/pdf
+https://vidi-construction.co.uk/phased-building-renovation-plan
+https://www.houzz.com.sg/magazine/save-here-spend-there-diy-decorating-with-a-budget-in-mind-stsetivw-vs~96347066
+https://www.studioakiva.com/interior-design-blog/2026/11/2/how-do-you-plan-a-home-renovation-in-the-uk-step-by-step
+https://springandco.co.uk/blog/cost/how-to-keep-a-construction-project-on-budget-from-day-one/
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Construction Cost Estimating and Cost Control
+Type: Course
+Platform / Publisher: Coursera / Columbia University
+Link: https://www.coursera.org/learn/construction-cost-estimating
+Price: Paid + price not listed on page — page says a certificate requires purchase of the Certificate experience; some courses may offer a Full Course, No Certificate option
+Level: Beginner
+Link check (text fetcher): FOUND — page fetched 2026-12-03, title, instructor Ibrahim Odeh, Columbia University, 91,047 enrolled, 2,269 reviews, 16 modules all shown
+Covers these Phase 1 skills: Conceptual, elemental and detailed estimates; Phasing spend over time; Cash-flow forecast, variations and final account; Initial cost vs long-term value
+What it teaches (5 bullets, from the resource's own page/text only):
+- The types of cost estimation from the conceptual design phase through the more detailed design phase of a construction project.
+- The stages of design in a construction project and the tools and methods used to create estimates.
+- How to control costs and monitor project cash flow.
+- Cost control methods emphasising the Earned Value Method.
+- How to conduct the close-out period by exploring punch lists, final approval and turnover to the client, plus a break-even analysis of construction tasks.
+What our agent must learn from it: Use estimate type to match design maturity — early estimates are broad and later ones are detailed — and do not treat an early figure as a fixed price. Learn cash-flow monitoring, Earned Value control and a proper close-out, so a budget is tracked through the job and closed with punch lists and final approval, not just set at the start.
+
+Course / Paper / Book Name: Quantity Take-off (QTO) and Estimating Trades
+Type: Course
+Platform / Publisher: Coursera / University of California, Davis
+Link: https://www.coursera.org/learn/quality-take-off-and-estimating-trades
+Price: Paid + price not listed on page — page says a certificate requires purchase of the Certificate experience
+Level: Intermediate
+Link check (text fetcher): FOUND — page fetched 2026-12-03, title, UC Davis, instructor Amir Zavichi, 9 hours, 13 assignments, 4 modules all shown
+Covers these Phase 1 skills: Quantity surveying basics — take-offs, rates, measured quantities; Conceptual, elemental and detailed estimates
+What it teaches (5 bullets, from the resource's own page/text only):
+- Estimating fundamentals, moving from fundamentals to applied practice.
+- How estimators measure and interpret work across multiple construction trades.
+- How take-offs for site and earthwork are performed.
+- How take-offs for concrete, metal, masonry and carpentry are performed.
+- How each trade contributes to the overall project cost.
+What our agent must learn from it: Learn to build an estimate from measured quantities trade by trade, rather than guessing a lump sum. The agent must be able to explain what was measured, in which trade, and how that quantity links to cost, so an interior estimate can be checked line by line.
+
+Course / Paper / Book Name: Projects Cost Management, Estimating, Budgeting and Control
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/cost-management/
+Price: Paid + price not listed on page — no price shown on the page fetched
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, title and full three-part description shown, published 2025-10-03, rating 4.1/5 (3,674 reviews)
+Covers these Phase 1 skills: Conceptual, elemental and detailed estimates; Contingency — proportion for unknowns — PRACTICE CONVENTION ONLY; Phasing spend over time; Cash-flow forecast, variations and final account; Budget cap, scope and exclusions — what is not included
+What it teaches (5 bullets, from the resource's own page/text only):
+- Types of costs — direct, indirect, fixed, variable and overhead — and estimating tools such as analogous, parametric, bottom-up and three-point estimating.
+- Handling risk reserves, including contingency reserves for known risks and management reserves for unknown risks, as distinct reserves.
+- Developing a cost baseline as a time-phased budget, estimating funding requirements (how much money is needed and when), and finalising the budget with reserves included.
+- Controlling costs with Earned Value Management, including Cost Performance Index, Schedule Performance Index, Cost Variance and Schedule Variance.
+- Forecasting project costs with Earned Value scenarios and taking corrective actions when variances occur.
+What our agent must learn from it: Learn the PMBOK-style structure — estimate, then baseline, then control — and keep contingency reserve (known risks, inside the baseline) separate from management reserve (unknown risks, outside the baseline). Learn to present a budget as time-phased funding need, not a single total, and to forecast the final cost from actual performance. Treat every reserve figure as a judgement about risk, not a fixed rule.
+
+Course / Paper / Book Name: Business Interactions and BOQ for Interior Designers
+Type: Course
+Platform / Publisher: Udemy / Indian Design League
+Link: https://www.udemy.com/course/business-interactions-and-boq/
+Price: Paid + price not listed on page — no price shown on the page fetched
+Level: Level not stated — page says perfect for both beginners and established designers
+Link check (text fetcher): FOUND — page fetched 2026-12-03, title, 21 modules, what-you-will-learn list and who-it-is-for list all shown
+Covers these Phase 1 skills: Quantity surveying basics — take-offs, rates, measured quantities; Procurement routes — main contractor vs separate packages; Budget cap, scope and exclusions — what is not included
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to prepare detailed Bills of Quantities (BOQ) and accurate interior cost estimates so projects stay on budget and profitable.
+- Measuring techniques and tools for interior projects.
+- Step-by-step estimation for flooring, false ceilings, furniture and electrical work, and for paints.
+- Pricing strategies to ensure profitability without overbidding, and real-world formulas and pricing techniques.
+- Tenders and their classification, site management, client handling, business forms and documentation, and avoiding common invoicing mistakes.
+What our agent must learn from it: Learn the interior-specific BOQ workflow — measure, specify, rate and price by item (floor, ceiling, furniture, electrics) — and how tenders and invoicing fit around it. The agent must be able to turn a design into a priced, itemised BOQ a contractor can price from, and to flag what is and is not included.
+
+Course / Paper / Book Name: Quantity Surveying & Building Estimate
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/quantity-surveying-building-estimate/
+Price: Paid + price not listed on page — no price shown on the page fetched
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, title and 12-point concept list shown, published 2026-09-20, rating 4.0/5 (207 reviews)
+Covers these Phase 1 skills: Conceptual, elemental and detailed estimates; Quantity surveying basics — take-offs, rates, measured quantities; Procurement routes — main contractor vs separate packages
+What it teaches (5 bullets, from the resource's own page/text only):
+- What cost estimation is and the steps involved in cost estimation, applicable to most projects.
+- The different classes of cost estimates, and how the class helps pick the estimating methodology and expected accuracy.
+- The main players in a building project and the main types of project delivery methods, and how delivery method affects the cost estimate.
+- Resources, materials, labour and equipment as applied to building construction, and sources of valuable information for a cost estimator.
+- How to perform a quantity take-off of a building interior's systems as a general contractor, including common partition types and, as a bonus, costbooks such as RsMeans.
+What our agent must learn from it: Learn the basic QS vocabulary — estimate classes, delivery methods, resources and take-offs — and that the right estimating method depends on how much design information exists. The agent must not present a preliminary estimate with the accuracy of a detailed one.
+
+Course / Paper / Book Name: Fees and Charging for Residential Interior Designers
+Type: Course
+Platform / Publisher: Udemy / Julia Begbie
+Link: https://www.udemy.com/course/fees-and-charging-for-residential-interior-designers/
+Price: Paid + price not listed on page — no price shown on the page fetched
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, title, tutor Julia Begbie, description and templates list shown, published 2025-08-07
+Covers these Phase 1 skills: Trade discounts and designer fees — fee from vs on top of budget; Budget cap, scope and exclusions — what is not included
+What it teaches (5 bullets, from the resource's own page/text only):
+- All the ways interior designers charge for their work.
+- How to calculate fees accurately and fairly.
+- How to structure and present a compelling fee proposal.
+- What to say, and what not to say, in a client meeting about money.
+- Ten tips for managing the fee process smoothly, drawn from decades of experience, with templates including an hourly rate calculator, a fee calculator and client-facing documents.
+What our agent must learn from it: Learn that designer fees are a separate, structured proposal — not an afterthought — and that the proposal must state clearly what the fee covers, how it was calculated and when it is paid. The agent must help a homeowner ask for that clarity, and help a designer present it, rather than assuming one standard fee model.
+
+Course / Paper / Book Name: How Interior Designers Charge: Fees Explained
+Type: Article / Guide (course-adjacent professional guide, not a course)
+Platform / Publisher: Kia Designs
+Link: https://www.kiadesigns.co.uk/ask-an-expert/how-interior-designers-charge/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full article shown, including the five fee models and BIID survey figures
+Covers these Phase 1 skills: Trade discounts and designer fees — fee from vs on top of budget; Budget cap, scope and exclusions — what is not included
+What it teaches (5 bullets, from the resource's own page/text only):
+- There is no single standard way to price interior design and no fee scale to look up; in the BIID 2019 survey about half of designers combined two or more methods.
+- The five ways designers charge: a fixed fee, an hourly or daily rate, a percentage of the project cost, a mark-up on what they buy for you, and a combination.
+- A percentage fee is a share of what is spent, often the build and sometimes furnishings, and in the survey most designers using it charged 6 to 10%.
+- On trade discounts: many suppliers give designers a trade discount and designers add a procurement or buying fee; some pass the discount on and add the fee openly, others charge full shop price and keep the difference.
+- The questions to ask any designer: which method is used and what exactly the fee covers, what is not included, how brief changes are charged, whether trade discounts are passed on and what the mark-up is, and when payment is due.
+What our agent must learn from it: Learn to distinguish fee-from-budget (a fee taken out of the stated budget, reducing what is left for work and goods) from fee-on-top (a fee added above the work/goods budget), and to state which one applies in plain writing. The agent must always ask whether trade discounts are passed on, what the procurement mark-up is, and what is excluded.
+
+Course / Paper / Book Name: Construction procurement guide: contract options
+Type: Guide (official government guide)
+Platform / Publisher: NSW Government — info.buy.nsw.gov.au
+Link: https://www.info.buy.nsw.gov.au/resources/construction/construction-procurement-guide-contract-options
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full guide shown (378 lines), single contract, multiple contracts, work packages, trade packages and construction management all covered
+Covers these Phase 1 skills: Procurement routes — main contractor vs separate packages; Cost–disruption trade-off | Cost–disruption trade-off; Phasing spend over time
+What it teaches (5 bullets, from the resource's own page/text only):
+- A single contract puts most of the work in one contract, allocates most coordination risk to the contractor, and usually gives a firm price at award, but changes after award can be costly.
+- Multiple contracts can be for work packages or trade packages, and are suitable where work must start before design is complete, where staging is needed to manage budget or cash flow, or where the site stays occupied.
+- With multiple contracts the client keeps coordination risk and flexibility to change requirements, but needs more management resources and cost forecasting is harder until the last package is let.
+- Work packages are discrete contracts for separate elements, awarded progressively; trade packages are a separate contract for each trade, highly interdependent and needing a detailed programme.
+- Under construction management the client contracts directly with trade/work package contractors and engages a construction manager to coordinate, usually on a cost-plus fee.
+What our agent must learn from it: Learn to recommend a procurement route from the project's real constraints — how complete the design is, whether the home stays occupied, whether staging is needed for cash flow — not from habit. The agent must explain who carries coordination risk and cost risk under each route, and that splitting packages buys flexibility but costs management time and makes the final total uncertain until late.
+
+Course / Paper / Book Name: Merging Psychological, Social, and Rational Perspectives: A Study of the Determinants of Consumer Choices for Sustainable Furniture — Dangelico, Fraccascia & Schiaroli, 2025
+Type: Paper
+Platform / Publisher: Business Strategy and the Environment (Wiley) / Sapienza University of Rome repository — open access PDF
+Link: https://iris.uniroma1.it/bitstream/11573/1757047/1/Dangelico_Merging_2025.pdf
+Price: Free — open access article under Creative Commons Attribution licence, as stated on the paper
+Level: Advanced
+Link check (text fetcher): FOUND — PDF fetched 2026-12-03, abstract, authors, DOI 10.1002/bse.70428 and full text shown
+Covers these Phase 1 skills: Willingness to pay for sustainable and better quality; Cost-first vs performance-first — where a limited budget should go
+What it teaches (5 bullets, from the resource's own page/text only):
+- A sofa made through industrial symbiosis, with a cover from scrap textiles and filling from recycled fibres, is a high-investment product requiring significant financial commitment and complex decision-making.
+- Barriers to acceptance can include higher prices than conventional alternatives, lower perceived quality, lower functionality expectations and contamination risks.
+- The study combines Theory of Planned Behavior with a rational-choice view, using green perceived utility, perceived value and trade-off acceptance.
+- Survey data from 1,150 Italian consumers found that trade-off acceptance, green perceived utility, environmental concern, perceived value and subjective norms significantly influence purchase intention.
+- The paper offers practical recommendations for managers and policymakers to enhance adoption of sustainable, high-investment products and support transition to a circular economy.
+What our agent must learn from it: Learn that willingness to pay for sustainable quality is not a single price premium — it depends on whether the buyer accepts the trade-off, sees green utility and perceived value, and trusts quality and function. The agent must present sustainable options with their trade-offs stated honestly, not as automatically worth any premium.
+
+Course / Paper / Book Name: Consumers' Willingness to Pay for Eco-Certified Wood Products — Jensen, Jakus, English & Menard, 2004
+Type: Paper
+Platform / Publisher: Utah State University, DigitalCommons@USU — Economics Research Institute Study Papers, Paper 282
+Link: https://digitalcommons.usu.edu/eri/282/
+Price: Free — university repository page
+Level: Advanced
+Link check (text fetcher): FOUND — page fetched 2026-12-03, abstract, citation, publication date 2004 and download link all shown
+Covers these Phase 1 skills: Willingness to pay for sustainable and better quality
+What it teaches (5 bullets, from the resource's own page/text only):
+- The study uses Kristrom's simple spike model to assess factors influencing willingness to pay a premium for certified wood products.
+- A survey of over 1,600 Pennsylvania and Tennessee residents found about 35% were willing to pay some positive premium for environmentally certified wood products.
+- For a $28.80 shelf, the estimated market premium was $3.74.
+- For a $199 chair, the estimated market premium was $15.94.
+- For a $799 table, the estimated market premium was $45.07.
+What our agent must learn from it: Learn that a willingness-to-pay premium for eco-certified wood is real but limited and product-specific — a minority paid a premium, and the premium was a small share of the price, larger in pounds on larger items. The agent must not assume clients will pay any premium for a sustainable label; it must test the premium item by item and show the amount.
+
+Course / Paper / Book Name: Whole-Life Costing of a French Single-Family House Refurbishment: the "Bat-Eco2" case study — Colli, Bataille & Antczak, 2019
+Type: Paper
+Platform / Publisher: IOP Conference Series: Earth and Environmental Science 323, 012164 — open access
+Link: https://iopscience.iop.org/article/10.1088/1755-1315/323/1/012164/pdf
+Price: Free — paper marked PAPER • OPEN ACCESS, Creative Commons Attribution 3.0 licence
+Level: Advanced
+Link check (text fetcher): FOUND — PDF fetched 2026-12-03, abstract, method, case study and results all shown, DOI 10.1088/1755-1315/323/1/012164
+Covers these Phase 1 skills: Initial cost vs long-term value; Cost-first vs performance-first — where a limited budget should go
+What it teaches (5 bullets, from the resource's own page/text only):
+- Whole-life costing is the sole methodology in the paper's framing that considers all costs along a building's lifetime, not just investment cost.
+- The method follows ISO 15686-5 and EN 15978, detailing life-cycle stages, system boundaries, economic rates, present costs for each stage and residual value.
+- Life cycle cost sums construction, operation, maintenance and end-of-life costs; whole-life costing adds non-construction costs, externalities and income.
+- In the case study, a 1939 semi-detached house in Libercourt, France, was assessed over a 50-year period of analysis, with costs calculated in Excel from the social landlord's data.
+- Results highlighted economic hotspots, with maintenance and replacement costs representing 17% of expenses altogether, while end-of-life costs were very low.
+What our agent must learn from it: Learn to compare options on total cost over the whole life — initial cost plus operation, maintenance, replacement and end of life, discounted to present value — not on purchase price alone. The agent must set a period of analysis and discount rate explicitly, and show where the long-term money actually goes, so a cheaper upfront choice that costs more to run and replace is not presented as the bargain.
+
+Course / Paper / Book Name: Phased Renovation Plan for Large Buildings (UK Guide)
+Type: Article / Guide
+Platform / Publisher: Vidi Construction
+Link: https://vidi-construction.co.uk/phased-building-renovation-plan
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full guide shown, published 10 July 2026
+Covers these Phase 1 skills: Cost–disruption trade-off | Cost–disruption trade-off; Phasing spend over time; Cash-flow forecast, variations and final account; Contingency — proportion for unknowns — PRACTICE CONVENTION ONLY; Budget priority — which room or item first; Practical constraints — rental, listed, size, timeline
+What it teaches (5 bullets, from the resource's own page/text only):
+- A phased renovation splits work into sequential packages so parts of a building stay in use, but typically costs 15–30% more than a single continuous contract because of lost economies of scale, temporary works and double-handling.
+- A full shutdown may be 20–40% less in construction cost than phasing, so the choice must be modelled against lost rent or business income — the guide gives a worked rent example.
+- Phases must follow construction logic: structure and envelope first, then services, then finishes, with each phase independent so finished work is not revisited.
+- Set a separate contingency on every phase, not just the project total; the guide gives a working figure of 10–15% of the phase cost, drawn down only for genuine variations.
+- Kitchens and bathrooms together can account for 40–60% of a typical UK house renovation budget, and altering a listed facade can force the whole sequence to change.
+What our agent must learn from it: Learn that phasing is a cost-versus-disruption trade, not free flexibility — it spreads cash flow and keeps a building usable, but adds cost and needs a contingency per phase. The agent must sequence by dependency (envelope, services, finishes), budget each phase separately, and model the shutdown alternative with lost income included. The 10–15% per-phase figure is a working figure in this guide, not a verified rule.
+
+Course / Paper / Book Name: Save Here, Spend There: DIY-Decorating With a Budget in Mind
+Type: Article / Guide
+Platform / Publisher: Houzz
+Link: https://www.houzz.com.sg/magazine/save-here-spend-there-diy-decorating-with-a-budget-in-mind-stsetivw-vs~96347066
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full article shown, 19 November 2017, by Fred Albert
+Covers these Phase 1 skills: Splurge vs save — high-impact vs background items; Budget priority — which room or item first; Initial cost vs long-term value; Cost-first vs performance-first — where a limited budget should go
+What it teaches (5 bullets, from the resource's own page/text only):
+- Start from what you are willing to spend, list the rooms and every item needed (including wall treatments, flooring, lighting, accessories and labour), and put a researched cost against each item on a spreadsheet.
+- Spend more on seating: a quality sofa can last 30 or 40 years, and designers quoted advise buying the best mattress and the best sofa you can afford.
+- A dining table is another investment piece that can adapt to different settings and last a long time; do not pinch pennies on flooring, and never scrimp on labour or a licensed contractor.
+- Save on lighting, wall finishes, rugs and accessories, and on fabric — choose fabric that feels good, is reasonable and durable rather than the most expensive — and consider good vintage wood instead of new MDF.
+- Spend where you spend the most time, or in the most public rooms, and if you will not stay long, do not invest in window coverings, custom rugs or wallpaper that will not move with you; always include a little cushion in the budget for surprises.
+What our agent must learn from it: Learn a simple, defensible splurge-versus-save rule — splurge on what is touched daily, used for decades and hard to replace (sofa, mattress, dining table, flooring, labour), save on what is easily changed (lighting, rugs, accessories, fabric). The agent must tie the priority to how long the client will stay and where they actually spend time, not to a fixed room order.
+
+Course / Paper / Book Name: How Do You Plan a Home Renovation in the UK, Step by Step?
+Type: Article / Guide
+Platform / Publisher: Studio Akiva
+Link: https://www.studioakiva.com/interior-design-blog/2026/11/2/how-do-you-plan-a-home-renovation-in-the-uk-step-by-step
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03, full article shown, published 2026-11-02
+Covers these Phase 1 skills: Budget priority — which room or item first; Budget cap, scope and exclusions — what is not included; Practical constraints — rental, listed, size, timeline; Contingency — proportion for unknowns — PRACTICE CONVENTION ONLY; Phasing spend over time; Cost–disruption trade-off | Cost–disruption trade-off
+What it teaches (5 bullets, from the resource's own page/text only):
+- A well-run renovation follows six stages in fixed order: brief and budget, design and layout, paperwork and permissions, long-lead orders, build in sequence, then snagging and handover.
+- In the brief and budget stage, write down which rooms are in scope, what you must have and what you will not accept, and split the budget into build and trades, professional fees, and furniture, lighting and decor.
+- In paperwork and permissions, check planning permission, permitted development and Building Regulations; in a leasehold flat you will usually need the freeholder's consent, and changes to listed or conservation-area buildings usually need permission.
+- Long-lead items such as kitchens, joinery and sanitaryware commonly take 8 to 20 weeks and must be ordered before the build starts, counted back from when the fitter needs them.
+- Standard advice is to hold 10 to 20 percent as contingency, which the article says is sensible but does not stop overspend — it only pays for it; the better defence is fixing layout and specification before pricing, ordering long-lead items early and signing off each phase.
+What our agent must learn from it: Learn that budget discipline comes from order, not just from a contingency pot: fix scope, split the budget by build/fees/furnishings, clear permissions and freeholder/listed constraints early, and order long-lead items on time. The agent must treat the 10–20% contingency figure quoted here as standard advice / a practice convention, not a verified rule, and must not use it as a substitute for decisions made before pricing.
+
+Course / Paper / Book Name: How to Keep a Construction Project on Budget From Day One
+Type: Article / Guide
+Platform / Publisher: Spring and Co
+Link: https://springandco.co.uk/blog/cost/how-to-keep-a-construction-project-on-budget-from-day-one/
+Price: Price not listed on page — page could not be read by the text fetcher, so no price was confirmed
+Level: Level not stated — page could not be read by the text fetcher
+Link check (live browser): NOT FOUND — live browser 2026-12-03: site could not be reached at all, DNS address could not be found, confirmed on reload. DNS failure, not a 404 page; no replacement link used.
+Covers these Phase 1 skills: Contingency — proportion for unknowns — PRACTICE CONVENTION ONLY
+What it teaches (5 bullets, from the resource's own page/text only):
+- Could not verify — no teaching points confirmed
+-
+-
+-
+-
+-
+What our agent must learn from it: Do not use this resource as evidence for any contingency percentage until a live-browser check confirms the page. It is listed only as UNCONFIRMED, so the contingency skill in this file rests on the FOUND resources above (Udemy Projects Cost Management, Vidi, Studio Akiva), which describe contingency as a reserve / working figure / standard advice, not as a verified fixed rule.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================
+- Cost estimating | Cost per area, per room and per key
+  Reason: No resource found that actually teaches cost per area, per room and per key as a method (for example £/m2, cost per room, or cost per key for hotels). The estimating courses above teach estimate classes, take-offs and pricing, and Vidi gives phase and room cost shares, but none of them teaches a per-area / per-room / per-key estimating method. Do not invent one. Needs a further search in a later pass, ideally for BCIS / RICS cost-per-m2 and hotel cost-per-key sources.
+
+================================================================
+SKILL COVERAGE:
+================================================================
+1. Initial cost vs long-term value | Initial cost vs long-term value — Covered (Colli 2019; Columbia Coursera; Houzz)
+2. Initial cost vs long-term value | Cost-first vs performance-first — where a limited budget should go — Covered (Houzz; Colli 2019; Dangelico 2025 on trade-off acceptance)
+3. Cost–disruption trade-off | Cost–disruption trade-off — Covered (Vidi; NSW Procurement Guide; Studio Akiva)
+4. Budget priority / where to spend first | Budget priority — which room or item first — Covered (Houzz; Vidi; Studio Akiva)
+5. Budget priority / where to spend first | Splurge vs save — high-impact vs background items — Covered (Houzz)
+6. Willingness to pay for sustainable / quality | Willingness to pay for sustainable and better quality — Covered (Dangelico 2025; Jensen et al 2004)
+7. Practical constraints | Practical constraints — rental, listed, size, timeline — Covered, partial (Studio Akiva: leasehold/freeholder consent, listed/conservation-area permission, lead times 8–20 weeks, project size example; Vidi: listed facade forcing sequence. Private-rental tenancy — what a tenant may and may not alter — was not directly addressed by any resource found.)
+8. Practical constraints | Budget cap, scope and exclusions — what is not included — Covered (Studio Akiva; Kia Designs; Udemy Fees and Charging; Udemy Projects Cost Management)
+9. Cost estimating | Conceptual, elemental and detailed estimates — Covered (Columbia Coursera; Udemy Quantity Surveying & Building Estimate; Udemy Projects Cost Management)
+10. Cost estimating | Cost per area, per room and per key — No resource found
+11. Cost estimating | Quantity surveying basics — take-offs, rates, measured quantities — Covered (UC Davis Coursera; Udemy Quantity Surveying & Building Estimate; Udemy Business Interactions and BOQ)
+12. Cost vs value / procurement | Procurement routes — main contractor vs separate packages — Covered (NSW Procurement Guide; Udemy Quantity Surveying & Building Estimate on delivery methods; Udemy Business Interactions and BOQ on tenders)
+13. Cost vs value / procurement | Trade discounts and designer fees — fee from vs on top of budget — Covered (Kia Designs; Udemy Fees and Charging for Residential Interior Designers)
+14. Cost vs value / procurement | Contingency — proportion for unknowns — PRACTICE CONVENTION ONLY — Covered as a practice convention only (Udemy Projects Cost Management: contingency vs management reserve; Vidi: 10–15% per phase working figure; Studio Akiva: 10–20% standard advice. No fixed percentage is presented as a verified rule. Spring and Co is UNCONFIRMED and contributes no percentage.)
+15. Phasing / cash flow | Phasing spend over time — Covered (Vidi; Columbia Coursera; Udemy Projects Cost Management time-phased baseline)
+16. Phasing / cash flow | Cash-flow forecast, variations and final account — Covered (Columbia Coursera: cash-flow monitoring and close-out; Udemy Projects Cost Management: funding requirements, Earned Value forecasting; Vidi: budgets per phase)
+
+End of file.

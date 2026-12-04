@@ -1,0 +1,126 @@
+PHASE 2 — BATCH 2
+Category: 46 Library / Study
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Skills in map: EXACTLY 3 (verified against "## 46. Library / Study", lines 990-992)
+
+Phase 1 skills (exact titles):
+1. Library / study reading ergonomics
+   (Library / Study → Reading Ergonomics → Library / study reading ergonomics)
+2. Book storage and shelving
+   (Library / Study → Storage & Acoustics → Book storage and shelving)
+3. Library acoustics and quiet
+   (Library / Study → Storage & Acoustics → Library acoustics and quiet)
+
+RESEARCH QUESTION USED (once per skill group):
+"Find the best real, legal, official courses / papers / books for [Library / Study - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+File 05 was NOT used as a source list (File 05 is DEAD). No Meta AI used.
+
+IMPORTANT NOTE ON LINK CHECKS:
+Every link below was checked with browser.open. All four browser.open calls failed with
+HTTP 429 (rate limit — "You have exceeded the maximum number of requests allowed within a
+given time frame"), so NO link could be verified by the text fetcher. All links are therefore
+marked UNCONFIRMED — blocked to fetcher, NOT dead. Do NOT treat them as dead links.
+The "What it teaches" bullets below are taken ONLY from the search-result excerpts of each
+provider's own page returned by the search tool (not invented); a live-browser pass is still
+needed to confirm the links and full page content, as was done for Batch 1.
+CAVEAT ON LSIB: the London School of International Business (LSIB) pages state the courses
+are "not accredited by a recognised awarding body or regulated by an authorised institution/
+body". They are nevertheless the only dedicated home-library courses found and are listed
+as official provider pages with that caveat stated.
+
+================================================================================
+
+Course / Paper / Book Name: Advanced Certificate in Home Library Ergonomics
+Type: Course
+Platform / Publisher: London School of International Business (LSIB) — nvq.lsib.co.uk
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=355538&CourseTitle=Advanced+Certificate+in+Home+Library+Ergonomics&Subject=&Award=
+Price: Paid — £90 (2 months, Standard mode) / £140 (1 month, Fast-track mode), as listed on the provider page
+Level: Advanced (course title states "Advanced Certificate"); no separate beginner/advanced level field on the page
+Link check (text fetcher): UNCONFIRMED — browser.open failed with HTTP 429 rate limit; page not reachable by fetcher, NOT dead
+Covers these Phase 1 skills: Library / study reading ergonomics; Book storage and shelving; Library acoustics and quiet
+What it teaches (5 bullets, from the resource's own page/text only — search-result excerpt of the provider page; direct fetch blocked, see note above):
+- Optimise workspace setup to minimise physical strain from reading, shelving and cataloguing
+- Chair selection and ergonomic seating, including posture correction for readers and researchers
+- Lighting design and its effect on eye strain and visual comfort in home libraries
+- Home library organisation, space planning, furniture selection and accessibility for optimal workflow
+- Environmental factors including climate control and noise reduction in home libraries
+What our agent must learn from it: The agent must learn how to specify a comfortable, supported reading chair, task lighting at book height that avoids eye strain and glare, and a side table / frequently used items within easy reach. It must also learn shelving organisation by use and accessibility, and how noise reduction (soft furnishings, layout) keeps a library/study quiet.
+
+================================================================================
+
+Course / Paper / Book Name: Graduate Certificate in Custom Shelving for Home Libraries
+Type: Course
+Platform / Publisher: London School of International Business (LSIB) — nvq.lsib.co.uk
+Link: https://nvq.lsib.co.uk/2022/course-details.aspx?id=182067&CourseTitle=Graduate+Certificate+in+Custom+Shelving+for+Home+Libraries&Subject=&Award=
+Price: Paid — £90 (2 months, Standard mode) / £140 (1 month, Fast-track mode), as listed on the provider page
+Level: Advanced (course title states "Graduate Certificate"); no separate beginner/advanced level field on the page
+Link check (text fetcher): UNCONFIRMED — browser.open failed with HTTP 429 rate limit; page not reachable by fetcher, NOT dead
+Covers these Phase 1 skills: Book storage and shelving
+What it teaches (5 bullets, from the resource's own page/text only — search-result excerpt of the provider page; direct fetch blocked, see note above):
+- Design principles for custom home libraries and bespoke shelving solutions
+- Space planning and optimisation for custom shelving, maximising storage and aesthetics
+- Materials and finishes for home library shelving (wood, metal, etc.) and their selection
+- Custom shelving construction techniques, advanced cabinetry and built-in shelving design
+- Installation, finishing, estimating/costing and project management for custom shelving, plus ergonomics and accessibility in home library design
+What our agent must learn from it: The agent must learn how to plan shelving by book size and weight (heavy books low), how to design forward-facing shelves for children, how to choose shelf materials and spans that carry book loads, and why tall bookcases must be anchored. It must also learn space planning so shelving fits the room without blocking light, doors or radiators.
+
+================================================================================
+
+Course / Paper / Book Name: Library Acoustic Design: BGN ≤ 30 dBA, Reading Room RT60, and the Group Study Zone Problem
+Type: Guide (specialist acoustic design guide — not a formal course; included as the best free resource found for library acoustics)
+Platform / Publisher: AcousPlan
+Link: https://acousplan.com/blog/library-acoustic-design
+Price: Free
+Level: Advanced (technical acoustic design content; level not stated on the page)
+Link check (text fetcher): UNCONFIRMED — browser.open failed with HTTP 429 rate limit; page not reachable by fetcher, NOT dead
+Covers these Phase 1 skills: Library acoustics and quiet
+What it teaches (5 bullets, from the resource's own page/text only — search-result excerpt of the provider page; direct fetch blocked, see note above):
+- Background noise target for a library reading room: 30 dBA per BS 8233:2014 Table 4 — quieter than a bedroom (35 dBA) or a private office (40 dBA)
+- Four acoustic zones in a modern library: silent reading/individual study, group study, media/computer lab, café/social, each with different noise and reverberation targets
+- Silent study zone targets: background noise NR 25–30 (30–35 dBA), RT60 0.4–0.6 seconds, speech from adjacent zones unintelligible (STI at 8 m ≤ 0.20)
+- Group study rooms are the main noise source (an animated group of 6 generates 65–75 dBA at 1 metre) and need containment or distance + absorption + screening
+- Acoustic zoning strategies to create distinct acoustic environments within a shared volume, e.g. 30 dBA silence for researchers while accommodating 65 dBA group discussion 20 metres away
+What our agent must learn from it: The agent must learn that a quiet library/study needs both absorption (soft furnishings, rug, full shelves, acoustic panels) and separation from noise sources — the Phase 1 rule of a quiet zone away from TV/kitchen noise. It must learn the numeric targets (about 30 dBA background noise, short reverberation) so it can advise on rug, full shelves, soft furnishings and placement rather than guessing.
+
+================================================================================
+
+Course / Paper / Book Name: Quiet Library Design: Acoustic Strategies for Noise-Free Study Spaces
+Type: Guide (specialist acoustic design guide — not a formal course; second free resource for library acoustics)
+Platform / Publisher: Acoustical Surfaces
+Link: https://www.acousticalsurfaces.com/blog/acoustics-education/quiet-library-design/
+Price: Free
+Level: Level not stated (practical design guide, suitable for beginners to intermediate)
+Link check (text fetcher): UNCONFIRMED — browser.open failed with HTTP 429 rate limit; page not reachable by fetcher, NOT dead
+Covers these Phase 1 skills: Library acoustics and quiet
+What it teaches (5 bullets, from the resource's own page/text only — search-result excerpt of the provider page; direct fetch blocked, see note above):
+- Sound travels in straight lines until it reaches a surface, where it is reflected or absorbed; the more absorption introduced in a library, the better
+- Most modern building materials are hard and reflective, so libraries are designed deliberately with specific types and quantities of acoustical panels or absorptive surfaces
+- High ceilings exaggerate reflections and raise ambient noise, reducing speech intelligibility and prompting people to speak more loudly to compensate
+- There is effectively no such thing as too much absorption in a library or quiet room — over-deadening is unlikely given large rooms, high ceilings and hard surfaces
+- Key principles for quiet study spaces: sound absorption to reduce echo and reverberation, and managing airborne noise from conversation, footsteps, moving furniture and book carts
+What our agent must learn from it: The agent must learn the practical rule behind the Phase 1 skill — soft furnishings, rug and full shelves absorb sound, and absorption must be spread through the room (walls, ceiling, floor) rather than relying on shelves alone. It must also learn to keep the quiet zone away from traffic and noisy rooms, since airborne noise travels easily across large open rooms with hard surfaces.
+
+================================================================================
+
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 3 skills have at least one resource)
+
+COVERAGE — all 3 Phase 1 skills:
+1. Library / study reading ergonomics — COVERED (Advanced Certificate in Home Library Ergonomics)
+2. Book storage and shelving — COVERED (Advanced Certificate in Home Library Ergonomics; Graduate Certificate in Custom Shelving for Home Libraries)
+3. Library acoustics and quiet — COVERED (Advanced Certificate in Home Library Ergonomics; AcousPlan Library Acoustic Design guide; Acoustical Surfaces Quiet Library Design guide)
+
+TALLY:
+- Skills covered: 3 / 3
+- Resources found: 4 (2 paid LSIB courses, 2 free specialist guides)
+- Unique links: 4
+- Link check (text fetcher): FOUND 0 / NOT FOUND 0 / UNCONFIRMED 4
+  (All 4 UNCONFIRMED are due to browser.open HTTP 429 rate limiting at check time, NOT dead
+  links. A live-browser pass is needed to confirm them, as was done for Batch 1.)
+- Skills with no resource: none
+
+ALL LINKS (one per line):
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=355538&CourseTitle=Advanced+Certificate+in+Home+Library+Ergonomics&Subject=&Award=
+https://nvq.lsib.co.uk/2022/course-details.aspx?id=182067&CourseTitle=Graduate+Certificate+in+Custom+Shelving+for+Home+Libraries&Subject=&Award=
+https://acousplan.com/blog/library-acoustic-design
+https://www.acousticalsurfaces.com/blog/acoustics-education/quiet-library-design/

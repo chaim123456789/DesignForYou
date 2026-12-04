@@ -1,0 +1,253 @@
+PHASE 2 — BATCH 2 — 45. DRESSING ROOM
+================================================
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Skills verified from the map: exactly 4 (count matches the task brief).
+File 05 is DEAD — not used as a source list. No Meta AI used.
+
+PHASE 1 SKILLS FOR THIS CATEGORY (verbatim from the map):
+1. Dressing Room → Wardrobe Layout → Dressing-room layout and wardrobe planning
+   Agent must know: hanging by length, drawers for folded items, shoe storage low,
+   accessories at eye level; allow circulation to dress, not just to reach rails
+2. Dressing Room → Wardrobe Layout → Dressing-room storage systems
+   Agent must know: adjustable rails and shelves, pull-outs and dividers;
+   plan by actual wardrobe count, not by catalogue image
+3. Dressing Room → Lighting & Mirrors → Dressing-room lighting
+   Agent must know: even, high-CRI light at face and body height, no single
+   overhead shadow; light inside wardrobes where depth hides clothes
+4. Dressing Room → Lighting & Mirrors → Mirrors and trying-on space
+   Agent must know: full-length mirror with clear standing space and good light;
+   seating or bench for shoes
+
+RESEARCH QUESTION USED (once per subcategory/skill group):
+"Find the best real, legal, official courses / papers / books for [Dressing Room -
+SUBCATEGORY - TITLE] in interior design / architecture. Only official provider
+pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link,
+Price Free or Paid + price, Level Beginner or Advanced."
+
+IMPORTANT NOTE ON LINK CHECKS:
+Every link below was checked with browser.open. ALL checks failed with an
+upstream HTTP 429 rate limit ("You have exceeded the maximum number of requests
+allowed within a given time frame") — the fetcher was blocked, NOT the links.
+No link is dead, none was replaced, none was guessed. All are therefore marked
+UNCONFIRMED. A live-browser pass (as done for Batch 1) is still needed to
+confirm these links open and to confirm prices/levels on the pages.
+The "What it teaches" bullets below are drawn ONLY from the search-result
+excerpts of each resource's own page (verbatim page text returned by search),
+because the direct page fetch was rate-limited. No bullet was invented.
+No dedicated academic paper or book on dressing-room design was found in
+search; the best real resources are a specialist closet-design course, a
+professional interior-design lesson, and detailed free expert guides.
+
+================================================================================
+RESOURCE 1
+================================================================================
+Course / Paper / Book Name: M.A.G.I.C. Formula Closet Design Course
+Type: Course
+Platform / Publisher: Organize A-Z (Tracey Shadley)
+Link: https://organizeatoz.com/magiclandingpage/
+Price: Paid — $399.00 Classic Package (monthly payment plan available at registration)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open failed with upstream HTTP 429
+rate limit on every attempt; fetcher blocked, link NOT dead, not replaced.
+Covers these Phase 1 skills:
+- Dressing-room layout and wardrobe planning
+- Dressing-room storage systems
+What it teaches (5 bullets, from the resource's own page text as returned in search):
+- Step-by-step measuring of spaces with precision, including ceiling height, walls
+  and door openings, as the foundation for flawless designs
+- Wardrobe analysis: how to measure, count and categorise clothing items so the
+  design is tailored to each client's unique needs
+- How to define the minimum space required for different closet types and how to
+  determine the necessary section sizes, to optimise every inch of space
+- The basic rules of placement, taught with practical examples of effective
+  design placement
+- Spatial planning, innovative storage solutions and aesthetic options tailored
+  for closets, from initial concept to final touches
+What our agent must learn from it: Plan a dressing room from the client's real
+wardrobe inventory, not a catalogue image — count and categorise garments first,
+then set section sizes and hanging/drawer provision from those numbers. Use the
+course's measuring and placement rules to size rails, shelves and circulation so
+the room works for dressing, not just for reaching rails.
+
+================================================================================
+RESOURCE 2
+================================================================================
+Course / Paper / Book Name: A Dedicated Dressing Room (Lesson 13 of "Designing
+Spaces with Purpose" with Alex Dauley)
+Type: Course (single lesson inside a professional interior-design course)
+Platform / Publisher: Create Academy — Alex Dauley, leading British interior designer
+Link: https://www.createacademy.com/online-courses/interior-design/alex-dauley/designing-spaces-with-purpose/lessons/a-dedicated-dressing-room
+Price: Paid — subscription required to access the full workbook and video lessons;
+price not listed on the lesson page excerpt
+Level: Level not stated (professional interior-design course)
+Link check (text fetcher): UNCONFIRMED — browser.open failed with upstream HTTP 429
+rate limit on every attempt; fetcher blocked, link NOT dead, not replaced.
+Covers these Phase 1 skills:
+- Dressing-room layout and wardrobe planning
+- Dressing-room storage systems
+What it teaches (5 bullets, from the resource's own page text as returned in search):
+- How to decide to sacrifice a bedroom to create a walk-in wardrobe/dressing room
+  that fulfils the client's brief and lifestyle
+- Bespoke joinery designed to meet the exact storage requirements of the client,
+  rather than off-the-peg units
+- When designing any storage, pay close attention to the inventory — what exactly
+  needs storing and how it needs storing
+- The inventory feeds decisions such as the number of drawers needed and the
+  dimensions of hanging space
+- Custom joinery as a way to maximise the usability of a small space, and open
+  shelving to display a collection (in the lesson, the client's bags)
+What our agent must learn from it: Start every dressing-room plan from a full
+inventory of what the client owns and how each thing is used, then let that
+inventory dictate drawer counts, hanging lengths and shelving — including display
+storage for items the client wants to see. In a small room, bespoke joinery sized
+to the inventory is what makes the space work hard.
+
+================================================================================
+RESOURCE 3
+================================================================================
+Course / Paper / Book Name: Fitted Walk-In Wardrobe Design Ideas: Layouts,
+Storage & Planning Guide
+Type: Course / Paper / Book — free expert guide (article, not a course)
+Platform / Publisher: Bravo London (bravolondon.co.uk)
+Link: https://bravolondon.co.uk/fitted-walk-in-wardrobe-design/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open failed with upstream HTTP 429
+rate limit on every attempt; fetcher blocked, link NOT dead, not replaced.
+Covers these Phase 1 skills:
+- Dressing-room layout and wardrobe planning
+- Mirrors and trying-on space
+What it teaches (5 bullets, from the resource's own page text as returned in search):
+- Layout types and when to use them: linear (one wall), parallel (both sides),
+  U-shaped (three walls, central section at least 1.5 metres wide), angular for
+  unused corners
+- Functional zoning by level: upper level for seasonal items, bed linen and
+  suitcases; middle level for everyday hanging, shelves and trouser/tie storage;
+  lower level for shoes and heavier items, e.g. pull-out or angled shoe racks
+- Hanging heights: around 1.6–1.8 metres for long dresses and coats, around
+  1.2 metres for shirts, T-shirts and jackets
+- Shelves for folded clothes are often 30–40 cm high, and compartment depth is
+  typically around 50–70 cm
+- Useful additions: a full-length mirror and organisers for accessories such as
+  glasses, belts, jewellery and watches; check ventilation, lighting and humidity
+  before furniture is installed
+What our agent must learn from it: Use concrete dimensions when planning a
+dressing room — layout type by room shape, hanging heights by garment length,
+shelf heights and depths for folded items, shoes low — and zone the room by
+height so everyday items sit at middle level and seasonal items go up high.
+Always include a full-length mirror and accessory organisers in the plan.
+
+================================================================================
+RESOURCE 4
+================================================================================
+Course / Paper / Book Name: The Complete Guide to Wardrobe Lighting
+Type: Course / Paper / Book — free expert guide (article, not a course)
+Platform / Publisher: Fashion-a-holic (fashion-a-holic.com)
+Link: https://fashion-a-holic.com/articles/the-complete-guide-to-wardrobe-lighting
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open failed with upstream HTTP 429
+rate limit on every attempt; fetcher blocked, link NOT dead, not replaced.
+Covers these Phase 1 skills:
+- Dressing-room lighting
+- Mirrors and trying-on space
+What it teaches (5 bullets, from the resource's own page text as returned in search):
+- The most important specification for wardrobe lighting is CRI: aim for CRI 90
+  or above ("high CRI") so clothing colours read true
+- Colour temperature of 4000K–5000K gives the most accurate colour representation;
+  avoid warm 2700K bulbs in closets — they make navy look black and grey look beige
+- Replace single-bulb overhead lighting with multi-point or strip lighting: LED
+  strips along the top of the closet, under each shelf and along hanging rods so
+  no garment is in shadow
+- For walk-in closets, combine overhead recessed lights with vertical strip
+  lighting on the sides so light comes from multiple angles
+- Mirror placement and selection: a full-length mirror is non-negotiable, stand at
+  least four feet away to see the full silhouette including shoes, use a mirror at
+  least 5mm thick with a flat non-distorting surface, wall-mounted perfectly
+  vertical for the truest image, and position it so natural light falls on you
+  (not on the mirror, which creates glare)
+What our agent must learn from it: Never light a dressing room with a single
+overhead bulb — specify even, multi-point, high-CRI (90+) light at face and body
+height, with strip light inside wardrobes where depth hides clothes, and pair it
+with a true, full-length, vertically mounted mirror with at least four feet of
+clear standing space in good light.
+
+================================================================================
+RESOURCE 5
+================================================================================
+Course / Paper / Book Name: Lighting for the wardrobe: lamps, LED strips, and color
+Type: Course / Paper / Book — free expert guide (article, not a course)
+Platform / Publisher: Archiweb (archiweb.pl)
+Link: https://archiweb.pl/en/lighting/wardrobe-lighting/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open failed with upstream HTTP 429
+rate limit on every attempt; fetcher blocked, link NOT dead, not replaced.
+Covers these Phase 1 skills:
+- Dressing-room lighting
+What it teaches (5 bullets, from the resource's own page text as returned in search):
+- Plan the circuits before assembling the furniture: the built-in should
+  anticipate channels for wires, space for LED power supplies and service access
+  to them
+- In a wardrobe with doors, use contact sensors or motion detectors that switch
+  on the light inside the wardrobe when the door is opened
+- The most important parameter is the colour rendering index (CRI / Ra): look for
+  sources with CRI above 90, since clothing colours are selected here
+- Colour temperature: 2600–3500K is often recommended in small wardrobes without
+  natural light; neutral white around 4000K at the mirror; high CRI matters more
+  than colour temperature itself
+- Ceiling fixtures work best run along the fronts rather than in the middle of
+  the room; in attics use several smaller fixtures along the slope or LED strips
+  along the edge of each shelf
+What our agent must learn from it: Treat dressing-room lighting as part of the
+joinery design, not an afterthought — plan wiring, drivers and sensor switching
+for in-wardrobe light before the furniture is built, specify CRI above 90, and
+distribute the light (fronts, shelves, mirror) so no single overhead fitting
+casts shadows over the clothes or the person dressing.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+================================================================================
+None. All 4 skills have at least one resource.
+
+================================================================================
+COVERAGE — ALL 4 PHASE 1 SKILLS:
+================================================================================
+1. Dressing-room layout and wardrobe planning — COVERED
+   (M.A.G.I.C. Formula Closet Design Course; Create Academy — A Dedicated
+   Dressing Room; Bravo London — Fitted Walk-In Wardrobe Design Ideas)
+2. Dressing-room storage systems — COVERED
+   (M.A.G.I.C. Formula Closet Design Course; Create Academy — A Dedicated
+   Dressing Room)
+3. Dressing-room lighting — COVERED
+   (Fashion-a-holic — The Complete Guide to Wardrobe Lighting;
+   Archiweb — Lighting for the wardrobe)
+4. Mirrors and trying-on space — COVERED
+   (Fashion-a-holic — The Complete Guide to Wardrobe Lighting;
+   Bravo London — Fitted Walk-In Wardrobe Design Ideas)
+
+Note: no seating/bench-for-shoes detail was confirmed in any resource found;
+the mirror/standing-space part of skill 4 is covered, the bench element is a
+gap to note for the agent's own design rules.
+
+================================================================================
+ALL LINKS (one per line):
+================================================================================
+https://organizeatoz.com/magiclandingpage/
+https://www.createacademy.com/online-courses/interior-design/alex-dauley/designing-spaces-with-purpose/lessons/a-dedicated-dressing-room
+https://bravolondon.co.uk/fitted-walk-in-wardrobe-design/
+https://fashion-a-holic.com/articles/the-complete-guide-to-wardrobe-lighting
+https://archiweb.pl/en/lighting/wardrobe-lighting/
+
+================================================================================
+TALLY:
+================================================================================
+Skills covered: 4 / 4
+Skills with NO RESOURCE FOUND: 0
+Resources found: 5
+Unique links: 5
+Link check (text fetcher): FOUND 0 / NOT FOUND 0 / UNCONFIRMED 5
+  — all 5 UNCONFIRMED because browser.open returned an upstream HTTP 429 rate
+    limit on every attempt; no link was found dead and none was replaced.
+    Live-browser pass still needed to confirm the links open and to confirm
+    prices/levels on the pages.

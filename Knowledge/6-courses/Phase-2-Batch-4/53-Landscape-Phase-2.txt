@@ -1,0 +1,545 @@
+PHASE 2 — BATCH 4 — LANDSCAPE (53)
+Category: 53 Landscape
+Skill count: 21 (verified against PHASE-1-FULL-MAP.txt, "## 53. Landscape" — 7 subcategories, 21 rows; count matches the task brief)
+Resource count: 27
+Unique links: 27
+Link tally: FOUND 0 / NOT FOUND 0 / UNCONFIRMED 27
+Note on link checks: browser.open was rate-limited (HTTP 429) at check time for every attempt, so every link below is marked UNCONFIRMED — blocked to fetcher, NOT dead. Each link was returned by web search with page text matching the resource name and content (see evidence note per resource). All 27 links need a live-browser re-check before use in the app. Prices and levels below are taken only from the search-result text for that resource; where the search text gave no price or level, that is stated as not listed / not stated — do not quote a price or level beyond what is written here without checking the live page.
+Note on File 05: File 05 is DEAD and was not used as a source list. No resource below is listed because it was in File 05; every resource was found by independent search now.
+Note on scope: 53 Landscape only. No other Batch 4 category, no Batch 1/2/3, no Phase 3, no Meta AI.
+
+PHASE 1 SKILLS (21, exact titles from the map):
+Site Planning & Analysis: 1. Site analysis & inventory; 2. Site planning & landscape masterplanning; 3. Landscape character & context
+Grading & Drainage: 4. Grading & earthworks; 5. Stormwater & SuDS; 6. Drainage detailing — falls, outlets, channels
+Planting Design: 7. Planting design — structure, layers & succession; 8. Plant selection — right plant, right place; 9. Trees — selection, placement & root care; 10. Hedges, screening & boundaries
+Hard Landscaping: 11. Hard landscaping — paths, patios & paving; 12. Walls, steps & retaining structures; 13. Driveways & parking in the landscape
+Water Features: 14. Water features — ponds, rills, fountains; 15. Rain gardens & wildlife ponds
+Outdoor Lighting: 16. Landscape & garden lighting; 17. Lighting for safety & security
+Ecology & Biodiversity: 18. Landscape ecology & biodiversity; 19. Green roofs & living walls; 20. Sustainable landscape management; 21. Landscape construction specification & compliance
+
+LINKS TO CHECK LIVE:
+https://www.classcentral.com/course/swayam-landscape-architecture-and-site-planning-basic-fundamentals-7955
+https://www.coursera.org/learn/geodesign?irclickid&irgwc=1&afsrc=1&utm_medium=partners&utm_source=impact&utm_campaign=226800&utm_content=b2c&utm_campaignid=MoocLab.club&utm_term=14726_NULL_1164546_
+https://sheffield.ac.uk/postgraduate/taught/courses/2027/landscape-architecture-ma
+https://www.waterstones.com/book/guidelines-for-landscape-and-visual-impact-assessment/landscape-institute/i-e-m-a/9780415680042
+https://www.wiley-vch.de/en/areas-interest/engineering/site-engineering-for-landscape-architects-978-1-118-09086-2
+https://www.ciria.org/CIRIA/Navigation/Events/Event_Display.aspx?EventKey=E27701&WebsiteKey=3f18c87a-d62b-4eca-8ef4-9b09309c1c91
+https://www.marshalls.co.uk/landscaping/tools-and-support/permeable-paving-suds
+https://www.hachettebookgroup.com/products/meta/9781604693706/
+https://www.rhs.org.uk/shows-events/viewevent?efid=5094
+https://www.rhs.org.uk/shows-events/viewevent?efid=3215
+https://www.rhs.org.uk/plants/for-places/screening
+https://www.rhs.org.uk/plants/types/hedges/choosing
+https://lantra.co.uk/course/preparation-of-bs5837-2012-compliant-surveys-reports/
+https://www.riba.org/academy/course-catalogue/integrating-trees-into-architectural-design/
+https://www.rhs.org.uk/shows-events/viewevent?efid=3636
+https://www.gatewayqualifications.org.uk/unit/126892/
+https://www.rhs.org.uk/shows-events/viewevent?efid=5182
+https://www.rhs.org.uk/wildlife/water-habitats
+https://www.learningwithexperts.com/collections/gardening/products/gardening-for-wildlife
+https://www.pdhonline.com/courses/e150/e150_new.htm
+https://cpe.rutgers.edu/landscape/landscape-lighting-design-led-technology
+https://livingarchitectureacademy.com/p/green-roof-design-installation
+https://www.acsedu.co.uk/courses/landscaping/green-walls-and-roofs-bht256-739.aspx
+https://cieem.net/i-am/upcoming-training-and-events/bng-training-courses/
+https://events.cieem.net/events/details/?id=f1752ac6-66bd-f111-aaad-7ced8d9ac9bc
+https://extension.unr.edu/program.aspx?ID=369
+https://www.botanic.cam.ac.uk/learning/courses/introduction-to-garden-design-2/
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Landscape Architecture and Site Planning - Basic Fundamentals (Indian Institute of Technology Kharagpur, via SWAYAM / Class Central)
+Type: Course
+Platform / Publisher: SWAYAM / IIT Kharagpur (listed on Class Central)
+Link: https://www.classcentral.com/course/swayam-landscape-architecture-and-site-planning-basic-fundamentals-7955
+Price: Free (Class Central product offer: 0 USD)
+Level: Beginner (prerequisites: Nil, as listed)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course name, provider and syllabus below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Site analysis & inventory; Site planning & landscape masterplanning; Grading & earthworks; Stormwater & SuDS; Planting design — structure, layers & succession; Plant selection — right plant, right place
+What it teaches (5 bullets, from the resource's own page/text only):
+- Introduction to landscape design, landscape history and landscape elements, with real-time illustrations through sketches and analysis.
+- Site analysis (Week 4) and user analysis (Week 5), as the basis for a landscape design.
+- Landform design (Week 6) and drainage design (Week 7).
+- Plant sciences and plant maintenance (Week 8), including planting design techniques and garden maintenance and management.
+- The course is aimed at students, practising architects, planners, engineers and the general public, with no prerequisites.
+What our agent must learn from it: This is the single broadest free backbone for this category — it ties site analysis to landform, drainage and planting in one syllabus. The agent should use its week order (elements, site analysis, landform, drainage, plants) as the working sequence for a landscape, and treat its drainage and landform weeks as the entry point for the grading and SuDS skills.
+
+Course / Paper / Book Name: Geodesign: Change Your World (Penn State University)
+Type: Course
+Platform / Publisher: Coursera / The Pennsylvania State University
+Link: https://www.coursera.org/learn/geodesign?irclickid&irgwc=1&afsrc=1&utm_medium=partners&utm_source=impact&utm_campaign=226800&utm_content=b2c&utm_campaignid=MoocLab.club&utm_term=14726_NULL_1164546_
+Price: Free (MOOC as listed; certificate purchase required for a certificate, price not listed in search result)
+Level: Beginner (Coursera: Beginner level, no prior experience required)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course name, provider, level and description below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Site analysis & inventory; Site planning & landscape masterplanning; Landscape character & context
+What it teaches (5 bullets, from the resource's own page/text only):
+- Geodesign is a collaborative process that brings together design-thinking with science to help communities move forward with change initiatives.
+- It combines the core concepts of design thinking with geo-spatial technologies, and leverages information systems to foster collaborations.
+- It produces geographically specific, adaptive and resilient strategies to problems across scales of the natural and built environment.
+- Each week includes well-illustrated lectures and guest lectures, plus interactive mapping showcasing real-world geodesign case studies from around the globe.
+- The course ends with the learner outlining their own Geodesign Challenge, with peer feedback.
+What our agent must learn from it: The agent must learn to start from place and data, not from a style — gather the geographic, environmental and human information about a site first, then let the design respond to it. This is the method source for site analysis and masterplanning at whole-plot and wider scales, including climate and community context.
+
+Course / Paper / Book Name: Landscape Architecture MA (University of Sheffield)
+Type: Course
+Platform / Publisher: University of Sheffield, School of Architecture and Landscape
+Link: https://sheffield.ac.uk/postgraduate/taught/courses/2027/landscape-architecture-ma
+Price: Price not listed on page
+Level: Advanced (postgraduate MA, 2-year conversion course)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course name, provider, accreditation and modules below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Site planning & landscape masterplanning; Landscape character & context; Landscape construction specification & compliance
+What it teaches (5 bullets, from the resource's own page/text only):
+- A two-year conversion course for graduates who want to qualify and work as professional landscape architects, fully accredited by the Landscape Institute.
+- The first year gives a grounding in the design, social, technical and scientific aspects of the profession, including the history and theory of landscapes.
+- The second year allows specialisation in landscape planning, design or management, or a cross-cutting approach.
+- The Final Landscape Project is a landscape architecture solution for a real-world site of the learner's choice.
+- Modules include Place, Advocacy and Communication, on representing the unique qualities of place and translating professional findings into accessible language and graphics, taught through site visits and place-based research.
+What our agent must learn from it: The agent must learn the professional standard this category is judged against — Landscape Institute accreditation, real-site projects, and communicating place character to non-specialists. Use it as the reference for what "good" site planning and landscape character work looks like, not as a course the homeowner needs to take.
+
+Course / Paper / Book Name: Guidelines for Landscape and Visual Impact Assessment, 3rd edition (GLVIA3) (Landscape Institute and Institute of Environmental Management & Assessment)
+Type: Book
+Platform / Publisher: Routledge / Taylor & Francis (via Waterstones listing)
+Link: https://www.waterstones.com/book/guidelines-for-landscape-and-visual-impact-assessment/landscape-institute/i-e-m-a/9780415680042
+Price: Paid — £171.99 (Waterstones hardback, 184 pages, ISBN 9780415680042)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the book title, authors, publisher and price below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Landscape character & context; Site analysis & inventory; Landscape construction specification & compliance
+What it teaches (5 bullets, from the resource's own page/text only):
+- Landscape and Visual Impact Assessment (LVIA) identifies the effects of new developments on views and on the landscape itself, and can be key to planning decisions.
+- It presents an authoritative statement of the principles of assessment, with detailed advice on assessing the landscape and visual effects of developments and their significance.
+- It includes a new expanded chapter on cumulative effects and updated guidance on presentation.
+- LVIA may be carried out formally as part of an Environmental Impact Assessment, or informally as a contribution to the appraisal of development proposals and planning applications.
+- It is written by professionals for professionals, as an essential tool for landscape practitioners, developers, legal advisors and decision-makers.
+What our agent must learn from it: The agent must learn to judge a landscape proposal by its effect on landscape character and on people's views, not only by how it looks in a drawing. This is the authority for fitting a design to local character and for explaining its impact in planning terms, including cumulative effects.
+
+Course / Paper / Book Name: Site Engineering for Landscape Architects, 6th edition (Steven Strom, Kurt Nathan, Jake Woland)
+Type: Book
+Platform / Publisher: Wiley (Wiley-VCH listing)
+Link: https://www.wiley-vch.de/en/areas-interest/engineering/site-engineering-for-landscape-architects-978-1-118-09086-2
+Price: Price not listed on page
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the book title, authors, publisher and contents below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Grading & earthworks; Drainage detailing — falls, outlets, channels; Stormwater & SuDS; Walls, steps & retaining structures; Driveways & parking in the landscape
+What it teaches (5 bullets, from the resource's own page/text only):
+- The principles and techniques of basic site engineering for grading, drainage, earthwork and road alignment, described as the top choice for site engineering, planning and construction courses and for practitioners.
+- An introduction to landform and the language of its design, from interpreting landform and contour lines to designing horizontal and vertical road alignments.
+- Construction sequencing, and designing and sizing storm water management systems, with completely revised information on storm water management and green infrastructure in the 6th edition.
+- Updated coverage of storm water management systems design, runoff calculations and natural resource conservation, with new and updated case studies.
+- It is a study guide for the most difficult section of the Landscape Architect Registration Exam (LARE) and a professional reference.
+What our agent must learn from it: This is the technical core for grading and drainage — the agent must learn that grading is design, not an afterthought: contours, falls, earthwork and stormwater sizing decide whether a landscape works. Use it to check that levels, drainage routes and retaining/road elements are consistent across a design, and to know when a retaining structure or road alignment needs an engineer.
+
+Course / Paper / Book Name: SuDS Design Principles (CIRIA training course)
+Type: Course
+Platform / Publisher: CIRIA
+Link: https://www.ciria.org/CIRIA/Navigation/Events/Event_Display.aspx?EventKey=E27701&WebsiteKey=3f18c87a-d62b-4eca-8ef4-9b09309c1c91
+Price: Paid — £700 + VAT (£840) full CIRIA member / SMEs / Local Authority member; £800 + VAT (£960) non-members (for all four live online sessions, as listed)
+Level: Advanced (delegates should already have completed CIRIA's SuDS foundation course or be familiar with SuDS drivers, benefits, components and basic principles)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course name, provider, fees, dates and programme below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Stormwater & SuDS; Drainage detailing — falls, outlets, channels; Rain gardens & wildlife ponds
+What it teaches (5 bullets, from the resource's own page/text only):
+- SuDS make a vital contribution to managing local flood risk and water quality whilst providing opportunities for biodiversity and amenity.
+- The training complements SuDS Standards, national planning regulations and emerging Local Authority guidance, underpinned by CIRIA's SuDS Manual (C753).
+- The SuDS design process: concept and outline design, estimating flows and storage, green and brownfield runoff, flow controls, storage hierarchy, treatment and component selection.
+- A worked example developing an outline SuDS design, with subcatchment definition, flow route analysis and sizing of flow controls.
+- How to design SuDS to meet the mandatory Biodiversity Net Gain (BNG) requirements that came into force in early 2024; 12 hours of CPD in total.
+What our agent must learn from it: The agent must learn SuDS as a designed system, not a single product — source control, storage, treatment and exceedance routes in the right order, sized to real flows. It must also connect drainage choices to biodiversity net gain, so a rain garden or swale is specified as both a drainage component and a habitat.
+
+Course / Paper / Book Name: Permeable Paving and SuDS (Marshalls — Permeable Paving Design Guide)
+Type: Course / Book (manufacturer design guide)
+Platform / Publisher: Marshalls
+Link: https://www.marshalls.co.uk/landscaping/tools-and-support/permeable-paving-suds
+Price: Free (guide download offered free on the page; no price listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the guide name, provider and contents below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Driveways & parking in the landscape; Hard landscaping — paths, patios & paving; Stormwater & SuDS
+What it teaches (5 bullets, from the resource's own page/text only):
+- Marshalls Priora, launched in 2001, became the UK's most popular permeable concrete block paving (CBPP) system.
+- The page provides documents and videos to make the specification, adoption and maintenance of CBPP easy.
+- The Permeable Paving Design Guide covers all aspects of concrete block permeable paving including hydraulic and structural design, installation and maintenance, and CBPP's place within a holistic water management scheme.
+- It includes a case study of Martlesham Park & Ride car park, installed in 2003, covering incorporating tree roots and services and the maintenance regime used to keep the surface performing.
+- It references independent sources including the CIRIA SuDS Manual, Chapter 20 on permeable paving, and Interpave guidance on design and construction of CBPP.
+What our agent must learn from it: The agent must learn that a driveway or patio can be the drainage system — permeable paving needs the right sub-base, hydraulic design and maintenance, or it stops working. Use it to specify permeable driveways and parking that fit the garden rather than dominating it, and to check tree-root and service conflicts before laying paving.
+
+Course / Paper / Book Name: Planting: A New Perspective (Piet Oudolf and Noel Kingsbury)
+Type: Book
+Platform / Publisher: Timber Press (via Hachette Book Group)
+Link: https://www.hachettebookgroup.com/products/meta/9781604693706/
+Price: Paid — $40.00 (as listed; $50.00 CAD)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the book title, authors, publisher, price and description below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Planting design — structure, layers & succession; Plant selection — right plant, right place
+What it teaches (5 bullets, from the resource's own page/text only):
+- The first book to share Oudolf's original planting plans, and the only book to explicitly guide gardeners through how Oudolf's iconic landscapes are made.
+- Oudolf's gardens use unique combinations of long-lived perennials and woody plants that are rich in texture and sophisticated in colour.
+- With Planting, designers and home gardeners can recreate plant-rich, beautiful gardens that support biodiversity and nourish the human spirit.
+- The book is 280 pages, published 9 April 2013 by Timber Press, ISBN-13 9781604693706.
+- Planting plans, plant combinations and seasonal succession are central to the method, with plants selected to fit the specific environment.
+What our agent must learn from it: The agent must learn planting as layered structure over time — perennials and woody plants chosen for texture, season and succession, not as a one-season display. Use it as the model for planting schemes that look deliberate in every season and support biodiversity, with plants matched to their place.
+
+Course / Paper / Book Name: Create a Planting Plan for Spring (RHS Garden Harlow Carr workshop, tutor Richard Easton)
+Type: Course
+Platform / Publisher: RHS (Royal Horticultural Society)
+Link: https://www.rhs.org.uk/shows-events/viewevent?efid=5094
+Price: Paid — £71
+Level: Beginner (as listed)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the workshop title, provider, price, level and tutor below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Planting design — structure, layers & succession; Plant selection — right plant, right place
+What it teaches (5 bullets, from the resource's own page/text only):
+- A practical, hands-on workshop exploring the art of planting design in spring, drawing inspiration from the seasonal displays at RHS Garden Harlow Carr.
+- The principles of successful planting, and how structure, form, foliage and colour work together to create attractive and cohesive planting schemes.
+- Using an area of the learner's own garden as a starting point, developing a detailed planting plan with the tutor's guidance.
+- No prior knowledge is required; by the end of the workshop the learner will have produced a planting plan for their chosen area, with plant recommendations.
+- The tutor is Richard Easton, a garden designer and horticulturist with nearly 30 years' experience and an RHS Master of Horticulture, with a particular passion for planting design.
+What our agent must learn from it: The agent must learn to build a planting plan from a real plot — photographs and rough dimensions first, then structure, form, foliage and colour together — and to end with a dimensioned plan and a plant list, not just a mood. This is the practical, homeowner-scale version of the Oudolf method above.
+
+Course / Paper / Book Name: Plants for Difficult Places — Right plant, right place (RHS Garden Hyde Hall talk, tutor Christine Woodhouse)
+Type: Course
+Platform / Publisher: RHS (Royal Horticultural Society)
+Link: https://www.rhs.org.uk/shows-events/viewevent?efid=3215
+Price: Paid — £35
+Level: General (as listed)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the event title, provider, price and description below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Plant selection — right plant, right place
+What it teaches (5 bullets, from the resource's own page/text only):
+- Right plant, right place: a well-established principle of gardening — learn it and the garden will never disappoint again.
+- The RHS Garden Hyde Hall experts show a range of plants which will flourish in awkward places.
+- Tips on soil preparation to help get the best display possible from the plants.
+- The session is a walk-and-talk format, 10:30am–12:30pm, Wednesday 20 May, with 15 places.
+- The tutor is Christine Woodhouse, at RHS Garden Hyde Hall.
+What our agent must learn from it: The agent must treat "right plant, right place" as a hard rule, not a preference — soil, aspect and awkward conditions decide the plant list before taste does. Use it to refuse a plant that will fail in the site's soil or exposure, and to offer a named alternative that will flourish there.
+
+Course / Paper / Book Name: Plants for screening (RHS Advice)
+Type: Course (advice guide)
+Platform / Publisher: RHS (Royal Horticultural Society)
+Link: https://www.rhs.org.uk/plants/for-places/screening
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the guide title, provider and contents below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Hedges, screening & boundaries
+What it teaches (5 bullets, from the resource's own page/text only):
+- Suitable plants for screening can include hedging shrubs, trees or grasses and bamboos, depending on the level of formality, and the height and spread required.
+- Large shrubs can be used as tree substitutes by clearing the lower branches as they grow, so the space underneath is maximised and plants below receive light.
+- That technique is especially effective for continuing screening above a 1.8m (6ft) standard boundary fence, with the canopy branching out above the fence.
+- Evergreen screening examples include Arbutus unedo, Eucalyptus gunnii, Ilex aquifolium, Ligustrum japonicum, Magnolia grandiflora and Olea europaea, with heights and spreads given.
+- Grasses and bamboos, if chosen carefully, can provide an attractive screen that adds movement and sound; clump-forming bamboo is recommended over running types.
+What our agent must learn from it: The agent must learn screening as a height-and-form decision first — hedge, tree, shrub or grass — matched to the formality, height and spread the space needs, not as a single "privacy plant". It must also know the fence-plus-canopy trick for screening above a standard 1.8m fence without a taller fence.
+
+Course / Paper / Book Name: Hedges: Selection Tips (RHS Advice)
+Type: Course (advice guide)
+Platform / Publisher: RHS (Royal Horticultural Society)
+Link: https://www.rhs.org.uk/plants/types/hedges/choosing
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the guide title, provider and contents below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Hedges, screening & boundaries
+What it teaches (5 bullets, from the resource's own page/text only):
+- Decide on the type of hedge first: evergreen, flowering, formal or informal, and identify the height to be achieved and maintained.
+- Take into account soil conditions and situation, and choose plants that tolerate such sites; check which hedges grow locally in similar situations and soil conditions.
+- Consider the amount of annual maintenance once established: timing and frequency of pruning depends on the species and the effect required.
+- Informal or semi-formal hedges help attract wildlife, providing shelter and food.
+- Evergreens give shelter or privacy all year round but need more maintenance, ideally pruning twice a year; deciduous hedges filter wind in winter, avoiding the damaging turbulence associated with dense evergreen hedges, and are more forgiving if pruning is missed.
+What our agent must learn from it: The agent must learn to specify a hedge by type, mature height, soil, maintenance and wind behaviour together — evergreen for year-round privacy at the cost of twice-yearly pruning, deciduous for wind filtering and forgiveness. It must warn that a neglected conifer hedge (except yew) cannot be restored, so the maintenance commitment is part of the choice.
+
+Course / Paper / Book Name: Preparation of BS5837 (2012) Compliant Surveys/Reports (Lantra-accredited Customised Award)
+Type: Course
+Platform / Publisher: Lantra
+Link: https://lantra.co.uk/course/preparation-of-bs5837-2012-compliant-surveys-reports/
+Price: Price not listed on page
+Level: Advanced (learners should have a good working knowledge of tree identification, tree measurement and basic tree inspection; minimum age 18)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course title, provider and syllabus below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Trees — selection, placement & root care
+What it teaches (5 bullets, from the resource's own page/text only):
+- A practical introduction to BS 5837:2012, Trees in relation to design, demolition and construction — Recommendations, and the role of the arboriculturist within the planning and development process.
+- How to collect tree survey information, categorise trees, calculate Root Protection Areas (RPAs), identify above- and below-ground constraints, and understand how arboricultural information should inform design and construction.
+- Tree quality categorisation — Categories A, B, C and U — with arboricultural, landscape and cultural/conservation subcategories.
+- The arboricultural process from initial tree survey and Tree Constraints Plan through tree-led design, Arboricultural Impact Assessment, Tree Protection Plans and Arboricultural Method Statements.
+- Construction Exclusion Zones and protective barriers, temporary ground protection, demolition near retained trees, services within or close to RPAs, trial pits and root investigation, and management of roots encountered during construction.
+What our agent must learn from it: The agent must learn that existing trees constrain a design before it starts — survey, categorise, calculate the Root Protection Area, and design around it. It must never place a building, driveway or trench inside an RPA without an arboricultural reason, and must know the documents (Tree Constraints Plan, impact assessment, protection plan) that prove the trees were considered.
+
+Course / Paper / Book Name: Integrating Trees into Architectural Design (RIBA Academy)
+Type: Course
+Platform / Publisher: RIBA (Royal Institute of British Architects)
+Link: https://www.riba.org/academy/course-catalogue/integrating-trees-into-architectural-design/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course title, provider and programme below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Trees — selection, placement & root care; Landscape construction specification & compliance
+What it teaches (5 bullets, from the resource's own page/text only):
+- As an architect, the learner plays a crucial role in the retention, protection and planting of urban trees.
+- The session explores the key issues in integrating trees into designs, ensuring both successful retention and planting in urban spaces.
+- Key takeaways include understanding national and local tree policies in England and their role in supporting the UK's 2030 Sustainable Development Goals.
+- It covers the role of BS 5837 in tree surveys, protection and canopy cover assessment within the design and construction process.
+- It covers trees and the law, tree protection laws and subsidence issues, how BNG aligns with green infrastructure, and shaping the client's brief so trees are considered, with the roles of arboriculturists and landscape architects.
+What our agent must learn from it: The agent must learn to bring trees into the brief at the start — policy, law, BS 5837 and canopy targets — and to work with an arboriculturist rather than treating trees as decoration added at the end. It must also flag subsidence and legal protection risks when a tree is near a building.
+
+Course / Paper / Book Name: Garden Design for Beginners (RHS Garden Hyde Hall workshop, tutor Christine Lavelle)
+Type: Course
+Platform / Publisher: RHS (Royal Horticultural Society)
+Link: https://www.rhs.org.uk/shows-events/viewevent?efid=3636
+Price: Paid — £70
+Level: Beginner (as listed)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the workshop title, provider, price, level and description below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Site analysis & inventory; Hard landscaping — paths, patios & paving; Plant selection — right plant, right place
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to assess a space, draw up a plan and start planting, when designing a garden can be difficult to know where to begin.
+- Garden design principles, including garden aspect, hard and soft landscaping and plant choices.
+- With considered design and thoughtful planting, every size of garden can deliver maximum impact and become a space to be proud of.
+- The workshop takes place in the classroom and outside, on Saturday 16 January 2027, 10.30am–3.30pm, with all materials and tools supplied.
+- The tutor is Christine Lavelle, a lecturer at Writtle University College, a graduate of the Royal Botanic Gardens at Kew and the National Trust for Scotland's Threave School of Practical Gardening.
+What our agent must learn from it: The agent must learn the homeowner's starting sequence — assess the space (especially aspect), plan hard and soft landscaping together, then choose plants — rather than picking plants or paving first. This is the beginner-scale bridge between site analysis and hard landscaping for a real garden.
+
+Course / Paper / Book Name: The Use of Brick Work in Landscaping, Level 3 (Gateway Qualifications unit Y/617/1477)
+Type: Course
+Platform / Publisher: Gateway Qualifications
+Link: https://www.gatewayqualifications.org.uk/unit/126892/
+Price: Price not listed on page
+Level: Level 3 (as listed)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the unit title, provider and learning outcomes below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Walls, steps & retaining structures
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to construct and maintain walls in gardens and the landscape, and to comply with health and safety regulations.
+- The difference in construction technique for a free-standing wall and a retaining wall, including wall foundations, facing brickwork, rubble and stone walling, and precast concrete structures.
+- Walling as retaining structures: resistance to overturning, single and one-brick-thick construction, foundation reinforcement, and drainage to the rear of a retaining wall.
+- Design specification for a wall, including brickwork strength, engineering brickwork classification, damp-proof courses, mortar mix, pointing, thickness, piers and capping to resist weathering.
+- How to produce a report for a customer explaining the building regulations and planning restrictions for a proposed landscape wall construction.
+What our agent must learn from it: The agent must learn that a retaining wall is an engineered structure, not a garden feature — foundations, overturning resistance, rear drainage and capping decide whether it stands. It must also know that a landscape wall can need building regulations and planning permission, and must flag that to the homeowner before design is fixed.
+
+Course / Paper / Book Name: Ponds — Formal and for Wildlife (RHS Garden Rosemoor workshop, tutor Ian Smith)
+Type: Course
+Platform / Publisher: RHS (Royal Horticultural Society)
+Link: https://www.rhs.org.uk/shows-events/viewevent?efid=5182
+Price: Paid — £30
+Level: Upskiller (as listed — has mastered the basics and wants to build on horticultural knowledge and skills)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the workshop title, provider, price, level and description below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Water features — ponds, rills, fountains; Rain gardens & wildlife ponds
+What it teaches (5 bullets, from the resource's own page/text only):
+- Adding water into a garden boosts biodiversity, as well as adding interest, movement, structure and ambience.
+- The benefits and limitations of different types of water feature and pond, using the examples of different types of pond at RHS Rosemoor.
+- How to maximise the positive impact of a pond for wildlife, and the challenges that may be encountered.
+- Ideas for simple construction, and key plants to include in a pond and at its margins.
+- The tutor is Ian Smith, an RHS Advisor with over 20 years' horticultural experience; the workshop is Saturday 9 May 2026, 2pm–4.30pm.
+What our agent must learn from it: The agent must learn to choose a water feature by its type and purpose — formal pond, wildlife pond, or other water feature — and to weigh its benefits against its limitations and maintenance before recommending it. It must pair the water with the right marginal plants, and treat biodiversity as a design outcome, not an accident.
+
+Course / Paper / Book Name: Water habitats (RHS Advice)
+Type: Course (advice guide)
+Platform / Publisher: RHS (Royal Horticultural Society)
+Link: https://www.rhs.org.uk/wildlife/water-habitats
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the guide title, provider and contents below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Water features — ponds, rills, fountains; Rain gardens & wildlife ponds
+What it teaches (5 bullets, from the resource's own page/text only):
+- Water is found in many shapes and forms in the garden, from a pond with gently sloping sides to a pond in a pot, a partially submerged log, damp mud at the heart of a bog garden, stream or riverbank margins, and a wildlife-friendly rain garden.
+- Formal, straight-sided ponds are usually not wildlife-friendly unless a sloping end or ramp is incorporated; a wildlife pond from scratch should preferably have a natural shape, with a lot of margin, since much wildlife is found in shallow water and margins.
+- Rainwater is preferable to tap water for topping up a pond, so siting a pond near a building where rainwater can be collected off the roof makes good sense.
+- Container ponds or a "pond in a pot" are ideal for courtyard or patio gardens, with a minimum water depth of 20–30cm (8in–1ft) allowing a few plants.
+- Bubble fountains or birdbaths, with only a thin film of water, are a safer option where small children are at risk, while still attracting birds; rain gardens link stormwater planters, rills, pools and depressions or swales that only hold water after heavy rain.
+What our agent must learn from it: The agent must learn the safety and wildlife rules for water together — sloping sides and margins for wildlife, shallow water or a bubble fountain where small children are at risk, and rainwater over tap water. It must also know that a rain garden is a connected system (planters, rills, pools, swales), not a single planted dip.
+
+Course / Paper / Book Name: Gardening for Wildlife (Andy McIndoe, in partnership with the RHS)
+Type: Course
+Platform / Publisher: Learning with Experts
+Link: https://www.learningwithexperts.com/collections/gardening/products/gardening-for-wildlife
+Price: Paid — £131.25 (was £175.00, save 25%, as listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course title, provider, price and description below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Rain gardens & wildlife ponds; Landscape ecology & biodiversity
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to create a beautiful garden that is also a haven for wildlife, attracting birds, bees, butterflies, insects and small animals without sacrificing good design.
+- Which trees, shrubs, perennials, bulbs and grasses to plant for pollinators and wildlife.
+- How to adapt garden features such as lawns, ponds and water features, and how to make insect and bird habitats.
+- How to naturally discourage unwanted visitors, and how to garden to encourage wildlife, including whether the garden is a place for wildlife to visit or to live.
+- The course includes 4 on-demand video lessons, lifetime access, downloadable notes, practical wildlife gardening assignments and a small interactive online classroom; it was designed and approved by wildlife plant experts at the RHS.
+What our agent must learn from it: The agent must learn that a wildlife garden does not have to mean a wild garden — design and habitat can be planned together, with the right plants and adapted features (ponds, lawns, shelters). It must ask whether the garden is for wildlife to visit or to live in, because that decides how much habitat the design must provide.
+
+Course / Paper / Book Name: Low Voltage Landscape Lighting Design (Kevin A. Mussmacher, P.E.)
+Type: Course
+Platform / Publisher: PDH Online (PDH Online Course for Engineers and Surveyors)
+Link: https://www.pdhonline.com/courses/e150/e150_new.htm
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course title, provider, outline and learning objectives below, so the link is not dead, it is unchecked. (This link was also one of the two browser.open attempts that returned 429 — do not treat that as a dead link.)
+Covers these Phase 1 skills: Landscape & garden lighting; Lighting for safety & security
+What it teaches (5 bullets, from the resource's own page/text only):
+- A set of definitions, theories and practical guidelines helpful and necessary in the design of a low voltage landscape lighting system for both residential and commercial properties, masterable in 3–5 hours depending on experience with electrical systems.
+- Section 1, Definitions and Theory; Section 2, Types of Lighting Fixtures and Techniques; Section 3, The Low Voltage Landscape Lighting Plan.
+- Section 4, Transformer Selection and Placement; Section 5, Implementation Tips; Section 6, Cost Estimating and Budgeting, with a multiple-choice quiz at the end.
+- Learning objectives include creating a landscape lighting layout, calculating voltage drops over a given line length, and determining the correct wattage fixture for a given application.
+- It is intended for architects and engineers who want to add landscape lighting to their services, and for landscape design professionals; since it is limited to low-voltage techniques and equipment, no electrician licence is required to perform this work.
+What our agent must learn from it: The agent must learn low-voltage lighting as a designed system — layout, fixture type, transformer placement and voltage drop — not as a string of lights bought and plugged in. It must be able to lay out a lighting plan, choose the right wattage for each application, and cost it, so paths, steps and trees are lit safely without glare or light pollution.
+
+Course / Paper / Book Name: Landscape Lighting: Design and LED Technology (Rutgers, course code AL0506CA27)
+Type: Course
+Platform / Publisher: Rutgers University, Office of Continuing Professional Education
+Link: https://cpe.rutgers.edu/landscape/landscape-lighting-design-led-technology
+Price: Paid — $430 per person; $395 per person early bird (by 16 February 2027, as listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course title, provider, price, dates and overview below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Landscape & garden lighting; Lighting for safety & security
+What it teaches (5 bullets, from the resource's own page/text only):
+- Lighting design and installation basics for both wired and wireless systems, in a hands-on classroom course, 23–24 February 2027, part of the Landscape Management II Certificate Program.
+- Key electrical topics such as amps, ohms and volts, as well as design and installation of wired and wireless systems.
+- Hands-on exercises where every participant works with the tools of the trade, covering both design and business strategies, taught by Dave Beausoleil of Cast Lighting, Inc.
+- The most recent offering (8.5 contact hours) was approved for credits from professional organisations, and the course is approved by the New Jersey State Approving Agency for Veterans Training.
+- Landscape lighting is presented as an opportunity to expand services and value to existing customers, but working with electricity requires an entirely new skill set and vocabulary.
+What our agent must learn from it: The agent must learn the electrical basics (amps, ohms, volts) and the practical difference between wired and wireless landscape lighting, so it can discuss a lighting scheme with an installer in the installer's own terms. It must treat lighting as a service that extends the garden's use after dark, with design and business decisions made together.
+
+Course / Paper / Book Name: Green Roof Design & Installation (Green Roof Professional Training, Part 1)
+Type: Course
+Platform / Publisher: Living Architecture Academy (Green Roofs for Healthy Cities)
+Link: https://livingarchitectureacademy.com/p/green-roof-design-installation
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course title, provider, curriculum and accreditation below, so the link is not dead, it is unchecked. (This link was also one of the two browser.open attempts that returned 429 — do not treat that as a dead link.)
+Covers these Phase 1 skills: Green roofs & living walls
+What it teaches (5 bullets, from the resource's own page/text only):
+- The latest information on green roof benefits, technical standards, product innovations, and design and installation best practice.
+- The course can be taken alone, and its material can also be used in preparation for the Green Roof Professional (GRP) Accreditation Exam.
+- It includes unlimited access to the course, access to the Green Roof Design & Installation Digital Resource Manual, and a certificate of completion.
+- Learning objectives include identifying the factors that influence the costs and benefits of green roofs, identifying green roof products and the performance criteria of green roof elements, and understanding green roof design practices.
+- The course is approved for 7.5 AIA/GRP, 7 ASLA and 5 APLD continuing education units; the instructor is Steven W. Peck, GRP, founder and president of Green Roofs for Healthy Cities.
+What our agent must learn from it: The agent must learn green roofs by system and performance criteria — benefits, costs, products, standards and installation — not as "plants on a roof". It must know that design, waterproofing, weight and maintenance are decided before planting, and that GRP accreditation is the professional benchmark for this work.
+
+Course / Paper / Book Name: Green Walls and Roofs BHT256 (ACS Distance Education)
+Type: Course
+Platform / Publisher: ACS Distance Education UK
+Link: https://www.acsedu.co.uk/courses/landscaping/green-walls-and-roofs-bht256-739.aspx
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course title, provider, code, duration and lessons below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Green roofs & living walls
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to construct, plant and maintain green walls and green roofs, including building techniques, appropriate plant selection, managing weight stress, water, pests and plant health.
+- Course code BHT256, duration approximately 100 hours, qualification Statement of Attainment, with 9 lessons, each ending in an assignment marked by the school's tutors.
+- How to develop appropriate and functional roof and vertical gardens, and to understand the components of roof gardens — extensive and intensive — and to compare different vertical garden systems and components.
+- How to select suitable plants for specific sites and conditions, and to apply the learning to residential, commercial or public landscapes.
+- Lesson 2 covers engineering considerations in building vertical and roof gardens, selecting materials and planning the non-living components; Lesson 9 covers landscaping with vertical gardens, including types of green walls, design considerations, aesthetics and functionality.
+What our agent must learn from it: The agent must learn the construction side of living walls and roofs — weight stress, water, engineering and materials — alongside plant selection, so a green roof or wall is specified as a buildable system. It must distinguish extensive from intensive roofs and compare vertical garden systems before recommending one for a site.
+
+Course / Paper / Book Name: Biodiversity Net Gain Training Courses (CIEEM training hub)
+Type: Course
+Platform / Publisher: CIEEM (Chartered Institute of Ecology and Environmental Management)
+Link: https://cieem.net/i-am/upcoming-training-and-events/bng-training-courses/
+Price: Price not listed on page (individual courses on the hub are priced separately)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the hub title, provider and course list below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Landscape ecology & biodiversity
+What it teaches (5 bullets, from the resource's own page/text only):
+- CIEEM provides a range of training courses for BNG practitioners, all aligned with the CIEEM Competency Framework.
+- Designing for Biodiversity Net Gain: designing BNG for development projects of various types, sizes and locations, from small-scale to large-scale and rural to urban, from the early stages of a project through ecological impact assessments and the design stage.
+- Biodiversity Statutory Metric Training: training on undertaking metric calculations for a development and its direct impacts on habitats, based on the Biodiversity Statutory Metric.
+- Using UKHab for Biodiversity Net Gain: the interface between Natural England's Biodiversity Metric v4.0 and UKHab, covering baseline habitat surveys, condition assessment, and feasibility and design of projects committed to BNG.
+- QGIS for Biodiversity Net Gain: building QGIS skills to carry out a BNG assessment, integrating pre-development habitat data with proposed development data, often provided by a landscape architect.
+What our agent must learn from it: The agent must learn BNG as a measured, designed outcome — baseline survey, metric calculation, habitat design and 30-year commitment — not as a vague "add some wildlife planting". It must know the metric, UKHab and QGIS are the tools that turn a landscape design into a defensible BNG figure, and that early-stage design is where most BNG is won or lost.
+
+Course / Paper / Book Name: Good practice for Statutory Biodiversity Metric Calculations: Training (CIEEM)
+Type: Course
+Platform / Publisher: CIEEM (Chartered Institute of Ecology and Environmental Management)
+Link: https://events.cieem.net/events/details/?id=f1752ac6-66bd-f111-aaad-7ced8d9ac9bc
+Price: Paid — £200 member early bird / £235 member; £305 non-member early bird / £340 non-member (as listed)
+Level: Beginner (as listed — beginner level competencies in Metric calculations; no significant prior knowledge required)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course title, provider, prices, level and learning outcomes below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Landscape ecology & biodiversity; Landscape construction specification & compliance
+What it teaches (5 bullets, from the resource's own page/text only):
+- Training on good practice for undertaking Metric calculations, based on the Statutory Biodiversity Metric issued for England's mandatory BNG regime.
+- It covers the baseline and post-development calculations, both on-site and off-site, with a focus on Metric calculations for a development.
+- Delegates watch four short pre-recorded introductory modules (about 75 minutes) before two 3-hour online training sessions, with presentations, practical sessions and time for Q&A.
+- Learning outcomes include an overview of the BNG legislative and policy framework and how it is reflected in the Statutory Biodiversity Metric, and undertaking a Metric calculation of the baseline and the post-development calculation according to good practice.
+- It is a beginner course for people who will either be authoring and/or reviewing the Statutory Biodiversity Metric in England; bookings close 9 November, with sessions 16–17 November 2026.
+What our agent must learn from it: The agent must learn to read a BNG metric calculation — baseline versus post-development, on-site versus off-site — and to understand the legislation and policy behind the numbers. That lets it check whether a landscape proposal genuinely delivers its claimed net gain, rather than taking a headline percentage on trust.
+
+Course / Paper / Book Name: Master Irrigator Program (University of Nevada, Reno Extension)
+Type: Course
+Platform / Publisher: University of Nevada, Reno Extension
+Link: https://extension.unr.edu/program.aspx?ID=369
+Price: Price not listed on page
+Level: Advanced (advanced training in efficient irrigation design and management, as listed)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the programme title, provider and objectives below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Sustainable landscape management
+What it teaches (5 bullets, from the resource's own page/text only):
+- Advanced training in efficient irrigation design and management, for homeowners, landscape professionals, Master Gardeners and water-conscious community members.
+- Participants gain hands-on, field-ready skills and practical decision-making tools that translate irrigation science into real-world application, with emphasis on reducing water waste, improving plant performance and promoting sustainable landscape management, especially in water-limited environments.
+- Irrigation 101, a foundational course introducing soil–water–plant relationships, irrigation system types, basic hydraulics and principles of water-efficient management.
+- Two upper-intermediate specialisation tracks: Drip Irrigation (201) and Sprinkler Irrigation (202).
+- Programme learning objectives include developing water-efficient irrigation schedules that reduce runoff, deep percolation and evaporation losses; participants completing all three courses are awarded a Master Irrigator Certificate.
+What our agent must learn from it: The agent must learn irrigation as soil–water–plant management — schedule water to the plant's need and the soil's capacity, and choose drip or sprinkler by that logic — not as a timer setting. It must use this to specify low-water, low-chemical landscape care (mulch, composting, efficient irrigation) that keeps a landscape healthy long term.
+
+Course / Paper / Book Name: Introduction to garden design (Cambridge University Botanic Garden, tutor Paul Herrington)
+Type: Course
+Platform / Publisher: Cambridge University Botanic Garden
+Link: https://www.botanic.cam.ac.uk/learning/courses/introduction-to-garden-design-2/
+Price: Paid — £150 (for all five sessions, as listed)
+Level: Beginner (introductory course, as listed)
+Link check (text fetcher): UNCONFIRMED — browser.open rate-limited (429) at check time; search result text matches the course title, provider, price and description below, so the link is not dead, it is unchecked.
+Covers these Phase 1 skills: Site analysis & inventory; Plant selection — right plant, right place
+What it teaches (5 bullets, from the resource's own page/text only):
+- Join RHS medal-winning garden designer Paul Herrington and start designing your own garden, across five sessions, 21 September–16 November 2026, 10am–1pm.
+- Explore design principles, ideas and inspiration, simple surveying and scale drawing, and planning for the right plant in the right place.
+- Develop a layout plan for your own garden and learn how to ensure year-round structure and interest.
+- The price is for all five sessions, which cannot be booked individually; bookings close 7 September.
+- The course is live and online, not made available as a recording; no specialist software is required, but a device with a microphone and webcam is needed.
+What our agent must learn from it: The agent must learn the homeowner's design sequence at its simplest — survey the site, draw it to scale, plan the layout, then choose the right plant for the right place — and to design for year-round structure and interest, not a single season. This is the accessible entry point for site analysis and plant selection in this category.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 21 skills have at least one resource above)
+
+================================================================
+SKILL COVERAGE:
+1. Site analysis & inventory — Covered
+2. Site planning & landscape masterplanning — Covered
+3. Landscape character & context — Covered
+4. Grading & earthworks — Covered
+5. Stormwater & SuDS — Covered
+6. Drainage detailing — falls, outlets, channels — Covered
+7. Planting design — structure, layers & succession — Covered
+8. Plant selection — right plant, right place — Covered
+9. Trees — selection, placement & root care — Covered
+10. Hedges, screening & boundaries — Covered
+11. Hard landscaping — paths, patios & paving — Covered
+12. Walls, steps & retaining structures — Covered
+13. Driveways & parking in the landscape — Covered
+14. Water features — ponds, rills, fountains — Covered
+15. Rain gardens & wildlife ponds — Covered
+16. Landscape & garden lighting — Covered
+17. Lighting for safety & security — Covered
+18. Landscape ecology & biodiversity — Covered
+19. Green roofs & living walls — Covered
+20. Sustainable landscape management — Covered
+21. Landscape construction specification & compliance — Covered
+
+================================================================
+ALL LINKS (one per line):
+https://www.classcentral.com/course/swayam-landscape-architecture-and-site-planning-basic-fundamentals-7955
+https://www.coursera.org/learn/geodesign?irclickid&irgwc=1&afsrc=1&utm_medium=partners&utm_source=impact&utm_campaign=226800&utm_content=b2c&utm_campaignid=MoocLab.club&utm_term=14726_NULL_1164546_
+https://sheffield.ac.uk/postgraduate/taught/courses/2027/landscape-architecture-ma
+https://www.waterstones.com/book/guidelines-for-landscape-and-visual-impact-assessment/landscape-institute/i-e-m-a/9780415680042
+https://www.wiley-vch.de/en/areas-interest/engineering/site-engineering-for-landscape-architects-978-1-118-09086-2
+https://www.ciria.org/CIRIA/Navigation/Events/Event_Display.aspx?EventKey=E27701&WebsiteKey=3f18c87a-d62b-4eca-8ef4-9b09309c1c91
+https://www.marshalls.co.uk/landscaping/tools-and-support/permeable-paving-suds
+https://www.hachettebookgroup.com/products/meta/9781604693706/
+https://www.rhs.org.uk/shows-events/viewevent?efid=5094
+https://www.rhs.org.uk/shows-events/viewevent?efid=3215
+https://www.rhs.org.uk/plants/for-places/screening
+https://www.rhs.org.uk/plants/types/hedges/choosing
+https://lantra.co.uk/course/preparation-of-bs5837-2012-compliant-surveys-reports/
+https://www.riba.org/academy/course-catalogue/integrating-trees-into-architectural-design/
+https://www.rhs.org.uk/shows-events/viewevent?efid=3636
+https://www.gatewayqualifications.org.uk/unit/126892/
+https://www.rhs.org.uk/shows-events/viewevent?efid=5182
+https://www.rhs.org.uk/wildlife/water-habitats
+https://www.learningwithexperts.com/collections/gardening/products/gardening-for-wildlife
+https://www.pdhonline.com/courses/e150/e150_new.htm
+https://cpe.rutgers.edu/landscape/landscape-lighting-design-led-technology
+https://livingarchitectureacademy.com/p/green-roof-design-installation
+https://www.acsedu.co.uk/courses/landscaping/green-walls-and-roofs-bht256-739.aspx
+https://cieem.net/i-am/upcoming-training-and-events/bng-training-courses/
+https://events.cieem.net/events/details/?id=f1752ac6-66bd-f111-aaad-7ced8d9ac9bc
+https://extension.unr.edu/program.aspx?ID=369
+https://www.botanic.cam.ac.uk/learning/courses/introduction-to-garden-design-2/
+
+================================================================
+END OF FILE — Phase 2 Batch 4 — 53 Landscape — 2026-12-03
+================================================================

@@ -1,0 +1,283 @@
+/*
+  THE TOKEN FILE (design tokens). Every colour, font, spacing size, motion time and image treatment of the page is written here, and only here.
+  It is loaded once per page, before the page's own stylesheet. styles.css and app/app.css hold layout and use these names with var(--name).
+  To restyle the page, change this file. The theme switch is the one the page already had: data-theme="dark" (the default) or "light" on <html>.
+  The 3D view reads the --three-* colours from here too (see docs/workspace/theme-colours.js), so it follows the theme.
+
+  Colour rules used for the values below:
+  - Text on its background: at least 4.5 to 1 (WCAG AA). Large text and the borders of controls: at least 3 to 1.
+  - The eight agent colours come from the colour-blind-safe Okabe-Ito set (a few shades changed to fit a dark and a light page).
+    Colour is never the only signal: every agent also has a letter and a shape (see docs/workspace/agents-info.js).
+  - No outside fonts and no outside images: the font names are the ones already on the visitor's device.
+*/
+
+/* ---------------------------------------------------------------- Shared: type, space, shape, motion */
+:root {
+  --root-size: 100%;
+  --font-text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Segoe UI Variable Display", "SF Pro Display", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --weight-display: 300;
+  --weight-text: 400;
+  --weight-strong: 600;
+  --weight-title: 500;
+  --weight-heading: 400;
+  --tracking-display: -0.03em;
+  --tracking-label: 0.08em;
+  /* Headings of the shell (app.css): wide letters, a calm weight and a generous line. --tracking-display stays for the older page (old-flow). */
+  --tracking-heading: 0.06em;
+  --leading-heading: 1.55;
+  /* A long heading that already fills its line (the sentence on the start page) keeps normal spacing: wider letters would wrap it onto one more line
+     and push the boxes below it down. Listed in KIRO_LOG.md under "For Category B (layout)". */
+  --tracking-heading-long: 0em;
+
+  /* The type scale: body 1, h3 1.125, lead 1.25, h2 1.5, h1 2, hero. Nothing on the page is smaller than the body size. */
+  --text-base: 1rem;
+  --text-small: 1rem;
+  --text-h3: 1.125rem;
+  --text-lead: 1.25rem;
+  --text-h2: 1.5rem;
+  --text-h1: 2rem;
+  --text-hero: clamp(2.75rem, 7.5vw, 6.25rem);
+  --leading-text: 1.55;
+  --leading-display: 1.05;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 5rem;
+  --space-9: 8rem;
+
+  --radius-sm: 0.5rem;
+  --radius: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 999px;
+
+  --radius-xs: 0.2rem;
+  --line-width: 1px;
+  --line-width-strong: 2px;
+  --line-width-bar: 3px;
+  --line-width-edge: 3px;
+  --line-width-card: 3px;
+  --focus-width: 3px;
+  --focus-offset: 2px;
+
+  --control-height: 2.75rem;
+  --badge-size: 2rem;
+  --badge-size-large: 2.75rem;
+  --badge-size-small: 1.5rem;
+  --swatch-size: 1rem;
+  --bar-height: 3.5rem;
+  --rail-width: 4.75rem;
+  --strip-width: 3.75rem;
+  --side-width: 22rem;
+  --measure: 46rem;
+  --page-max: 1400px;
+
+  /* Motion. Smooth and slow, never bouncy: --ease-calm has no overshoot (both middle points stay inside 0 to 1). Only opacity and transform move. */
+  --dur-fast: 140ms;
+  --dur: 260ms;
+  --dur-slow: 900ms;
+  --dur-slower: 1400ms;
+  --dur-glow: 18s;
+  --stagger: 80ms;
+  --stagger-calm: 160ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-calm: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --rise-distance: 0.75rem;
+  --hover-zoom: 1.03;
+
+  /* Imagery: a subtle radius; the warm tone and the soft shadow are set per theme below. */
+  --img-radius: 0.375rem;
+}
+
+/* Text size (Settings): the page is built in rem, so one number on the root element scales every size. */
+:root[data-text-size="small"] { --root-size: 87.5%; }
+:root[data-text-size="medium"] { --root-size: 100%; }
+:root[data-text-size="large"] { --root-size: 118.75%; }
+
+/* "Reduce motion" chosen in Settings: the same as the device setting below. */
+:root[data-reduce-motion="yes"] {
+  --dur-fast: 0.01ms;
+  --dur: 0.01ms;
+  --dur-slow: 0.01ms;
+  --dur-slower: 0.01ms;
+}
+
+/* "Reduce motion": every duration becomes (almost) nothing. styles.css also switches animations off. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0.01ms;
+    --dur: 0.01ms;
+    --dur-slow: 0.01ms;
+    --dur-slower: 0.01ms;
+  }
+}
+
+/* ---------------------------------------------------------------- Dark theme (the default) */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Deep warm charcoal, never blue. Surfaces step up a little in lightness and blend into each other: the lines are tonal, not bright.
+     Text is a soft warm white (not #fff). One muted bronze / champagne accent. */
+  --bg: #0f0d0b;
+  --bg-glow: #1b1713;
+  --surface: #161311;
+  --surface-2: #1c1815;
+  --surface-3: #24201b;
+  --line: #2b2621;
+  --line-control: #6f665b;
+  --text: #ece5da;
+  --text-muted: #b2a898;
+  --text-faint: #9a9081;
+  --accent: #b99d76;
+  --accent-ink: #14110e;
+  --accent-soft: #221c15;
+  --focus: #dcc7a4;
+
+  --bar-bg: #0c0a09;
+  --bar-text: #ece5da;
+
+  /* Depth: a soft shadow, never a heavy box. */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-2: 0 14px 36px rgba(0, 0, 0, 0.45);
+
+  --danger: #ff8a80;
+  --danger-bg: #2a1614;
+  --danger-line: #ff8a80;
+  --note-bg: #1c1813;
+  --note-line: #b99d76;
+  --note-text: #eadcc4;
+
+  /* Dark mode only: cards and images drift up a few pixels on hover and on the scroll reveal (transform only). */
+  --hover-lift: -0.1875rem;
+  --reveal-shift: 0.375rem;
+
+  /* Imagery: warm, soft, no clutter. */
+  --img-tone: sepia(0.12) saturate(0.92) brightness(0.96);
+  --img-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+
+  /* The eight agents: fill colour, and the letter colour on that fill. */
+  --agent-walls: #e69f00;
+  --agent-doors: #56b4e9;
+  --agent-floors: #009e73;
+  --agent-lighting: #f0e442;
+  --agent-furniture: #9a98ff;
+  --agent-decor: #cc79a7;
+  --agent-style: #a89f90;
+  --agent-reviewer: #ece5da;
+  --agent-ink: #0f0d0b;
+  --agent-neutral: #6f675c;
+
+  /* The top-down plan of a room (the "Place" step). */
+  --plan-room-fill: #161311;
+  --plan-room-line: #9b9081;
+  --plan-locked-fill: #2a2419;
+  --plan-locked-line: #b99d76;
+  --plan-unsure-fill: #33270f;
+  --plan-unsure-line: #e8b45a;
+  --plan-ink: #ece5da;
+
+  /* The 3D view. Hex only: Three.js reads these. */
+  --three-background: #0e0c0a;
+  --three-slab: #231f1b;
+  --three-slab-edge: #3c352d;
+  --three-room: #857b6d;
+  --three-clash: #ff4d4d;
+  --three-door-edge: #f4e3c8;
+  --three-window-edge: #f3ece0;
+  --three-locked-edge: #f3ece0;
+  --three-sky: #f6ead8;
+  --three-ground: #3b342c;
+  --three-neutral: #948b7e;
+  --three-warm: #ffddb0;
+  --three-glass: #9aa89f;
+  --three-floor-wood: #7a5638;
+  --three-floor-wood-dark: #4a321f;
+  --three-floor-tile: #9a9288;
+  --three-floor-grout: #4d4640;
+}
+
+/* ---------------------------------------------------------------- Light theme (a toggle) */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  /* Warm cream, never pure white or grey. Text is a warm dark brown-black (not #000). Accents: warm beige, soft stone, muted wood. */
+  --bg: #f3eee4;
+  --bg-glow: #e8dfcf;
+  --surface: #f9f6ee;
+  --surface-2: #ede6d8;
+  --surface-3: #e3dac9;
+  --line: #ddd3c1;
+  --line-control: #85796a;
+  --text: #2b2520;
+  --text-muted: #5a4f45;
+  --text-faint: #6a5e52;
+  --accent: #7d5c3c;
+  --accent-ink: #f9f6ee;
+  --accent-soft: #e6dac6;
+  --focus: #5a3d22;
+
+  --bar-bg: #f9f6ee;
+  --bar-text: #2b2520;
+
+  --shadow-1: 0 1px 2px rgba(60, 44, 28, 0.08);
+  --shadow-2: 0 14px 36px rgba(60, 44, 28, 0.14);
+
+  --danger: #b3261e;
+  --danger-bg: #f7e3df;
+  --danger-line: #b3261e;
+  --note-bg: #ece3d2;
+  --note-line: #7d5c3c;
+  --note-text: #3d3024;
+
+  /* Light mode: the hover and reveal only fade and zoom; nothing lifts. */
+  --hover-lift: 0rem;
+  --reveal-shift: 0rem;
+
+  --img-tone: sepia(0.08) saturate(0.95);
+  --img-shadow: 0 8px 24px rgba(60, 44, 28, 0.12);
+
+  --agent-walls: #a85200;
+  --agent-doors: #0b6fa4;
+  --agent-floors: #00704f;
+  --agent-lighting: #6b6200;
+  --agent-furniture: #4b46c8;
+  --agent-decor: #a8467f;
+  --agent-style: #6d6457;
+  --agent-reviewer: #2b2520;
+  --agent-ink: #f9f6ee;
+  --agent-neutral: #75695c;
+
+  --plan-room-fill: #f9f6ee;
+  --plan-room-line: #3a322a;
+  --plan-locked-fill: #e9dcc4;
+  --plan-locked-line: #7d5c3c;
+  --plan-unsure-fill: #f3e2c6;
+  --plan-unsure-line: #8a4b00;
+  --plan-ink: #2b2520;
+
+  --three-background: #e8e1d3;
+  --three-slab: #f1ece0;
+  --three-slab-edge: #b8ad9a;
+  --three-room: #85796a;
+  --three-clash: #d4001a;
+  --three-door-edge: #5a3a1a;
+  --three-window-edge: #fbf8f1;
+  --three-locked-edge: #2b2520;
+  --three-sky: #fbf3e4;
+  --three-ground: #cbc1ae;
+  --three-neutral: #8f8576;
+  --three-warm: #ffe9c8;
+  --three-glass: #aab5ac;
+  --three-floor-wood: #c19a6b;
+  --three-floor-wood-dark: #8f6a45;
+  --three-floor-tile: #e6e0d3;
+  --three-floor-grout: #a99f8f;
+}

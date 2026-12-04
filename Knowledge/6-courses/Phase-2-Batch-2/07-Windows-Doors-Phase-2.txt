@@ -1,0 +1,627 @@
+PHASE 2 — BATCH 2 — CATEGORY 07: WINDOWS / DOORS
+==================================================
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Section used: "## 07. Windows / Doors" only. File 05 is DEAD and was NOT used.
+Skill count check: EXACTLY 30 skills found in the map — matches the task. Proceeded with all 30.
+Date: 2026-12-03
+Research question used (once per subcategory/skill group): "Find the best real, legal, official courses / papers / books for [Windows / Doors - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+
+IMPORTANT — LINK-CHECK NOTE:
+Every link below was checked with the text fetcher (browser.open) as instructed, but the fetcher
+returned HTTP 429 (rate limit) on every attempt, including a single retry after a 60-second wait.
+Per the task rules this is marked UNCONFIRMED — blocked to fetcher, NOT dead — and no link was
+replaced with a guessed link. All 26 links below are verbatim URLs returned by web search, and
+the "What it teaches" bullets are taken ONLY from the search-returned excerpts of each resource's
+own page (the page text the search engine returned), not invented. A live-browser pass is still
+needed to turn these UNCONFIRMED verdicts into FOUND / NOT FOUND, as was done for Batch 1.
+No prices, levels or teaching points were invented: where a page did not state a price or level,
+that is recorded as "not listed / not stated".
+
+The 30 Phase 1 skills (exact titles from the map):
+1. Window size preference
+2. Window view preference (nature vs built, sky, street, people, none)
+3. Window placement, orientation and daylight
+4. Window privacy (sheer vs blackout vs none)
+5. Door type (solid / glazed / sliding / folding)
+6. Door open vs closed, thresholds and flexibility
+7. Ventilation, fresh air and indoor-outdoor connection
+8. Glazing types (single/double/triple, low-E, laminated, tempered)
+9. U-value, solar heat gain coefficient (SHGC) and visible transmittance (VT)
+10. Window frame materials (timber, aluminium, uPVC, steel)
+11. Window-to-wall ratio and facade balance
+12. Window treatments (blinds, shutters, sheer, blackout)
+13. Door hardware and ironmongery (hinges, handles, locks)
+14. Fire doors FD30/FD60, intumescent and smoke seals (BS 476)
+15. Acoustic doors and seals (Rw dB)
+16. Doorsets, door schedules and ironmongery specification
+17. Security, access and inclusive door design (clear width, lever handles)
+18. Rooflights and skylights
+19. Sheer curtains - light & privacy
+20. Blackout & lined curtains - sleep & warmth
+21. Curtain fullness, length & pleat style
+22. Roller, Venetian & Roman blinds
+23. Shutters - light, privacy & architecture
+24. Motorised & cordless treatments - safety
+25. Light filtering vs blackout by room
+26. Day vs night privacy at windows
+27. Draught, heat & glare control
+28. Rod, track & mounting height - near-ceiling practice
+29. Pelmet, valance & tiebacks
+30. Lining, interlining & finishing care
+
+====================================================================
+RESOURCES
+====================================================================
+
+------------------------------------------------------------
+RESOURCE 1
+------------------------------------------------------------
+Course / Paper / Book Name: Daylight: The First and Best Light (The Shape of Space — Interior Design Course, Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/interior-design-foundations/daylighting-interiors
+Price: Price not listed on page (openly readable course lesson; no paywall shown)
+Level: Level not stated (interior design foundations course)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Window size preference; Window placement, orientation and daylight; Window-to-wall ratio and facade balance
+What it teaches (5 bullets, from the resource's own page/text only):
+- Orientation changes everything: the same 1.2 m opening behaves like four different windows depending on which way it faces (north, east, south, west).
+- North light is soft, even and glare-free and stays steady all day, suiting a study, home office or reading nook; east light is a gentle morning gift, good for bedrooms, breakfast corners and kitchens.
+- South light is strong but obedient and easy to shade with a horizontal projection/overhang; west light is harsh low afternoon glare that bakes the room and needs vertical shading, deep reveals, screens, planting or smaller, higher openings.
+- How much glass: a window-to-floor-area ratio of roughly 10% to 20% for a well-lit habitable room, with the National Building Code minimum window opening for light and ventilation as the floor.
+- Daylight depth: light fades at about 2.5x window head height into the room, so window height and head height matter more than width alone.
+What our agent must learn from it: Window size is not a styling choice alone — it trades daylight, view, heat loss and privacy together, and orientation decides which of those wins. The agent must ask which way each window faces before recommending size, and use head height and the 10-20% glazing-to-floor guide rather than simply making windows bigger.
+
+------------------------------------------------------------
+RESOURCE 2
+------------------------------------------------------------
+Course / Paper / Book Name: Daylight and ventilation (ARCH-201 Lesson 6, HSM University)
+Type: Course
+Platform / Publisher: HSM University (hsmuniversity.org)
+Link: https://hsmuniversity.org/us/course/arch-201-design-studio-iv-housing/lesson-6-daylight-and-ventilation
+Price: Price not listed on page (openly readable course lesson; no paywall shown)
+Level: Level not stated (university architecture course lesson)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Window size preference; Window placement, orientation and daylight; Ventilation, fresh air and indoor-outdoor connection
+What it teaches (5 bullets, from the resource's own page/text only):
+- Daylight regulates the body's daily rhythms, affects mood and sleep, makes small rooms feel larger, reduces electric lighting need and can warm a room in winter.
+- Code minimums are low and say nothing about orientation or depth: the International Residential and Building Codes require glazing of at least 8% of habitable-room floor area, with at least 4% openable for natural ventilation unless mechanical ventilation is provided.
+- Orientation in the northern hemisphere: south-facing windows get the most useful sun (low and warm in winter, high and easy to shade in summer); east gives gentle morning sun; west gives hot, low afternoon sun that can overheat; north gives steady, even daylight without direct sun.
+- Good practice goes beyond minimums: windows in every habitable room, main living space to receive some direct sun on at least some winter days, and no home facing only north.
+- Useful daylight from a side window reaches about 2 to 2.5 times the height of the window head above the floor (a head at 8 ft lights about 16-20 ft deep); deeper parts of a room look gloomy and need electric light.
+What our agent must learn from it: The agent must treat windows as a daylight-plus-air system, not decoration: size, head height, orientation and openable area together decide light depth, warmth and fresh air. It must warn against single-aspect north-only homes and against rooms deeper than about 2.5x head height relying on one window.
+
+------------------------------------------------------------
+RESOURCE 3
+------------------------------------------------------------
+Course / Paper / Book Name: Effects of window view attributes on occupants' view satisfaction: Findings from human subject experiments evaluating actual window views (Chang & Schiavon, Building and Environment, 2026)
+Type: Paper
+Platform / Publisher: UC Berkeley eScholarship (open-access repository) / Building and Environment (Elsevier)
+Link: https://escholarship.org/content/qt2pc6c71s/qt2pc6c71s.pdf?v=lg
+Price: Free (open-access PDF via eScholarship, CC BY-NC-SA licence)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the paper content. NOT dead.
+Covers these Phase 1 skills: Window view preference (nature vs built, sky, street, people, none); Window-to-wall ratio and facade balance; Day vs night privacy at windows (via blind position findings)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Eight window/view factors were tested: number of layers visible, presence of nature, object-to-glazing distance, observer proxy, window-to-wall ratio, horizontal and vertical view angles, and blind position.
+- 69 participants each evaluated 15 real window views; views with rich nature were 3x more satisfying than views with less nature.
+- Views with at least 35% greenery or sky and unobstructed clear glazing were strongly associated with higher satisfaction.
+- Views without blinds were 2x more satisfying than views with blinds, and blind position shaped satisfaction by interacting with the other factors — when blinds were lowered, more nature or more distant objects gave no benefit.
+- Compliance with the LEED Quality Views guideline meaningfully increased satisfaction, particularly the requirement for unobstructed glazing.
+What our agent must learn from it: View quality is measurable, not just taste: nature/sky share, clear unobstructed glazing and view angles drive satisfaction, and a lowered blind cancels the benefit of a good view. The agent must ask what the homeowner actually sees (nature, sky, street, people, built elements) and protect the view with clear glazing and blinds that fully clear the glass, rather than treating the window as glass area alone.
+
+------------------------------------------------------------
+RESOURCE 4
+------------------------------------------------------------
+Course / Paper / Book Name: The nature of the view from home: Psychological benefits (Kaplan, R., Environment and Behavior, 2001)
+Type: Paper
+Platform / Publisher: APA PsycNet (American Psychological Association)
+Link: https://psycnet.apa.org/record/2002-02405-002
+Price: Price not listed on page (abstract freely readable; full text access/paywall not stated on the record page)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the abstract content. NOT dead.
+Covers these Phase 1 skills: Window view preference (nature vs built, sky, street, people, none)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Looking out of the window can provide many opportunities for restoration, and unlike other restorative opportunities, window viewing is more frequent and for brief moments at a time.
+- The setting is experienced from afar rather than while being in it.
+- A study at six low-rise apartment communities, using a survey with verbal and visual material, found that natural elements or settings in the view contribute substantially to residents' satisfaction with their neighbourhood and with diverse aspects of their sense of well-being.
+- Views of built elements, by contrast, affected satisfaction but not well-being.
+- Views of the sky and weather did not have a substantial effect on either outcome.
+What our agent must learn from it: The agent must distinguish what is in the view, not just whether there is a view: nature content supports well-being, built content supports satisfaction only, and sky alone does little. When a homeowner says they want "a view", the agent must ask whether nature is visible, because that is what carries the well-being benefit.
+
+------------------------------------------------------------
+RESOURCE 5
+------------------------------------------------------------
+Course / Paper / Book Name: Glass (ARCH-240 Lesson 6, HSM University)
+Type: Course
+Platform / Publisher: HSM University (hsmuniversity.org)
+Link: https://www.hsmuniversity.org/us/course/arch-240-building-materials-and-assemblies/lesson-6-glass
+Price: Price not listed on page (openly readable course lesson; no paywall shown)
+Level: Level not stated (university building materials course lesson)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Glazing types (single/double/triple, low-E, laminated, tempered); U-value, solar heat gain coefficient (SHGC) and visible transmittance (VT)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Ordinary window glass is soda-lime-silica glass (about 70% silica); low-iron glass is clearer, transmits more light and solar energy, and costs more.
+- Heat-strengthened glass is about twice as strong as annealed glass and breaks into larger pieces that tend to stay in the frame; fully tempered glass is about four times as strong and breaks into small, relatively harmless cubes, so it is a safety glass, and it cannot be cut or drilled after tempering.
+- Laminated glass bonds two or more panes with a plastic interlayer (usually PVB or ionoplast), is used for overhead glazing, balustrades, security and hurricane glazing, reduces sound transmission and blocks most ultraviolet light.
+- Modern windows use insulating glass units: two or three panes separated by sealed cavities filled with dry air or, better, argon or krypton gas; low-e coatings let visible light through but reflect long-wave infrared (room heat).
+- Window performance is rated by a few numbers every architect should be able to read, including the U-factor, which measures heat loss through the whole window including frame and edges.
+What our agent must learn from it: Glazing is a system choice, not a single pane: the agent must match glass type to the job (tempered where safety is required, laminated where falling glass, sound or security matter, low-e and gas-filled units where heat matters) and read whole-window U-factor rather than centre-of-glass claims.
+
+------------------------------------------------------------
+RESOURCE 6
+------------------------------------------------------------
+Course / Paper / Book Name: Fenestration & Glazing: U-Factor, SHGC, Condensation Resistance & VT (ARE 5.0 PPD study guide, OpenExamPrep)
+Type: Course
+Platform / Publisher: OpenExamPrep (open-exam-prep.com)
+Link: https://open-exam-prep.com/study-guides/are-ppd/building-envelope/fenestration-glazing-performance
+Price: Price not listed on page (openly readable study guide; no paywall shown)
+Level: Advanced (ARE 5.0 architect licensing exam preparation)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Glazing types (single/double/triple, low-E, laminated, tempered); U-value, solar heat gain coefficient (SHGC) and visible transmittance (VT)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fenestration openings are the most thermally vulnerable parts of the building enclosure, and optimising them requires mastering the optical and thermal performance metrics of the National Fenestration Rating Council (NFRC).
+- Energy codes (ASHRAE 90.1 and the International Energy Conservation Code) regulate fenestration on whole-assembly ratings, not centre-of-glass values.
+- U-factor measures the rate of non-solar steady-state heat transfer through the complete fenestration system (centre-of-glass, edge-of-glass spacer and frame); code baselines range from about U-0.45 in Climate Zone 1 down to U-0.22 or lower in Climate Zone 8.
+- SHGC is the fraction of incident solar radiation admitted through a window (0 to 1.0): low SHGC (0.25 or less) is critical in cooling-dominated climates, high SHGC (0.40 or more) is desirable on south-facing glass in heating-dominated climates for passive solar heating.
+- Visible Transmittance (VT) is the fraction of visible-spectrum radiation admitted, and Light-to-Solar Gain (LSG = VT / SHGC) above 1.50 is optimal — high daylight with low solar heat.
+What our agent must learn from it: The agent must read the NFRC label as a whole-window trade-off: a lower U-value means less heat loss, SHGC must be tuned to climate and orientation (low where cooling dominates, high on south glass where heating dominates), and VT must stay high enough for daylight — the three trade off against each other and cannot all be maximised at once.
+
+------------------------------------------------------------
+RESOURCE 7
+------------------------------------------------------------
+Course / Paper / Book Name: Checklist: Specifying external windows (RIBA Journal)
+Type: Course (professional specification guide — article/checklist, not a taught course)
+Platform / Publisher: RIBA Journal (ribaj.com)
+Link: https://www.ribaj.com/spec/checklist-specifying-external-windows/
+Price: Price not listed on page (openly readable article; no paywall shown)
+Level: Advanced (specification guidance for professionals)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Window frame materials (timber, aluminium, uPVC, steel)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Modern window specifications must balance aesthetics such as large glazing areas and slim sightlines with thermal efficiency, ventilation, weathertightness, security, acoustics and accessibility.
+- Timber frames (softwood, hardwood, modified timber) offer a classic natural aesthetic with excellent inherent thermal performance (low thermal conductivity).
+- uPVC is cost-effective and low-maintenance, with excellent thermal efficiency via multi-chambered profile designs, but can be susceptible to thermal expansion and contraction in extreme temperatures.
+- Aluminium (thermally broken) is favoured for modern designs for its high strength-to-weight ratio, allowing very slim profiles and large glazing spans, but requires an insulated polyamide thermal break to prevent cold bridging and condensation.
+- Steel is typically selected for heritage/conservation schemes or where ultra-high security and robust structural performance are essential, gives slim sightlines, carries a premium capital cost, and generally requires thermal breaks to meet current thermal building regulations and U-value targets.
+What our agent must learn from it: Frame material is a four-way trade-off between thermal performance, maintenance, sightlines and character: timber insulates naturally, uPVC is cheap and low-maintenance, aluminium needs a thermal break to perform but gives the slimmest large spans, and steel suits heritage and security at a premium. The agent must also check that frames sit correctly in the insulation zone to minimise thermal bridging.
+
+------------------------------------------------------------
+RESOURCE 8
+------------------------------------------------------------
+Course / Paper / Book Name: Window-to-Wall Ratio (MFM Architects glossary/guide)
+Type: Course (reference guide)
+Platform / Publisher: MFM Architects (mfm.sk)
+Link: https://www.mfm.sk/en/glossary/window-to-wall-ratio
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Window-to-wall ratio and facade balance
+What it teaches (5 bullets, from the resource's own page/text only):
+- Window-to-wall ratio (WWR) is glazed area divided by total facade area, and it is quoted in two incompatible ways: per-facade WWR (one orientation) and whole-building WWR (average across all facades, which hides performance differences).
+- Orientation matters more than a single target percentage: a 40% south-facing window wall and a 40% north-facing wall perform utterly differently in heating and cooling energy, daylight quality, glare risk and summer comfort.
+- Four trade-offs pull in different directions and flip by orientation: winter heat loss, winter solar gain, summer overheating, and daylight.
+- Useful orientation ranges given: south 30-50% if well-shaded (fixed overhang blocks summer, admits winter), north 15-30% driven by daylight need, east 20-35%, west 15-25% (severe low-angle afternoon sun needs external dynamic shading).
+- The denominator includes both glass and frame area in energy modelling, because the frame is structural enclosure and contributes to thermal performance.
+What our agent must learn from it: The agent must never quote one WWR number for a whole home: it must work facade by facade, because south glass can be generous if shaded while north and west glass are mostly heat loss and overheating risk. WWR drives daylight, overheating risk and energy use together, so the agent must balance the four trade-offs per orientation.
+
+------------------------------------------------------------
+RESOURCE 9
+------------------------------------------------------------
+Course / Paper / Book Name: Types of Doors for Your Home: Internal and External (No. 1 London)
+Type: Course (guide)
+Platform / Publisher: No. 1 London (no1london.co.uk)
+Link: https://no1london.co.uk/types-of-doors-for-your-home-complete-guide-to-flush-panel-glazed-french-patio-bi-fold-composite-aluminium-doors/
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated (homeowner guide)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Door type (solid / glazed / sliding / folding)
+What it teaches (5 bullets, from the resource's own page/text only):
+- A flush door has a smooth, flat face, suits modern rooms and takes paint well; check whether it is hollow-core (lighter, usually cheaper) or solid-core (heavier, typically quieter).
+- A glazed internal door passes light into a dark hall or between a kitchen and dining room; in England, Approved Document K asks for glass in a door, or in a panel beside one, to break safely or be protected another way.
+- A sliding door runs on a track and needs no swing space, which helps in a narrow hall; a pocket door slides into a cavity inside the wall, so it is a building job rather than a straight swap and must be settled before the wall is plastered.
+- French doors are a pair of glazed doors, hinged at the sides and meeting in the middle, so with both open you get the full width and no post in the way; bi-fold doors fold in panels and stack to one or both sides, opening most of the width, suiting open-plan kitchens and rear extensions.
+- A solid front door keeps the hall private; a part-glazed one lets in light, and frosted glass gives the privacy back; a stable door splits across the middle so the top half opens for air and light while the bottom stays shut.
+What our agent must learn from it: Door type changes light flow, privacy and how rooms connect at the same time: solid for privacy and quiet, glazed for borrowed light, sliding/pocket where swing space is missing, folding where a whole wall should open. The agent must match the mechanism to the room's light, privacy and space needs, and remember safety glass rules for glazed doors.
+
+------------------------------------------------------------
+RESOURCE 10
+------------------------------------------------------------
+Course / Paper / Book Name: 5 Things to Consider When Planning Interior Thresholds (ArchDaily)
+Type: Course (article/guide)
+Platform / Publisher: ArchDaily (archdaily.com)
+Link: https://www.archdaily.com/1187415/5-things-to-consider-when-planning-interior-thresholds
+Price: Price not listed on page (openly readable article; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Door open vs closed, thresholds and flexibility; Door type (solid / glazed / sliding / folding)
+What it teaches (5 bullets, from the resource's own page/text only):
+- An opening between two rooms shapes how people move, what they see from one space to another, and whether an area feels connected or separate — yet doors' impact on interior organisation is often considered late in the design process.
+- The core question is how two spaces should relate: remain connected, be separated, or alternate between the two; openings, partitions, hinged doors, pivot doors, sliding doors and furniture each offer different possibilities.
+- A kitchen connected to a living room may benefit from a wide opening that preserves visual continuity while still allowing separation during cooking or entertaining; a home office may stay open during the day but still need visual and acoustic privacy for focused work or calls.
+- Not every transition requires a door: changes in floor finish, deeper openings, screens, or variations in ceiling height can distinguish areas without closing them off.
+- The door mechanism affects circulation and usable space: hinged doors need swing clearance coordinated with furniture and corridors; pivot doors rotate around pivot points set away from a conventional side hinge; sliding doors move parallel to a wall, and pocket doors slide into a wall cavity, leaving the opening unobstructed.
+What our agent must learn from it: The agent must ask how two rooms should relate across the day — connected, separated, or alternating — before choosing a door, because open vs closed boundaries change how flexible a home feels. Hinged, pivot, sliding and pocket systems each trade swing space, wall space and how fully the opening clears, and sometimes no door at all (a level change or screen) is the right answer.
+
+------------------------------------------------------------
+RESOURCE 11
+------------------------------------------------------------
+Course / Paper / Book Name: Natural Ventilation (SDAPP 1.2 fact sheet, City of Glen Eira)
+Type: Course (official fact sheet/guide)
+Platform / Publisher: City of Glen Eira, Australia (gleneira.vic.gov.au)
+Link: https://www.gleneira.vic.gov.au/media/13350/01-2-natural-ventilation-2022.pdf
+Price: Free (official council fact sheet PDF)
+Level: Beginner
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the fact sheet content. NOT dead.
+Covers these Phase 1 skills: Ventilation, fresh air and indoor-outdoor connection
+What it teaches (5 bullets, from the resource's own page/text only):
+- Natural ventilation is the movement of a sufficient volume of fresh air through a dwelling, room or building to replace indoor air, and it is best achieved by having window openings across multiple aspects, or windows located on more than one side.
+- Natural ventilation is when fresh air can freely enter and exit using only passive elements of the building envelope such as doors and windows, created by pressure differences between inside and outside induced by wind and air temperature differences.
+- In most situations, optimising natural ventilation is the most affordable and effective way to manage indoor air quality, and it also reduces the need for air conditioning energy use.
+- Cross ventilation occurs when an internal space has two or more openings on different orientations so that a breeze can flow through and flush out hot or stale air.
+- Passive stack (buoyancy) ventilation relies on rising hot air and requires high and low level openings so warm air is flushed from higher openings and cooler air is drawn in through lower openings.
+What our agent must learn from it: Windows are the ventilation system, not just light and view: the agent must look for openings on more than one aspect for cross ventilation and for high-plus-low openings for stack ventilation. A room with windows on one wall only cannot ventilate properly, however large the window is.
+
+------------------------------------------------------------
+RESOURCE 12
+------------------------------------------------------------
+Course / Paper / Book Name: Fire Door Installation Standards & Requirements (Squote)
+Type: Course (guide)
+Platform / Publisher: Squote (squote.app)
+Link: https://squote.app/knowledge/fire-safety/fire-door-installation
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Fire doors FD30/FD60, intumescent and smoke seals (BS 476); Doorsets, door schedules and ironmongery specification
+What it teaches (5 bullets, from the resource's own page/text only):
+- FD30 means 30 minutes fire resistance (integrity), the most common rating in residential and commercial buildings; FD60 means 60 minutes, required for higher-risk locations, stairwells in taller buildings and plant rooms; FD30S/FD60S add smoke control.
+- The test standard is BS 476-22 (older UK) or BS EN 1634-1 (current European); products may carry either.
+- A complete doorset is frame, leaf, intumescent seals, smoke seals, glazing and ironmongery, all tested together — swapping any component can void the certificate.
+- Intumescent strips are mandatory, typically in the frame rebate (wider or double strip for FD60), and expand to seal the gap when heated; smoke seals are brush or compression type where the S designation applies.
+- Gap tolerances are typically 3 mm maximum at hinge edge, latch edge and top, and 8-10 mm at the bottom over a threshold; the Fire Safety (England) Regulations 2022 require quarterly checks of fire doors in common areas and annual checks of flat entrance doors.
+What our agent must learn from it: A fire door only works as a tested doorset — door, frame, seals, hinges and closer together — never as a leaf alone. The agent must specify FD30 vs FD60 by risk, insist on intumescent and smoke seals as part of the tested assembly, and record the rating in the door schedule so nothing is substituted on site.
+
+------------------------------------------------------------
+RESOURCE 13
+------------------------------------------------------------
+Course / Paper / Book Name: Acoustic Doors: Ratings and Specification (ArxBridge)
+Type: Course (guide)
+Platform / Publisher: ArxBridge (arxbridge.co.uk)
+Link: https://arxbridge.co.uk/guides/acoustic-doors/
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Acoustic doors and seals (Rw dB)
+What it teaches (5 bullets, from the resource's own page/text only):
+- An acoustic door is a doorset with a stated Rw figure; Rw is the weighted sound reduction index, a single number in decibels that says how much airborne sound the doorset stops.
+- The rating belongs to the complete assembly as tested — leaf, frame, seals, threshold and any glazing — and it only holds while every part on site matches the parts in the test report.
+- Rw is measured in a laboratory to BS EN ISO 10140-2 and rated to BS EN ISO 717-1; it is reported with adaptation terms as Rw (C; Ctr), C for speech-like sound and Ctr for low-frequency sound such as traffic.
+- A well-fitted solid core doorset with effective perimeter seals typically reaches Rw 30 to 35 dB, while the same doorset without effective seals can fall to Rw 20 to 25 dB.
+- The gap between Rw 25 dB and Rw 35 dB is the difference between hearing every word through the door and hearing only a murmur; Rw describes airborne sound only, not impact sound or vibration.
+What our agent must learn from it: An acoustic door's rating depends on the leaf, seals and frame together, and a gap undoes it — a 10 dB loss from missing seals is the difference between hearing every word and hearing a murmur. The agent must ask for the test report for the exact doorset, specify Rw for the whole doorset (not the leaf), and check seals, threshold and glazing as part of the rating.
+
+------------------------------------------------------------
+RESOURCE 14
+------------------------------------------------------------
+Course / Paper / Book Name: How to Specify Internal Doors: UK Guide (Avoice)
+Type: Course (specification guide)
+Platform / Publisher: Avoice (avoice.co)
+Link: https://www.avoice.co/guides/how-to-specify-internal-doors
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Advanced (specification guidance)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Doorsets, door schedules and ironmongery specification; Door hardware and ironmongery (hinges, handles, locks); Security, access and inclusive door design (clear width, lever handles)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Specify a factory-made timber doorset rather than a loose leaf and frame: state leaf construction and thickness, facing and lipping, frame profile, duty class to BS EN 1192, clear opening width, glazing and any acoustic seals.
+- Confirm with the fire strategy that each door really is a non-fire door, then let the door schedule give each opening its type, size, handing and ironmongery set.
+- The guide covers internal timber doorsets under Uniclass Pr_30_59_24_97 Wood doorsets; where leaf and frame are bought separately, the leaf has its own codes (Pr_30_59_23_97 flush leaves, Pr_30_59_23_98 panelled leaves).
+- A product clause must cover the manufacturer and product reference, the product standard (BS EN 14351-2 for internal pedestrian doorsets, where declared), threshold detail and level threshold with undercut to the finished floor, and ironmongery sets from the ironmongery schedule suited to leaf weight.
+- Approved Document M sets door widths as effective clear widths — the gap a wheelchair can pass through, measured from the stop on the latch side to the nearest obstruction on the hinge side — and the required clear width should be put in the door schedule as well as the leaf size.
+What our agent must learn from it: Every door needs a schedule entry (size, type, rating, hardware, handing, clear width) so nothing is missed on site, and the schedule must carry the clear opening width, not just the leaf size. The agent must specify doorsets as complete tested products, tie ironmongery sets to leaf weight, and never leave a property blank — where it does not apply, say so rather than leaving it blank.
+
+------------------------------------------------------------
+RESOURCE 15
+------------------------------------------------------------
+Course / Paper / Book Name: Architectural Hardware Guide — Types, Specs, Selection (SpecForge / SourceBySpec)
+Type: Course (guide)
+Platform / Publisher: SourceBySpec (sourcebyspec.com)
+Link: https://www.sourcebyspec.com/encyclopedia/architectural-hardware.html
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Advanced
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Door hardware and ironmongery (hinges, handles, locks)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Architectural hardware is the family of mechanical components that hang, latch, lock, control and trim a door, window or cabinet opening: butt hinges, cylindrical and mortise locksets, exit devices, door closers, lever and pull furniture, flush bolts, coordinators and operating gear.
+- In commercial and institutional construction it is treated as an engineered life-safety system rather than a finishing accessory, because the same opening must protect egress, fire separation, security and accessibility at once.
+- Selection is governed by tested performance standards, not catalogue photographs: in North America ANSI/BHMA A156 (Grades 1, 2, 3); in Europe the EN standards (EN 1935 hinges, EN 1906 handles, EN 1154 closers, EN 179, EN 1125).
+- On a single commercial door leaf the assembly typically includes hinges or a continuous geared hinge, a lockset or latchset, a cylinder, a door closer, an exit device where egress demands it, plus kick plates, push and pull bars, weatherstripping, thresholds and stops.
+- The discipline that coordinates these items into a single schedule is door hardware specification, formally Division 08 71 00 (Door Hardware) in construction documents.
+What our agent must learn from it: Hardware must suit the door weight, use and fire rating, and be chosen by tested grade (EN 1935/1906/1154 or BHMA grade), not by looks — a hinge, lock or closer without test evidence can void a fire rating and fail on egress or access. Lever handles suit inclusive design, and every item belongs in a hardware schedule tied to its door.
+
+------------------------------------------------------------
+RESOURCE 16
+------------------------------------------------------------
+Course / Paper / Book Name: DDA-Compliant Doors: 2026 Essex Guide (Access Automation)
+Type: Course (guide)
+Platform / Publisher: Access Automation (accessauto.co.uk)
+Link: https://www.accessauto.co.uk/dda-compliant-doors-2026-essex-guide/
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Security, access and inclusive door design (clear width, lever handles); Door open vs closed, thresholds and flexibility
+What it teaches (5 bullets, from the resource's own page/text only):
+- "DDA-compliant" now means designing to the Equality Act 2010 and applying Part M (Approved Document M), BS 8300 and EN 16005, covering inclusive access, layouts and safe operation of manual and automatic doors.
+- Measure the effective clear width between the stop and the open leaf, not the nominal leaf size, and include handle projections; target at least 800 mm on accessible routes, with 850-900 mm better for angled approaches or higher traffic.
+- Provide a nib of at least 300 mm on the pull side (200 mm on the push side) so seated users can reach the handle, with level landings and turning space.
+- As a BS 8300 guide, aim for 30 N or less to start movement and 22 N or less through mid-swing on accessible routes; set handle heights between 900-1000 mm above floor, and use lever handles or 300 mm D-pulls with 45-50 mm clearance.
+- Aim for flush thresholds; if unavoidable, keep any upstand to 15 mm maximum with a 45-degree chamfer, recess entrance mats so they are level, and apply two manifestation bands on full-height glass at 850-1000 mm and 1400-1600 mm.
+What our agent must learn from it: Clear opening width and handle type decide whether a door is usable by everyone: the agent must measure effective clear width (not leaf size), require lever handles at 900-1000 mm, keep opening forces low, and insist on flush or near-flush thresholds (15 mm maximum, chamfered). Security must not come at the cost of access — locks and readers must sit at reachable heights too.
+
+------------------------------------------------------------
+RESOURCE 17
+------------------------------------------------------------
+Course / Paper / Book Name: Skylight Design: Daylight Strategy Without Glare or Heat Gain (ArchitectGPT)
+Type: Course (guide)
+Platform / Publisher: ArchitectGPT (architectgpt.io)
+Link: https://www.architectgpt.io/blog/skylight-design-daylight-strategy-without-glare-or-heat-gain
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Rooflights and skylights; Draught, heat & glare control (glare and heat-gain aspects)
+What it teaches (5 bullets, from the resource's own page/text only):
+- A well-planned skylight can transform a room, but without a clear daylighting strategy skylights can create glare, overheating, fading and uneven illumination that works against comfort.
+- Start with the daylighting strategy, not the product: a residential skylight should solve a specific problem (dark hallway, windowless bath, central kitchen, stairwell, finished attic), each needing a different balance of brightness, privacy and thermal performance.
+- A skylight in a cool northern climate has different implications than one in a hot, sunny region; south- and west-facing roof planes can deliver intense solar gain, while north-facing installations often provide softer, more consistent daylight.
+- Roof windows are ideal within reach or where ventilation and a view of the sky help, and are effective in attics and loft conversions, but can introduce more glare and heat gain without proper glazing and shading.
+- Fixed skylights suit daylight without added ventilation complexity; venting models suit kitchens, baths and upper stories where heat and moisture need releasing; solar tubes suit small spaces such as hallways, closets, interior bathrooms and pantries — and bigger is not always better.
+What our agent must learn from it: Rooflights bring deep daylight but also glare, heat gain and cleaning access issues, so the agent must start from the room's problem (which dark space, what light quality) and choose type, size, orientation, glazing and shading together. A smaller, well-placed rooflight with the right glass often performs better than an oversized one, and venting models double as purge ventilation for kitchens and bathrooms.
+
+------------------------------------------------------------
+RESOURCE 18
+------------------------------------------------------------
+Course / Paper / Book Name: Different Types of Curtains for Your Home | Curtain Buying Guide (Zenn Interiors)
+Type: Course (guide)
+Platform / Publisher: Zenn Interiors (zenninteriors.co.uk)
+Link: https://zenninteriors.co.uk/different-types-of-curtains/
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated (homeowner guide)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Sheer curtains - light & privacy; Blackout & lined curtains - sleep & warmth; Curtain fullness, length & pleat style; Lining, interlining & finishing care; Window privacy (sheer vs blackout vs none)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The main types of curtains include sheer, lined, blackout and interlined curtains, while popular heading styles include pencil pleat, pinch pleat, wave, eyelet and tab top; construction decides privacy, light control, insulation and appearance, while heading decides fold shape, fitting method and overall style.
+- Sheer curtains are lightweight, translucent fabric that allows daylight through; they can make it harder to see into a room during the day, particularly when the exterior is brighter than the interior, and are best for living rooms, dining rooms and large windows where daylight matters.
+- Lined curtains have a separate layer attached behind the decorative face fabric, giving a more finished appearance and improving opacity and fabric drape.
+- Blackout curtains use specially designed fabric or lining to block most or all light passing directly through the curtain material.
+- Interlined curtains include an additional soft layer between the decorative fabric and the lining, giving greater body and better insulating properties; they are heavier and bulkier, so the pole or track must suit the finished curtain weight, and interlining can soften some sounds but is not complete soundproofing.
+What our agent must learn from it: The agent must separate construction from heading: sheer for daylight with daytime privacy, lined for better drape and opacity, blackout for sleep, interlined for body, warmth and insulation — and always check the pole/track can carry the weight. Layering sheer with lined or blackout gives day and night control in one window.
+
+------------------------------------------------------------
+RESOURCE 19
+------------------------------------------------------------
+Course / Paper / Book Name: Curtain Measurement Guide: Measure Custom Drapery (The Hues)
+Type: Course (guide)
+Platform / Publisher: The Hues (thehues.com)
+Link: https://thehues.com/pages/curtain-measurement
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Curtain fullness, length & pleat style
+What it teaches (5 bullets, from the resource's own page/text only):
+- Different curtain thicknesses need different fullness recommendations: pleated headers use 200-230% fabric fullness built into the design, so only about 1.1x extra fullness is needed for French pinch pleat, Euro pleat, inverted box pleat and goblet headers.
+- For soft-top headers (back tab, rod pocket), recommended fullness is 2x for sheer curtains, 1.5x for single/double layer blackout or room-darkening curtains, and 1.2x for 4-layer soundproof curtains (more would be too bulky and hard to open).
+- For grommet headers the recommended fullness ratio is 1.5x; for pleat hook and clip ring headers it is 2x for sheer, 1.8x for blackout/room darkening, and 1.6x for 4-layer soundproof.
+- Stack width when fully open is typically about 15-25% of the curtain panel width (15-20% for pleat hook and clip rings).
+- Finished length follows curtain length rules: hover (just above the floor) or puddle (extra fabric pooling on the floor), with height adjustments made automatically for the chosen header and finish.
+What our agent must learn from it: Curtain fullness, length (floor, puddle, sill) and pleat style change formality and how the curtain hangs, and fullness is a number, not a guess: about 2x for sheers, 1.5x for blackout on soft-top headers, and 200-230% built into pleated headings. The agent must also allow 15-25% stack width so open curtains do not cover the glass.
+
+------------------------------------------------------------
+RESOURCE 20
+------------------------------------------------------------
+Course / Paper / Book Name: How to Choose the Right Curtains for Your Interior (Ian Mankin)
+Type: Course (guide)
+Platform / Publisher: Ian Mankin (ianmankin.co.uk)
+Link: https://ianmankin.co.uk/advice/how-to-choose-the-right-types-of-curtains-for-your-interior/
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Sheer curtains - light & privacy; Blackout & lined curtains - sleep & warmth; Curtain fullness, length & pleat style; Rod, track & mounting height - near-ceiling practice
+What it teaches (5 bullets, from the resource's own page/text only):
+- First decide how much light the curtains should let through: blackout lining for bedrooms and living rooms where keeping out natural light is a priority (south-facing rooms to keep them cool, or rooms of young children who need daytime naps); heavyweight wool and velvet naturally retain heat while keeping out unwanted light.
+- Linen sheer drapes or voiles suit rooms that need a little light during the day: they provide a little privacy while letting in a large amount of light.
+- Install the curtain track or pole before taking measurements, so the finished length is known; position the hanging panel about six inches above the window frame to give a sense of height to smaller rooms.
+- For length, measure from the top of the track or the bottom of the hanging rings down to 1 cm above floor level for a modern crisp design; adding an extra couple of inches creates a puddled look (best with medium-weight fabric), while a few centimetres above the floor gives a neat contemporary break.
+- For width, measure the entire span of the track or pole including the return, add 4-8 inches on either side, and double the total to create fullness; in bedrooms needing complete darkness add the full 8 inches on either side, and for a pleated heading multiply by 2.5 before adding the side allowances.
+What our agent must learn from it: The agent must choose curtains by room use first (blackout for sleep and south-facing heat, sheer where daylight matters), then set mounting height, length and fullness as numbers: rod about six inches above the frame, length to 1 cm above the floor or puddled, width doubled for fullness with extra side overlap in bedrooms. Mounting near the ceiling is a practice convention to make ceilings feel taller, not a rule.
+
+------------------------------------------------------------
+RESOURCE 21
+------------------------------------------------------------
+Course / Paper / Book Name: Types Of Window Blinds Explained: Which Blind Is Right For Your Home (SG-S / Silent Gliss)
+Type: Course (guide)
+Platform / Publisher: SG-S (sg-s.co.uk)
+Link: https://www.sg-s.co.uk/blog/different-types-of-blinds-for-windows
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated (homeowner guide)
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Roller, Venetian & Roman blinds; Window treatments (blinds, shutters, sheer, blackout); Light filtering vs blackout by room
+What it teaches (5 bullets, from the resource's own page/text only):
+- The right blind depends on the shape of the windows, how the room is used, the level of privacy required and how much light is wanted; differences lie in how the blind opens, the material used and the degree of light control.
+- Roller blinds are a single piece of fabric that rolls up onto a tube at the top of the window; the simple design takes up little space and keeps the window relatively unobstructed when fully open, and suits almost any room, with light-filtering fabric softening light or dim-out/blackout options significantly reducing light.
+- Roman blinds use a fabric panel that forms horizontal folds as it is raised, giving a softer, more decorative look than a roller; they suit living rooms, dining rooms and bedrooms where a cosy atmosphere is wanted, and blackout or thermal linings can improve light control and comfort.
+- Venetian blinds consist of horizontal slats that can be tilted to control the amount of light entering; tilting the slats offers precise control over light levels, brightness and privacy, letting you direct light upwards or block a direct line of sight from the street without closing the blind completely.
+- Roman blinds typically take up more space at the top of the window when raised, and decorative fabrics are not usually the most practical option for bathrooms or damp areas; roller systems are available with spring, chain, battery and electric operation.
+What our agent must learn from it: Roller, Venetian and Roman blinds give precise but different light control: rollers are simple and unobtrusive, Venetians give the finest control because slats tilt without closing, and Romans give softness and a furnished look but stack higher. The agent must match the blind to the room — light-filtering for living rooms, blackout for bedrooms — and remember that privacy and cleaning needs differ by type.
+
+------------------------------------------------------------
+RESOURCE 22
+------------------------------------------------------------
+Course / Paper / Book Name: How To Choose Window Blinds: Light, Privacy & Room Fit (Architecture Lab)
+Type: Course (guide)
+Platform / Publisher: Architecture Lab (dev.architecturelab.net)
+Link: https://dev.architecturelab.net/how-to-choose-window-blinds/
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Roller, Venetian & Roman blinds; Window treatments (blinds, shutters, sheer, blackout); Light filtering vs blackout by room; Day vs night privacy at windows
+What it teaches (5 bullets, from the resource's own page/text only):
+- Window blinds shape daylight and the appearance of the opening at the same time: tilted slats can take direct sun off a desk without closing the view, while a translucent roller softens light across the full pane.
+- The room sets the first question: a desk needs a readable screen and some daylight, while a bedroom needs darkness at dawn and privacy after dusk; fabric controls light through the blind, while its mount and the way it opens determine the light around it and the glass visible when raised.
+- On a street-facing window, daytime comfort and evening privacy ask different things of the same blind: a light-filtering fabric can soften the sun while keeping the room connected to the street, but after dark, with lamps on inside, that open weave may reveal far more than it did by day.
+- In a bedroom, opacity solves only the light passing through the fabric: a roller fitted inside the reveal can leave bright strips beside the cloth and above the tube, and more overlap from an outside mount, a curtain layer or compatible side channels can reduce those gaps.
+- Blinds leave different amounts of material in the window when open: roller fabric winds onto a tube, Roman fabric gathers in folds at the top, and Venetian slats can tilt without the whole blind rising — each movement changes the view and the daylight reaching the room.
+What our agent must learn from it: The agent must test blinds against the room's real use and against night as well as day: a light-filtering blind that is private by day can be see-through at night with lights on, and a "blackout" blind is only as dark as its edges. Light filtering suits living rooms, blackout suits bedrooms, and the choice must follow room use, not only looks.
+
+------------------------------------------------------------
+RESOURCE 23
+------------------------------------------------------------
+Course / Paper / Book Name: Plantation Shutters London | Bespoke, Made to Measure (London Shutters and Steel)
+Type: Course (guide)
+Platform / Publisher: London Shutters and Steel (londonshuttersandsteel.co.uk)
+Link: https://www.londonshuttersandsteel.co.uk/plantation-shutters
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Shutters - light, privacy & architecture; Window treatments (blinds, shutters, sheer, blackout)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Plantation shutters are made-to-measure interior window shutters built from framed panels of horizontal louvres that tilt to control light and privacy; they are fixed to the window reveal or frame rather than hung above it, so they become part of the architecture of the room.
+- The louvres are angled with a tilt rod or a hidden mechanism, and the panels themselves can be opened back like doors for full access to the glass; each frame is manufactured to a surveyed opening, so shutters sit neatly in bays, arches, sashes and non-square reveals.
+- Benefits include precise light control (angle louvres instead of choosing open or closed) and privacy at street level without losing daylight; a limitation is that blackout is not absolute — some light passes between louvres.
+- Types: full-height shutters (one continuous run of panels, the cleanest and most architectural option, usual for bedrooms and street-facing reception rooms); tier-on-tier (separate upper and lower panels opening independently, ideal for tall Victorian sash windows); cafe-style (lower portion only, keeping the top clear); bay-window and solid-panel shutters.
+- Materials range from hardwood and engineered timber to moisture-resistant polymers for bathrooms and kitchens; louvre width, panel layout, frame style, hinge position and finish are all specified individually for each window (narrow louvres 47-63 mm, mid 76 mm most widely used, wide louvres for a more open view).
+What our agent must learn from it: Shutters suit architecture and give light and privacy control in one fitted fixture, but they need exact frame fit and cleaning access, and they do not give true blackout. The agent must choose the format by room and window — full-height for bedrooms, tier-on-tier for tall sashes, cafe-style where only eye-level privacy is needed — and match material to humidity (polymer for bathrooms and kitchens).
+
+------------------------------------------------------------
+RESOURCE 24
+------------------------------------------------------------
+Course / Paper / Book Name: Child Safe Blinds & Shutters: Cord Safety Guide (FAB Shutters and Blinds)
+Type: Course (guide)
+Platform / Publisher: FAB Shutters and Blinds (fabshuttersandblinds.co.uk)
+Link: https://fabshuttersandblinds.co.uk/guides/child-and-pet-safe-window-coverings.html
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Motorised & cordless treatments - safety; Shutters - light, privacy & architecture
+What it teaches (5 bullets, from the resource's own page/text only):
+- Since 2014, any indoor blind supplied or professionally fitted in the UK must meet the child-safety rules in BS EN 13120; the safest choice is a blind with no cords or chains, and if a blind does have cords, a fitted safety device must keep them out of reach.
+- Shutters have no cords at all — nothing dangling, nothing to tangle — which is why many families choose them for children's rooms; you open the panels and tilt the louvres by hand.
+- The 2014 update (A1) brought many more types of blind under the rules and expanded the section on strangulation hazards from cords; BS EN 16433 covers how blinds are tested and BS EN 16434 covers the rules for safety devices.
+- The BBSA says a blind is "safe by design" when it is cordless or has concealed or tensioned cords: wand-operated vertical blinds, spring-operated roller blinds, tensioned pleated blinds, wand-operated Venetian blinds, motorised blinds and shutters all qualify.
+- Motorised blinds are controlled by remote, switch or app, so there is no operating cord or chain at all — but inner cords inside some styles can still form a loop, so the specific motorised style must be checked for a child's room; corded blinds need safety devices such as cleats, chain tensioners or breakaway connectors.
+What our agent must learn from it: Motorised and cordless treatments remove cord risk for children and pets, but the agent must check the actual control system, not the look: "safe by design" means cordless or concealed/tensioned cords under BS EN 13120, and motorisation costs more and needs power (battery or wired). Where cords remain, a fitted safety device is a legal requirement, not an optional extra.
+
+------------------------------------------------------------
+RESOURCE 25
+------------------------------------------------------------
+Course / Paper / Book Name: How to Improve Window Privacy Without Losing Light (Sunshades & Shutters)
+Type: Course (guide)
+Platform / Publisher: Sunshades & Shutters (sunshades-shutters.co.uk)
+Link: https://www.sunshades-shutters.co.uk/how-to-improve-window-privacy/
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Window privacy (sheer vs blackout vs none); Light filtering vs blackout by room; Day vs night privacy at windows; Draught, heat & glare control (privacy/layering aspects; see caveat in coverage list)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Privacy is not an all-or-nothing requirement: before choosing a treatment, think about when you feel overlooked and from where — a living room facing the pavement may need daytime privacy, a bedroom may only need complete coverage after dark, and a bathroom needs privacy at every hour.
+- A sheer blind can soften a direct view in daylight but will not provide the same protection at night when the room is illuminated; a blackout blind is excellent for a bedroom yet may feel too enclosed in a family kitchen where daylight matters.
+- Adjustable treatments are particularly effective because they let you alter privacy as the day changes: plantation-style shutters' louvres can be tilted to obscure the interior while still admitting natural light and allowing airflow.
+- Tier-on-tier shutters let the top and bottom panels operate independently, so you can close the lower section to screen the room from passers-by while leaving the upper section open for daylight; cafe-style shutters cover the lower part only and suit kitchens and ground-floor rooms.
+- Venetian blinds offer a similar principle in a softer format: wooden and faux-wood Venetians let you angle the slats for privacy without closing the blind completely; bedrooms benefit from treatments that close securely and reduce silhouettes, such as blackout roller blinds, blackout-lined Roman blinds and full-height shutters.
+What our agent must learn from it: Window privacy is a layered choice of glazing, treatment and position, matched to room and time of day: sheer by day, blackout at night, adjustable louvres or slats where privacy must change through the day. The agent must ask when and from where the homeowner feels overlooked, because a living room, bedroom and bathroom need different answers.
+
+------------------------------------------------------------
+RESOURCE 26
+------------------------------------------------------------
+Course / Paper / Book Name: 10 Designer Double Curtain Rod Ideas for UK Homes (Homable)
+Type: Course (guide)
+Platform / Publisher: Homable (homable.co.uk)
+Link: https://homable.co.uk/blogs/news/double-curtain-rod-ideas
+Price: Price not listed on page (openly readable guide; no paywall shown)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — fetcher returned HTTP 429 rate-limit at time of check; link is verbatim from web search and the search excerpt confirmed the page content. NOT dead.
+Covers these Phase 1 skills: Rod, track & mounting height - near-ceiling practice; Pelmet, valance & tiebacks
+What it teaches (5 bullets, from the resource's own page/text only):
+- A double curtain rod holds two independent layers of fabric on one bracket, and its real job is giving separate control over light and privacy (for example sheer plus blackout).
+- Mount double curtain rods 15 to 25 cm above the window frame and extend 15 to 20 cm beyond each side to enhance window height and visibility; mount the rod high and wide to make the whole window look taller.
+- Use heavy-duty fixings such as stud anchors or toggle bolts, especially for long or heavy curtain spans, to prevent sagging and ensure stability; a double rod carries far more weight and leverage than a single one.
+- A shallow pelmet or valance across the top conceals the inner rod and rings, leaving only a clean drop of fabric visible; for shallow reveals or minimalist rooms, a slim double-track system sits flatter against the wall than two projecting poles.
+- Add tiebacks or holdbacks: a rope tieback on the sheer and a wall-mounted holdback on the outer drape change the whole composition when curtains are open; allow stack-back space of roughly a third of the window width so both layers fully clear the glass when open.
+What our agent must learn from it: Mounting a rod or track near the ceiling is a practice convention to make ceilings feel taller, not a rule — the guide's numbers are 15-25 cm above the frame and 15-20 cm beyond each side. Pelmets and valances hide hardware and add formality, tiebacks shape the curtain when open, and the fixings must suit the weight, because a double layer is far heavier than a single curtain.
+
+====================================================================
+SKILLS WITH NO RESOURCE FOUND:
+====================================================================
+None. All 30 skills have at least one resource (see coverage list below).
+Caveat: Skill 27 "Draught, heat & glare control" is covered only on its heat and glare
+aspects (Resource 17 skylight shading/glazing; Resource 25 adjustable treatments and
+layering). No dedicated resource was found that quantifies how much lined curtains/blinds
+help with draughts versus insulation — the map's own note (treatments "do not replace
+insulation or shading") is therefore carried as the agent rule, but it is NOT verified by
+an academic source in this file.
+
+====================================================================
+COVERAGE LIST — ALL 30 SKILLS
+====================================================================
+1. Window size preference — COVERED (Resources 1, 2)
+2. Window view preference (nature vs built, sky, street, people, none) — COVERED (Resources 3, 4)
+3. Window placement, orientation and daylight — COVERED (Resources 1, 2)
+4. Window privacy (sheer vs blackout vs none) — COVERED (Resources 25, 18)
+5. Door type (solid / glazed / sliding / folding) — COVERED (Resources 9, 10)
+6. Door open vs closed, thresholds and flexibility — COVERED (Resources 10, 16)
+7. Ventilation, fresh air and indoor-outdoor connection — COVERED (Resources 2, 11)
+8. Glazing types (single/double/triple, low-E, laminated, tempered) — COVERED (Resources 5, 6)
+9. U-value, solar heat gain coefficient (SHGC) and visible transmittance (VT) — COVERED (Resources 5, 6)
+10. Window frame materials (timber, aluminium, uPVC, steel) — COVERED (Resource 7)
+11. Window-to-wall ratio and facade balance — COVERED (Resources 8, 3, 1)
+12. Window treatments (blinds, shutters, sheer, blackout) — COVERED (Resources 21, 22, 23, 25)
+13. Door hardware and ironmongery (hinges, handles, locks) — COVERED (Resources 15, 14)
+14. Fire doors FD30/FD60, intumescent and smoke seals (BS 476) — COVERED (Resource 12)
+15. Acoustic doors and seals (Rw dB) — COVERED (Resource 13)
+16. Doorsets, door schedules and ironmongery specification — COVERED (Resources 14, 12)
+17. Security, access and inclusive door design (clear width, lever handles) — COVERED (Resources 16, 14)
+18. Rooflights and skylights — COVERED (Resource 17)
+19. Sheer curtains - light & privacy — COVERED (Resources 18, 20)
+20. Blackout & lined curtains - sleep & warmth — COVERED (Resources 18, 20)
+21. Curtain fullness, length & pleat style — COVERED (Resources 19, 18, 20)
+22. Roller, Venetian & Roman blinds — COVERED (Resources 21, 22)
+23. Shutters - light, privacy & architecture — COVERED (Resources 23, 24)
+24. Motorised & cordless treatments - safety — COVERED (Resource 24)
+25. Light filtering vs blackout by room — COVERED (Resources 21, 22, 25)
+26. Day vs night privacy at windows — COVERED (Resources 22, 25, 3)
+27. Draught, heat & glare control — COVERED, PARTIAL (Resources 17, 25 — heat/glare only; draught quantification not found; see caveat above)
+28. Rod, track & mounting height - near-ceiling practice — COVERED (Resources 20, 26)
+29. Pelmet, valance & tiebacks — COVERED (Resource 26)
+30. Lining, interlining & finishing care — COVERED (Resource 18)
+
+====================================================================
+ALL LINKS (one per line)
+====================================================================
+https://www.studiomatrx.org/students/interior-design-foundations/daylighting-interiors
+https://hsmuniversity.org/us/course/arch-201-design-studio-iv-housing/lesson-6-daylight-and-ventilation
+https://escholarship.org/content/qt2pc6c71s/qt2pc6c71s.pdf?v=lg
+https://psycnet.apa.org/record/2002-02405-002
+https://www.hsmuniversity.org/us/course/arch-240-building-materials-and-assemblies/lesson-6-glass
+https://open-exam-prep.com/study-guides/are-ppd/building-envelope/fenestration-glazing-performance
+https://www.ribaj.com/spec/checklist-specifying-external-windows/
+https://www.mfm.sk/en/glossary/window-to-wall-ratio
+https://no1london.co.uk/types-of-doors-for-your-home-complete-guide-to-flush-panel-glazed-french-patio-bi-fold-composite-aluminium-doors/
+https://www.archdaily.com/1187415/5-things-to-consider-when-planning-interior-thresholds
+https://www.gleneira.vic.gov.au/media/13350/01-2-natural-ventilation-2022.pdf
+https://squote.app/knowledge/fire-safety/fire-door-installation
+https://arxbridge.co.uk/guides/acoustic-doors/
+https://www.avoice.co/guides/how-to-specify-internal-doors
+https://www.sourcebyspec.com/encyclopedia/architectural-hardware.html
+https://www.accessauto.co.uk/dda-compliant-doors-2026-essex-guide/
+https://www.architectgpt.io/blog/skylight-design-daylight-strategy-without-glare-or-heat-gain
+https://zenninteriors.co.uk/different-types-of-curtains/
+https://thehues.com/pages/curtain-measurement
+https://ianmankin.co.uk/advice/how-to-choose-the-right-types-of-curtains-for-your-interior/
+https://www.sg-s.co.uk/blog/different-types-of-blinds-for-windows
+https://dev.architecturelab.net/how-to-choose-window-blinds/
+https://www.londonshuttersandsteel.co.uk/plantation-shutters
+https://fabshuttersandblinds.co.uk/guides/child-and-pet-safe-window-coverings.html
+https://www.sunshades-shutters.co.uk/how-to-improve-window-privacy/
+https://homable.co.uk/blogs/news/double-curtain-rod-ideas
+
+====================================================================
+END OF FILE
+====================================================================

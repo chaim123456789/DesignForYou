@@ -16,7 +16,7 @@
 - Agents only return proposals. Every change goes through the gatekeeper, and only after the user answers, or after the user's own agent settings confirm for them (see "Page look"). No two agents edit the same file or item.
 
 ## Page look
-- Every colour, font and spacing of the page is written in `docs/theme.css` and nowhere else (dark by default, light by toggle). `docs/styles.css` uses those names. The 3D view reads its colours from the theme. No outside font and no outside image.
+- Every colour, font and spacing of the page is written in `docs/tokens.css` and nowhere else (dark by default, light by toggle). `docs/styles.css` uses those names. The 3D view reads its colours from the theme. No outside font and no outside image.
 - The page keeps only three things in the browser, in `docs/workspace/store.js` and nowhere else: the light or dark choice, the page preferences (ribbon shown or hidden, text size, reduce motion, units, region), and the agent settings. Nothing the user enters about a project is saved. A project file the user downloads is made in the browser, saved by the browser's own download, and read back the same way; it is never sent anywhere (`docs/workspace/project-file.js`).
 - The 3D view's shapes, floor patterns (drawn on a canvas, `docs/floor-texture.js`) and light are all built in code. No outside image, font or file.
 - Agent settings decide only how a proposal is confirmed (asked, or confirmed for the user and marked `auto-confirmed`). The gatekeeper, the owners and Locked are not changed by them. The default is "Always ask me".

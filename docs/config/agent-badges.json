@@ -1,0 +1,10 @@
+[
+  { "id": "coordinator", "label": "Coordinator", "state": "idle" },
+  { "id": "construction-lead", "label": "Construction lead", "state": "idle" },
+  { "id": "services-lead", "label": "Services lead", "state": "idle" },
+  { "id": "interior-lead", "label": "Interior lead", "state": "idle" },
+  { "id": "reviewer", "label": "Reviewer", "state": "idle" },
+  { "id": "structure", "label": "Structure", "state": "idle" },
+  { "id": "lighting", "label": "Lighting", "state": "idle" },
+  { "id": "budget", "label": "Budget", "state": "idle" }
+]

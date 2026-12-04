@@ -1,0 +1,148 @@
+{
+  "id": "category-decor",
+  "scope": "category",
+  "category": "decor",
+  "title": "Decor",
+  "questions": [
+    {
+      "id": "category-decor-q1",
+      "prompt": "Art. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Abstract art"
+        },
+        {
+          "id": "b",
+          "label": "Figurative art"
+        },
+        {
+          "id": "c",
+          "label": "Photography"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-decor-q2",
+      "prompt": "Nature in art. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nature-themed art"
+        },
+        {
+          "id": "b",
+          "label": "A blank wall"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-decor-q3",
+      "prompt": "Indoor plants. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Many plants"
+        },
+        {
+          "id": "b",
+          "label": "Few plants"
+        },
+        {
+          "id": "c",
+          "label": "Large plants"
+        },
+        {
+          "id": "d",
+          "label": "Small plants"
+        },
+        {
+          "id": "e",
+          "label": "Real plants"
+        },
+        {
+          "id": "f",
+          "label": "Artificial plants"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-decor-q4",
+      "prompt": "How much decor. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Personal objects on display"
+        },
+        {
+          "id": "b",
+          "label": "Minimal display"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/4-categories/Part-1-Papers-01-21/TAXONOMY.md"
+    },
+    {
+      "id": "category-decor-q5",
+      "prompt": "Layers of texture and material. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Many layered textures and materials"
+        },
+        {
+          "id": "b",
+          "label": "Few, simple materials"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-1/60-Decor-Phase-2.txt"
+    },
+    {
+      "id": "category-decor-q6",
+      "prompt": "Changing decor with the seasons. How do you feel about each?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Rotating art, textiles and objects through the year"
+        },
+        {
+          "id": "b",
+          "label": "Keeping the same decor all year"
+        }
+      ],
+      "scale": [
+        "love",
+        "like",
+        "not_for_me"
+      ],
+      "source": "Knowledge/6-courses/Phase-2-Batch-1/60-Decor-Phase-2.txt"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+38. HOME OFFICE — PHASE 2, BATCH 2
+Design for You — Prompt 6, Phase 2 Batch 2 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 38. Home Office"
+Skills extracted from the map: EXACTLY 9 — count verified against the map (rows 912-920). No discrepancy.
+File 05 is DEAD — not used as a source list. No Meta AI used. No pirated sources used (no Sci-Hub, LibGen, z-library, torrents, pirated PDFs). Summaries only; no full course downloaded.
+Research date: 3 December 2026. Every link below was checked with browser.open (text fetcher) on 3 December 2026.
+
+THE 9 PHASE 1 SKILLS (exact titles from the map):
+1. Desk and chair ergonomics (Ergonomics)
+2. Monitor position and screen ergonomics (Ergonomics)
+3. Home-office lighting for screens — BS EN 12464-1 (Lighting & Screen)
+4. Acoustic privacy and sound control (Acoustics & Privacy)
+5. Cable and power management (Power & Storage)
+6. Home-office storage and filing (Power & Storage)
+7. Separation and psychological boundary (Boundaries & Wellbeing)
+8. Video-call background and camera position (Boundaries & Wellbeing)
+9. Home-office ventilation and thermal comfort (Boundaries & Wellbeing)
+
+Research question used for each skill group: "Find the best real, legal, official courses / papers / books for [Home Office - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents. Give Course Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or Advanced."
+
+Note on coverage: no single paid interior-design course was found that teaches home-office ergonomics, lighting to BS EN 12464-1, acoustics, cable/power, storage, boundaries, video-call setup and ventilation together at the depth Phase 1 requires. The best resources are therefore authoritative free guides / official regulator and university sources, plus two open-access peer-reviewed papers and one Udemy course. Each is listed below in the required format.
+
+================================================================
+
+Course / Paper / Book Name: Cornell Ergonomic Workstation Advisor (2018)
+Type: Paper / Guide (self-assessment worksheet, PDF)
+Platform / Publisher: Cornell University — CUErgo / Cornell Human Factors and Ergonomics Research Group (ergo.human.cornell.edu)
+Link: https://ergo.human.cornell.edu/ErgoTools/CornellErgonomicWorkstationAdvisor2018.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full PDF text read 3 Dec 2026; 5 sections of 7 questions each (35-point self-check), with recommended actions for every "No" answer.
+Covers these Phase 1 skills: Desk and chair ergonomics; Monitor position and screen ergonomics; Home-office lighting for screens — BS EN 12464-1
+What it teaches (5 bullets, from the resource's own page/text only):
+- Adjust seat height so upper legs are roughly parallel to the floor and feet are supported on the floor or a footrest; leave at least a one-inch gap between the front of the seat pan and the back of the knees.
+- Adjust the backrest height and lumbar support for lower and upper back support, and adjust backrest tension/recline so it supports posture changes; vary posture and do not sit more than 20 minutes in any one position.
+- Set the keyboard about 2 inches above the thighs when seated (about 1 inch below standing elbow height when standing), with hands level and straight, elbows tucked to the sides, and the mouse close to the keyboard.
+- Set screen height so an outstretched middle finger points to the centre of the screen (natural downward gaze), at about an arm's length, centred on the body midline, tilted so the top is slightly farther away.
+- Check office lighting for comfortable brightness for screen and paper work, freedom from shadows on the worksurface, and freedom from reflected or veiling glare on the screen.
+What our agent must learn from it: Use this as the agent's workstation self-check: chair first (height, seat depth, lumbar, armrests), then keyboard/mouse at elbow height, then monitor at arm's length with top at or slightly below eye level, then a lighting/glare check. Apply its sit-stand rules too — keyboard below standing elbow height, do not stand more than 8 minutes in one position, and vary posture at least 16 times a day.
+
+================================================================
+
+Course / Paper / Book Name: Office, computer and remote workstations — HSE-107 Lesson 11
+Type: Course (free online lesson, HSE-107 Manual Handling and Ergonomics)
+Platform / Publisher: HSM University (hsmuniversity.org)
+Link: https://hsmuniversity.org/us/course/hse-107-manual-handling-and-ergonomics/lesson-11-office-computer-and-remote-workstations
+Price: Free — page freely accessible, no price listed on the page
+Level: Level not stated
+Link check (text fetcher): FOUND — full lesson text read 3 Dec 2026, including worked problems, diagram and summary.
+Covers these Phase 1 skills: Desk and chair ergonomics; Monitor position and screen ergonomics; Home-office lighting for screens — BS EN 12464-1
+What it teaches (5 bullets, from the resource's own page/text only):
+- Adjust the chair in order: seat height so feet rest flat with thighs roughly horizontal, seat depth with a two-to-four-finger gap behind the knees, backrest/lumbar fitted to the lower back, armrests low enough that shoulders stay relaxed.
+- Keep the keyboard at about seated elbow height with upper arms relaxed, elbows at about 90 degrees or slightly more, wrists straight and floating; place the mouse right beside the keyboard at the same height.
+- Place the monitor about an arm's length away, typically 50–100 cm (20–40 in), with the top of the screen at or slightly below eye level, directly in front of the user, tilted back slightly.
+- Use roughly 300–500 lux for general office lighting, with lower levels near screens than for paper tasks, task lights for reading documents, and monitors at right angles to windows to avoid glare.
+- Use a laptop stand or docking station to raise the screen to eye level with a separate keyboard and mouse for regular use over about an hour or two a day; alternate sitting and standing every 30–60 minutes rather than standing all day.
+What our agent must learn from it: This is the agent's clearest single teaching text for the ergonomics trio: chair-first order of adjustment, the 90-degree elbow / flat-feet / arm's-length monitor rules, the laptop-riser fix, the 300–500 lux lighting range, and the sit-stand rhythm. Note its lighting range is a general guide, not the BS EN 12464-1 maintained value — the agent must use 500 lux maintained (see the EN 12464-1 resource below) for the desk task area.
+
+================================================================
+
+Course / Paper / Book Name: Working with display screen equipment at home
+Type: Course / Guide (official regulator guidance page)
+Platform / Publisher: Health and Safety Executive (HSE), UK — hse.gov.uk
+Link: https://www.hse.gov.uk/MSd/dse/home-working.htm
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — full page text read 3 Dec 2026.
+Covers these Phase 1 skills: Desk and chair ergonomics; Monitor position and screen ergonomics
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Health and Safety (Display Screen Equipment) Regulations can apply to workers who work at home permanently or long-term, or routinely split time between workplace and home (hybrid working).
+- A worker is a DSE user if they work on DSE daily, for continuous periods of an hour or more; the regulations do not apply to occasional or short-period home DSE use.
+- Carry out a DSE assessment for individual workers; in most cases no home visit is needed, and workers may complete a self-assessment if given suitable training, for example on using an ergonomic checklist.
+- Make sure those working at home can achieve a comfortable, sustainable posture, and check whether their own equipment is suitable; where the assessment indicates action, workers cannot be charged for DSE equipment provided.
+- Provide workers with training in the use of their workstation and DSE equipment, including advice on good posture and good working practices, and plan work so there are breaks or changes of activity.
+What our agent must learn from it: The agent must treat a home office as a regulated workstation, not just a styled room: check who counts as a DSE user, run a documented self-assessment (use the Cornell advisor above as the checklist), verify the homeowner's own chair/desk/screen can achieve a comfortable sustainable posture, and build in breaks and changes of activity.
+
+================================================================
+
+Course / Paper / Book Name: EN 12464-1 — Lighting of indoor work places (summary of the standard)
+Type: Paper / Guide (free explanatory summary of EN 12464-1:2021; the full standard itself is a paid BSI publication and is NOT reproduced here)
+Platform / Publisher: ElectroCAD (electrocad.ch) — summary page explaining the European standard
+Link: https://electrocad.ch/en/normes/en-12464-1
+Price: Free (summary page); the full BS EN 12464-1:2021 standard is Paid via BSI — price not listed on this page
+Level: Level not stated
+Link check (text fetcher): FOUND — full page text read 3 Dec 2026, including the values table and the four key parameters.
+Covers these Phase 1 skills: Home-office lighting for screens — BS EN 12464-1
+What it teaches (5 bullets, from the resource's own page/text only):
+- EN 12464-1:2021, "Light and lighting — Lighting of work places — Part 1: Indoor work places", defines the minimum requirements for artificial lighting of indoor spaces where people work, and applies in the EU, Switzerland, the UK and Norway.
+- Maintained average illuminance (Em) for an office (writing, reading, data entry) is 500 lux, measured on the work plane (generally 0.85 m above the floor); "maintained" means the value must still hold after lamp ageing and luminaire soiling, with a maintenance factor typically 0.8 for modern LEDs.
+- Uniformity U0 must be at least 0.60 for the main task area, at least 0.40 for the immediate surrounding area, and at least 0.10 for the rest of the room.
+- Unified Glare Rating (UGR) maximum is 19 for standard offices (16 for technical drawing), and colour rendering Ra must be at least 80 for most workplaces.
+- The 2021 edition takes daylight into account as a contribution to illuminance and explicitly mentions the non-visual effects of light (circadian, alertness, mood).
+What our agent must learn from it: The agent's lighting numbers for a home-office desk are 500 lux maintained on the task area, U0 ≥ 0.60, UGR ≤ 19 and Ra ≥ 80 — not a vague "bright enough". It must also apply the Phase 1 layout rule this standard supports: layered ambient + task light, and sit side-on to a window so light is neither behind the screen nor behind the user on camera. For a citable official source of the standard itself, the agent should refer to BSI for BS EN 12464-1:2021 rather than any free copy.
+
+================================================================
+
+Course / Paper / Book Name: Office Soundproofing: Home & Shared Office Noise Guide
+Type: Course / Guide (detailed specialist guide)
+Platform / Publisher: The Soundproofing Company (thesoundproofing.co.uk)
+Link: https://thesoundproofing.co.uk/soundproof-offices/
+Price: Free — page freely accessible, no price listed on the page
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide text read 3 Dec 2026 (464 lines), including diagnosis matrix and ratings sections.
+Covers these Phase 1 skills: Acoustic privacy and sound control
+What it teaches (5 bullets, from the resource's own page/text only):
+- Soundproofing (insulation, controlling transmission between spaces) and acoustic treatment (absorption, controlling reflections inside a room) are different, and must not be confused.
+- Before specifying anything, decide whether the priority is sound insulation between spaces, lower reverberation inside the office, reduced speech distraction, confidential speech privacy, or protection from environmental noise.
+- Speech privacy is a whole-path issue: partitions, doors, glazing, ceiling voids, ducts and background sound all matter, and a high partition rating can be undermined by a door or an open ceiling path.
+- For room acoustics, use absorptive ceilings, wall panels, baffles and furnishings; absorption alone does not create room-to-room sound insulation.
+- Do not block ventilation openings to improve sound insulation; where attenuation is needed it must remain compatible with airflow, pressure loss, maintenance and indoor air quality.
+What our agent must learn from it: The agent must diagnose first (source, route, receiving space), then separate the two jobs: soft furnishings, rug with underlay, lined curtains, bookcase and upholstery soften echo and improve call clarity inside the room, while real privacy needs the whole path — solid door and seals, complete partition, ceiling void and services. Panels belong at first reflection points for calls, and ventilation must never be sealed off for acoustic reasons.
+
+================================================================
+
+Course / Paper / Book Name: How to Organize a Home Office
+Type: Course / Guide (step-by-step organisation guide)
+Platform / Publisher: HOMSEE (homsee.com)
+Link: https://homsee.com/blogs/news/how-to-organize-a-home-office
+Price: Free — page freely accessible, no price listed on the page
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide text read 3 Dec 2026, including zones, drawer plan, paper system and cable steps.
+Covers these Phase 1 skills: Cable and power management; Home-office storage and filing
+What it teaches (5 bullets, from the resource's own page/text only):
+- Create zones: work zone on the desk within arm's reach, supply zone in drawers or a cabinet, reference zone on shelves or a hutch, and storage zone for archives in closed cabinets or high shelves.
+- Keep the desktop for daily essentials only; use vertical storage — shelves above the desk, a pegboard or wall grid, and wall-mounted file holders — so storage does not take floor space.
+- Organise drawers by use: top drawer for daily supplies in an organiser, middle drawer for notebooks and stationery, deep drawer for hanging files for active paperwork, and label everything.
+- Run a paper system of Inbox (one tray for anything new), Action (things to deal with this week), File (hanging folders by category), Archive (older records in labelled boxes in closed storage), and Digitize (scan what is not needed on paper).
+- Tame cables by mounting a power strip under the desk, running cables through a cable tray or along the desk leg with clips, bundling cords with sleeves or hook-and-loop ties, using a charging station, and labelling chargers and cables.
+What our agent must learn from it: This is the practical system for both Power & Storage skills: plan power, data and charging at desk height with the strip under the desk and cables in a tray or trunking (never trailing), and run the closed-storage / open-shelving split — closed storage for papers and equipment, open shelving for reference — with a daily clear-desk habit (clear the desk and empty the inbox at the end of each day) so a closeable or bureau desk can actually close the working day. Note: HOMSEE is a furniture retailer, so treat this as a practical guide, not an independent standard.
+
+================================================================
+
+Course / Paper / Book Name: A dual-process model of the effects of boundary segmentation on work–nonwork conflict — Michaelides, Niven, Wood & Inceoglu (2024)
+Type: Paper (peer-reviewed, open access, CC BY)
+Platform / Publisher: Journal of Occupational and Organizational Psychology, 97(4), pp. 1502–1525; free full text via White Rose Research Online (Universities of Leeds, Sheffield and York)
+Link: https://eprints.whiterose.ac.uk/id/eprint/213764/3/J%20Occupat%20%20%20Organ%20Psyc%20-%202024%20-%20Michaelides%20-%20A%20dual%E2%80%90process%20model%20of%20the%20effects%20of%20boundary%20segmentation%20on%20work%20nonwork.pdf
+Price: Free (open access, CC BY)
+Level: Advanced
+Link check (text fetcher): FOUND — full paper text read 3 Dec 2026; abstract, practitioner points and dual-process model confirmed on the page.
+Covers these Phase 1 skills: Separation and psychological boundary
+What it teaches (5 bullets, from the resource's own page/text only):
+- Segmentation of work from nonwork life is widely presented as desirable to maximise recovery from work, yet it involves effort which may reduce its positive effects.
+- Creating and maintaining boundaries can have both positive and negative effects: segmentation allows psychological detachment from work, thereby reducing work–nonwork conflict, but can also deplete momentary capacity for state self-control, increasing work–nonwork conflict.
+- Boundary theory and border theory describe boundaries as cognitive, physical and behavioural, taking three forms: physical, temporal and psychological.
+- People use behavioural and cognitive strategies to segment, from physically removing themselves from working or setting psychological boundaries with colleagues to managing aversive feelings that arose during the working day while at home.
+- In the paper's two diary studies (436 homeworkers weekly; 162 hybrid workers daily), psychological detachment mediated a negative relationship between segmentation and work–nonwork conflict.
+What our agent must learn from it: The agent must design boundaries in all three forms — physical (separate room best, otherwise a nook, screen or closable desk), temporal (a clear start/end ritual) and psychological (detaching from work thoughts after hours) — and must not assume segmentation is cost-free: the effort of maintaining a boundary can itself be tiring, so the design should make the boundary easy (a door that closes, a desk that shuts, equipment hidden at day's end) rather than demanding constant willpower.
+
+================================================================
+
+Course / Paper / Book Name: Family boundary permeability, difficulties detaching from work, and work-home conflict: what comes first during the lockdown? — Žiedelis, Urbanavičiūtė & Lazauskaitė-Zabielskė (2022)
+Type: Paper (peer-reviewed; PMC Open Access Subset)
+Platform / Publisher: Current Psychology (Springer); free full text via PubMed Central (pmc.ncbi.nlm.nih.gov), PMCID PMC9362656
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9362656/
+Price: Free
+Level: Advanced
+Link check (text fetcher): FOUND — full paper text read 3 Dec 2026; abstract, background and hypotheses confirmed on the page.
+Covers these Phase 1 skills: Separation and psychological boundary
+What it teaches (5 bullets, from the resource's own page/text only):
+- Being required to work from home blurs or partly erases physical and temporal boundaries between work and private life, so boundaries around these domains become more permeable.
+- Working from home impedes psychological detachment due to increased availability and constant reminders about work.
+- In a two-wave study of 375 employees, psychological detachment predicted boundary permeability and work–family conflict four months later, but not vice versa.
+- The ability to detach from work should therefore be treated as a strategy to keep work and non-work spheres separate, not merely as a consequence of low boundary permeability.
+- Practical efforts should focus on helping remote workers to detach from work when they are not working, rather than only on preventing boundary-blurring.
+What our agent must learn from it: The agent's priority for this skill is detachment, not just separation: a physical boundary (separate room, nook, screen, closable desk) only works if it is paired with an end-of-day ritual that hides work cues — closing the desk, covering or putting away the laptop, changing out of work clothes — because visible work reminders are what keep the mind at work. Design the room so work can be made invisible at the end of the day.
+
+================================================================
+
+Course / Paper / Book Name: Creating a Professional Video Call Background in a Small Home Office
+Type: Course / Guide (practical design guide)
+Platform / Publisher: Beacon Den (beaconden.co.uk)
+Link: https://www.beaconden.co.uk/creating-a-professional-video-call-background-in-a-small-home-office/
+Price: Free — page freely accessible, no price listed on the page
+Level: Level not stated
+Link check (text fetcher): FOUND — full guide text read 3 Dec 2026.
+Covers these Phase 1 skills: Video-call background and camera position
+What it teaches (5 bullets, from the resource's own page/text only):
+- Webcams work best at eye level, so raise the laptop on a riser or a stack of books; sit about an arm's length and a little more from the screen, with head and shoulders filling roughly the middle third of the frame.
+- Sit facing a window if possible, with light falling on you from the front and slightly to one side; never sit with a window behind you, or the camera exposes for the bright glass and turns you into a dark shape.
+- Avoid a lone ceiling light directly overhead (it drops shadows under eyes and nose) and avoid mixed colour temperature (a warm bulb on one side, cool daylight on the other).
+- Build the background in layers with depth — foreground, you in the middle, wall behind — keeping at least a metre between chair and wall where the room allows, so the background falls slightly out of focus; mid-tone colours work best.
+- Keep a tidy call zone (about a metre deep behind the head), remove anything that glints or distracts, close the door during calls, and run a two-minute pre-call reset: clear the frame, check the light, check the preview, silence the phone, close the door.
+What our agent must learn from it: The agent must set the camera first, before styling the background: eye-level lens, arm's-length-plus framing, light on the face from the front/side (never behind the user), and a neutral, tidy, layered background with depth — two or three framed prints, a plant, books — plus a repeatable two-minute reset so the background stays presentable. It also reinforces the acoustics skill: soft things (rug, curtain, upholstered chair, books) absorb echo in a small room.
+
+================================================================
+
+Course / Paper / Book Name: Module 159: Ventilating future homes for health comfort and wellbeing — Tim Dwyer (2020)
+Type: Course / Paper (CIBSE Journal CPD module)
+Platform / Publisher: CIBSE Journal (cibsejournal.com) — Chartered Institution of Building Services Engineers
+Link: https://www.cibsejournal.com/cpd/modules/2020-02-vent/
+Price: Free — page freely accessible, no price listed on the page
+Level: Level not stated
+Link check (text fetcher): FOUND — full module text read 3 Dec 2026, including CO2 worked example and the four Approved Document F systems.
+Covers these Phase 1 skills: Home-office ventilation and thermal comfort
+What it teaches (5 bullets, from the resource's own page/text only):
+- Ventilation is required to provide outdoor air for occupants, but mostly to dilute and extract odours, water vapour and other airborne pollutants; many UK homes have inadequate ventilation.
+- CO2 concentration is used as a proxy for indoor air quality: an outdoor air supply rate of 10 L/s per person leads to an indoor CO2 level of less than 1,000 ppm, a level commonly set as a reasonable limit value.
+- Natural ventilation (windows, trickle vents, infiltration) is simple but provides no practical control and may become obstructed; trickle vents alone are not an assured method of maintaining good indoor air quality.
+- Approved Document F categorises ventilation into four generic systems: intermittent extract fans, passive stack ventilation, continuous extract systems, and balanced supply and extract with heat recovery (MVHR).
+- MVHR provides a controllable, balanced system with a heat exchanger to recover heat from discharge air, but is only practical in buildings with good airtightness, and the unit must be sited so filters can be changed and the heat exchanger cleaned.
+What our agent must learn from it: The agent must treat fresh air as a designed system, not an afterthought: allow for controllable ventilation (openable window plus trickle/background ventilation, or MVHR in an airtight home), aim for roughly 10 L/s per person of outdoor air and CO2 below about 1,000 ppm, and never trade ventilation away for acoustics or draught-proofing. It must also flag overheating risk (CIBSE TM59) where natural or free cooling cannot hold comfortable peak temperatures.
+
+================================================================
+
+Course / Paper / Book Name: Module 116: CIBSE guidance for delivering good IAQ in the built environment
+Type: Course / Paper (CIBSE Journal CPD module)
+Platform / Publisher: CIBSE Journal (cibsejournal.com) — Chartered Institution of Building Services Engineers
+Link: https://www.cibsejournal.com/cpd/modules/2017-10-iaq/
+Price: Free — page freely accessible, no price listed on the page
+Level: Level not stated
+Link check (text fetcher): FOUND — full module text read 3 Dec 2026, including ventilation rates, Guide A/B references and worked examples.
+Covers these Phase 1 skills: Home-office ventilation and thermal comfort
+What it teaches (5 bullets, from the resource's own page/text only):
+- Indoor air quality is shaped by airborne gases and particulates together with temperature, humidity, air movement, noise and light; poor IAQ may not affect perceived comfort but can still lead to loss of productivity, ill health and disease.
+- CIBSE Guide A (2015) Environmental Design identifies occupant health and wellbeing as a main criterion in building environmental design, explicitly linked to IAQ.
+- Ventilation rates in L/s per person are linked to the EN 13779 indoor air quality categories IDA 1 (high) through IDA 4 (low); typical rates for dwellings and offices generally coincide with UK Building Regulations.
+- Displacement ventilation (low-level supply, high-level extract) is likely to be about 50% more effective at ventilating the occupied space than a mixing system (high-level supply, high-level extract).
+- The classic pollution concentration equation and the CIBSE AM10 spreadsheet let a designer explore how ventilation rate, room volume and pollutant emission interact, including the "reservoir effect" of a room's volume on transient pollutants.
+What our agent must learn from it: The agent must design ventilation and thermal comfort together with temperature, humidity, air movement, noise and light as one comfort package, using CIBSE Guide A criteria and a per-person outdoor-air rate (not just "open a window"), and should prefer displacement-style air paths where possible. It must also remember that a home office needs daylight and temperature control for sustained work, as Phase 1 requires, and that winter IAQ needs far less ventilation than summer cooling.
+
+================================================================
+
+Course / Paper / Book Name: Home Office Interior Design for More Creativity
+Type: Course
+Platform / Publisher: Udemy (udemy.com)
+Link: https://www.udemy.com/course/home-office-interior-design-more-creativity/
+Price: Price not listed on page — the fetched course page showed no price; a search-result listing for this course showed a price of 0 (free). Do not rely on the 0 without checking the live Udemy page before enrolling.
+Level: Level not stated
+Link check (text fetcher): FOUND — full course description text read 3 Dec 2026; lessons, audience and rating (4.5/5, 4 reviews) confirmed on the page.
+Covers these Phase 1 skills: Separation and psychological boundary
+What it teaches (5 bullets, from the resource's own page/text only):
+- Explores the intrinsic relationship between a workspace and creative output, and how subtle tweaks to the environment can affect mood, mindset and overall work efficiency.
+- The "Personalisation" lesson covers physical comfort, task-specific designs and catering to psychological needs, leading to increased productivity.
+- The "Move" lesson highlights how different positions of the body and moving the body influence creativity, and how to design a creative space to support that.
+- The "Take a Break" lesson discusses design features that support comfort and internal focus, since relaxing is one of the best mental states for creative ideas.
+- The "Open Spaces" lesson shows how tall ceilings and outward views stimulate creative thinking, and how to achieve that even in small spaces with limited budgets.
+What our agent must learn from it: This is a supporting, not primary, resource for the boundary skill: it teaches the agent that a home office must support psychological needs and recovery, not just work — personalisation, movement between postures, and designed break/rest space are part of the boundary between work and rest. Do not use it as the evidence base for boundary theory; use the Michaelides (2024) and Žiedelis (2022) papers above for that.
+
+================================================================
+
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 9 skills have at least one resource above)
+
+COVERAGE — ALL 9 PHASE 1 SKILLS:
+1. Desk and chair ergonomics — COVERED (Cornell Ergonomic Workstation Advisor; HSM University Lesson 11; HSE Working with DSE at home)
+2. Monitor position and screen ergonomics — COVERED (Cornell Ergonomic Workstation Advisor; HSM University Lesson 11; HSE Working with DSE at home)
+3. Home-office lighting for screens — BS EN 12464-1 — COVERED (Cornell Ergonomic Workstation Advisor — lighting self-check; HSM University Lesson 11; EN 12464-1 summary, ElectroCAD)
+4. Acoustic privacy and sound control — COVERED (Office Soundproofing: Home & Shared Office Noise Guide; also touched on by Beacon Den video-call guide for echo)
+5. Cable and power management — COVERED (How to Organize a Home Office, HOMSEE)
+6. Home-office storage and filing — COVERED (How to Organize a Home Office, HOMSEE)
+7. Separation and psychological boundary — COVERED (Michaelides et al. 2024, White Rose open access; Žiedelis et al. 2022, PMC; Udemy Home Office Interior Design for More Creativity — supporting only)
+8. Video-call background and camera position — COVERED (Creating a Professional Video Call Background in a Small Home Office, Beacon Den)
+9. Home-office ventilation and thermal comfort — COVERED (CIBSE Journal Module 159; CIBSE Journal Module 116)
+
+Caveats for the agent:
+- Cable/power and storage/filing have only one resource found (HOMSEE), and it is a furniture retailer's practical guide, not a formal course or standard. No dedicated paid course or official standard for home-office cable management and filing was found in this search. Treat its advice as practical guidance, and cross-check electrical safety against the relevant regulations for the project country.
+- The EN 12464-1 resource is a free explanatory summary, not the standard itself. The full BS EN 12464-1:2021 is a paid BSI publication; cite BSI as the official source and do not use any free "full standard" copy from an unofficial site.
+- No dedicated course was found for video-call background/camera position alone; the Beacon Den guide is the best practical resource found and covers all three Phase 1 points (neutral tidy background, camera at eye level, light on the face not behind the user).
+- Thermal comfort numbers (temperature/humidity ranges) are covered at guide level by the CIBSE modules; the agent should use CIBSE Guide A as the authoritative reference for exact design criteria rather than the summary figures in these CPD modules.
+
+ALL LINKS (one per line):
+https://ergo.human.cornell.edu/ErgoTools/CornellErgonomicWorkstationAdvisor2018.pdf
+https://hsmuniversity.org/us/course/hse-107-manual-handling-and-ergonomics/lesson-11-office-computer-and-remote-workstations
+https://www.hse.gov.uk/MSd/dse/home-working.htm
+https://electrocad.ch/en/normes/en-12464-1
+https://thesoundproofing.co.uk/soundproof-offices/
+https://homsee.com/blogs/news/how-to-organize-a-home-office
+https://eprints.whiterose.ac.uk/id/eprint/213764/3/J%20Occupat%20%20%20Organ%20Psyc%20-%202024%20-%20Michaelides%20-%20A%20dual%E2%80%90process%20model%20of%20the%20effects%20of%20boundary%20segmentation%20on%20work%20nonwork.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9362656/
+https://www.beaconden.co.uk/creating-a-professional-video-call-background-in-a-small-home-office/
+https://www.cibsejournal.com/cpd/modules/2020-02-vent/
+https://www.cibsejournal.com/cpd/modules/2017-10-iaq/
+https://www.udemy.com/course/home-office-interior-design-more-creativity/

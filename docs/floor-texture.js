@@ -1,6 +1,6 @@
 // Floor patterns for the 3D view (workspace fixes F4). Pure drawing: it takes a 2D drawing surface (a canvas context) and the colours, and paints a
 // wood-grain or a tile pattern. No image file is read and nothing is fetched: the patterns are made in code, here. The colours come from the theme
-// (docs/theme.css, read by docs/workspace/theme-colours.js); none is written in this file.
+// (docs/tokens.css, read by docs/workspace/theme-colours.js); none is written in this file.
 
 export const FLOOR_KINDS = Object.freeze(['wood', 'tile']);
 export const FLOOR_TEXTURE_SIZE = 256; // pixels on a side. One picture covers FLOOR_REPEAT_METRES metres of floor, then it repeats.

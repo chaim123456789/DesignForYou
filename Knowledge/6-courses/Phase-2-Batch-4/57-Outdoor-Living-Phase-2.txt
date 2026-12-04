@@ -1,0 +1,386 @@
+================================================================================
+PHASE 2 — BATCH 4 — 57. OUTDOOR LIVING
+Design for You — Prompt 6
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+("## 57. Outdoor Living" — 14 skills, 7 subcategories — VERIFIED count: exactly 14)
+Date: 2026-12-03
+File 05 is DEAD — not used as a source list. No Meta AI used.
+================================================================================
+
+IMPORTANT NOTE ON LINK CHECKS (2026-12-03):
+The text fetcher (browser.open) succeeded for the first 4 links below (FOUND),
+then hit a rate limit (HTTP 429, "exceeded the maximum number of requests")
+and refused all further fetches. Those 9 links are therefore marked
+UNCONFIRMED — blocked to fetcher, NOT dead. Their teaching bullets below are
+drawn ONLY from the search-indexed text of the resource's own page (returned
+by web search), never invented. A live-browser re-check is recommended for
+the 9 UNCONFIRMED links before use in the app.
+
+THE 14 PHASE 1 SKILLS (exact titles, from the source map):
+1. Outdoor space preference — balcony, garden, terrace, none
+   (Subcategory: Outdoor Space Choice)
+2. Outdoor furniture — materials & weatherproofing
+   (Subcategory: Outdoor Furniture)
+3. Outdoor furniture layout & zoning
+   (Subcategory: Outdoor Furniture)
+4. Outdoor textiles & cushions
+   (Subcategory: Outdoor Furniture)
+5. Outdoor kitchen design
+   (Subcategory: Outdoor Kitchens)
+6. Outdoor cooking — grills, pizza ovens, bars
+   (Subcategory: Outdoor Kitchens)
+7. Fire pits & fireplaces
+   (Subcategory: Fire & Heating)
+8. Outdoor heating — infrared, gas, chimineas
+   (Subcategory: Fire & Heating)
+9. Outdoor living lighting — layered scheme
+   (Subcategory: Outdoor Lighting)
+10. Outdoor lighting controls & power
+    (Subcategory: Outdoor Lighting)
+11. Outdoor privacy — screens, planting & layout
+    (Subcategory: Privacy & Acoustics)
+12. Outdoor acoustics & noise
+    (Subcategory: Privacy & Acoustics)
+13. Year-round outdoor living
+    (Subcategory: Year-Round Use & Practicalities)
+14. Outdoor storage & practicalities
+    (Subcategory: Year-Round Use & Practicalities)
+
+RESEARCH QUESTION USED (once per subcategory/skill group):
+"Find the best real, legal, official courses / papers / books for
+[Outdoor Living - SUBCATEGORY - TITLE] in interior design / architecture.
+Only official provider pages. No pirated downloads, no torrents. Give Course
+Name, Platform, Direct Link, Price Free or Paid + price, Level Beginner or
+Advanced."
+
+================================================================================
+RESOURCE 1
+================================================================================
+Course / Paper / Book Name: Introduction to Garden Design
+Type: Course
+Platform / Publisher: Learning with Experts (tutors Hilary Thomas and Alison Worster)
+Link: https://www.learningwithexperts.com/collections/gardening/products/garden-design-course
+Price: Paid — £125 (Peer) / £330 (Expert, with tutor feedback, certificate & CPD hours)
+Level: Beginner — tutor works with students "at any level of garden design skill"; no entry requirements stated
+Link check (text fetcher): FOUND — page fetched 2026-12-03; full course description, lesson list, prices (£330 Expert / £125 Peer) and tutor bios all readable
+Covers these Phase 1 skills:
+- Outdoor space preference — balcony, garden, terrace, none
+- Outdoor furniture layout & zoning
+- Outdoor privacy — screens, planting & layout
+- Year-round outdoor living (partial — site assessment / orientation and shelter via hard landscaping; heat and lighting come from Resources 6, 8, 9)
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to assess a site, soil and surroundings, measure the site and draw up a site survey plan to understand the advantages and restraints of the site.
+- How to work through the briefing process from requirements to resources, and experiment with formal and informal layouts, positive and negative spaces (mass and void).
+- How to develop a preliminary garden layout plan deciding where the patio, paths, lawn, water and other structures are sited and how much space they take up.
+- How to use hard landscaping and features including pergolas, paths, sheds and water features, plus planting including hedges and trees.
+- How to work with boundaries, garden furniture and features, and finalise a garden plan so it clearly communicates ideas to family and contractor.
+What our agent must learn from it: The agent must learn the full garden-design workflow — brief, site survey, layout plan, zoning of patio/paths/structures — so it can ask the homeowner what outdoor space they want and how they will use it, then place seating, dining and lounging as outdoor rooms with circulation, and use boundaries, pergolas and planting for privacy and shelter.
+
+================================================================================
+RESOURCE 2
+================================================================================
+Course / Paper / Book Name: Your Outdoor Room: How to design a garden you can live in
+Type: Book
+Platform / Publisher: Quarto Publishing PLC (via Waterstones); author Manoj Malde, BBC's Your Garden Made Perfect presenter
+Link: https://www.waterstones.com/book/your-outdoor-room/manoj-malde/9780711282247
+Price: Paid — £20.00 (hardback, 208 pages, published 21/03/2024, ISBN 9780711282247)
+Level: Beginner — described as an easy-to-follow guide for any experience level; reviews note it takes "even the novice gardener" through the process
+Link check (text fetcher): FOUND — page fetched 2026-12-03; price, publisher, ISBN, description and reviews all readable
+Covers these Phase 1 skills:
+- Outdoor space preference — balcony, garden, terrace, none
+- Outdoor furniture layout & zoning
+- Outdoor privacy — screens, planting & layout
+- Year-round outdoor living (partial — a garden "you can live in" across small courtyard, large garden or blank canvas; shelter/heat/lighting detail comes from Resources 6, 8, 9)
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to design a garden you will want to live in, whether a small courtyard, large garden or new-build blank canvas, matched to the homeowner and family.
+- How to develop a style, introduce zones, and use pathways and screens to transform how the garden looks and feels.
+- How to design social spaces, make a garden feel bigger, and create spaces for entertaining, relaxing, eating and playing.
+- How to survey a plot, create a site plan, and design lighting and planting plans.
+- How to choose water features, colours and materials, use budget-friendly beautiful materials, and cover budget and general garden maintenance.
+What our agent must learn from it: The agent must learn to start from the homeowner's own needs and use of the space, then zone it (social / dining / relaxing / play), use pathways and screens for privacy and flow, and tie the result to a style, a planting plan and a lighting plan — the core "outdoor room" logic the Design for You quiz must capture before any furniture or material is specified.
+
+================================================================================
+RESOURCE 3
+================================================================================
+Course / Paper / Book Name: Masterclass Certificate in Rooftop Terrace Furniture
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://level6.lsib.co.uk/2022/course-details.aspx?id=28249&CourseTitle=Masterclass+Certificate+in+Rooftop+Terrace+Furniture&Subject=&Award=
+Price: Paid — £140 (1-month fast-track) / £90 (2-month standard)
+Level: Level not stated — open enrolment, no specific entry requirements; page says it caters to people with some design experience but is equally accessible to ambitious newcomers
+Link check (text fetcher): FOUND — page fetched 2026-12-03; overview, course content, fees and awarding-body note all readable
+Covers these Phase 1 skills:
+- Outdoor furniture — materials & weatherproofing
+- Outdoor furniture layout & zoning
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to select durable materials like wicker, teak and aluminium for outdoor designs.
+- How to master ergonomic principles and space planning for comfortable and stylish outdoor spaces.
+- Sustainable practices in furniture selection and weatherproofing techniques.
+- How to maintain and protect rooftop terrace furniture, including cleaning and preservation.
+- Outdoor lighting and ambience for outdoor spaces, plus sourcing and budgeting for outdoor furniture projects.
+What our agent must learn from it: The agent must learn the material shortlist that survives outdoors (teak, aluminium, wicker/resin and equivalents), how weatherproofing and maintenance extend furniture life, and how to arrange seating as planned outdoor rooms using ergonomics and space planning. CAUTION: the page states the programme "is not accredited by a recognised awarding body" — treat it as a practical trade course, not a formal qualification.
+
+================================================================================
+RESOURCE 4
+================================================================================
+Course / Paper / Book Name: Sunbrella vs Outdoor Fabrics for UK Gardens (Sunbrella vs Other Outdoor Fabrics: What Lasts in a British Garden)
+Type: Guide / Article (official supplier guide, with sources cited to Sunbrella and Which?)
+Platform / Publisher: Fabrica Kraft
+Link: https://www.fabricakraft.com/en-gb/blogs/uk-journal/sunbrella-vs-other-outdoor-fabrics-uk
+Price: Free
+Level: Level not stated (practical consumer/professional guide; no level given)
+Link check (text fetcher): FOUND — page fetched 2026-12-03; full comparison, foam guidance, warranty and care notes all readable
+Covers these Phase 1 skills:
+- Outdoor textiles & cushions
+What it teaches (5 bullets, from the resource's own page/text only):
+- Solution-dyed acrylic (Sunbrella and similar) holds its colour longest because the colour runs right through each fibre, resists mould and stains, sheds water, and carries a 5-year fabric warranty.
+- Solution-dyed olefin is also coloured through the fibre and quick-drying, usually less expensive than acrylic, but feels a little firmer.
+- Printed polyester has colour printed on the surface so it fades faster, holds moisture and marks more easily, and is best for covered spaces or seasonal use.
+- Most outdoor fabrics are water-resistant, not waterproof; for seats that must keep water out completely, choose Sunbrella Rain/waterproof ranges or marine vinyl.
+- The foam matters as much as the fabric: pair cushions left outside with quick-drain foam, and machine-wash covers on a gentle cycle.
+What our agent must learn from it: The agent must learn to specify outdoor textiles by fibre and construction, not by looks — solution-dyed acrylic for sun-bleaching resistance, olefin as a value alternative, waterproof ranges plus quick-drain foam where cushions stay out in rain — and to warn that ordinary foam inside a "waterproof" cushion defeats the point.
+
+================================================================================
+RESOURCE 5
+================================================================================
+Course / Paper / Book Name: Weather-Resistant Outdoor Kitchen: Smart Design Ideas
+Type: Guide / Article
+Platform / Publisher: Arch2O
+Link: https://www.arch2o.com/smart-outdoor-kitchen-design-ideas/
+Price: Free
+Level: Level not stated (guide for homeowners, renovators and design students)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03, direct fetch could not be completed; NOT dead. Page exists in the search index with full matching content (last crawled 1 hour before this task).
+Covers these Phase 1 skills:
+- Outdoor kitchen design
+- Outdoor cooking — grills, pizza ovens, bars (partial — grill/cooking zones and workflow confirmed in indexed text; pizza ovens and bars with taps/refrigeration are NOT specifically confirmed here, see Resource 13)
+- Outdoor lighting controls & power (partial — covers the electrical rules for outdoor kitchens: GFCI/RCD protection under US NEC and UK BS 7671)
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed text):
+- A weather-resistant outdoor kitchen starts with the climate, not the finishes: shelter from prevailing wind, a roof or cover where rain or sun is intense, and a spot that does not flood.
+- Build cabinets from materials that do not rot or rust — stainless steel, marine-grade polymer or powder-coated aluminium — and protect power, gas and water as outdoor installations under local code.
+- Rain and humidity attack timber and mild steel; strong sun fades plastics and heats dark worktops; frost cracks water pipes and some stone; salt air corrodes ordinary stainless steel.
+- Site selection matters: choose a spot sheltered from the prevailing wind so smoke and heat do not blow back into the house or across the dining area, and not in a low point where water collects.
+- Electrics rules: US NEC requires GFCI protection for outdoor receptacles; UK BS 7671 regulation 411.3.3 requires 30 mA RCD protection for socket-outlets up to 32 A and mobile equipment used outdoors.
+What our agent must learn from it: The agent must learn climate-first outdoor kitchen design — roof/shelter and wind-aware siting before finishes — plus the weatherproof material palette (marine steel, stone, polymers, stainless steel) and that power, gas and water must be planned early as regulated outdoor installations with RCD/GFCI protection.
+
+================================================================================
+RESOURCE 6
+================================================================================
+Course / Paper / Book Name: Patio Heating Options for a Warmer UK Garden
+Type: Guide / Article
+Platform / Publisher: BBQ Grill Pods (bbqgrillpods.co.uk)
+Link: https://bbqgrillpods.co.uk/blogs/news/patio-heating-options
+Price: Free
+Level: Level not stated (consumer guide; no level given)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03, direct fetch could not be completed; NOT dead. Page exists in the search index with full matching content.
+Covers these Phase 1 skills:
+- Outdoor heating — infrared, gas, chimineas
+- Year-round outdoor living (partial — heating is one of the three enablers alongside shelter and lighting)
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed text):
+- The main patio heating options in the UK are gas, electric (usually infrared), bioethanol, and fire pits or chimineas.
+- Gas gives the most heat and the most freedom over where you put it; electric infrared suits covered areas and costs far less per hour to run (a 3 kW electric heater costs about 73.50p an hour at 24.50p per kWh).
+- Fire pits and chimineas add atmosphere more than steady warmth; a chiminea heats mainly from its front opening for one seating area.
+- A patio heater does not heat the air, it heats people and objects, so seating needs to be close to it; radiant heat is weakened by wind, so position the heater at head or shoulder height aimed at where people sit.
+- Gas patio heaters must not be used in enclosed spaces, tents or marquees; electric heaters need an outdoor socket rated IP44 or higher, protected by an RCD.
+What our agent must learn from it: The agent must learn to match the heater to the setting — infrared for covered/pergola seating, gas for large open patios, fire pits/chimineas mainly for atmosphere — to aim radiant heat at seated bodies rather than open air, and to apply the safety rules (no gas heaters in enclosed spaces, RCD-protected IP44+ sockets for electric heaters) when recommending year-round use.
+
+================================================================================
+RESOURCE 7
+================================================================================
+Course / Paper / Book Name: Fire Pit Clearances and Safety Guide
+Type: Guide / Article (cites the U.S. Fire Administration and the U.S. Consumer Product Safety Commission)
+Platform / Publisher: Muthler Landscaping (muthlerlandscaping.com)
+Link: https://muthlerlandscaping.com/outdoor-features/fire-pit-clearances-and-safety/
+Price: Free
+Level: Level not stated (homeowner guide; no level given)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03, direct fetch could not be completed; NOT dead. Page exists in the search index with full matching content.
+Covers these Phase 1 skills:
+- Fire pits & fireplaces
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed text):
+- Keep fire pits, chimneys and outdoor fireplaces at least 10 feet from your home and anything else that can burn (U.S. Fire Administration guidance); campfires at least 25 feet from tents, shrubs and anything else that can burn.
+- Sheds, fences, deck railings, dry shrubs, a woodpile and overhanging branches all count as things that can burn, and overhead branches matter as much as what is on the ground.
+- Closely watch children whenever a fire pit is in use; use a metal screen over wood-burning fires to keep sparks from floating out; turn off or put out all fires before leaving the backyard.
+- The CPSC (alert 25-074, December 2024) tells people to stop using fire pits designed to burn pooled isopropyl alcohol, ethanol or bioethanol or other liquid fuels — the burning pool can grow into larger, hotter flames and cause third-degree burns in under a second.
+- For gas-fuelled fire features, keep gas containers upright, never store a spare container under or near the appliance, and have containers refilled only by a qualified dealer; permanent gas lines need a licensed gas fitter.
+What our agent must learn from it: The agent must learn that a fire pit is a safety decision first and a focal point second — minimum clearances (10 feet from the home and anything combustible, more for wood-burning), spark screens, supervision and full extinguishing — and that pooled-liquid-fuel (bioethanol) tabletop fire pits carry a live CPSC stop-use warning, so the agent must never recommend them and must flag local rules, which can be stricter than national guidance.
+
+================================================================================
+RESOURCE 8
+================================================================================
+Course / Paper / Book Name: Landscape Lighting Design Mastery
+Type: Course
+Platform / Publisher: LandscapeLighting.app
+Link: https://landscapelighting.app/
+Price: Price not listed on page (no price shown in the indexed text; do not assume free)
+Level: Beginner and Advanced — "designed for both beginners and experienced designers looking to elevate their skills"
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03, direct fetch could not be completed; NOT dead. Page exists in the search index with full matching content.
+Covers these Phase 1 skills:
+- Outdoor living lighting — layered scheme
+- Outdoor lighting controls & power
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed text):
+- Foundations: purpose and principles of outdoor lighting, light types and basic terminology.
+- Lighting techniques: uplighting, downlighting, path lighting, focal points and visual hierarchy.
+- Technical planning: fixture types, voltage systems, zoning, dimming, and smart controls.
+- Colour temperature basics: 2700K warm white is like candlelight, cosy and inviting; 3000K soft white is a balance; 4000K+ cool white is sharper and moonlight-like.
+- Colour temperature layering: foreground 2700K for intimate spaces, midground 3000K for main features, background 4000K cool accents for depth — plus limiting outdoor lighting to 3000K or below to reduce sky glow and wildlife disruption.
+What our agent must learn from it: The agent must learn to build an outdoor lighting scheme in layers (uplights on trees, path/step lights, feature and mood light) with warm 2700K as the intimate foreground, and to specify the technical side — low-voltage systems, zoning, dimming and smart controls — rather than a single floodlight.
+
+================================================================================
+RESOURCE 9
+================================================================================
+Course / Paper / Book Name: Learn the Art of Lighting Design (Sally Storey)
+Type: Course
+Platform / Publisher: Create Academy (tutor Sally Storey, lighting designer, 30+ years' experience)
+Link: https://www.createacademy.com/online-courses/interior-design/sally-storey/learn-the-art-of-lighting-design
+Price: Paid — $30/month, billed annually, for unlimited access to this and all other courses
+Level: Beginner — "No prior experience is needed, as Sally explains every principle from first principles"
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03, direct fetch could not be completed; NOT dead. Page exists in the search index with full matching content.
+Covers these Phase 1 skills:
+- Outdoor living lighting — layered scheme
+- Outdoor lighting controls & power
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed text):
+- How to plan a complete lighting scheme by layering ambient, accent and task lighting in every room of the home, including the garden.
+- Colour temperature and colour rendition index (CRI), LED strip and concealed lighting techniques, and exterior and garden lighting.
+- How to use lighting sculpture and structures, and how to set up scenes and dimming controls.
+- Practical, real-world application, including the tutor's own kitchen, living room and garden terrace, revealing each layer of light step by step.
+- How to reduce reliance on grids of downlights and conceal light sources within joinery and cornices, choosing the right fittings for each task.
+What our agent must learn from it: The agent must learn professional layering — ambient, accent and task light, with warm colour temperature and good CRI — applied outdoors (tree uplights, step lights, pergola LEDs, statement pendants), plus scenes and dimming controls so one garden can shift from dining to relaxing, and to hide the source and show the glow.
+
+================================================================================
+RESOURCE 10
+================================================================================
+Course / Paper / Book Name: How to screen off your garden
+Type: Guide / Article
+Platform / Publisher: Royal Horticultural Society (RHS)
+Link: https://www.rhs.org.uk/garden-inspiration/design/how-to-screen-off-an-area
+Price: Free
+Level: Level not stated (practical RHS design guide; no level given)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03, direct fetch could not be completed; NOT dead. Page exists in the search index with full matching content.
+Covers these Phase 1 skills:
+- Outdoor privacy — screens, planting & layout
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed text):
+- Well thought-out screening can transform the feel of an outdoor space: create a balance between shelter and privacy while not blocking too much light and views out.
+- Slatted screening filters the wind, helping to avoid turbulence; laser-cut metal screens make a striking permeable screen.
+- Hedges are perhaps the ultimate way of screening an area, either within the garden or along its boundaries — evergreen or deciduous, large or small, formal or informal — and are great for wildlife and filtering out noise and pollution.
+- Screening does not always need to be solid; it all depends on the angle you view it from — a sculptural screen can look solid head-on but reveal views from the side.
+- Pleached trees provide high-level screening without taking up much room at ground level; they need pruning every year, and hornbeams keep their russet-coloured leaves year-round for extra privacy in winter.
+What our agent must learn from it: The agent must learn privacy as a layered toolkit — slatted screens and permeable panels for wind and partial views, hedges for solid boundaries, pleached trees for overlooking from above — chosen so the space is screened without being closed in or starved of light.
+
+================================================================================
+RESOURCE 11
+================================================================================
+Course / Paper / Book Name: Soundproof your garden
+Type: Guide / Article
+Platform / Publisher: David Domoney — Get Growing (daviddomoney.com)
+Link: https://www.daviddomoney.com/soundproof-your-garden/
+Price: Free
+Level: Level not stated (practical guide; no level given)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03, direct fetch could not be completed; NOT dead. Page exists in the search index with full matching content.
+Covers these Phase 1 skills:
+- Outdoor acoustics & noise
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed text):
+- Noise can be reduced through planting and fencing; timber acoustic barriers soak up unwanted sound using the same technology as fencing along motorways.
+- The further away the noise, the higher the fence should be: an eye-level fence at 1.5 m can instantly reduce sounds from next door; for very noisy neighbours, a street or park nearby, try a 3 m-high barrier — noting planning permission may be needed for fences or walls higher than 1.8 metres.
+- Plants, especially conifers, play a significant part in sound insulation while also providing visual privacy; Thuja plicata atrovirens makes a dense soundproof hedge and can be pruned without branches dying.
+- Bamboo soaks up sound and its rustling acts as a sort of white-noise distraction (choose clump-forming types such as Fargesia, not running types such as Phyllostachys).
+- Adding a water feature is a distraction tactic: the sound of trickling and splashing reduces everything else to background.
+What our agent must learn from it: The agent must learn the three outdoor-noise moves — block with mass (acoustic fencing/walls, with the 1.8 m planning-permission threshold), absorb with dense evergreen planting, and mask with water or rustling bamboo — and to manage noise to neighbours as well as noise from them, since a garden that amplifies the homeowner's own noise is a different problem from one that lets traffic in.
+
+================================================================================
+RESOURCE 12
+================================================================================
+Course / Paper / Book Name: Garden storage ideas — 28 innovative solutions
+Type: Guide / Article
+Platform / Publisher: Ideal Home (idealhome.co.uk)
+Link: https://www.idealhome.co.uk/garden/garden-ideas/garden-storage-ideas-274933
+Price: Free
+Level: Level not stated (practical ideas guide; no level given)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03, direct fetch could not be completed; NOT dead. Page exists in the search index with full matching content.
+Covers these Phase 1 skills:
+- Outdoor storage & practicalities
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed text):
+- Thoughtful garden storage makes gardening easier, keeps items easy to access, frees up space for inviting people over, and lets the garden design shine.
+- Add drawers to an outdoor kitchen: freestanding furniture with multiple drawers, shelves and a wipeable surface, plus hooks for mugs, utensils and light chopping boards.
+- Opt for narrow and tall storage units on balconies and small gardens — weatherproof material, tall and narrow for maximum storage, with a mixture of open shelving and cupboard space.
+- A garden shed remains the answer for most storage needs, in many shapes and sizes; it can be made part of the scheme by growing a climber up the side or adding a green roof.
+- Storage benches and multifunctional furniture keep cushions, tools and toys tidy and out of view while doubling as seating.
+What our agent must learn from it: The agent must learn to plan storage as part of the design, not an afterthought — cushion storage in benches, tool/toy storage in sheds or slimline units, bins and drying/utility areas kept tidy and out of view — sized to the space (slimline for balconies, sheds where there is room) and in weatherproof materials.
+
+================================================================================
+RESOURCE 13
+================================================================================
+Course / Paper / Book Name: The Anatomy of a Perfect Outdoor Kitchen
+Type: Guide / Article
+Platform / Publisher: Big B's Backyard (bigbsbackyard.com)
+Link: https://bigbsbackyard.com/lifestyle/outdoor-kitchen-anatomy/
+Price: Free
+Level: Level not stated (practical guide; no level given)
+Link check (text fetcher): UNCONFIRMED — fetcher rate-limited (HTTP 429) on 2026-12-03, direct fetch could not be completed; NOT dead. Page exists in the search index with full matching content.
+Covers these Phase 1 skills:
+- Outdoor kitchen design
+- Outdoor cooking — grills, pizza ovens, bars (grill, smoker and pizza oven confirmed in indexed text; outdoor bars with taps and refrigeration are NOT specifically confirmed in this guide — that part of the skill remains a gap, see note below)
+What it teaches (5 bullets, from the resource's own page/text only — search-indexed text):
+- An outdoor kitchen should follow the work-triangle principle: the Hot Zone (grill, smoker or pizza oven), the Cold Zone (refrigerator or ice chest) and the Wet Zone (sink and prep area), with a total distance of 12 to 25 feet between the three points.
+- Leave landing zones — flat surfaces immediately next to the grill for raw platters, finished meat and tools — at least 24 inches of clear counter on one side of the grill and 12–18 inches on the other.
+- Countertops: granite is the gold standard for outdoor use as it is durable and heat-resistant; concrete is popular but requires frequent sealing; avoid quartz, as its resins can yellow and crack in direct sunlight.
+- Cabinetry: marine-grade stainless steel or high-density polyethylene (HDPE) are the only materials that will truly last; wood, even pressure-treated, will eventually rot or warp.
+- Utilities and safety: run a dedicated natural gas line if possible; use GFCI outlets for rotisseries, lights and small appliances; under a roof or pergola a high-cfm vent hood is mandatory to prevent smoke and grease staining the ceiling.
+What our agent must learn from it: The agent must learn outdoor kitchen workflow — hot/cold/wet zones in a work triangle with landing zones beside the grill — and the material rules that follow from it: granite worktops, marine-grade stainless steel or HDPE cabinets, no quartz outdoors, and gas, electric and ventilation planned before the layout is fixed.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+--------------------------------------------------------------------------------
+None. All 14 skills have at least one resource.
+GAP NOTE (not a missing skill, but an unconfirmed detail): within skill 6,
+"Outdoor cooking — grills, pizza ovens, bars", outdoor bars with taps and
+refrigeration are not specifically confirmed in any resource found — Resource 13
+confirms grill, smoker and pizza oven; Resource 5 confirms cooking zones and
+workflow. No dedicated bar-design resource was found. If the agent needs
+bar/tap/refrigeration detail, that is a Phase 3 follow-up, not a new skill.
+
+================================================================================
+COVERAGE — ALL 14 SKILLS
+--------------------------------------------------------------------------------
+1.  Outdoor space preference — balcony, garden, terrace, none — COVERED (Resources 1, 2)
+2.  Outdoor furniture — materials & weatherproofing — COVERED (Resource 3)
+3.  Outdoor furniture layout & zoning — COVERED (Resources 1, 2, 3)
+4.  Outdoor textiles & cushions — COVERED (Resource 4)
+5.  Outdoor kitchen design — COVERED (Resources 5, 13)
+6.  Outdoor cooking — grills, pizza ovens, bars — COVERED, partial bar detail (Resources 5, 13)
+7.  Fire pits & fireplaces — COVERED (Resource 7)
+8.  Outdoor heating — infrared, gas, chimineas — COVERED (Resource 6)
+9.  Outdoor living lighting — layered scheme — COVERED (Resources 8, 9)
+10. Outdoor lighting controls & power — COVERED (Resources 5, 8, 9)
+11. Outdoor privacy — screens, planting & layout — COVERED (Resources 1, 2, 10)
+12. Outdoor acoustics & noise — COVERED (Resource 11)
+13. Year-round outdoor living — COVERED, via combination (Resources 1, 2, 6, 8, 9)
+    Note: no single resource teaches orientation + shelter + heat + lighting
+    together as one "year-round" method; the agent must combine site/orientation
+    (Resources 1, 2), heating (Resource 6) and lighting (Resources 8, 9).
+14. Outdoor storage & practicalities — COVERED (Resources 2, 12)
+
+================================================================================
+LINK-CHECK TALLY
+--------------------------------------------------------------------------------
+FOUND: 4 (Resources 1, 2, 3, 4)
+NOT FOUND: 0
+UNCONFIRMED: 9 (Resources 5, 6, 7, 8, 9, 10, 11, 12, 13 — all blocked by the
+text-fetcher rate limit, HTTP 429, on 2026-12-03; none was found dead)
+Total resources: 13
+Unique links: 13
+
+================================================================================
+ALL LINKS (one per line)
+--------------------------------------------------------------------------------
+https://www.learningwithexperts.com/collections/gardening/products/garden-design-course
+https://www.waterstones.com/book/your-outdoor-room/manoj-malde/9780711282247
+https://level6.lsib.co.uk/2022/course-details.aspx?id=28249&CourseTitle=Masterclass+Certificate+in+Rooftop+Terrace+Furniture&Subject=&Award=
+https://www.fabricakraft.com/en-gb/blogs/uk-journal/sunbrella-vs-other-outdoor-fabrics-uk
+https://www.arch2o.com/smart-outdoor-kitchen-design-ideas/
+https://bbqgrillpods.co.uk/blogs/news/patio-heating-options
+https://muthlerlandscaping.com/outdoor-features/fire-pit-clearances-and-safety/
+https://landscapelighting.app/
+https://www.createacademy.com/online-courses/interior-design/sally-storey/learn-the-art-of-lighting-design
+https://www.rhs.org.uk/garden-inspiration/design/how-to-screen-off-an-area
+https://www.daviddomoney.com/soundproof-your-garden/
+https://www.idealhome.co.uk/garden/garden-ideas/garden-storage-ideas-274933
+https://bigbsbackyard.com/lifestyle/outdoor-kitchen-anatomy/

@@ -1,0 +1,308 @@
+PHASE 2 — BATCH 4
+Category: 67 Ageing, Accessibility & Wellbeing at Home — 12 skills
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Skills verified in map: exactly 12 — count matches the task (12). No discrepancy.
+Subcategories in map: (1) Ageing in place & mobility — 3 skills; (2) Sensory change with age (sight, hearing, smell) — 3 skills; (3) Comfort, safety & fall prevention — 3 skills; (4) Wellbeing, routine & familiarity — 3 skills.
+File 05 is DEAD — not used as a source list. No Meta AI used.
+
+IMPORTANT NOTE ON LINK CHECKS: Every link below was checked with browser.open, but the fetcher returned HTTP 429 (rate limit) for all of them, so every link is marked UNCONFIRMED — blocked to fetcher, NOT dead. No link was replaced with a guessed link. All links below are copied verbatim from web-search results. Teaching bullets are taken ONLY from the search-result excerpts of each resource's own page/text (the fetcher could not open the pages to confirm more). Where a search excerpt did not cover a point, no bullet was invented for it.
+
+The 12 Phase 1 skills (exact titles):
+1. Level access & no trip hazards — see also Cluster B/C
+2. Grab rails & seating height — integrated, not clinical
+3. Adaptable bathroom & kitchen for ageing
+4. Brighter light & higher contrast for ageing sight
+5. Hearing — reduce background noise & echo
+6. Smell — do NOT rely on scent alone for safety
+7. Non-slip floors & clear circulation
+8. Night lighting & stable furniture
+9. Emergency help & smart-home help — cross-ref Cluster F
+10. Familiar objects, photos & routine — memory & comfort
+11. Calm / low-stimulation option — quiet room
+12. Plants, art & nature for restoration in later life
+
+================================================================================
+RESOURCE 1
+================================================================================
+Course / Paper / Book Name: CAPS II — Design Concepts for Livable Homes and Aging in Place (Certified Aging-in-Place Specialist, course 2 of 3)
+Type: Course
+Platform / Publisher: NAHB (National Association of Home Builders) — via approved instructor Steve Hoffacker LLC
+Link: https://www.stevehoffacker.com/product/caps-ii-design-concepts-for-livable-homes-aging-in-place/
+Price: Price not listed on page (individual CAPS II price not stated in the page excerpt found; the full three-course CAPS sequence is typically $700–$1,200 per a 2026 guide — not taken as this course's price)
+Level: Introductory — suitable for professionals new to Aging in Place concepts (as stated on the page)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the page exists with this title and content.
+Covers these Phase 1 skills: Level access & no trip hazards — see also Cluster B/C; Grab rails & seating height — integrated, not clinical; Adaptable bathroom & kitchen for ageing; Non-slip floors & clear circulation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Identify and overcome common design challenges in the home
+- Apply universal design principles for safe, functional, and aesthetically pleasing homes
+- Support clients who wish to age in place gracefully and independently
+- Create appropriate responses for identified issues, and integrate safety, accessibility, and design flexibility into renovations and new construction
+- Covers room-by-room design (bathrooms, kitchens, entries, bedrooms, stairs) and specific products including grab bars, lever hardware, comfort-height fixtures, and curbless shower systems
+What our agent must learn from it: CAPS II is the core design course for this category — it teaches universal design and visitability as a design discipline, not as clinical add-ons, and gives room-by-room solutions for bathrooms, kitchens, entries and stairs. The agent must learn its product-level specifics (grab bars, comfort-height fixtures, curbless showers) and its method of responding to an occupational therapist's home assessment.
+
+================================================================================
+RESOURCE 2
+================================================================================
+Course / Paper / Book Name: Advanced Certificate in Home Safety Modifications for Seniors
+Type: Course
+Platform / Publisher: London School of International Business (LSIB)
+Link: https://level3.lsib.co.uk/2022/course-details.aspx?id=181706&CourseTitle=Advanced+Certificate+in+Home+Safety+Modifications+for+Seniors&Subject=&Award=
+Price: Paid — £90 (Standard mode, 2 months) / £140 (Fast-track mode, 1 month), as listed on the page
+Level: Advanced (Advanced Certificate)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the page exists with this title, content and fees.
+Covers these Phase 1 skills: Level access & no trip hazards — see also Cluster B/C; Grab rails & seating height — integrated, not clinical; Adaptable bathroom & kitchen for ageing; Non-slip floors & clear circulation; Night lighting & stable furniture; Emergency help & smart-home help — cross-ref Cluster F
+What it teaches (5 bullets, from the resource's own page/text only):
+- Assess fall risks and recommend adaptive equipment such as grab bars and ramps, and implement universal design principles
+- Bathroom safety adaptations: grab bars, walk-in showers, and toilets; and kitchen modifications for improved senior accessibility and safety
+- Ramps, walkways, and exterior modifications for seniors; and home modification design for accessibility and senior safety
+- Lighting and electrical safety enhancements for older adults
+- Assistive devices and technology for improved senior independence and safety, plus emergency preparedness and response planning for seniors at home
+What our agent must learn from it: This is the broadest single course for this category — it covers hazard assessment, bathroom and kitchen adaptation, ramps and walkways, lighting, assistive technology and emergency planning in one syllabus. The agent must learn its hazard-assessment method and its room-by-room modification checklist, while noting the page itself states it is not accredited by a recognised awarding body, so it is practical guidance, not a regulated qualification.
+
+================================================================================
+RESOURCE 3
+================================================================================
+Course / Paper / Book Name: Bathrooms & Changing Places — Universal & Accessible Design (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/universal-and-accessible-design/bathrooms-and-changing-places
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the page exists with this title and content.
+Covers these Phase 1 skills: Level access & no trip hazards — see also Cluster B/C; Grab rails & seating height — integrated, not clinical; Adaptable bathroom & kitchen for ageing; Non-slip floors & clear circulation
+What it teaches (5 bullets, from the resource's own page/text only):
+- Remove the step: a level-access (curbless) shower where the floor of the room and the floor of the shower are one continuous, gently falling surface
+- Put transfer space and load-bearing rails where they are needed, and tame the water temperature
+- The wet-room principle: the whole room, or a generous zone, is tanked (fully waterproofed) and laid to a slight fall toward a drain, so water goes where it should without a lip
+- Choose a slip-resistant floor finish rated for wet, barefoot use; a beautiful polished tile that is lethal underfoot when wet has failed at its one job
+- A bathroom designed this way is not a clinical space — it is simply a bathroom you can keep using through injury, pregnancy, age and disability
+What our agent must learn from it: This lesson gives the exact construction logic for the adaptable bathroom — level access, drainage fall, waterproofing and slip resistance — and the key design stance that safety must read as clean and contemporary, not medical. The agent must learn to specify level thresholds with proper drainage and slip-rated finishes, and to plan grab-rail backing before tiling.
+
+================================================================================
+RESOURCE 4
+================================================================================
+Course / Paper / Book Name: Dementia-Friendly Design — Universal & Accessible Design (Studio Matrx Academy)
+Type: Course
+Platform / Publisher: Studio Matrx Academy (studiomatrx.org)
+Link: https://www.studiomatrx.org/students/universal-and-accessible-design/dementia-friendly-design
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the page exists with this title and content.
+Covers these Phase 1 skills: Brighter light & higher contrast for ageing sight; Familiar objects, photos & routine — memory & comfort; Calm / low-stimulation option — quiet room
+What it teaches (5 bullets, from the resource's own page/text only):
+- Dementia-friendly design builds a world that asks less of memory in the first place — one a person can understand simply by looking
+- Use familiar forms, strong contrast on the things that matter (and none on the floor, where it deceives), and wayfinding by sightline and landmark rather than codes to be remembered
+- A dark mat may read as a hole to step around, a shiny floor as wet, a busy pattern as movement; poor contrast can make a toilet seat vanish against a white pan
+- Familiarity is the single most powerful principle: use forms, fittings and cues a person has known all their life, so the environment does not have to be learned
+- A tap that clearly turns, not a hidden sensor; a door that looks like a door with an obvious handle; a toilet, basin and bed of conventional, unmistakable form
+What our agent must learn from it: This lesson teaches that for ageing and dementia, clarity, predictability and low cognitive load are the design method — familiar forms, deliberate contrast where it helps orientation, and no deceptive contrast on floors. The agent must learn to design so a room can be read at a glance, without relying on memory, and to keep fittings conventional and unmistakable.
+
+================================================================================
+RESOURCE 5
+================================================================================
+Course / Paper / Book Name: Dementia Friendly Environments Training Course
+Type: Course
+Platform / Publisher: Care Learning (carelearning.org.uk)
+Link: https://carelearning.org.uk/courses/dementia-friendly-environments-training-course/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the page exists with this title and content.
+Covers these Phase 1 skills: Brighter light & higher contrast for ageing sight; Hearing — reduce background noise & echo; Night lighting & stable furniture; Emergency help & smart-home help — cross-ref Cluster F; Familiar objects, photos & routine — memory & comfort; Calm / low-stimulation option — quiet room
+What it teaches (5 bullets, from the resource's own page/text only):
+- Understand how cognitive, sensory, and spatial changes in dementia affect interaction with environments
+- Create safer spaces: apply dementia-friendly design principles to reduce risk and promote independence
+- Improve orientation: use lighting, colour contrast, signage, and layout to support wayfinding
+- Safety, accessibility, and familiarity support wellbeing; appropriate lighting, colour contrast, clear signage, and wayfinding, plus sensory considerations such as reducing noise, glare, and overly complex textures
+- Assistive technology can support safety and independence — examples include motion sensors, smart lighting, and fall detection systems
+What our agent must learn from it: This free, 1-hour, self-paced course is the most compact single source for the sensory and familiarity skills — lighting, contrast, signage, noise and glare reduction, familiarity, and assistive technology together. The agent must learn its environmental-audit approach (evaluate an existing room, then make practical low-cost and structural changes) and its rule that technology complements, rather than replaces, good environmental design.
+
+================================================================================
+RESOURCE 6
+================================================================================
+Course / Paper / Book Name: Environmental interventions for preventing falls in older people living in the community (Cochrane Database of Systematic Reviews, Clemson et al., 2023)
+Type: Paper
+Platform / Publisher: Cochrane Database of Systematic Reviews (Cochrane Library)
+Link: https://es.cochrane.org/sites/es.cochrane.org/files/uploads/Embargos/2023/230310-EMBARGOED_Environmental%20interventions%20for%20preventing%20falls%20in%20older%20people.pdf
+Price: Free (summary / review PDF as linked; full Cochrane Library access may vary)
+Level: Advanced (systematic review of randomised controlled trials)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the review exists (22 studies, 8,463 participants) and its findings.
+Covers these Phase 1 skills: Level access & no trip hazards — see also Cluster B/C; Non-slip floors & clear circulation; Night lighting & stable furniture
+What it teaches (5 bullets, from the resource's own page/text only):
+- Home fall-hazard reduction probably reduces the overall rate of falls by 26% (rate ratio 0.74), based on 12 studies and 5,293 participants (moderate-certainty evidence)
+- For people at higher risk of falling, hazard reduction cuts falls by 38% (rate ratio 0.62; 9 studies, 1,513 participants; high-certainty evidence)
+- Hazard reduction means assessing fall hazards and making environmental safety adaptations (e.g. non-slip strips on steps) or behavioural strategies (e.g. avoiding clutter)
+- Examples of environmental fall hazards are a stairway without railings, a slippery pathway, or poor lighting
+- The review found no compelling evidence for some other measures examined, such as correct prescription glasses, special footwear, or education alone on avoiding falls
+What our agent must learn from it: This is the evidence base for the fall-prevention skills — hazard reduction works, and works best (38% fewer falls) for people already at higher risk. The agent must learn to prioritise the proven moves (remove clutter and trip hazards, add handrails and non-slip strips, improve lighting on stairs) and not to over-claim for glasses, special footwear or education alone.
+
+================================================================================
+RESOURCE 7
+================================================================================
+Course / Paper / Book Name: Lighting and Colour Contrast at Home for Older Eyes
+Type: Course (online guide / article)
+Platform / Publisher: Emoha (emoha.com)
+Link: https://emoha.com/library/lighting-and-contrast-at-home
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the page exists with this title and content.
+Covers these Phase 1 skills: Brighter light & higher contrast for ageing sight; Night lighting & stable furniture
+What it teaches (5 bullets, from the resource's own page/text only):
+- A 60-year-old needs two to three times more light than a 20-year-old to see the same detail, and an 80-year-old needs more still, because smaller pupils and clouding lenses let less light reach the retina
+- Increased glare sensitivity, because the lens scatters light; bright windows, bare bulbs and shiny floors can be painful and obscuring
+- Reduced contrast sensitivity, so edges of steps, kerbs and objects of similar colour are hard to see
+- Principles of good lighting: more light but not harsh; bright, even illumination with no deep shadows; layers of light; reduce glare with diffusers, shades, indirect light and matt surfaces; avoid sharp contrasts of light and dark between rooms and on stairs
+- Falls at night, on the way to the toilet, are especially common — use motion-sensor night lights in the bedroom, corridor and bathroom
+What our agent must learn from it: This guide gives the physiology behind the lighting skill — older eyes need much more light and are at the same time more glare-sensitive — so the answer is layered, even, diffused light, not one brighter bulb. The agent must learn to specify task light where detail work happens, matt surfaces and diffusers to control glare, and motion-sensor night lighting on the bedroom-to-bathroom route.
+
+================================================================================
+RESOURCE 8
+================================================================================
+Course / Paper / Book Name: Aiming for sound design (Harvard Health)
+Type: Paper (article)
+Platform / Publisher: Harvard Health Publishing (Harvard Medical School) — health.harvard.edu
+Link: https://www.health.harvard.edu/staying-healthy/aiming-for-sound-design
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the page exists with this title and content.
+Covers these Phase 1 skills: Hearing — reduce background noise & echo
+What it teaches (5 bullets, from the resource's own page/text only):
+- Today's home trends — open floor plans, high ceilings, and sparse furnishings — can all make communication harder, regardless of hearing ability
+- Certain items absorb sound, making it easier to hear: carpeting and area rugs, wainscoting or paneling, wall photos, paintings, or tapestries, curtains or draperies, bookcases, upholstered furniture, and throw pillows
+- Hardwood floors, cathedral ceilings and minimalist decor let sound reverberate, bouncing across spaces and making it harder to hear
+- Mechanical noise — background sound from appliances such as refrigerators, washers, dryers, and heating and air conditioning systems — can also add to the jumble
+- Sound-friendly tactics: install carpeting (wall-to-wall works more effectively than area rugs), use door sweeps, add upholstered furniture, favour heavy draperies, and put up a room divider in large spaces
+What our agent must learn from it: This is the only resource found that teaches hearing-friendly home design directly — soft, absorbent surfaces and furnishings reduce echo, while hard floors, high ceilings and open plans increase it. The agent must learn to balance acoustics against fall risk (e.g. area rugs need non-slip pads) and to cut background appliance noise, not just turn speech up.
+
+================================================================================
+RESOURCE 9
+================================================================================
+Course / Paper / Book Name: Fall Detection in Elderly People: A Systematic Review of Ambient Assisted Living and Smart Home-Related Technology Performance (Sensors, 2025)
+Type: Paper
+Platform / Publisher: PubMed Central (PMC) — PMCID: PMC12609574
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC12609574/
+Price: Free (open access, CC BY)
+Level: Advanced (systematic review, 80 studies)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the paper exists on PMC with this title, DOI 10.3390/s25216540, and abstract.
+Covers these Phase 1 skills: Emergency help & smart-home help — cross-ref Cluster F
+What it teaches (5 bullets, from the resource's own page/text only):
+- Fall detection systems in ambient assisted living and smart homes are essential for the comfort, safety, and autonomy of elderly people
+- Non-wearable sensors and hybrid solutions (wearable + non-wearable sensors) achieved the highest fall detection performance
+- Deep learning methods produced the best performance results across accuracy, precision, sensitivity, specificity and F1-score
+- Wearable sensors performed the worst in fall detection in the ANOVA results
+- The review followed PRISMA guidelines, screening 473 unique records and selecting 80 studies
+What our agent must learn from it: This review teaches which smart-home fall-detection approaches actually perform best — non-wearable and hybrid sensor systems over wearables alone — so the agent can recommend sensor-based help without over-promising on a pendant alone. The agent must learn to treat fall detection as one part of an emergency-help system (sensors plus a way to call for help), and to check privacy and ease of use, as the Phase 1 skill requires.
+
+================================================================================
+RESOURCE 10
+================================================================================
+Course / Paper / Book Name: Positive aging benefits of home and community gardening activities: Older adults report enhanced self-esteem, productive endeavours, social engagement and exercise (Scott et al., 2020, SAGE Open Medicine)
+Type: Paper
+Platform / Publisher: PubMed Central (PMC) — PMCID: PMC6977207
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6977207/
+Price: Free (open access, CC BY-NC 4.0)
+Level: Advanced (research paper)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the paper exists on PMC with this title, DOI 10.1177/2050312120901732, and abstract.
+Covers these Phase 1 skills: Plants, art & nature for restoration in later life
+What it teaches (5 bullets, from the resource's own page/text only):
+- The study examined relationships between home and community gardening and older adults' self-reported psychosocial and physical well-being, in 331 gardeners aged 60–95 years in Australia
+- Restoration and Physical benefits were the strongest explanatory variables of participants' positive aging self-perceptions
+- Members of gardening groups reported significantly more social and physical benefits than non-members
+- Regardless of 'doing' gardening or simply 'being' in the garden, having contact with nature was key to attaining positive therapeutic benefits
+- Viewing nature through windows or in pictures can positively affect stress recovery, lowering blood pressure and slowing heart rate
+What our agent must learn from it: This paper gives the evidence for the nature skill — contact with nature, even just being in or viewing a garden, supports restoration, self-esteem and positive attitudes to ageing in later life. The agent must learn to provide nature contact matched to ability (a view, a picture, a pot plant, or gardening itself) rather than assuming only active gardening counts.
+
+================================================================================
+RESOURCE 11
+================================================================================
+Course / Paper / Book Name: Nature-based activities improve the well-being of older adults (Scientific Reports, 2020)
+Type: Paper
+Platform / Publisher: PubMed Central (PMC) — PMCID: PMC7585438
+Link: http://pmc.ncbi.nlm.nih.gov/articles/PMC7585438/
+Price: Free (open access, CC BY 4.0)
+Level: Advanced (research paper)
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the paper exists on PMC with this title, DOI 10.1038/s41598-020-74828-w, and abstract.
+Covers these Phase 1 skills: Plants, art & nature for restoration in later life
+What it teaches (5 bullets, from the resource's own page/text only):
+- Targeted nature-based programs, such as therapeutic horticulture, have been shown to result in multiple health benefits for older adults
+- The study investigated a 24-session therapeutic horticulture program with 47 older participants in Singapore, with a pretest–posttest design
+- Participants maintained healthy sleep patterns and psychological health, and showed reduced anxiety and improved cognitive functioning (p < 0.05)
+- Participants reported an increase in mean happiness score after each session
+- The healing properties of nature exposure are explained by the Biophilia Hypothesis and by Attention Restoration Theory — contact with nature provides a softly fascinating environment that allows the mind to restore attentional fatigue
+What our agent must learn from it: This paper strengthens the nature skill with a controlled programme result — structured therapeutic horticulture improved anxiety, cognition, sleep and happiness in older adults. The agent must learn the two theories behind it (biophilia and attention restoration) so it can explain why nature views and planting are restorative, not merely decorative, and to match the level of nature activity to the person's ability.
+
+================================================================================
+RESOURCE 12
+================================================================================
+Course / Paper / Book Name: Designing for Accessibility, 3rd Edition (Alison Grant and Geraldine M. [McNamara])
+Type: Book
+Platform / Publisher: Routledge (Taylor & Francis)
+Link: https://www.routledge.com/Designing-for-Accessibility/Grant-McNamara/p/book/9781859463642
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the book exists on Routledge with this title and description.
+Covers these Phase 1 skills: Level access & no trip hazards — see also Cluster B/C; Grab rails & seating height — integrated, not clinical; Adaptable bathroom & kitchen for ageing; Brighter light & higher contrast for ageing sight; Non-slip floors & clear circulation
+What it teaches (5 bullets, from the resource's own page/text only):
+- A completely up-to-date and user-friendly good practice guide based on Approved Document M and BS 8300:2009 in the context of the Equality Act 2010
+- Aimed at architects, designers, facilities managers and consumers (including disabled people) seeking to fulfil service-provider duties under the Equality Act
+- Includes extensive plans and dimensional data illustrating internal and external features that commonly need attention in public buildings
+- Design recommendations occasionally go beyond Part M and BS 8300, reflecting good practice derived from user experience, successful design and, where possible, empirical research
+- Completely new sections in the third edition cover shared spaces, Changing Places toilets, accessible baby changing facilities, and light reflectance values
+What our agent must learn from it: This is the reference book for the accessibility dimensions behind this category — measured plans and dimensional data grounded in Approved Document M and BS 8300, plus light reflectance values for contrast. The agent must learn to use measured dimensions and LRV contrast, not visual guesses, when specifying level access, rails, kitchens, bathrooms and step edges. Note: the third edition is based on BS 8300:2009, so the agent must cross-check current figures against BS 8300-2:2018.
+
+================================================================================
+RESOURCE 13
+================================================================================
+Course / Paper / Book Name: DesignSmart: the rating tool for environments that work for people with dementia (Cunningham & McIntosh, HammondCare, 2015)
+Type: Book
+Platform / Publisher: HammondCare / Dementia Centre (sample extract free; full text for sale via HammondCare Shop)
+Link: https://www.hammond.com.au/hubfs/HammondCare/Shop/DesignSmart%20Extract.pdf
+Price: Paid — full text for sale (price not listed in the extract found); sample extract free at this link
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — browser.open returned HTTP 429 (rate limit); page not opened, NOT dead. Search result confirms the extract exists with this title, authors and ISBN 978-0-9875828-5-0.
+Covers these Phase 1 skills: Familiar objects, photos & routine — memory & comfort; Calm / low-stimulation option — quiet room; Brighter light & higher contrast for ageing sight
+What it teaches (5 bullets, from the resource's own page/text only):
+- Design should maximise independence, compensate for disability, enhance self-esteem and self-confidence, be orientating and understandable, reinforce personal identity, and allow control of stimuli
+- Design features: small size; domestic and home-like; scope for ordinary activities; unobtrusive inclusion of safety features; different rooms for different functions; a safe outside space
+- Single rooms big enough for personal belongings, so a person can personalise their space
+- Good signage and multiple cues where possible; use of objects rather than colour for orientation; enhance visual access; control stimuli, especially noise, glare, patterns and excessive temperature
+- The Dementia Centre recommends 30% light reflectance value (LRV) difference to define elements in a space (e.g. floor to wall, wall to door, door to handle), and under 10% LRV contrast at flooring transitions to avoid misreading them as steps or level changes
+What our agent must learn from it: DesignSmart gives the rating-tool discipline for the wellbeing skills — small, domestic, familiar rooms, personal belongings, objects (not colour alone) as orientation cues, and measured LRV contrast with a specific 30% / under-10% rule. The agent must learn to use those measured contrast rules and to control stimuli (noise, glare, pattern, temperature) as a deliberate design choice, not as decoration.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+- Smell — do NOT rely on scent alone for safety
+
+Note on this one skill: no dedicated resource was found in the searches conducted for this category that teaches ageing-related smell loss and the rule not to rely on scent alone for gas, smoke or food safety (use alarms and checks instead). The emergency/alarm side is partly covered by Resource 2 (LSIB — emergency preparedness) and Resource 5 (Care Learning — assistive technology / fall detection), but neither teaches the smell-loss point itself, so the skill is honestly marked NO RESOURCE FOUND rather than stretched to fit. A targeted search on olfactory loss in older adults and gas/smoke alarm design would be the next step.
+
+================================================================================
+COVERAGE — ALL 12 SKILLS:
+1. Level access & no trip hazards — see also Cluster B/C — COVERED (Resources 1, 2, 3, 6, 12)
+2. Grab rails & seating height — integrated, not clinical — COVERED (Resources 1, 2, 3, 12)
+3. Adaptable bathroom & kitchen for ageing — COVERED (Resources 1, 2, 3, 12)
+4. Brighter light & higher contrast for ageing sight — COVERED (Resources 4, 5, 7, 12, 13)
+5. Hearing — reduce background noise & echo — COVERED (Resources 5, 8)
+6. Smell — do NOT rely on scent alone for safety — NO RESOURCE FOUND
+7. Non-slip floors & clear circulation — COVERED (Resources 1, 2, 3, 6, 12)
+8. Night lighting & stable furniture — COVERED (Resources 2, 5, 6, 7)
+9. Emergency help & smart-home help — cross-ref Cluster F — COVERED (Resources 2, 5, 9)
+10. Familiar objects, photos & routine — memory & comfort — COVERED (Resources 4, 5, 13)
+11. Calm / low-stimulation option — quiet room — COVERED (Resources 4, 5, 13)
+12. Plants, art & nature for restoration in later life — COVERED (Resources 10, 11)
+
+Coverage: 11 of 12 skills covered; 1 with no resource found.
+
+================================================================================
+ALL LINKS (one per line):
+https://www.stevehoffacker.com/product/caps-ii-design-concepts-for-livable-homes-aging-in-place/
+https://level3.lsib.co.uk/2022/course-details.aspx?id=181706&CourseTitle=Advanced+Certificate+in+Home+Safety+Modifications+for+Seniors&Subject=&Award=
+https://www.studiomatrx.org/students/universal-and-accessible-design/bathrooms-and-changing-places
+https://www.studiomatrx.org/students/universal-and-accessible-design/dementia-friendly-design
+https://carelearning.org.uk/courses/dementia-friendly-environments-training-course/
+https://es.cochrane.org/sites/es.cochrane.org/files/uploads/Embargos/2023/230310-EMBARGOED_Environmental%20interventions%20for%20preventing%20falls%20in%20older%20people.pdf
+https://emoha.com/library/lighting-and-contrast-at-home
+https://www.health.harvard.edu/staying-healthy/aiming-for-sound-design
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12609574/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6977207/
+http://pmc.ncbi.nlm.nih.gov/articles/PMC7585438/
+https://www.routledge.com/Designing-for-Accessibility/Grant-McNamara/p/book/9781859463642
+https://www.hammond.com.au/hubfs/HammondCare/Shop/DesignSmart%20Extract.pdf

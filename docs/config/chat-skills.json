@@ -1,0 +1,14 @@
+[
+  { "id": "greeting", "keywords": ["hello", "hi", "hey", "good morning", "good evening"], "reply": "Hello. I am the built-in helper for this demo. You are in the {room}. Ask me about its size, what is in it, or its finishes." },
+  { "id": "help", "keywords": ["help", "what can you do", "how do i", "how does this work"], "reply": "I answer a few questions from built-in local rules: the room size, what is in the room, the finishes, and ideas for a warmer, calmer, lighter or darker room. No live AI is used." },
+  { "id": "size", "keywords": ["how big", "how large", "size", "dimensions", "measure", "square metres", "how wide", "how long"], "reply": "The {room} is {size}." },
+  { "id": "contents", "keywords": ["what is in", "what s in", "whats in", "in this room", "items", "furniture", "contents", "what do i have"], "reply": "In the {room}: {items}." },
+  { "id": "finishes", "keywords": ["floor", "floors", "wall", "walls", "colour", "colours", "color", "colors", "finish", "finishes", "paint"], "reply": "Finishes in the {room}: {finishes}. You can change them in the Materials step." },
+  { "id": "space", "keywords": ["space", "bigger", "spacious", "cramped", "small", "tight", "open up"], "reply": "To open up the {room} ({size}): keep the middle of the floor clear, choose lighter wall and floor finishes in the Materials step, and make sure no item blocks the way in. Right now: {items}." },
+  { "id": "warm", "keywords": ["warm", "warmer", "cosy", "cozy", "inviting", "snug"], "reply": "To make the {room} feel warmer, try a wood floor such as Oak or Walnut and a warm wall colour such as Sand or Terracotta in the Materials step. Right now: {finishes}." },
+  { "id": "calm", "keywords": ["calm", "calmer", "quiet", "relax", "relaxing", "peaceful"], "reply": "For a calmer {room}, try soft wall colours such as Sage or Warm white, keep few items and leave clear floor. Right now: {items}; {finishes}." },
+  { "id": "light", "keywords": ["lighter", "light colours", "bright", "brighter", "fresh", "fresher", "airy"], "reply": "For a lighter {room}, try Light stone or Beige carpet on the floor and Warm white or Sand on the walls. Right now: {finishes}." },
+  { "id": "dark", "keywords": ["dark", "darker", "moody", "richer", "luxury", "dramatic"], "reply": "For a darker, richer {room}, try Dark stone or Walnut on the floor with Charcoal or Navy on the walls. Right now: {finishes}." },
+  { "id": "top-bar", "keywords": ["undo", "redo", "export", "template", "save"], "reply": "The top bar has Undo, Redo, Save as Template and Export. They work on the {room} you are in." },
+  { "id": "thanks", "keywords": ["thanks", "thank you", "cheers"], "reply": "You are welcome." }
+]

@@ -1,0 +1,506 @@
+PHASE 2 — BATCH 4 — 59. Art — Design for You — Prompt 6
+Date: 2026-12-03
+Category: 59 Art — 32 skills — Sub-Agent 1 Interior
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt
+Skills extracted: exactly 32 rows under "## 59. Art" — count verified by grep (32 "Art →" rows). No count discrepancy.
+File 05 is DEAD and was NOT used. No Meta AI was used.
+Research question used, once per subcategory/skill group: "Find the best real, legal, official courses / papers / books for [Art - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+Note on link checks: browser.open was rate-limited (429) part-way through. 10 links were read in full by the text fetcher and are marked FOUND. The other 14 links returned a 429 rate-limit error from the fetcher, NOT a dead page — they are marked UNCONFIRMED — blocked to fetcher (rate-limited), NOT dead. No guessed replacement links were used. For UNCONFIRMED resources, the 5 teaching bullets below are taken ONLY from the search-result excerpt of that resource's own page (the text the search returned from the page itself); no bullet was invented. Where a page could not be read at all, this is stated in the entry.
+Note on types: no single best Book was found for any Art skill that beat the courses/papers/guides below, so no Book entries are listed; guides are labelled Type: Guide (online guide), not forced into Course/Paper/Book.
+Flags carried from Phase 1: art scale two-thirds and hanging height 57-60 in are PRACTICE CONVENTIONS ONLY, not verified rules; art as investment is NOT PROVEN / no guaranteed return.
+
+THE 32 PHASE 1 SKILLS (exact titles)
+Art types & media:
+1. Painting (oil, acrylic, watercolour)
+2. Photography & prints
+3. Sculpture & 3D art
+4. Textiles as art (tapestry, woven, embroidered)
+5. Mixed media, collage & digital art
+Art selection by room & purpose:
+6. Art for living rooms — focal point
+7. Art for bedrooms — calm & personal
+8. Art for dining / kitchen & hallways
+9. Art for bathrooms, offices & children's rooms
+Art scale, placement & hanging:
+10. Art scale vs wall & furniture — two-thirds practice convention
+11. Hanging height — centre 57–60 in / ~150 cm, practice convention
+12. Hanging above furniture — gap & grouping
+13. Leaning, shelving & non-hung display
+Gallery walls & groupings:
+14. Gallery wall unifying element
+15. Gallery wall layout — grid vs salon
+16. Gallery wall spacing & stair/hall use
+Framing, mounting & glazing:
+17. Frame style, material & room fit
+18. Mats / mounts — size, colour & spacing
+19. Glazing — UV, acrylic & reflection
+20. Conservation framing for paper & textiles
+Lighting art:
+21. Picture lights & spotlights
+22. LED light for art — low heat & low UV
+23. Glare, reflection & daylight on art
+24. Protecting art from sun, damp & heat
+Art, colour & mood / restorative art:
+25. Art in interiors — type / style [Prompt 4 kept: 17.1]
+26. Nature-themed / restorative art [Prompt 4 kept: 17.2]
+27. Art & emotion — pleasure, arousal, fascination
+28. Art vs blank wall & art as focal point
+Buying, collecting & consulting:
+29. Buying originals vs prints & editions
+30. Provenance, authenticity & certificates
+31. Commissioning art & working with an art advisor
+32. Art as investment — NOT PROVEN / no guaranteed return
+
+================================================================================
+RESOURCES
+================================================================================
+
+Course / Paper / Book Name: Interior Design: Style Your Home With Wall Art
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/interior-design-style-your-home-with-wall-art/
+Price: Price not listed on page
+Level: Beginner (page: "requiring no prior knowledge")
+Link check (text fetcher): FOUND — page read in full; course description, skill list and "no prior knowledge" confirmed on the page.
+Covers these Phase 1 skills: Art in interiors — type / style [Prompt 4 kept: 17.1]; Art vs blank wall & art as focal point
+What it teaches (5 bullets, from the resource's own page/text only):
+- How to choose wall art that complements your style and elevates your living space (The Art of Selection).
+- Strategic placement: ideal locations for wall art, from living and dining rooms to low-level storage units and neglected corners.
+- How to make a space progressively more simple or more complex with wall art by changing 4 elements: the contour of the group, the underlying framework, the colour and style of the frame and the piece it contains.
+- How to align wall art with furniture and other decor elements for a cohesive look (Creating Harmony).
+- How to create compelling compositions and use artwork as inspiration for arranging home decor items (The Power of Composition).
+What our agent must learn from it: Selection and placement are a system, not taste alone — choose by style, place by room use, and use the group contour, framework, frame colour/style and the work itself to set complexity. The agent must use art as the composition anchor that furniture and decor then follow.
+
+Course / Paper / Book Name: Decorating with Framed Art (Rosario Greene)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/787-decorating-with-framed-art
+Price: Paid — $0.75 USD as listed on page (Open Graph product price)
+Level: Intermediate, as listed (course FAQ: "designed for intermediate learners")
+Link check (text fetcher): FOUND — page read in full; 13 lessons, framing units, composition/hanging units and price confirmed on the page.
+Covers these Phase 1 skills: Frame style, material & room fit; Gallery wall unifying element; Gallery wall layout — grid vs salon; Hanging height — centre 57–60 in / ~150 cm, practice convention
+What it teaches (5 bullets, from the resource's own page/text only):
+- The different types and forms of framing that exist, and what to ask the framer of your future paintings.
+- How everything can be framed, from photos to objects, with tips to achieve excellent frameworks taking into account the variety of backgrounds and spaces.
+- How to recognise decoration styles and which elements define each of them, and alternatives to make the walls of a home come together.
+- How to define and structure a composition taking into account distance, height, and relationship with other objects, and how to hang pictures.
+- How to decorate with gallery or paneaux walls and with series, then create your own composition with paintings as the final project.
+What our agent must learn from it: Framing is a skill in itself — frame type must suit the object, the background and the space — and a wall composition is defined by distance, height and the relationship between objects, not by hanging pictures one by one. The agent must plan gallery/paneaux walls and series as one composition.
+
+Course / Paper / Book Name: The complete guide to choosing wall art for a home
+Type: Guide
+Platform / Publisher: Madten (Journal)
+Link: https://www.madten.com/journal/decorate/choosing-wall-art
+Price: Free (guide; prints sold separately from $39)
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full; size/height/gap rules, room-by-room sections, mats, light and glass sections confirmed on the page.
+Covers these Phase 1 skills: Art scale vs wall & furniture — two-thirds practice convention; Hanging height — centre 57–60 in / ~150 cm, practice convention; Hanging above furniture — gap & grouping; Art for living rooms — focal point; Art for bedrooms — calm & personal; Art for dining / kitchen & hallways; Art for bathrooms, offices & children's rooms; Mats / mounts — size, colour & spacing; Glare, reflection & daylight on art; Protecting art from sun, damp & heat; Art vs blank wall & art as focal point
+What it teaches (5 bullets, from the resource's own page/text only):
+- Width rule: art above a sofa, bed, sideboard or console should be roughly two-thirds to three-quarters as wide as the furniture it sits over; narrower than half and it floats.
+- Height rule: hang a picture so the middle of the image, not the top of the frame, sits about 57 inches off the floor; above furniture, leave 6 to 10 inches between the top of the furniture and the bottom of the frame.
+- Gaps: 2 to 3 inches between frames in a group; treat a group as one object and centre that object at 57 inches.
+- Room rules: living room gets the biggest, calmest piece; bedroom subjects quiet (water, snow, mist, blossom, a single bird), hung low; dining room hung a touch lower, with enough in it to look at over a long dinner; kitchen art framed and away from the hob; bathroom only framed prints away from the shower, no unframed paper.
+- Light and glass: direct sun fades any print over the years, so keep art off the wall that takes full afternoon sun; glass reflects, so a framed print opposite a window shows the window — move the lamp, hang on the window wall, or choose canvas; a mat gives a small print breathing room and makes it read larger.
+What our agent must learn from it: The agent must apply the three numbers first — two-thirds to three-quarters width, centre at 57 inches, 2–3 inch gaps — then choose by the wall's job and the room's use, and must never put unframed paper in a bathroom or valuable work in direct afternoon sun. These are practice conventions, not verified rules, and must be presented as such.
+
+Course / Paper / Book Name: How High to Hang Wall Art: The 57-Inch Rule + Room Chart
+Type: Guide
+Platform / Publisher: PrintStudio.art
+Link: https://printstudio.art/how-high-to-hang-wall-art/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full; 57-inch rule, nail formula, room chart, groups and staircase rules confirmed on the page.
+Covers these Phase 1 skills: Hanging height — centre 57–60 in / ~150 cm, practice convention; Hanging above furniture — gap & grouping; Gallery wall spacing & stair/hall use
+What it teaches (5 bullets, from the resource's own page/text only):
+- The centre of every piece sits 57 to 60 inches (145 to 152 cm) from the floor, the average human eye level; measure to the vertical centre, not the top edge or the hook.
+- Nail height formula: nail = 57 + (frame height ÷ 2) − wire drop; e.g. a 36 in tall print with a wire 4 in below the frame top gets its nail at 71 inches.
+- Above a sofa: leave 8 to 10 inches between the sofa back and the bottom of the frame; above a bed 8 to 12 inches above the headboard; above a console 6 to 10 inches.
+- Dining rooms: drop the centre to around 54 to 57 inches because people are seated; staircases: keep each piece's centre 57 inches above the stair tread directly beneath it, so the run climbs parallel to the handrail.
+- Groups: treat the whole arrangement as a single artwork, centre the GROUP at 57 inches, gaps inside it tight and even at 2 to 3 inches; hallways keep one centre line down the whole run; kids' rooms consider their eye level, around 45 in.
+What our agent must learn from it: Hanging height is a calculation from the centre, not a nail at eye level, and furniture overrides eye level — the gap to the furniture below is what joins art and furniture into one group. The agent must adjust by room (seated dining lower, stairs diagonal, children's eye level) and keep one centre line per room.
+
+Course / Paper / Book Name: Gallery Wall Layouts That Actually Work
+Type: Guide
+Platform / Publisher: Fine Art America (blog)
+Link: https://blog.fineartamerica.com/gallery-wall-layouts-that-work/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full; six layouts, two rules, planning method and FAQs confirmed on the page.
+Covers these Phase 1 skills: Gallery wall unifying element; Gallery wall layout — grid vs salon; Gallery wall spacing & stair/hall use; Leaning, shelving & non-hung display
+What it teaches (5 bullets, from the resource's own page/text only):
+- Six layouts cover nearly every wall: a grid, a salon hang, a single line, a vertical column, a picture ledge, and one anchor piece with satellites; choose the layout from the shape of the wall.
+- Grid: above a sofa, bed or console, 4, 6 or 9 identical frames, easiest to get right; salon: a large blank wall or stairwell, 7–15 mixed frames, hardest and needs a floor rehearsal.
+- Two rules every layout obeys: one gap used everywhere (2 to 3 inches, up to 4 for pieces over 30 inches) and one rectangle — the imaginary box around the group is what the room sees, its centre at 57 to 60 inches, about two-thirds the width of the piece below with 6 to 10 inches clearance.
+- One constant holds a group together: the same frame finish, the same mat width, or a shared palette — one is enough; odd numbers for organic layouts, even numbers for grids.
+- Plan it twice: mark the footprint on the floor with painter's tape, lay frames out inside it, photograph from above, cut a paper template for each frame, tape templates to the wall and live with them for a day, then hang from the centre outward.
+What our agent must learn from it: A gallery wall is one rectangle with one gap and one unifier, not a pile of frames — the agent must pick grid for formal/identical work and salon only for a large wall with a floor rehearsal, and must size the group to about two-thirds of the wall or furniture below.
+
+Course / Paper / Book Name: How to Frame Artwork: A Conservation Framing Guide for Artists
+Type: Guide
+Platform / Publisher: Artwork Codex
+Link: https://www.artworkcodex.com/blog/how-to-frame-artwork
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full; conservation principles, mat grades, glazing, spacers, hinges and briefing questions confirmed on the page.
+Covers these Phase 1 skills: Frame style, material & room fit; Mats / mounts — size, colour & spacing; Glazing — UV, acrylic & reflection; Conservation framing for paper & textiles
+What it teaches (5 bullets, from the resource's own page/text only):
+- Conservation framing: nothing acidic touches the work, UV light is blocked or reduced, the artwork never touches the glazing, and mounting is fully reversible.
+- Mat board: standard pulp mats are acidic and yellow rapidly; conservation mats are purified alpha cellulose, acid-free and lignin-free; museum mats are 100 percent cotton rag, the standard for permanent collections.
+- Glazing: UV-filtering glass blocks roughly 97 to 99 percent of UV and is the minimum recommended; anti-reflective UV glass reduces reflection; acrylic is lighter for very large works, but do not use acrylic on pastels, charcoals or unfixed graphite because static can pull pigment off.
+- Spacers: artwork should never sit directly against glazing — condensation, mould, foxing and sticking follow; a mat acts as a spacer, or use proper spacers for float-mounted work.
+- Mounting and briefing: use reversible Japanese paper hinges with starch paste, acid-free photo corners or Mylar sleeves, never pressure-sensitive tape on artwork; ask a framer the mat grade, glazing, hinging method and whether the back will be sealed.
+What our agent must learn from it: A frame is a small conservation system — acid-free materials, UV glazing, a gap between work and glass, and reversible hinging — and the agent must specify each layer (mat grade, glazing type, hinge, backing, dust seal) and record it, not just pick a frame colour.
+
+Course / Paper / Book Name: Glazing Materials for Framing Works on Paper — Canadian Conservation Institute (CCI) Notes 11/3
+Type: Paper / official conservation note
+Platform / Publisher: Canadian Conservation Institute, Government of Canada (canada.ca)
+Link: https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/glazing-materials-framing-works-paper.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full; UV filtering, glass vs plastic, breathing space and CCI-tested product lists confirmed on the page.
+Covers these Phase 1 skills: Glazing — UV, acrylic & reflection; Conservation framing for paper & textiles
+What it teaches (5 bullets, from the resource's own page/text only):
+- Glazing must be inert, rigid, impervious to air and water vapour, and colourless; other properties may include non-glare/anti-reflective and UV filtering.
+- UV causes weakening and yellowing of paper and fading of colours; clear glass only cuts UV below 300 nm, so UV-absorbing filters are designed to cut UV between about 300 and 400 nm.
+- CCI-tested UV-filtering materials include Tru Vue Conservation Glass and Conservation Reflection Control Glass, and plastics such as Plexiglas UF-5, Acrylite OP-2/OP-3, Lucite UF-3/UF-4 and Lexan 9034/MR-5.
+- Glass picks up very little electrostatic charge and is recommended for friable media; plastic readily holds static and can lift particles from charcoal, pastel, chalk and conté crayon, so plastic is not recommended for friable or flaking work.
+- Breathing space: a framed work must not touch the glazing — leave a small space (a window mat is the common way) to avoid image transfer, staining and mould from condensation; cut glazing 3 mm smaller than the inside rebate for expansion.
+What our agent must learn from it: Glazing choice is a conservation decision by medium — glass for friable media, UV-filtering glazing where UV exceeds 75 microwatts/lumen, and always a breathing space — and no glazing filters all harmful UV, so it must be combined with controlled light levels.
+
+Course / Paper / Book Name: The Gallery Wall Lighting Guide
+Type: Guide
+Platform / Publisher: GalleryPlanner
+Link: https://gallery-planner.com/learn/gallery-wall-lighting-guide
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full; picture lights, track lighting, LED strips, colour temperature, CRI, glare and placement rules confirmed on the page.
+Covers these Phase 1 skills: Picture lights & spotlights; Glare, reflection & daylight on art
+What it teaches (5 bullets, from the resource's own page/text only):
+- Picture lights: a small fixture mounted above a frame casting a focused wash downward; battery-operated (renter-friendly, dimmer), hardwired (brightest, needs an electrician) or plug-in (visible cord).
+- Track lighting: a mounted rail with adjustable heads aimed at individual frames, most flexible for evolving gallery walls; each head should be aimable to at least 30 degrees.
+- Colour temperature: 2700K warm golden for living rooms, bedrooms and hallways; 3000K neutral warm for kitchens, bathrooms and workspaces; 4000K+ cool and clinical — avoid for home gallery walls; do not mix colour temperatures.
+- CRI: aim for CRI 90 or higher for gallery walls, so colours look rich and true; below 80 colours look washed out or muddy.
+- Glare reduction: angle light at 30 degrees from vertical; use matte or non-reflective glass; never position lights directly in front of the frame at eye level; picture light 4–6 inches above the frame top, 1/3 to 1/2 the frame width, aimed down at roughly 30 degrees; track heads 2–3 feet out from the wall at 30 degrees.
+What our agent must learn from it: Art lighting is focused, adjustable light at 30 degrees, warm (2700K) and high-CRI (90+) — the agent must choose the fixture by wall (picture light for 2–4 frames, track for 6+ changing walls) and test for glare at night from the normal viewing position.
+
+Course / Paper / Book Name: How to Choose Art for Any Room (the easy way)
+Type: Guide
+Platform / Publisher: Katie Phillips Art
+Link: https://www.katiephillipsart.com/single-post/how-to-choose-art-for-every-room
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full; entryway, living room, dining room, kitchen, bedroom, home office and bathroom sections confirmed on the page.
+Covers these Phase 1 skills: Art for living rooms — focal point; Art for bedrooms — calm & personal; Art for dining / kitchen & hallways; Art for bathrooms, offices & children's rooms
+What it teaches (5 bullets, from the resource's own page/text only):
+- Cohesion first: choose a shared colour palette or tone, mix subjects (florals, abstracts, landscapes) as long as they feel connected, and mix family photos or sentimental pieces with new originals to create a gallery wall.
+- Living room: think scale first — a large-scale statement piece above the sofa anchors the room, roughly two-thirds the width of the furniture, and can guide the entire colour palette as the focal point.
+- Bedroom: art should support rest — soft palettes, peaceful landscapes, abstracts with flowing movement, soothing rather than stimulating; above the bed a horizontal piece or pair, about two-thirds the width of the headboard.
+- Dining room and kitchen: dining rooms take warmer colours for cosy dinners, light airy palettes as a pass-through, and long horizontal walls suit panoramic landscapes, diptychs or grouped collections; kitchens take small originals on a shelf or counter, small florals, mini abstracts or playful still lifes, avoiding anything too delicate or valuable in high-traffic areas.
+- Bathroom and office: bathrooms take lighthearted subjects, bright florals and smaller framed pieces, but artwork must handle moisture — avoid unsealed charcoal or delicate paper unless framed; home offices take art by the feeling wanted (calming neutrals, energising bold colour, creative abstracts) and a small gallery wall behind you on Zoom.
+What our agent must learn from it: Choose art by what each room is for — statement and scale in the living room, calm and personal in the bedroom, atmosphere in the dining room, small and sturdy in the kitchen, moisture-proof in the bathroom, and mood-matched in the office — with one shared palette holding the whole home together.
+
+Course / Paper / Book Name: Wall Art for Every Room in Your Home: What Works, What Doesn't, and Why
+Type: Guide
+Platform / Publisher: Fab-Art
+Link: https://www.fab-art.co/blogs/news/wall-art-for-every-room
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page read in full; living room, bedroom, kitchen, bathroom, hallway, dining room, home office and kids' room sections with dimensions confirmed on the page.
+Covers these Phase 1 skills: Art for living rooms — focal point; Art for bedrooms — calm & personal; Art for dining / kitchen & hallways; Art for bathrooms, offices & children's rooms; Art scale vs wall & furniture — two-thirds practice convention
+What it teaches (5 bullets, from the resource's own page/text only):
+- Living room: art above a sofa should span roughly two-thirds of the sofa's width (a 200 cm three-seater needs art at least 120–130 cm wide); centre at roughly 145–150 cm, 15–20 cm between the top of the sofa and the bottom of the frame; detailed landscapes, architectural subjects and abstracts with depth suit it.
+- Bedroom: calming means low contrast, muted palettes, subjects without urgency, horizons rather than verticals, soft edges; above a king bed aim for 100–120 cm wide art, landscape orientation; avoid high-contrast graphics, portraits with direct eye contact where they stare at you while you sleep, and busy gallery walls.
+- Kitchen and bathroom: kitchens are hostile — steam, grease and morning sun — so format matters more than subject; paper prints behind glass protect against moisture and grease, canvas is harder to wipe, and never hang art directly above the hob or near the sink; bathrooms cycle humid to dry, so use framed prints with sealed backing and acrylic glazing or canvas, never unframed paper.
+- Hallway and dining room: hallways are 90–100 cm wide, so use 30×40 cm to 50×70 cm pieces, portrait orientation, bold enough to read in low light; dining rooms use the same two-thirds rule above a sideboard (a 120 cm sideboard wants art at least 80 cm wide) and bold still lifes, confident abstracts or landscapes with depth.
+- Home office and kids' rooms: office art must read on camera — clear simple compositions, no fine detail, bright reds/oranges or complex patterns that vibrate on video; kids' rooms should be chosen for who the child will become, not only who they are now, or a dinosaur theme at four feels wrong by seven.
+What our agent must learn from it: Room choice is decided by dimensions and by what the room does to art — steam and grease in kitchens, humidity cycles in bathrooms, darkness in hallways, the webcam in offices — and the agent must give real sizes (two-thirds width, 145–150 cm centre) rather than mood words alone.
+
+Course / Paper / Book Name: LED Art Light (guide to LED lighting for art and galleries)
+Type: Guide
+Platform / Publisher: Banno Lighting
+Link: https://bannolighting.com/blog/led-art-light/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. The fetcher returned a 429 rate-limit error; do not repeat the check in this run. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: LED light for art — low heat & low UV; Picture lights & spotlights; Glare, reflection & daylight on art
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- An LED art light is designed to illuminate paintings, photography and wall-mounted artwork with controlled, high-quality light that enhances colour, texture and depth.
+- LED is the gold standard for art lighting because of efficiency, stability and safety for sensitive materials, with minimal UV and infrared emission and low heat output.
+- High-quality LED art lights offer stable colour temperature, long lifespan and energy efficiency, with high CRI and controlled beam spread.
+- Look for CRI of 90+ (ideally 95–97+) so the artwork's true colours are visible without distortion, which is considered essential in professional galleries.
+- Mount the light above the artwork at a 30-degree angle to reduce glare and create natural depth; use dimmable fixtures, match beam angle to artwork size, and avoid direct frontal lighting.
+What our agent must learn from it: LED is preferred for art because it gives little heat and UV while keeping colour true — the agent must specify high CRI (90+, ideally 95+), a 30-degree mount above the work, and dimming, rather than any bright downlight.
+
+Course / Paper / Book Name: Restorative effects and perception of nature-themed artworks in indoor environments: an empirical study based on VR+EEG (Chen et al. 2025)
+Type: Paper
+Platform / Publisher: Frontiers in Psychology / PubMed (PMID 40703729, DOI 10.3389/fpsyg.2025.1571176)
+Link: https://pubmed.ncbi.nlm.nih.gov/40703729/
+Price: Free (open access, CC BY)
+Level: Advanced (research paper)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. The fetcher returned a 429 rate-limit error; do not repeat the check in this run. Bullets below are from the search-result excerpt (the paper's abstract) only.
+Covers these Phase 1 skills: Nature-themed / restorative art [Prompt 4 kept: 17.2]; Art vs blank wall & art as focal point
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- The study investigates the restorative effects of nature-themed artwork, a common natural analogue in biophilic design.
+- Virtual reality simulated five work environments: rooms featuring nature-themed artwork, a blank foreground, an architectural window view, a natural window view, and a green plant wall.
+- Measures were electroencephalography (EEG), blood pressure, heart rate, and restorative evaluations, comparing physiological and psychological responses across conditions.
+- Nature-themed artwork significantly reduced systolic blood pressure (p < 0.05), increased alpha wave activity in frontal, central and occipital regions (p < 0.05), and elicited higher restorative evaluation scores than the blank foreground and the architectural window view.
+- No significant differences were found between nature-themed artworks, the natural window view and the green plant wall — nature art had restorative effects comparable to direct natural elements, surpassing blank walls and architectural views.
+What our agent must learn from it: Nature-themed art is not mere decoration — in this VR+EEG study it restored as well as a real nature view or plant wall and better than a blank wall, so the agent must treat nature art as a restorative choice and test it against a blank wall, not assume a blank wall is neutral.
+
+Course / Paper / Book Name: Components of aesthetic experience: aesthetic fascination, aesthetic appraisal, and aesthetic emotion (Marković 2012)
+Type: Paper
+Platform / Publisher: PubMed Central (PMCID PMC3485814, PMID 23145263)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3485814/
+Price: Free (open access)
+Level: Advanced (research paper)
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. The fetcher returned a 429 rate-limit error; do not repeat the check in this run. Bullets below are from the search-result excerpt (the paper's abstract) only.
+Covers these Phase 1 skills: Art & emotion — pleasure, arousal, fascination; Art in interiors — type / style [Prompt 4 kept: 17.1]
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- Aesthetic experience is defined as an experience qualitatively different from everyday experience and similar to other exceptional states of mind.
+- Three crucial characteristics are discussed: fascination with an aesthetic object (high arousal and attention), appraisal of the symbolic reality of an object (high cognitive engagement), and a strong feeling of unity with the object.
+- The proposed model has two parallel levels of aesthetic information processing.
+- Appraisals of everyday emotions are specified as a matter of narrative content (e.g. empathy with characters), whereas aesthetic emotion is defined as an affective evaluation in the process of symbolism appraisal or the detection of compositional regularities.
+- Aesthetic experience is not reducible to pleasure or a positive hedonic tone — a person can be fascinated with both pleasant and unpleasant objects (from the related Marković work on paintings in the same search results).
+What our agent must learn from it: The agent must score art with fascination (arousal + attention), appraisal (cognitive engagement with what the work means) and aesthetic emotion separately — pleasure alone is not the measure, and a work can fascinate without being merely pleasant.
+
+Course / Paper / Book Name: Original Painting vs Print: Collector Guide (Asil Argun)
+Type: Guide
+Platform / Publisher: Asil Argun
+Link: https://asilargun.com/en/blog/original-painting-vs-print-guide
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. The fetcher returned a 429 rate-limit error; do not repeat the check in this run. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Buying originals vs prints & editions; Provenance, authenticity & certificates
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- Start by identifying what the seller is actually offering, and ask for artist, title, date, medium, support, dimensions, edition information and whether the work is unique — do not begin with the signature.
+- An original painting is the physical work created by the artist on its support, such as canvas, wood or paper, using the stated materials.
+- An original print can also be an original artwork: in printmaking the artist creates an image for transfer from a matrix (woodblock, metal plate, lithographic stone or screen) to paper, and MoMA defines a print as an artwork on paper usually existing in multiple copies.
+- A reproduction begins with an existing artwork or digital image and makes another copy of its appearance; ask what source image was printed and whether the artist designed the work specifically as an edition.
+- Limited-edition numbers: 12/100 normally means the twelfth impression in an edition of one hundred; "A/P" (artist's proof) is not automatically rarer in a way that guarantees greater value — ask for the total edition structure, including proofs, and whether the edition is complete.
+What our agent must learn from it: The agent must never call a print an original painting or vice versa — it must check medium, support, edition and uniqueness first, and must explain that a signed limited-edition print and a reproduction are different things with different questions to ask before buying.
+
+Course / Paper / Book Name: How to Authenticate Original Art Before Buying (Michael Kreiser)
+Type: Guide
+Platform / Publisher: Michael Kreiser Art
+Link: https://www.michaelkreiserart.com/en-eu/blogs/music-blurbs/how-to-authenticate-original-art
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. The fetcher returned a 429 rate-limit error; do not repeat the check in this run. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Provenance, authenticity & certificates; Buying originals vs prints & editions
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- "Original art" can describe a few different things: an original painting or drawing is generally a unique physical work made by the artist's hand, while a signed print is different and can still be collectible.
+- A limited edition print has a predetermined number of copies, often marked with a fraction such as 12/50; an open-edition print has no fixed cap; neither format is automatically better or worse for a wall.
+- Do not infer a handwritten signature, numbered edition or certificate from a signature or stamp reproduced within the image — check the listing and ask about any detail that matters.
+- A certificate of authenticity (COA) is useful but not a magic shield — anyone can create a document that looks official; its value depends on who issued it and whether its details match the artwork.
+- A meaningful certificate should identify the artist, title, date or approximate year, medium, dimensions, and whether the work is unique or part of an edition, and for a print state the edition size and individual number; keep the original invoice, order confirmation, shipping record, artist correspondence, gallery receipt and any appraisal documents together.
+What our agent must learn from it: Authenticity is a paper trail, not a signature — the agent must check the COA issuer, the edition number, and the invoice/provenance documents together, and must warn that a COA alone proves nothing if its details do not match the work.
+
+Course / Paper / Book Name: From Brief to Installation: How Bespoke Artwork Is Commissioned (Artistic Licence)
+Type: Guide
+Platform / Publisher: Artistic Licence
+Link: https://artistic-licence.com/from-brief-to-installation-how-bespoke-artwork-is-commissioned/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. The fetcher returned a 429 rate-limit error; do not repeat the check in this run. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Commissioning art & working with an art advisor
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- A successful commission is a structured collaboration: the interior designer brings an understanding of the space, the client and the wider scheme, and the artwork studio translates that into something original, practical and appropriate for its setting.
+- Every commission begins with the space rather than the artwork — where the piece will be positioned, how it will be viewed and what role it needs to play.
+- A useful initial brief includes interior elevations, plans or photographs, approximate artwork dimensions, visual references or concept boards, fabric/paint/material samples, the required mood, framing and glazing preferences, the number of artworks, timescales, installation dates and access restrictions.
+- The brief does not need a finished artwork idea — a colour palette, a few references and a wall that needs resolving are workable starting points.
+- Size, materials and budget cannot be separated from creative direction: wall dimensions, nearby furniture, sightlines and ceiling height influence scale, and materials (original painting on canvas or panel, giclée/digital print, layered mixed-media, cast or fabricated sculptural relief, timber, metal or upholstered elements) affect appearance, weight and cost.
+What our agent must learn from it: Commissioning starts from the wall, the viewing position and the brief — size, medium, timeline and budget agreed before work begins — and the agent must collect plans, samples, mood and access limits first, not ask the artist for a finished idea.
+
+Course / Paper / Book Name: Art Planning for a New Build (Theodora / Stav Theodor)
+Type: Guide
+Platform / Publisher: Stav Theodor (stavtheodor.com)
+Link: https://stavtheodor.com/guide/art-planning-for-a-new-build/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. The fetcher returned a 429 rate-limit error; do not repeat the check in this run. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Commissioning art & working with an art advisor
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- Bring an art advisor in at the plans stage, while architectural drawings are still open and before walls, lighting and blocking are final — a change then is a pencil line, after drywall it is an electrician, a patch and a delay.
+- Three decisions belong in that window: which walls stay clear for art and how wide and tall they stay, where the light for those walls comes from and how it gets power, and where a heavy work needs blocking inside the wall.
+- The advisor works from the plans alone for a first pass: reading architect's drawings and the furniture plan, following sightlines from each door and each seat, and marking the walls those lines meet.
+- From the plans, the advisor sets the envelope each important wall should be ready for: its clear size, where a work will sit, how it will be lit, whether the wall can carry weight, and whether the work should be made for the wall.
+- Scale is decided by the room, not by a catalogue; the advisor works at 57 to 60 inches (145 to 152 cm) for the centre of a work where people stand, and lower where people sit, and plans the lighting before the hanging so reflection falls away from where people stand or sit.
+What our agent must learn from it: An art advisor is brought in at plan stage to reserve walls, light and wall blocking — the agent must plan art placement, lighting power and fixing strength before walls close, and must not leave art decisions until after the build is finished.
+
+Course / Paper / Book Name: Is Art a Good Investment? 6 Things to Know
+Type: Guide
+Platform / Publisher: Marcus by Goldman Sachs
+Link: https://www.marcus.com/us/en/resources/investing/investing-in-art
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. The fetcher returned a 429 rate-limit error; do not repeat the check in this run. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Art as investment — NOT PROVEN / no guaranteed return
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- Art is a type of alternative asset some investors use to diversify, but it comes with special considerations that traditional assets like stocks or bonds do not have.
+- It helps to have a genuine interest in art: if you buy, hopefully it is because you love the artwork in itself, regardless of its investment potential.
+- Art is a long-term investment and there are no guaranteed returns: experts suggest planning to stay invested for five to 10 years or more, and pricing can go up or down at any time.
+- The sale of a few high-value pieces may grab headlines, but hundreds of pieces have little or no appreciation, so an art investment can end up worth less than the original purchase price.
+- Even if an art asset has appreciated, commissions and fees can impact the bottom line — broadly around 30% (sometimes more) of the value of the piece — so art has a much higher appreciation hurdle than most other assets.
+What our agent must learn from it: The agent must never present art as an investment with a guaranteed return — it must say value can fall, holding is typically 5–10+ years, most pieces do not appreciate, and sale commissions of around 30% can erase a gain, so buy work the household wants to live with.
+
+Course / Paper / Book Name: Types of Art: Forms, Media, Styles & Movements Explained
+Type: Guide
+Platform / Publisher: Artistic Masterclass
+Link: https://artisticmasterclass.com/types-of-art/
+Price: Free (guide; no price listed)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. The fetcher returned a 429 rate-limit error on this independent check; do not repeat the check in this run. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Painting (oil, acrylic, watercolour); Photography & prints; Sculpture & 3D art; Mixed media, collage & digital art; Art in interiors — type / style [Prompt 4 kept: 17.1]
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- Art is classified along five independent axes: form/medium (what it is made of), category (the purpose it serves), dimensionality (2D, 3D or time-based), representational mode (how closely it depicts reality), and style/genre/movement (its visual language and historical group).
+- Painting is a medium, fine art is a category, abstract is a mode, and Impressionism is a movement — confuse the axes and you cannot answer a basic question like "is photography fine art?", because it depends on which axis is asked.
+- Form/medium sample labels include painting, drawing, sculpture, printmaking, photography, ceramics and film; dimensionality covers 2D, 3D and 4D/time-based work.
+- Knowing the medium tells you nothing about the style, and knowing the category tells you nothing about the dimensionality; each axis must be read separately and then together, as a museum catalogue does when it labels a work "oil on canvas" (medium) and "Post-Impressionism" (movement).
+- The guide gives a working definition and real examples for each axis, then shows how to classify a single piece across all five at once.
+What our agent must learn from it: The agent must keep medium, category, dimensionality, representational mode and style separate — a painting can be in any style, photography can be fine art or documentary, and digital/time-based work is a different dimensionality from a flat print — before it quizzes a homeowner on type or style.
+
+Course / Paper / Book Name: How to Clean a Woven Wall Tapestry (Care Guide)
+Type: Guide
+Platform / Publisher: Quality Tapestries
+Link: https://www.qualitytapestries.com/blogs/news/how-to-clean-and-care-for-a-woven-wall-tapestry
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. No browser.open attempt was made for this link in this run because the fetcher was rate-limited (429) on the preceding checks; the page was not called dead. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Textiles as art (tapestry, woven, embroidered)
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- A woven wall tapestry needs very little care: vacuum it gently once or twice a year with an upholstery attachment, keep it out of direct sunlight, and steam out wrinkles from the back.
+- Avoid machine washing and harsh spot cleaners; for a serious stain, consult a professional cleaner experienced with woven textiles.
+- Vacuum with low suction and the upholstery or soft-brush attachment, top to bottom in gentle overlapping strokes, without scrubbing or pressing hard; protect loose threads by vacuuming through a piece of clean nylon or fibreglass screen, a method recommended by museum conservators such as the Smithsonian and the Canadian Conservation Institute.
+- Do not machine wash or soak a woven tapestry — water can shrink fibres, cause colours to bleed and distort the shape and lining; for a spill, blot, do not rub, test cool water on an inconspicuous spot on the back, and avoid household stain removers and bleach.
+- Light is the biggest long-term risk for any textile: ultraviolet and strong visible light can fade dyes and weaken fibres over time, so hang tapestries on walls that do not get hours of direct sun.
+What our agent must learn from it: Textile art softens a room but is vulnerable to light, dust and water — the agent must specify out-of-sun placement, gentle low-suction vacuuming once or twice a year, no machine washing, and professional cleaning for stains, and must check fibre content before any cleaning advice.
+
+Course / Paper / Book Name: How to Care for an Art Collection
+Type: Guide
+Platform / Publisher: Naturalist Gallery
+Link: https://naturalist.gallery/blogs/faq/how-to-care-for-an-art-collection
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. No browser.open attempt was made for this link in this run because the fetcher was rate-limited (429) on the preceding checks; the page was not called dead. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Protecting art from sun, damp & heat
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- Care for a collection by identifying every work, recording its condition and location, and reducing the risks created by handling, light, water, heat, humidity, pests, pollutants, insecure display and poor storage.
+- Begin with an inventory and dated condition photographs; protection is difficult when identity and location are uncertain.
+- Avoid direct sunlight, leaks, heat sources, floor-level storage, crowding and unplanned handling; stable, moderate conditions are generally safer than repeated extremes.
+- Light damage is cumulative and usually irreversible; UV filtering helps, but does not make unlimited exposure safe.
+- The Canadian Conservation Institute organises collection risks as ten agents: physical forces, theft and vandalism, fire, water, pests, pollutants, light and associated radiation, incorrect temperature, incorrect relative humidity, and dissociation.
+What our agent must learn from it: Protection starts with an inventory and a risk walk-through, not with a product — the agent must check each work against sun, water, heat, humidity and handling risks, avoid sunlit, damp and heat-source walls, and remember light damage is cumulative and irreversible.
+
+Course / Paper / Book Name: Museum-Quality Art at Home: Light and Framing
+Type: Guide
+Platform / Publisher: Science of Property
+Link: https://scienceofproperty.com/museum-quality-art-home/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. No browser.open attempt was made for this link in this run because the fetcher was rate-limited (429) on the preceding checks; the page was not called dead. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Protecting art from sun, damp & heat; Glazing — UV, acrylic & reflection; Picture lights & spotlights
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- To display fine art at home the way a museum would, protect it from light, damp and heat first, and think about composition second.
+- Light damage is cumulative and follows the reciprocity principle, so dim light over a long period can do as much harm as bright light for a short time; direct sunlight is too intense and hard to control, and watercolours, inkjet prints and colour photographs are among the very sensitive materials.
+- For paintings, the National Gallery guidance cited gives a light level of 150 ± 50 lux, an annual exposure limit of 650 kilolux hours and UV content below 10 microwatts per lumen.
+- Humidity and temperature: the National Gallery page cited gives relative humidity of 55 ± 5 per cent and temperature of 21 ± 1°C in winter and 23 ± 1°C in summer; at home, avoid hanging valuable work above radiators, close to a log burner or open fire, in a kitchen or bathroom, or on an external wall prone to damp.
+- Framing to archival standards: acid-free conservation or museum-grade mount board, acid-free backing and a sealed back, UV-filtering glass or acrylic (acrylic lighter for large pieces, but unsuitable for pastel or charcoal because of static), and a mount or spacer keeping the glass off the surface; use LED picture lights, which give off little UV or heat.
+What our agent must learn from it: Museum-level home display means numbers first — light, UV, humidity and temperature limits — and the agent must keep sensitive work off sunlit and damp walls, away from radiators and kitchens/bathrooms, behind UV glazing, and lit with low-UV LED picture lights.
+
+Course / Paper / Book Name: Leaning Art and Picture Ledges
+Type: Guide
+Platform / Publisher: Art Hanging Helper
+Link: https://www.arthanginghelper.com/leaning-art-picture-ledges.php
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. No browser.open attempt was made for this link in this run because the fetcher was rate-limited (429) on the preceding checks; the page was not called dead. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Leaning, shelving & non-hung display
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- Hanging fixes each frame in one exact spot; leaning, on a picture ledge, a mantel or the floor, trades that precision for the freedom to swap, overlap and restyle without a drill.
+- Leaning suits people who rotate art often, collections that keep growing, and frames too heavy or awkward for their wall; one ledge means one row of holes ever, no matter how many times the lineup changes, so renters get most of the benefit of a gallery wall with a fraction of the wall damage.
+- Most picture ledges are 3 to 5 inches deep with a front lip that stops frames sliding forward; check the ledge's stated weight rating, mount into studs where possible, and use rated anchors where not.
+- Set the ledge height from the frames, not the shelf: the rule that art wants its visual centre near 57 inches still applies; with a 20 inch tall lead frame and a 57 inch target, the ledge surface belongs at about 47 inches.
+- Layering: tallest frames at the back, smaller pieces overlapping in front across a quarter to a third of the frame behind, varied frame tops, and one non-frame object (a small plant or ceramic piece) to break the rhythm; very large art (roughly 4 feet tall and up) can lean from the floor with a shallow lean, base only a few inches from the wall, and felt or rubber pads.
+What our agent must learn from it: Leaning is a deliberate display system, not a failure to hang — the agent must set ledge height from the tallest frame's centre at ~57 inches, check depth, lip and weight rating, layer tall-behind/small-in-front with overlap, and secure anything tall or heavy so it cannot slide or tip.
+
+Course / Paper / Book Name: The Collector's Cheat Sheet: Understanding Originals, Prints, and Editions
+Type: Guide
+Platform / Publisher: Sokari London
+Link: https://www.sokarilondon.co.uk/post/the-collector-s-cheat-sheet-understanding-originals-prints-and-editions
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — blocked to fetcher, NOT dead. No browser.open attempt was made for this link in this run because the fetcher was rate-limited (429) on the preceding checks; the page was not called dead. Bullets below are from the search-result excerpt of this page only.
+Covers these Phase 1 skills: Buying originals vs prints & editions
+What it teaches (5 bullets, from the resource's own page/text only, via search-result excerpt):
+- An original artwork comes from an artist's own creative practice — a painting, sculpture, drawing, photograph or digital creation; some originals are one-of-a-kind, others are produced in authorised editions, particularly in photography and printmaking.
+- Not every print is simply a copy of a painting: divide prints into traditional original prints, natively digital prints, and reproductions.
+- Traditional original prints are created through hands-on printmaking (screenprinting, etching, lithography or woodcut) where the artist develops the image specifically for that physical process, so the impressions are considered original artworks.
+- Natively digital prints are painted directly onto digital screens, and when the digital file is printed onto high-quality fine art paper or canvas, that limited edition print becomes the first physical manifestation of the original artwork.
+- Limited editions: 15/100 means number 15 in a total edition of 100; a limited edition has a predetermined number of impressions and no additional impressions should be produced once complete, while an open edition has no fixed production limit; "AP" (Artist's Proof) is usually no more than 10% to 15% of the total edition size and is not automatically more valuable.
+What our agent must learn from it: The agent must classify a print before advising on it — traditional original print, natively digital print, or reproduction — and must read the edition number, edition size and proof share, because a smaller edition does not automatically mean a higher price; artist, demand, condition and significance also matter.
+
+================================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 32 skills have at least one resource)
+
+================================================================================
+COVERAGE — ALL 32 SKILLS
+1. Painting (oil, acrylic, watercolour) — COVERED
+2. Photography & prints — COVERED
+3. Sculpture & 3D art — COVERED
+4. Textiles as art (tapestry, woven, embroidered) — COVERED
+5. Mixed media, collage & digital art — COVERED
+6. Art for living rooms — focal point — COVERED
+7. Art for bedrooms — calm & personal — COVERED
+8. Art for dining / kitchen & hallways — COVERED
+9. Art for bathrooms, offices & children's rooms — COVERED
+10. Art scale vs wall & furniture — two-thirds practice convention — COVERED
+11. Hanging height — centre 57–60 in / ~150 cm, practice convention — COVERED
+12. Hanging above furniture — gap & grouping — COVERED
+13. Leaning, shelving & non-hung display — COVERED
+14. Gallery wall unifying element — COVERED
+15. Gallery wall layout — grid vs salon — COVERED
+16. Gallery wall spacing & stair/hall use — COVERED
+17. Frame style, material & room fit — COVERED
+18. Mats / mounts — size, colour & spacing — COVERED
+19. Glazing — UV, acrylic & reflection — COVERED
+20. Conservation framing for paper & textiles — COVERED
+21. Picture lights & spotlights — COVERED
+22. LED light for art — low heat & low UV — COVERED
+23. Glare, reflection & daylight on art — COVERED
+24. Protecting art from sun, damp & heat — COVERED
+25. Art in interiors — type / style [Prompt 4 kept: 17.1] — COVERED
+26. Nature-themed / restorative art [Prompt 4 kept: 17.2] — COVERED
+27. Art & emotion — pleasure, arousal, fascination — COVERED
+28. Art vs blank wall & art as focal point — COVERED
+29. Buying originals vs prints & editions — COVERED
+30. Provenance, authenticity & certificates — COVERED
+31. Commissioning art & working with an art advisor — COVERED
+32. Art as investment — NOT PROVEN / no guaranteed return — COVERED
+
+================================================================================
+ALL LINKS (one per line)
+https://www.udemy.com/course/interior-design-style-your-home-with-wall-art/
+https://www.domestika.org/en/courses/787-decorating-with-framed-art
+https://www.madten.com/journal/decorate/choosing-wall-art
+https://printstudio.art/how-high-to-hang-wall-art/
+https://blog.fineartamerica.com/gallery-wall-layouts-that-work/
+https://www.artworkcodex.com/blog/how-to-frame-artwork
+https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/glazing-materials-framing-works-paper.html
+https://gallery-planner.com/learn/gallery-wall-lighting-guide
+https://www.katiephillipsart.com/single-post/how-to-choose-art-for-every-room
+https://www.fab-art.co/blogs/news/wall-art-for-every-room
+https://bannolighting.com/blog/led-art-light/
+https://pubmed.ncbi.nlm.nih.gov/40703729/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3485814/
+https://asilargun.com/en/blog/original-painting-vs-print-guide
+https://www.michaelkreiserart.com/en-eu/blogs/music-blurbs/how-to-authenticate-original-art
+https://artistic-licence.com/from-brief-to-installation-how-bespoke-artwork-is-commissioned/
+https://stavtheodor.com/guide/art-planning-for-a-new-build/
+https://www.marcus.com/us/en/resources/investing/investing-in-art
+https://artisticmasterclass.com/types-of-art/
+https://www.qualitytapestries.com/blogs/news/how-to-clean-and-care-for-a-woven-wall-tapestry
+https://naturalist.gallery/blogs/faq/how-to-care-for-an-art-collection
+https://scienceofproperty.com/museum-quality-art-home/
+https://www.arthanginghelper.com/leaning-art-picture-ledges.php
+https://www.sokarilondon.co.uk/post/the-collector-s-cheat-sheet-understanding-originals-prints-and-editions

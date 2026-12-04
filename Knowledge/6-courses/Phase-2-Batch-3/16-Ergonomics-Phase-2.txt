@@ -1,0 +1,378 @@
+16 Ergonomics — Phase 2, Batch 3
+Design for You — Prompt 6, PHASE 2 BATCH 3 ONLY
+Source map: ~/workspace/Kiro/Agents/News/06-Prompt-6-Courses-Split-By-Category/PHASE-1-FULL-MAP.txt, section "## 16. Ergonomics"
+Skills extracted: exactly 16 — count verified against the map. No count discrepancy.
+File 05 is DEAD — not used as a source list. No Meta AI used.
+Research question used for each skill group: "Find the best real, legal, official courses / papers / books for [Ergonomics - SUBCATEGORY - TITLE] in interior design / architecture. Only official provider pages. No pirated downloads, no torrents."
+Link-check note: the first 6 links below were checked with browser.open and returned FOUND. A further batch of browser.open checks then failed with an upstream 429 rate-limit error, and those checks were not repeated. The remaining links are therefore marked UNCONFIRMED — blocked / not checked by the text fetcher, NOT dead — with teaching points grounded only in the search-result text already returned for each resource. No link, price or level was invented.
+
+PHASE 1 SKILLS (16):
+1. Static and dynamic anthropometry (Anthropometrics)
+2. Percentiles — 5th for reach, 95th for clearance (Anthropometrics)
+3. Anthropometric data sources — Panero & Zelnik, DINED, ANSUR (Anthropometrics)
+4. Reach zones — primary, secondary, tertiary (Reach zones / clearances)
+5. Circulation clearances — corridors, doorways, turning space (Reach zones / clearances)
+6. Kitchen work heights — elbow-height rule (Work heights)
+7. Desk and seated work heights — sit-stand ranges (Work heights)
+8. Seat height and depth — popliteal height (Seating ergonomics)
+9. Seat support, posture and comfort (Seating ergonomics)
+10. Kitchen work triangle and workflow — PRACTICE CONVENTION ONLY (Kitchen ergonomics)
+11. Kitchen storage and appliance placement (Kitchen ergonomics)
+12. Bathroom clearances and safe movement (Bathroom ergonomics)
+13. Shower, bath and WC access — grab rails and seating (Bathroom ergonomics)
+14. Universal design — seven principles (Ageing in place / universal design)
+15. Ageing-in-place adaptations (Ageing in place / universal design)
+16. Accessibility clearances — doors, turning circles, lever handles (Ageing in place / universal design)
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Human Dimensions — Furniture for Interior Design (Studio Matrx)
+Type: Course
+Platform / Publisher: Studio Matrx
+Link: https://www.studiomatrx.org/for-designers/furniture-for-interior-design/human-dimensions
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened and read; covers percentiles, structural vs functional dimensions, seating dimensions, surface heights and clearances.
+Covers these Phase 1 skills: Static and dynamic anthropometry; Percentiles — 5th for reach, 95th for clearance; Reach zones — primary, secondary, tertiary; Circulation clearances — corridors, doorways, turning space; Kitchen work heights — elbow-height rule; Desk and seated work heights — sit-stand ranges; Seat height and depth — popliteal height; Seat support, posture and comfort
+What it teaches (5 bullets, from the resource's own page/text only):
+- Anthropometric data works as percentiles, with structural (at rest) dimensions distinguished from functional (in use) dimensions.
+- Reach and access are sized to the small (5th-percentile) user, and clearance and headroom to the large (95th-percentile) user.
+- Seat height is about 400–450 mm and seat depth about 400–450 mm, with a reclined back angle and lumbar support, and feet flat on the floor.
+- Seated dining or desk tops are about 720–750 mm, and a standing kitchen worktop about 850–920 mm, set to the elbow.
+- Clearances and circulation zones must be drawn around furniture — knee space, chair pull-out space and a served circulation route behind seated diners.
+What our agent must learn from it: Size every dimension to a percentile range, not an average person; set reach to the 5th percentile and clearance to the 95th, and derive seat and surface heights from the body using the dimensions given on the page.
+
+Course / Paper / Book Name: The Body at Work — Space Planning & Ergonomics (Studio Matrx)
+Type: Course
+Platform / Publisher: Studio Matrx
+Link: https://www.studiomatrx.org/students/space-planning-ergonomics/the-body-at-work
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened and read; covers seat dimensions from the body, posture, neutral workstation posture and normal/maximum reach zones.
+Covers these Phase 1 skills: Static and dynamic anthropometry; Reach zones — primary, secondary, tertiary; Desk and seated work heights — sit-stand ranges; Seat height and depth — popliteal height; Seat support, posture and comfort
+What it teaches (5 bullets, from the resource's own page/text only):
+- Ergonomics fits the task, tool and space to the human, not the human to the space, across physical, cognitive and organisational domains.
+- Seat height follows popliteal height (feet flat, no compression under the thigh) and seat depth follows buttock-popliteal length (a gap behind the knee).
+- The backrest supports the lumbar curve, and a fixed seat should be set near the small user's popliteal height or given a footrest.
+- There is no single ideal static posture — movement and variation matter more than any fixed angle; the best posture is the next posture.
+- Workstations are set for neutral posture (monitor at eye level, elbows relaxed, wrists straight) with frequent items in the normal reach arc and occasional items in the maximum arc.
+What our agent must learn from it: Derive seat height and depth directly from popliteal and buttock-popliteal measurements, judge a chair by fit and adjustment rather than its label, and place desk items by normal vs maximum reach zones.
+
+Course / Paper / Book Name: Human dimensions and ergonomics — ARCH-101 Lesson 2 (HSM University)
+Type: Course
+Platform / Publisher: HSM University
+Link: https://www.hsmuniversity.org/us/course/arch-101-design-studio-ii-space-and-form/lesson-2-human-dimensions-and-ergonomics
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened and read; covers anthropometry, percentiles, reach, clearances and turning space, doors, kitchen triangle and bathrooms.
+Covers these Phase 1 skills: Static and dynamic anthropometry; Percentiles — 5th for reach, 95th for clearance; Reach zones — primary, secondary, tertiary; Circulation clearances — corridors, doorways, turning space; Kitchen work heights — elbow-height rule; Kitchen work triangle and workflow — PRACTICE CONVENTION ONLY; Kitchen storage and appliance placement; Bathroom clearances and safe movement; Shower, bath and WC access — grab rails and seating; Universal design — seven principles; Accessibility clearances — doors, turning circles, lever handles
+What it teaches (5 bullets, from the resource's own page/text only):
+- Anthropometry is the study of human body measurements and ergonomics is the study of how people interact with objects and spaces.
+- Clearances are set for the large user and reaches for the small user, aiming to accommodate the 5th to 95th percentile range.
+- Standing work is most comfortable at a surface about 4 to 6 in below the elbow, which is why the standard kitchen counter is about 36 in high.
+- A wheelchair user generally needs a 60 in diameter turning circle (or a T-shaped space in a 60 in square), a 30 by 48 in clear floor space, and doors with at least a 32 in clear opening.
+- An accessible bathroom needs a turning space, clear floor space beside the toilet for transfer, a toilet seat at about 17 to 19 in, grab bars at about 33 to 36 in, a roll-in shower with a fold-down seat, and a basin with knee space below.
+What our agent must learn from it: This is the broadest single lesson in this file — it ties percentiles, reach, circulation, kitchen and bathroom dimensions together, and it states the work triangle as a rule of thumb (each side about 4 to 9 ft, total no more than about 26 ft) while noting work zones as the modern alternative.
+
+Course / Paper / Book Name: DINED — Anthropometry in design (TU Delft)
+Type: Course / Database
+Platform / Publisher: TU Delft, Industrial Design Engineering (DINED)
+Link: https://dined.io.tudelft.nl/en
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened and read; DINED provides tools, data and resources to apply anthropometry in design.
+Covers these Phase 1 skills: Static and dynamic anthropometry; Percentiles — 5th for reach, 95th for clearance; Anthropometric data sources — Panero & Zelnik, DINED, ANSUR
+What it teaches (5 bullets, from the resource's own page/text only):
+- Anthropometry, the scientific study of measurements of the human body, is a valuable source of information when designing products.
+- DINED provides an overview of how anthropometric data can be used when facing design challenges.
+- A set of free tools makes it easy to explore, compare and utilise anthropometric data in projects.
+- The 1D Database lets users compare anthropometric data from several available studies and automate statistical calculations.
+- Reach envelopes show how far a person can reach in a certain direction, and Mannequin generates 3D human models from large databases of 3D body scans.
+What our agent must learn from it: Never size from memory or an average — pull the named population's data from DINED, compare studies, and use its reach-envelope and database tools to check reach and clearance against real body variation.
+
+Course / Paper / Book Name: ANSUR II Anthropometric Database (Defense Centers for Public Health — Aberdeen)
+Type: Paper / Database
+Platform / Publisher: Defense Centers for Public Health — Aberdeen (US Army ANSUR II)
+Link: https://ph.health.mil/topics/workplacehealth/ergo/Pages/Anthropometric-Database.aspx
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened and read; hosts the ANSUR II working databases, cleared for unlimited public release.
+Covers these Phase 1 skills: Anthropometric data sources — Panero & Zelnik, DINED, ANSUR
+What it teaches (5 bullets, from the resource's own page/text only):
+- The 2012 US Army Anthropometric Survey (ANSUR II) was executed from October 2010 to April 2012 and covers US Army Active Duty, Reserves and National Guard personnel.
+- The working databases contain 93 anthropometric measurements directly measured, plus 15 demographic/administrative variables.
+- The male database contains 4,082 subjects and the female database 1,986 subjects, reported as public CSV files.
+- Measured variables include popliteal height, buttock-popliteal length, elbow rest height, stature, eye height sitting and thumbtip reach, all in millimetres except weight.
+- The databases are a representative sample of the US Army at the time of collection and may or may not be representative of other populations, so male and female databases should be analysed separately.
+What our agent must learn from it: ANSUR is a military population, not a civilian one — use it as a named, dated data source with stated limits, and never combine its male and female samples into one population.
+
+Course / Paper / Book Name: Computer Workstations eTool — Good Working Positions (OSHA)
+Type: Course / Guide
+Platform / Publisher: Occupational Safety and Health Administration (OSHA), USA
+Link: https://www.osha.gov/etools/computer-workstations/positions
+Price: Free
+Level: Level not stated
+Link check (text fetcher): FOUND — page opened and read; defines neutral body positioning at a computer workstation.
+Covers these Phase 1 skills: Desk and seated work heights — sit-stand ranges; Seat height and depth — popliteal height; Seat support, posture and comfort
+What it teaches (5 bullets, from the resource's own page/text only):
+- Neutral body positioning is a comfortable working posture in which joints are naturally aligned, reducing stress and strain and the risk of musculoskeletal disorder.
+- Hands, wrists and forearms are straight, in-line and roughly parallel to the floor, and elbows stay close to the body, bent between 90 and 120 degrees.
+- The head is level, forward facing and in-line with the torso, and shoulders are relaxed with upper arms hanging normally at the side.
+- The back is fully supported with appropriate lumbar support when sitting vertical or leaning back slightly, and thighs and hips are supported and generally parallel to the floor.
+- Feet are fully supported by the floor or a footrest, knees are about the same height as the hips, and working position should be changed frequently — including performing some tasks standing.
+What our agent must learn from it: Set desk and chair heights from neutral posture (elbows 90–120 degrees, feet supported, lumbar supported) rather than from a single standard desk height, and build position change into the design.
+
+Course / Paper / Book Name: CUergo: Computer Workstation Ergonomics Guidelines (Cornell University Ergonomics Web)
+Type: Course / Guide
+Platform / Publisher: Cornell University Ergonomics Web (Cornell Human Factors and Ergonomics Research Group)
+Link: https://ergo.human.cornell.edu/ergoguide.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Reach zones — primary, secondary, tertiary; Desk and seated work heights — sit-stand ranges; Seat height and depth — popliteal height; Seat support, posture and comfort
+What it teaches (5 bullets, from the resource's own page/text only):
+- It gives ergonomic guidelines for arranging a computer workstation in 10 steps for users.
+- If a workstation will be used by several people, the arrangement must satisfy the smallest and tallest, thinnest and broadest persons, not just the average.
+- A work surface used for writing on paper as well as computer use should be a flat surface between 28 and 30 inches above the floor, suitable for most adults.
+- Following the 10 steps should help improve the working arrangement, and a computer workstation checklist can pinpoint areas of concern.
+- The guidance is a brief summary of what most ergonomists agree is important, with professional advice recommended where the arrangement still does not feel right.
+What our agent must learn from it: Design shared desks and chairs to the extremes of the user range, use Cornell's 10-step sequence and checklist as the setup routine, and treat 28–30 in as a writing-surface starting point, not a universal desk height.
+
+Course / Paper / Book Name: The Principles of Universal Design, Version 2.0 (NC State University, Center for Universal Design)
+Type: Paper / Guide
+Platform / Publisher: North Carolina State University, Center for Universal Design
+Link: https://design.ncsu.edu/research/center-for-universal-design/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Universal design — seven principles; Ageing-in-place adaptations
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Center for Universal Design was a national research, information and technical assistance centre at NC State University that evaluated, developed and promoted universal design in housing, public and commercial facilities.
+- The Principles of Universal Design, Version 2.0 (4/1/97), were compiled by Bettye Rose Connell, Mike Jones, Ron Mace, Jim Mueller, Abir Mullick, Elaine Ostroff, Jon Sanford, Ed Steinfeld, Molly Story and Gregg Vanderheiden.
+- Universal design is the design of products and environments to be usable by all people, to the greatest extent possible, without the need for adaptation or specialized design.
+- The seven principles may be applied to evaluate existing designs, guide the design process, and educate designers and consumers about more usable products and environments.
+- Each principle is presented with a name, a definition of its primary directive, and guidelines listing the key elements that should be present in a design that adheres to it.
+What our agent must learn from it: This is the authoritative source for the seven principles — use its exact principle names, definitions and guidelines as the test for every design, rather than a paraphrased list.
+
+Course / Paper / Book Name: Universal Design 101 (Southwest ADA Center)
+Type: Course / Guide
+Platform / Publisher: Southwest ADA Center
+Link: https://www.southwestada.org/html/publications/design/ud101.html
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Universal design — seven principles; Ageing-in-place adaptations; Accessibility clearances — doors, turning circles, lever handles
+What it teaches (5 bullets, from the resource's own page/text only):
+- The 7 Principles of Universal Design are defined by North Carolina State University's Center for Universal Design, with a free quick reference with guidelines.
+- Principle 1, Equitable Use: the design is useful and marketable to people with diverse abilities, providing the same means of use for all users where possible.
+- Principle 2, Flexibility in Use: the design accommodates a wide range of individual preferences and abilities.
+- Principle 3, Simple and Intuitive Use: use is easy to understand regardless of the user's experience, knowledge, language skills or education level.
+- Principle 4, Perceptible Information: the design communicates necessary information effectively regardless of ambient conditions or the user's sensory abilities; Principle 5 is Tolerance for Error and Principle 7 is Size and Space for Approach and Use.
+What our agent must learn from it: Apply all seven principles as a checklist — equitable, flexible, simple, perceptible, error-tolerant, low-effort and appropriately sized — and use the linked NC State source for the full guideline text under each principle.
+
+Course / Paper / Book Name: 5th Edition NKBA Kitchen & Bath Planning Guidelines — Spiral Bound (NKBA)
+Type: Book
+Platform / Publisher: National Kitchen & Bath Association (NKBA)
+Link: https://nkba.org/product/fifth-edition-nkba-kitchen-bath-planning-guidelines-spiral-bound/
+Price: Paid — $89.99 retail price (members 35% discount, students 50% discount, as listed on the page)
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Circulation clearances — corridors, doorways, turning space; Kitchen work heights — elbow-height rule; Kitchen work triangle and workflow — PRACTICE CONVENTION ONLY; Kitchen storage and appliance placement; Bathroom clearances and safe movement; Shower, bath and WC access — grab rails and seating; Accessibility clearances — doors, turning circles, lever handles
+What it teaches (5 bullets, from the resource's own page/text only):
+- It provides the most complete collection of illustrations and planning recommendations available in one source for design professionals planning code-compliant kitchens and baths.
+- The 5th edition was prompted by the 2024 International Residential Code and the CSA B652 Accessible Dwellings 2023 (Canada).
+- Key enhancements include clearer planning methodology with dedicated integration of accessible design recommendations such as wheelchairs and mobility aids.
+- It formalises the Center Concept across kitchen and bath planning, identifying activity zones, work areas and the specific tasks in each defined centre.
+- The expanded Interior Environment chapter covers storage systems, waterproofing, wall blocking and backing requirements, and material performance and quality standards.
+What our agent must learn from it: This is the industry-standard kitchen and bath reference — use its planning guidelines (including the work triangle, clearances, storage and accessibility provisions) as the practice baseline, and check the current edition's code references before applying any figure.
+
+Course / Paper / Book Name: Kitchen & Bath Planning Guidelines (NKBA — information page, 4th Edition)
+Type: Book / Guide
+Platform / Publisher: National Kitchen & Bath Association (NKBA)
+Link: https://kb.nkba.org/info/kitchen-bath-planning-guidelines/
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Kitchen work heights — elbow-height rule; Kitchen work triangle and workflow — PRACTICE CONVENTION ONLY; Kitchen storage and appliance placement; Bathroom clearances and safe movement; Shower, bath and WC access — grab rails and seating
+What it teaches (5 bullets, from the resource's own page/text only):
+- It is the most complete collection of illustrations and planning recommendations in one source for design professionals dedicated to code-compliant kitchens, baths and more.
+- It is a highly visual reference tool for optimising designs for functional and code-intensive kitchens, baths, laundry rooms, closets, home offices and gyms.
+- It contains over 65 technical planning guidelines and 100 illustrations dealing with cabinet-centric residential interiors, including assist bar locations and activity centres.
+- It was written, illustrated and prepared by NKBA's foremost practicing Certified Master Kitchen & Bath Designers, registered architects and educators.
+- It combines research from academic and trade publications, industry technical manuals, building codes across North America and space planning methodology.
+What our agent must learn from it: Use the NKBA guidelines as the single consolidated source for kitchen and bath planning figures — work triangle, clearances, assist-bar locations and activity centres — and treat them as planning recommendations tied to codes, not as unverified rules.
+
+Course / Paper / Book Name: Kitchen Workflow: Work Triangle, Zones and Cabinet Placement (Final Draft Cabinetry)
+Type: Guide
+Platform / Publisher: Final Draft Cabinetry
+Link: https://finaldraftcabinetry.com/blog/the-secret-to-a-functional-kitchen-understanding-workflow-cabinet-placement/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Kitchen work heights — elbow-height rule; Kitchen work triangle and workflow — PRACTICE CONVENTION ONLY; Kitchen storage and appliance placement
+What it teaches (5 bullets, from the resource's own page/text only):
+- The NKBA sets the classic work-triangle numbers: the three legs should total no more than 7.9 m (26 ft), with each leg 1.2 to 2.7 m (4 to 9 ft).
+- No leg should cut through an island or peninsula by more than 305 mm (12 in), and no major traffic route should cross the triangle.
+- The work aisle is 1,067 mm (42 in) for one cook and 1,219 mm (48 in) for two, and the walkway is 914 mm (36 in) minimum.
+- Everyday storage belongs 381 to 1,219 mm (15 to 48 in) off the floor, and the dishwasher should sit within 914 mm (36 in) of the sink.
+- Wall ovens and microwaves each need 381 mm (15 in) of landing nearby, and a microwave should sit no higher than 1,372 mm (54 in) off the floor.
+What our agent must learn from it: Apply the NKBA triangle numbers as a check, not a law — the page itself notes the triangle assumes one cook and three appliances, so larger kitchens need zones as well, and storage and appliance heights follow the reach and safety rules in the bullets above.
+
+Course / Paper / Book Name: Kitchen Dimensions: Standard Sizes and Clearances (HomeCompose)
+Type: Guide
+Platform / Publisher: HomeCompose
+Link: https://homecompose.com/en/guides/kitchen-dimensions
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Circulation clearances — corridors, doorways, turning space; Kitchen work heights — elbow-height rule; Kitchen work triangle and workflow — PRACTICE CONVENTION ONLY; Kitchen storage and appliance placement
+What it teaches (5 bullets, from the resource's own page/text only):
+- The sizes on the page come from the NKBA Kitchen Planning Guidelines, 4th edition (2022), with code notes following the 2015 International Residential Code, and a newer 5th edition now exists.
+- Counter height is about 36 in (91 cm) finished, but NKBA gives no single required height; its landing-area rule accepts 28 to 45 in (71 to 114 cm).
+- The work aisle is 42 in (107 cm) for one cook and 48 in (122 cm) for two or more, and the walkway is 36 in (91 cm).
+- The work triangle has each leg 4 to 9 ft (1.2 to 2.7 m) and all three together no more than 26 ft (7.9 m), measured from the centre of each front.
+- For accessibility, NKBA suggests offering at least two work-counter heights, one between 28 and 36 in and one between 36 and 45 in.
+What our agent must learn from it: Treat 36 in as a starting point for counter height and change it only for a reason the user can feel — test the height with real work before ordering — and use the NKBA aisle, walkway and triangle figures as planning practice, checking local rules before building.
+
+Course / Paper / Book Name: ADA Bathroom Requirements: Clearances and Heights (Pirros)
+Type: Guide
+Platform / Publisher: Pirros (summarising the 2010 ADA Standards for Accessible Design)
+Link: https://www.pirros.com/building-codes/ada-bathroom-requirements
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Circulation clearances — corridors, doorways, turning space; Bathroom clearances and safe movement; Shower, bath and WC access — grab rails and seating; Accessibility clearances — doors, turning circles, lever handles
+What it teaches (5 bullets, from the resource's own page/text only):
+- The toilet centreline is 16 to 18 inches from the side wall, and the toilet seat is 17 to 19 inches high (ADA 604.2, 604.4).
+- The clearance at the toilet is 60 inches minimum from the side wall by 56 inches minimum from the rear wall (ADA 604.3.1).
+- Grab bars are a side-wall bar 42 inches long minimum and a rear-wall bar 36 inches long minimum, 33 to 36 inches above the floor to the top of the gripping surface (ADA 604.5, 609.4).
+- The turning space is a 60-inch-diameter circle, or a T-shaped space within a 60-inch square with arms and base 36 inches wide minimum (ADA 603.2.1, 304.3).
+- These numbers are from the 2010 ADA Standards for Accessible Design, the federal standard for new construction and alterations.
+What our agent must learn from it: Use the ADA section numbers as the authority for bathroom clearances and grab-bar placement, remember the federal numbers apply to public and commercial facilities (private homes follow local residential code), and never let a door swing into a fixture's clear space.
+
+Course / Paper / Book Name: AARP HomeFit Guide — Smart ways to make a home comfortable, safe and a great fit (AARP Livable Communities)
+Type: Book / Guide
+Platform / Publisher: AARP
+Link: https://www.aarp.org/content/dam/aarp/livable-communities/housing/2020/homefit/AARP%20HomeFit%20Guide-Singles-05222025.pdf
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Bathroom clearances and safe movement; Shower, bath and WC access — grab rails and seating; Ageing-in-place adaptations; Accessibility clearances — doors, turning circles, lever handles
+What it teaches (5 bullets, from the resource's own page/text only):
+- The guide was created to help people live safely and comfortably in their home by enabling where they live to be a "lifelong home", suitable for people of all ages.
+- Its first edition was published in 2010, originating from a program created by AARP Michigan, focused on ways older adults could modify their homes to safely age in place.
+- It covers entrances and exits, the foyer, the kitchen, the dining area, the living room, hallways and stairways, the bedroom, the bathroom and the laundry area.
+- It helps individuals and families make their current or future residence age-friendly, with quick fixes and harder to-do items.
+- The guide and its companion worksheets are available in English, Spanish, Chinese, Korean and Vietnamese.
+What our agent must learn from it: Plan ageing-in-place adaptations early and room by room — level entry, safe bathroom and kitchen access, good light and non-slip floors — using the HomeFit room checklists as the practical, homeowner-facing companion to the ADA and universal-design sources.
+
+Course / Paper / Book Name: Human Dimension & Interior Space: A Source Book of Design Reference Standards — Panero & Zelnik (Canadian Centre for Architecture catalogue record)
+Type: Book
+Platform / Publisher: Whitney Library of Design / Watson-Guptill (catalogue record: Canadian Centre for Architecture)
+Link: https://www.cca.qc.ca/en/search/details/library/publication/05411702
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this record.
+Covers these Phase 1 skills: Static and dynamic anthropometry; Percentiles — 5th for reach, 95th for clearance; Anthropometric data sources — Panero & Zelnik, DINED, ANSUR; Seat height and depth — popliteal height; Seat support, posture and comfort; Bathroom clearances and safe movement
+What it teaches (5 bullets, from the resource's own page/text only):
+- It is the first major anthropometrically based reference book of design standards for all those involved with the physical planning and detailing of interiors.
+- Part A covers anthropometric theory, including sources of data, type of data, presentation of data, percentiles, and variability and reliability.
+- Part B contains illustrated anthropometric tables with the most current data available on human body size, organised by age and percentile groupings, including data on children.
+- Its seating section covers the dynamics of seating and anthropometric considerations, including seat height, seat depth, backrest, armrests and cushioning.
+- Part C contains hundreds of dimensioned drawings illustrating the proper anthropometrically based relationship between user and space, including residential living, dining, cooking, sleeping spaces and bathrooms.
+What our agent must learn from it: This is the named data source in the Phase 1 skill itself — use its theory, tables and dimensioned drawings as the reference standard for anthropometric sizing, and always cite the population and age group a figure comes from.
+
+Course / Paper / Book Name: ANSUR I (The OPEN Design Lab, Penn State)
+Type: Database / Paper
+Platform / Publisher: Penn State, The OPEN Design Lab
+Link: https://www.openlab.psu.edu/ansur/
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Anthropometric data sources — Panero & Zelnik, DINED, ANSUR
+What it teaches (5 bullets, from the resource's own page/text only):
+- The Anthropometric Survey of US Army Personnel (ANSUR I) data were published in 1988 and were, until 2012, the most comprehensive publicly available data set on body size and shape.
+- They include 140+ measures for nearly 4,000 adult US military personnel (1,774 men and 2,208 women).
+- Because of the quality of the data and the price of "free", they are widely used worldwide in design practice.
+- They are not representative of any target user population, including the US military, so designs and standards based on these data will not accommodate the user population in the intended manner.
+- They remain a useful resource for studying anthropometry and building data synthesis models, with a visual guide, data explorer and downloadable CSV files.
+What our agent must learn from it: ANSUR I is free and widely used, but it is a 1988 military sample — use it to study anthropometry and build models, never as if it represented the civilian users of a home, and prefer ANSUR II / DINED where a current named population is needed.
+
+Course / Paper / Book Name: Architects' Data — Ernst Neufert (Open Library record)
+Type: Book
+Platform / Publisher: Wiley-Blackwell / Wiley-Interscience (record: Open Library)
+Link: https://openlibrary.org/books/OL28004281M/Architects%27_Data
+Price: Price not listed on page
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this record.
+Covers these Phase 1 skills: Static and dynamic anthropometry; Circulation clearances — corridors, doorways, turning space; Kitchen work heights — elbow-height rule; Bathroom clearances and safe movement
+What it teaches (5 bullets, from the resource's own page/text only):
+- Neufert's Architects' Data is an essential reference for the initial design and planning of a building project.
+- The 2019 edition was published by Wiley-Interscience / Wiley-Blackwell, 640 pages, and the 4th edition (2012) by Wiley-Blackwell, 608 pages.
+- The book was originally published in 1936 in German (Bauentwurfslehre) and gathers body dimensions and furniture clearances into a handbook still used today.
+- Ernst Neufert was a German architect, assistant of Walter Gropius, teacher and member of standardisation organisations, known especially for this handbook.
+- It provides architects and designers with a concise source of core information needed to form a framework for the detailed planning of any building project.
+What our agent must learn from it: Use Neufert as the long-standing dimensional handbook for initial planning — body dimensions, furniture sizes and clearances — and cross-check its figures against current standards (NKBA, ADA, DINED) rather than treating an old edition as current code.
+
+Course / Paper / Book Name: Computer Workstations eTool — Workstation Components: Desks (OSHA)
+Type: Guide
+Platform / Publisher: Occupational Safety and Health Administration (OSHA), USA
+Link: http://www.osha.gov/etools/computer-workstations/components/desks
+Price: Free
+Level: Level not stated
+Link check (text fetcher): UNCONFIRMED — text fetcher rate-limited (upstream 429) after the first batch of checks; not checked by browser.open, NOT dead. Evidence below is from the search-result text returned for this page.
+Covers these Phase 1 skills: Reach zones — primary, secondary, tertiary; Desk and seated work heights — sit-stand ranges
+What it teaches (5 bullets, from the resource's own page/text only):
+- A well-designed and appropriately adjusted desk provides adequate clearance for legs, allows proper placement of computer components, and minimises awkward postures.
+- The desk surface should allow the monitor to be placed directly in front of the user, at least 20 inches away.
+- Frequently used devices (keyboard, phone and mouse) should remain within the repetitive access (primary work zone).
+- Clearance for the legs under the desktop should generally be between 20–28 inches (50–72 cm) high.
+- Height-adjustable desks should be provided, and desk surfaces that are too high or too low may lead to awkward postures such as extended arms and raised shoulders.
+What our agent must learn from it: Set desk height and depth from the primary work zone and leg clearance (20–28 in under-desk), keep the monitor at least 20 in away directly in front, and specify height-adjustable desks where users differ in height.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 16 skills have at least one resource above)
+
+================================================================
+COVERAGE — ALL 16 PHASE 1 SKILLS:
+1. Static and dynamic anthropometry — COVERED
+2. Percentiles — 5th for reach, 95th for clearance — COVERED
+3. Anthropometric data sources — Panero & Zelnik, DINED, ANSUR — COVERED
+4. Reach zones — primary, secondary, tertiary — COVERED
+5. Circulation clearances — corridors, doorways, turning space — COVERED
+6. Kitchen work heights — elbow-height rule — COVERED
+7. Desk and seated work heights — sit-stand ranges — COVERED
+8. Seat height and depth — popliteal height — COVERED
+9. Seat support, posture and comfort — COVERED
+10. Kitchen work triangle and workflow — PRACTICE CONVENTION ONLY — COVERED
+11. Kitchen storage and appliance placement — COVERED
+12. Bathroom clearances and safe movement — COVERED
+13. Shower, bath and WC access — grab rails and seating — COVERED
+14. Universal design — seven principles — COVERED
+15. Ageing-in-place adaptations — COVERED
+16. Accessibility clearances — doors, turning circles, lever handles — COVERED
+
+================================================================
+ALL LINKS (one per line):
+https://www.studiomatrx.org/for-designers/furniture-for-interior-design/human-dimensions
+https://www.studiomatrx.org/students/space-planning-ergonomics/the-body-at-work
+https://www.hsmuniversity.org/us/course/arch-101-design-studio-ii-space-and-form/lesson-2-human-dimensions-and-ergonomics
+https://dined.io.tudelft.nl/en
+https://ph.health.mil/topics/workplacehealth/ergo/Pages/Anthropometric-Database.aspx
+https://www.osha.gov/etools/computer-workstations/positions
+https://ergo.human.cornell.edu/ergoguide.html
+https://design.ncsu.edu/research/center-for-universal-design/
+https://www.southwestada.org/html/publications/design/ud101.html
+https://nkba.org/product/fifth-edition-nkba-kitchen-bath-planning-guidelines-spiral-bound/
+https://kb.nkba.org/info/kitchen-bath-planning-guidelines/
+https://finaldraftcabinetry.com/blog/the-secret-to-a-functional-kitchen-understanding-workflow-cabinet-placement/
+https://homecompose.com/en/guides/kitchen-dimensions
+https://www.pirros.com/building-codes/ada-bathroom-requirements
+https://www.aarp.org/content/dam/aarp/livable-communities/housing/2020/homefit/AARP%20HomeFit%20Guide-Singles-05222025.pdf
+https://www.cca.qc.ca/en/search/details/library/publication/05411702
+https://www.openlab.psu.edu/ansur/
+https://openlibrary.org/books/OL28004281M/Architects%27_Data
+http://www.osha.gov/etools/computer-workstations/components/desks

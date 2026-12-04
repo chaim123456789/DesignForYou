@@ -1,0 +1,383 @@
+PHASE 2 — BATCH 1 — COLOURS
+Category: Colours
+Skill count: 18
+Resource count: 20
+Link tally: FOUND 0 / NOT FOUND 0 / UNCONFIRMED 20
+Note on link checks: browser.open was rate-limited (HTTP 429) at check time, so every link below is marked UNCONFIRMED — blocked to fetcher, NOT dead. Each link was returned by web search with a recent crawl and page text matching the resource name and content (see evidence note per resource). All 20 links need a live-browser re-check before use in the app.
+Note on File 05: File 05 is DEAD and was not used as a source list. No resource below is listed because it was in File 05; every resource was found by independent search now.
+Note on scope: Colours only. No other Batch 1 category, no Batch 2/3/4, no Phase 3 downloads, no Meta AI.
+
+LINKS TO CHECK LIVE:
+https://www.studiomatrx.org/students/colour-theory-and-application
+https://www.studiomatrx.org/students/colour-theory-and-application/what-colour-actually-is
+https://www.studiomatrx.org/students/colour-theory-and-application/colour-harmonies
+https://www.studiomatrx.org/students/colour-theory-and-application/proportion-and-the-60-30-10-rule
+https://www.studiomatrx.org/students/colour-theory-and-application/colour-room-by-room
+https://www.studiomatrx.org/students/colour-theory-and-application/specifying-colour-precisely
+https://www.studiomatrx.org/students/colour-theory-and-application/paint-systems-and-sheen
+https://www.studiomatrx.org/students/colour-theory-and-application/colour-contrast-and-legibility
+https://www.studiomatrx.org/students/colour-theory-and-application/colour-in-wayfinding-and-signage
+https://www.domestika.org/en/courses/1108-color-applied-to-interior-design/
+https://www.udemy.com/course/designing-with-colour/
+https://sophierobinson.thinkific.com/courses/colourpsychology?ref=9b0bb4
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6774957/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6124702/
+https://vdci.edu/learn/interior-design/science-color-perception
+https://www.thenbs.com/knowledge/specifying-colour
+https://w3c.github.io/wcag/understanding/contrast-minimum.html
+https://colorbrewer2.org/?type=diverging&scheme=BrBG&n=4
+https://www.waterstones.com/book/interaction-of-color/josef-albers/nicholas-fox-weber/9780300179354
+https://darlo.com/courses/professional-paint-colour-naming-a-serious-guide
+
+================================================================
+RESOURCES
+================================================================
+
+Course / Paper / Book Name: Colour Theory & Application (Studio Matrx Academy, course hub)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/colour-theory-and-application
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Colour Theory & Application — A Free Deep-Dive Academy Course | Studio Matrx'
+Covers these Phase 1 skills: Warm vs cool colour preference; Colour–emotion mapping; Metamerism — colour shifts under different light
+What it teaches (5 bullets, from the resource's own page/text only):
+- The core mechanics of colour: the colour wheel, classic harmonies, value and contrast, and saturation and temperature.
+- What colour does to people: emotion and arousal, cultural associations, behaviour in space, and colour's effect on wellbeing, separating real evidence from myth.
+- Colour and light: how light reveals colour, how daylight changes it through the day, how artificial light (CRI, CCT) renders it, and the traps of metamerism and colour constancy.
+- Building a palette: from theory to a working scheme, including proportion and the 60-30-10 idea, accent and neutral strategy.
+- Specifying colour precisely in real paints and materials, colour that includes everyone, and colour in professional practice.
+What our agent must learn from it: This is the backbone course for the Colours category — it frames colour as light plus surface plus eye plus brain, not as paint names. The agent should use its module structure (foundations, psychology, light, palette, specification, inclusion) as the spine for colour reasoning, and treat its honesty about weak colour-psychology claims as the standard for what to assert and what to soften.
+
+Course / Paper / Book Name: What Colour Actually Is (Studio Matrx, Colour Theory & Application, Lesson 0.1)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/colour-theory-and-application/what-colour-actually-is
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'What Colour Actually Is | Colour Theory & Application — Studio Matrx Academy'
+Covers these Phase 1 skills: Hue family preference (blue, green, neutrals, earth); Saturation / chromaticness — Muted vs vivid preference; Hue–value–chroma and CIELAB (L*a*b*)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour is made of light, surface, eye and brain — not paint alone — and colour is relative, not absolute.
+- Any colour can be pinned on three independent dimensions: hue (which colour family), value (how light or dark), and chroma (how pure or muted).
+- Hue answers "which colour?" — red, orange, yellow, green, blue, violet — its position around the colour wheel.
+- Value (lightness or tone) runs from white through to black regardless of hue; chroma is the difference between a vivid pillar-box red and a dusty brick.
+- Formal systems like Munsell and NCS exist precisely to give hue, value and chroma numbers.
+What our agent must learn from it: The agent must describe every colour in hue/value/chroma terms instead of vague names like "a nice warm beige", and must reason about value and chroma first when choosing room colours. This lesson supplies the vocabulary the rest of the Colours category rests on.
+
+Course / Paper / Book Name: Colour Harmonies (Studio Matrx, Colour Theory & Application, Lesson 1.2)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/colour-theory-and-application/colour-harmonies
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Colour Harmonies | Colour Theory & Application — Studio Matrx Academy'
+Covers these Phase 1 skills: Colour combination and harmony preference; Complementary / analogous / triadic / monochromatic schemes
+What it teaches (5 bullets, from the resource's own page/text only):
+- A harmony is a recipe, not a guarantee — the same triad can be elegant or garish depending on how it is served.
+- Complementary pairs hues from opposite sides of the wheel (blue and orange, red and green, yellow and violet) for maximum contrast.
+- Analogous uses three or so neighbouring hues (blue, blue-green and green) for calm, and needs value range so it is not bland.
+- Triadic uses three evenly spaced hues, split-complementary uses a hue plus the two either side of its opposite, and tetradic uses two complementary pairs.
+- Monochromatic explores one hue across many values and chromas, and depends on value contrast, texture and material to avoid going flat.
+What our agent must learn from it: The agent must present harmonies as starting relationships, then control value, chroma and proportion to make them work, and must match the harmony to the mood and function rather than treating any one scheme as "best".
+
+Course / Paper / Book Name: Proportion & the 60-30-10 Rule (Studio Matrx, Colour Theory & Application, Lesson 4)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/colour-theory-and-application/proportion-and-the-60-30-10-rule
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Proportion & the 60-30-10 Rule | Colour Theory & Application — Studio Matrx Academy'
+Covers these Phase 1 skills: Colour amount / coverage — Accent vs full colour coverage
+What it teaches (5 bullets, from the resource's own page/text only):
+- Proportion is the quiet half of colour: changing only how much of each colour is used changes everything about a room.
+- The 60-30-10 rule: roughly 60 percent dominant colour, 30 percent secondary, 10 percent accent, giving the eye a place to rest, something to enjoy, and somewhere to be drawn.
+- The more area a colour covers, the calmer it should usually be; big fields want low chroma and comfortable value, while small elements can carry intensity.
+- A large field of colour reads lighter and noticeably more saturated than the same colour in a small patch (the area effect).
+- The rule is a rule of thumb, not a law of nature, and a good designer knows the specific times to ignore it.
+What our agent must learn from it: The agent must treat proportion as a primary design decision, not a tie-breaker — one colour leads, one supports, one punctuates — and must warn that a strong colour that works as a 10 percent accent becomes tiring at 60 percent coverage.
+
+Course / Paper / Book Name: Colour Room by Room (Studio Matrx, Colour Theory & Application, Lesson 5)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/colour-theory-and-application/colour-room-by-room
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Colour Room by Room | Colour Theory & Application — Studio Matrx Academy'
+Covers these Phase 1 skills: Colour psychology by room and use; Light vs dark preference and perceived spaciousness
+What it teaches (5 bullets, from the resource's own page/text only):
+- There is no good colour in itself, only a colour right for this room, this light and these people.
+- For each room — living room, bedroom, kitchen, bathroom, workspace — ask three questions first: what happens here, what light does it get, and who uses it.
+- Most room decisions are really value and chroma decisions: how light or dark, and how muted or vivid, so the room supports its activity.
+- The defensible finding is that brighter, more saturated colour is more arousing and dimmer, more muted colour is more restful, largely regardless of hue.
+- Fixed hue claims such as "green calms" or "red energises" are far weaker and more culture- and context-dependent than magazines claim.
+What our agent must learn from it: The agent must reason room by room from function, light and people — never from a "best colours for each room" list — and must lead with value and chroma (calm versus energy) rather than promising fixed emotional effects from a hue.
+
+Course / Paper / Book Name: Specifying Colour Precisely (Studio Matrx, Colour Theory & Application, Lesson 7)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/colour-theory-and-application/specifying-colour-precisely
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Specifying Colour Precisely | Colour Theory & Application — Studio Matrx Academy'
+Covers these Phase 1 skills: Munsell / NCS / RAL / Pantone colour notation; Colour specification workflow (system + code + product + sheen + substrate + coats + signed sample)
+What it teaches (5 bullets, from the resource's own page/text only):
+- A name is a wish and a code is an instruction: only a coded, complete specification survives the journey from drawing to wall.
+- The specification formula is: system + code + product + sheen + substrate + coats + tolerance + signed sample.
+- RAL is the European standard for paints, powders and coatings; RAL Classic is a curated set of around two hundred colours with four-digit numbers, e.g. RAL 5015 sky blue.
+- NCS is a perceptual system whose code describes how a colour looks, e.g. S 1050-Y90R reads as 10 percent blackness, 50 percent chromaticity, hue yellow shifted 90 percent toward red.
+- Munsell names a colour as Hue Value/Chroma, e.g. 5BG 5/6, and Pantone (PMS) is a proprietary spot-colour system built for ink and brand reproduction.
+What our agent must learn from it: The agent must never specify a colour by name alone ("soft sage green, matt") and must always build the full specification chain — system, code, product, sheen, substrate, coats and a signed sample — so the built colour can be checked against a written record in a dispute.
+
+Course / Paper / Book Name: Paint Systems & Sheen (Studio Matrx, Colour Theory & Application)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/colour-theory-and-application/paint-systems-and-sheen
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Paint Systems & Sheen | Colour Theory & Application — Studio Matrx Academy'
+Covers these Phase 1 skills: Paint finish and sheen (matt, eggshell, satin, gloss); Colour specification workflow (system + code + product + sheen + substrate + coats + signed sample)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The colour code is only half the instruction; the system it lives in and the sheen it is built at are the other half.
+- A paint is a system — binder, pigments, carrier and additives — and the colour lived with is the product of all of it, not the swatch alone.
+- The sheen ladder runs matt (or flat), eggshell, satin (or silk), semi-gloss, and gloss, from almost no reflection to near-mirror, measured in gloss units.
+- Durability and cleanability climb as sheen rises: higher sheen means a denser, harder film that resists scrubbing, moisture and fingerprints, while matt marks and burnishes where touched.
+- The higher the sheen, the more mercilessly it shows every flaw in the surface beneath; gloss on a wavy, poorly finished surface exposes it.
+What our agent must learn from it: The agent must specify the paint system (binder) before the colour, and must pick sheen by use — matt to hide flaws on large walls, higher sheen where washability matters — knowing that the same code in a different sheen is a different visible colour.
+
+Course / Paper / Book Name: Colour Contrast & Legibility (Studio Matrx, Colour Theory & Application)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/colour-theory-and-application/colour-contrast-and-legibility
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Colour Contrast & Legibility | Colour Theory & Application — Studio Matrx Academy'
+Covers these Phase 1 skills: Light Reflectance Value — LRV of paints and surfaces (0–100); Accessibility contrast — WCAG 4.5:1 contrast and BS 8300 LRV difference of 30 points; Colour-blind-safe palette design
+What it teaches (5 bullets, from the resource's own page/text only):
+- What makes text and edges readable is contrast in value (lightness), not hue: two colours wildly different in hue can still be unreadable together if they share the same value.
+- The WCAG contrast ratio runs from 1:1 (identical) to 21:1 (black on white), built on relative luminance, roughly 0.2126 x red + 0.7152 x green + 0.0722 x blue after linearisation.
+- Treat a contrast ratio as a spec, not an opinion: a pale grey on white at 2.1:1 fails the readable minimum, while a grey reaching 4.5:1 keeps the calm and passes.
+- In buildings the parallel tool is Light Reflectance Value (LRV), 0 for perfect black to 100 for perfect white, describing how much visible light a colour reflects.
+- Accessibility guidance (UK BS 8300 and Approved Document M) recommends a difference of around 30 LRV points between critical adjacent surfaces such as door against wall and floor against wall.
+What our agent must learn from it: The agent must check legibility by value gap first (squint or greyscale test), then put a number on it — WCAG ratio for text, LRV difference for surfaces — and must design colour pairs that stay distinguishable for older eyes and colour-blind users, not just for typical vision.
+
+Course / Paper / Book Name: Colour in Wayfinding & Signage (Studio Matrx, Colour Theory & Application)
+Type: Course
+Platform / Publisher: Studio Matrx Academy
+Link: https://www.studiomatrx.org/students/colour-theory-and-application/colour-in-wayfinding-and-signage
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Colour in Wayfinding & Signage | Colour Theory & Application — Studio Matrx Academy'
+Covers these Phase 1 skills: Colour coding for wayfinding and zoning; Colour-blind-safe palette design
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour helps you find the sign fast; it is the words, numbers and symbols that tell you what it means.
+- A good colour code ("follow the blue", "parked on the orange level", "take the green line") is fast, pre-verbal and works across languages.
+- Colour is easily over-trusted: it changes under different light, is confused by a large minority of viewers, and carries cultural and contextual baggage.
+- Reliable colour coding tops out at roughly six or seven distinct, nameable colours under good light for good eyes; beyond that colours collide.
+- The mature position is redundancy: use colour to speed recognition, never to carry the message by itself — text, shape, number and position carry the meaning.
+What our agent must learn from it: The agent must limit any wayfinding colour code to about six or seven nameable colours, repeat the code consistently (directory, signs, zone entrance, doors), and always pair colour with text, number or shape so a colour-blind visitor or a photocopied map still works.
+
+Course / Paper / Book Name: Color Applied to Interior Design (Miriam Alía)
+Type: Course
+Platform / Publisher: Domestika
+Link: https://www.domestika.org/en/courses/1108-color-applied-to-interior-design/
+Price: Paid — $31.99 USD as listed on the course page snippet; a separate Domestika API listing showed $0.87 USD, so verify the price at checkout before quoting it
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Color Applied to Interior Design (Miriam Alía) | Domestika'
+Covers these Phase 1 skills: Hue family preference (blue, green, neutrals, earth); Colour combination and harmony preference; Complementary / analogous / triadic / monochromatic schemes; Colour amount / coverage — Accent vs full colour coverage; Colour–emotion mapping
+What it teaches (5 bullets, from the resource's own page/text only):
+- Analyse colour first, fine-tuning the small details of the concept, and revisit colour theory and the chromatic circle.
+- Experiment with different colour combinations: monochromatic, analog, complementary, triad, and tetrad.
+- Explore the psychology of colour, identifying the sensations colours provoke to communicate a feeling throughout a design.
+- Identify the different areas and textures where the chosen palette colours will be applied, and how that placement impacts the overall design.
+- Organise ideas into a mood board, going from initial chaos to a structured concept, then develop the palette and integrate materials and textures.
+What our agent must learn from it: The agent must learn a working professional method — research a scheme, test combinations on the chromatic circle, tie the palette to the feeling of the room, and lock it into a mood board before specifying. This is the practical, project-based complement to the Studio Matrx theory lessons.
+
+Course / Paper / Book Name: Colour and Interior Design: Mastering Colour Confidence (Bernay Laity)
+Type: Course
+Platform / Publisher: Udemy
+Link: https://www.udemy.com/course/designing-with-colour/
+Price: Price not listed on page
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Colour and Interior Design: Mastering Colour Confidence' (Bernay Laity)
+Covers these Phase 1 skills: Warm vs cool colour preference; Saturation / chromaticness — Muted vs vivid preference; Colour combination and harmony preference; Colour–emotion mapping; Colour psychology by room and use
+What it teaches (5 bullets, from the resource's own page/text only):
+- Classify colours with confidence: identify colour characteristics and group them into harmonious palettes.
+- Understand personality and colour preferences: how colour connects with personality traits, and tailor designs accordingly.
+- Shape mood and atmosphere: use colour strategically to evoke emotions and enhance the function of a space.
+- Tell cool and warm colours apart, including the subtle nuances between colours that completely change a design's impact, with a practice activity.
+- Group colours into four harmonising groups by shared characteristics (warm, cool, clear, muted) and learn how colours create harmony or disharmony within a group.
+What our agent must learn from it: The agent must learn to classify a colour by its characteristics before combining it, to link palettes to the client's personality and to the mood a room needs, and to use the four harmonising groups as a practical shortcut for palettes that hold together.
+
+Course / Paper / Book Name: Colour Psychology for Interiors (Sophie Robinson)
+Type: Course
+Platform / Publisher: Thinkific (Sophie Robinson)
+Link: https://sophierobinson.thinkific.com/courses/colourpsychology?ref=9b0bb4
+Price: Paid — £225.00, or 3 x £75.00 monthly instalments
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Colour Psychology for Interiors' (Sophie Robinson, £225)
+Covers these Phase 1 skills: Colour–emotion mapping; Colour psychology by room and use; Hue family preference (blue, green, neutrals, earth)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Understand your personal colour preferences and their effect on your emotions.
+- Harmonise colour palettes with ease, creating flow throughout the house.
+- Design rooms that do not just look great but feel fabulous to be in.
+- Understand how to blend your taste with others in the household.
+- The course has 43 lessons with video tutorials, slide presentations, text documents, printable downloads and a quiz, using the author's own method inspired by the Wright Theory.
+What our agent must learn from it: The agent must start a room scheme from how the room should feel, not from a trend colour, and must be able to reconcile different household members' preferences into one flowing palette. Note this is the most expensive resource in this file (£225) — use it as a reference for method, not as a required purchase.
+
+Course / Paper / Book Name: A machine learning approach to quantify the specificity of colour–emotion associations and their cultural differences (Jonauskaite et al., 2019)
+Type: Paper
+Platform / Publisher: Royal Society Open Science, via PubMed Central (open access, CC BY)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6774957/
+Price: Free
+Level: Advanced
+Link check (live browser): FOUND — live browser 2026-12-03: 'A machine learning approach to quantify the specificity of colour–emotion associations' (Jonauskaite et al., 2019)
+Covers these Phase 1 skills: Colour–emotion mapping
+What it teaches (5 bullets, from the resource's own page/text only):
+- 711 participants from China, Germany, Greece and the UK associated 12 colour terms with 20 discrete emotion terms in their native languages.
+- A machine-learning classifier could decode the colour term from the 20 emotion ratings at accuracy significantly above chance, showing emotion associations are to some extent colour-specific.
+- The same approach could predict the participant's country of origin from the associations, showing colour–emotion links are to some extent country-specific.
+- The in-group advantage of colour-decoding accuracy was detectable but relatively small (6.1 percent), indicating associations are both universal and culture-specific.
+- Machine learning is a promising tool for analysing complex datasets from emotion research, using the Geneva Emotion Wheel.
+What our agent must learn from it: The agent must treat colour–emotion links as real but partial and partly cultural — never as fixed universal rules like "blue always calms" — and must ask about the client's culture and personal associations before using an emotion claim to justify a colour choice.
+
+Course / Paper / Book Name: Bright paint makes interior-space surfaces appear farther away (von Castell et al., 2018)
+Type: Paper
+Platform / Publisher: PLOS ONE, via PubMed Central (open access, CC BY)
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6124702/
+Price: Free
+Level: Advanced
+Link check (live browser): FOUND — live browser 2026-12-03: 'Bright paint makes interior-space surfaces appear farther away' (von Castell et al., PLoS ONE, 2018)
+Covers these Phase 1 skills: Light vs dark preference and perceived spaciousness
+What it teaches (5 bullets, from the resource's own page/text only):
+- Previous studies reported that bright ceilings appear higher than dark ceilings, irrespective of hue and saturation and irrespective of the luminance of the remaining room surfaces.
+- This study expanded those findings to width and depth estimates, presenting stereoscopic full-scale room simulations on a head-mounted display.
+- The luminance of the side walls, rear wall and ceiling was varied independently, and participants judged the width and depth of the simulated rooms.
+- Perceived spatial layout is significantly influenced by the luminance of the direct bounding surfaces (e.g. the side walls when judging width), and less by the other surfaces.
+- Bright paint makes the bounding surface appear farther away than dark paint, increasing the perceived extent of that room dimension.
+What our agent must learn from it: The agent must use brightness of the bounding surface itself — bright ceiling for height, bright side walls for width, bright rear wall for depth — to make a room feel larger, and must not claim that light colours enlarge a room in general without saying which surface does the work.
+
+Course / Paper / Book Name: The Science Behind Color Perception: Simultaneous Contrast and Metamerism in Interior Design (VDCI lesson preview)
+Type: Course
+Platform / Publisher: Virtual Design & Construction Institute (VDCI)
+Link: https://vdci.edu/learn/interior-design/science-color-perception
+Price: Price not listed on page
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'The Science Behind Color Perception: Simultaneous Contrast and Metamerism in Interior Design'
+Covers these Phase 1 skills: Metamerism — colour shifts under different light; Light Reflectance Value — LRV of paints and surfaces (0–100)
+What it teaches (5 bullets, from the resource's own page/text only):
+- Simultaneous contrast: the appearance of a colour changes based on the adjacent colours placed next to it.
+- Metamerism: the same colour can appear different under various light sources, so a paint that looked perfect in a store may look totally different at home.
+- Afterimage effects, colour constancy, and light reflectance values (LRV) are part of how the eye and brain interpret colour in real rooms.
+- LRV measures how much light a colour reflects versus absorbs on a scale from 0 to 100 percent; higher LRV colours reflect more light and can make a space feel brighter and more open.
+- Understanding these phenomena avoids costly surprises once a design is installed and shows why samples must be tested in the actual lighting of the space.
+What our agent must learn from it: The agent must always warn that a colour chosen under shop lighting can shift at home, must test samples in the room's real light at different times of day, and must use LRV (0–100) to predict whether a colour will brighten or darken a space.
+
+Course / Paper / Book Name: Specifying colour (NBS)
+Type: Course
+Platform / Publisher: NBS (National Building Specification)
+Link: https://www.thenbs.com/knowledge/specifying-colour
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Specifying colour' (John Gelder, NBS, 1 May 2005)
+Covers these Phase 1 skills: Munsell / NCS / RAL / Pantone colour notation; Hue–value–chroma and CIELAB (L*a*b*); Colour specification workflow (system + code + product + sheen + substrate + coats + signed sample)
+What it teaches (5 bullets, from the resource's own page/text only):
+- The three dimensions of hue, chroma and lightness generate colour spaces, and the overarching space most systems correlate to is CIELAB (CIEL*a*b*).
+- CIELAB has lightness/darkness on the vertical axis (L*), redness/greenness on one horizontal axis (a*), and blueness/yellowness on the other (b*).
+- BS 5252 and BS 4800 set out building colour frameworks, with a three-part notation describing hue, greyness and weight, e.g. 08 B 15, a yellow-red.
+- RAL Classic defines 208 colours with four-digit notations and standardised names, e.g. RAL 5013 Cobalt blue and RAL 7023 Concrete grey.
+- The Pantone system began in 1963 for printers, expanded to textiles, plastics, and architecture and interiors in 2002, covering 1925 colours with six-digit notations.
+What our agent must learn from it: The agent must anchor every colour system in CIELAB (L*, a*, b*) as the common reference, must know which system fits which job (BS and NCS for building surfaces, RAL for coatings and metalwork, Pantone for print and brand), and must treat mapping between swatch-based systems as approximate at best.
+
+Course / Paper / Book Name: Understanding Success Criterion 1.4.3: Contrast (Minimum) (W3C / WAI)
+Type: Course
+Platform / Publisher: W3C Web Accessibility Initiative
+Link: https://w3c.github.io/wcag/understanding/contrast-minimum.html
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Understanding Success Criterion 1.4.3: Contrast (Minimum)' (4.5:1 / 3:1)
+Covers these Phase 1 skills: Accessibility contrast — WCAG 4.5:1 contrast and BS 8300 LRV difference of 30 points
+What it teaches (5 bullets, from the resource's own page/text only):
+- The visual presentation of text and images of text must have a contrast ratio of at least 4.5:1, except for large text, which needs at least 3:1.
+- The intent is to provide enough contrast between text and its background so it can be read by people with moderately low vision without contrast-enhancing assistive technology.
+- The 3:1 and 4.5:1 ratios are threshold values and computed values should not be rounded — 4.499:1 would not meet the 4.5:1 threshold.
+- Text that is part of a logo or brand name, and text that is pure decoration, inactive, or not visible to anyone, has no contrast requirement.
+- The same contrast issues occur for charts, graphs, diagrams and other non-text information, covered separately by Success Criterion 1.4.11 Non-Text Contrast.
+What our agent must learn from it: The agent must treat 4.5:1 as a hard pass/fail floor for normal text (3:1 for large text), must never round a computed ratio up to pass, and must apply the same luminance-contrast thinking to signage and graphics, not only to screens.
+
+Course / Paper / Book Name: ColorBrewer — Color Advice for Cartography (Cynthia Brewer, Penn State)
+Type: Course
+Platform / Publisher: ColorBrewer 2.0 (Pennsylvania State University)
+Link: https://colorbrewer2.org/?type=diverging&scheme=BrBG&n=4
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'ColorBrewer: Color Advice for Maps' — site is the correct tool; on load it showed Sequential/BuGn/3 classes, not the Diverging/BrBG/4 in the URL
+Covers these Phase 1 skills: Colour-blind-safe palette design
+What it teaches (5 bullets, from the resource's own page/text only):
+- Palettes are organised by the nature of the data: sequential, diverging, or qualitative schemes.
+- A filter shows only colourblind-safe schemes, alongside print-friendly and photocopy-safe options.
+- Suggested schemes are based on data type, with options for varied display environments such as laptop, photocopy and LCD projector.
+- Schemes can be exported as HEX, RGB and CMYK values, plus JavaScript arrays, CSS classes and Adobe Swatch Exchange files.
+- Example colourblind-safe diverging scheme BrBG (brown to blue-green) is shown with 4 classes in the linked view.
+What our agent must learn from it: The agent must pick wayfinding and zoning palettes from a tested colourblind-safe set (e.g. BrBG, PuOr, RdBu) using the colourblind-safe filter, and must export exact HEX/RGB/CMYK values so the specified palette is the palette that gets built — never a look-alike chosen by eye.
+
+Course / Paper / Book Name: Interaction of Color (Josef Albers, 50th Anniversary Edition)
+Type: Book
+Platform / Publisher: Yale University Press (via Waterstones listing)
+Link: https://www.waterstones.com/book/interaction-of-color/josef-albers/nicholas-fox-weber/9780300179354
+Price: Paid — £13.99 (paperback, 50th anniversary edition)
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Interaction of Color by Josef Albers' (50th Anniversary edition, £13.99, ISBN 9780300179354)
+Covers these Phase 1 skills: Colour combination and harmony preference; Complementary / analogous / triadic / monochromatic schemes; Warm vs cool colour preference
+What it teaches (5 bullets, from the resource's own page/text only):
+- Colour perception is relative and contextual: exercises show how to make one colour look like two, and two different colours look alike.
+- Colour relativity, intensity, and temperature are demonstrated through close to sixty colour studies alongside the original text.
+- Vibrating and vanishing boundaries show how adjacent colours interact at their edges.
+- The illusion of transparency and reversed grounds shows how the same colour behaves differently on different grounds.
+- The book was conceived as a handbook and teaching aid for artists, instructors and students, built from student responses to classroom prompts with coloured paper.
+What our agent must learn from it: The agent must judge every colour in context — against its neighbours, its ground and its light — and must never assume a swatch colour is the colour the room will show. This is the classic source for teaching that harmony comes from relationships, not from single colours.
+
+Course / Paper / Book Name: Professional paint colour naming: a serious guide (Darlo Courses)
+Type: Course
+Platform / Publisher: Darlo Courses
+Link: https://darlo.com/courses/professional-paint-colour-naming-a-serious-guide
+Price: Free
+Level: Level not stated
+Link check (live browser): FOUND — live browser 2026-12-03: 'Professional paint colour naming: a serious guide — free online course · Darlo Courses'
+Covers these Phase 1 skills: Hue–value–chroma and CIELAB (L*a*b*); Metamerism — colour shifts under different light; Paint finish and sheen (matt, eggshell, satin, gloss)
+What it teaches (5 bullets, from the resource's own page/text only):
+- In the standard colour-order framework, hue identifies the colour family, value describes lightness or darkness on a grey scale, and chroma measures vividness or mutedness relative to neutral grey.
+- The same paint chip looks different under different lighting because light sources differ in spectral power distribution and reflect different wavelengths from the pigment.
+- Metamerism is when two colours that look identical under one light source appear different under another, because they have different spectral reflectance curves.
+- Colour professionals check matches under multiple standard illuminants, since a match under one light may not be a match at all.
+- Effective colour names pair a recognisable hue family with qualifiers for value or undertone, so customers and specifiers can picture the colour and compare it reliably.
+What our agent must learn from it: The agent must name colours the professional way — hue family plus value/undertone qualifiers — must check any colour match under more than one light source, and must explain metamerism to the homeowner in plain terms when a sample shifts between shop and home.
+
+================================================================
+SKILLS WITH NO RESOURCE FOUND:
+(none — all 18 skills have at least one resource above)
+
+================================================================
+SKILL COVERAGE:
+1. Warm vs cool colour preference — Covered
+2. Hue family preference (blue, green, neutrals, earth) — Covered
+3. Light vs dark preference and perceived spaciousness — Covered
+4. Muted vs vivid preference — Covered
+5. Accent vs full colour coverage — Covered
+6. Colour combination and harmony preference — Covered
+7. Colour–emotion mapping — Covered
+8. Munsell / NCS / RAL / Pantone colour notation — Covered
+9. Hue–value–chroma and CIELAB (L*a*b*) — Covered
+10. Complementary / analogous / triadic / monochromatic schemes — Covered
+11. Colour psychology by room and use — Covered
+12. Metamerism — colour shifts under different light — Covered
+13. LRV of paints and surfaces (0–100) — Covered
+14. WCAG 4.5:1 contrast and BS 8300 LRV difference of 30 points — Covered
+15. Colour specification workflow (system + code + product + sheen + substrate + coats + signed sample) — Covered
+16. Paint finish and sheen (matt, eggshell, satin, gloss) — Covered
+17. Colour-blind-safe palette design — Covered
+18. Colour coding for wayfinding and zoning — Covered
+
+================================================================
+END OF FILE — Phase 2 Batch 1 — Colours — 2026-12-03
+================================================================
