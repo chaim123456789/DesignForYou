@@ -1,7 +1,7 @@
 // M12 (C16) Part B: double bed = base + headboard + two pillows.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parts } from '../docs/app/shapes.js?v=C16';
+import { parts } from '../docs/app/shapes.js?v=C17';
 
 const bed = (rotation = 0) => ({ id: 'double-bed-1', type: 'double-bed', x: 2, y: 2, rotation, w: 1.6, d: 2.0, h: 0.9 });
 const by = (list, name) => list.find((p) => p.name === name);

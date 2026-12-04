@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { STICKERS } from '../docs/app/scene.js?v=C16';
-import { SHAPES, shapeIdOf, shapeBoxes, BOX_SHAPE } from '../docs/app/shapes.js?v=C16';
+import { STICKERS } from '../docs/app/scene.js?v=C17';
+import { SHAPES, shapeIdOf, shapeBoxes, BOX_SHAPE } from '../docs/app/shapes.js?v=C17';
 
 const stickers = JSON.parse(readFileSync(new URL('../docs/config/stickers.json', import.meta.url), 'utf8'));
 const shapes = JSON.parse(readFileSync(new URL('../docs/config/furniture-shapes.json', import.meta.url), 'utf8'));

@@ -1,6 +1,7 @@
 // M4 finishes: the floor and wall finish of a room, kept in the scene as the optional field finishes: { floor: id, wall: id }.
 // The materials come from docs/config/materials.json. Every function here is pure (no page, no storage, no network).
-import materialsRaw from '../config/materials.json?v=C16' with { type: 'json' };
+import materialsRaw from '../config/materials.json?v=C17' with { type: 'json' };
+import looksRaw from '../config/looks.json?v=C17' with { type: 'json' };
 
 export const KINDS = ['floor', 'wall'];
 const HEX = /^#[0-9a-fA-F]{6}$/;
@@ -54,6 +55,24 @@ export function finishColours(scene) {
   const colour = (kind) => { const m = materialById(f[kind]); return m && m.kind === kind ? m.colour : null; };
   return { floor: colour('floor'), wall: colour('wall') };
 }
+
+// M13 looks: the three looks of docs/config/looks.json, each { id, label, floor, wall, tint }. An incomplete entry is left out.
+const seenLooks = new Set();
+export const LOOKS = (Array.isArray(looksRaw) ? looksRaw : []).filter((l) => l && typeof l.id === 'string' && l.id && typeof l.label === 'string' && typeof l.tint === 'string' && HEX.test(l.tint)
+  && materialById(l.floor) && materialById(l.floor).kind === 'floor' && materialById(l.wall) && materialById(l.wall).kind === 'wall' && !seenLooks.has(l.id) && seenLooks.add(l.id))
+  .map((l) => ({ id: l.id, label: l.label, floor: l.floor, wall: l.wall, tint: l.tint }));
+
+// The look tint of a scene: the hex colour of the look whose floor and wall the scene has, or null (no look, so nothing is tinted).
+export function lookTint(scene) {
+  const f = scene && scene.finishes && typeof scene.finishes === 'object' ? scene.finishes : {};
+  const look = LOOKS.find((l) => f.floor === l.floor && f.wall === l.wall);
+  return look ? look.tint : null;
+}
+
+// Colours derived from a tint, for the room drawings: readable text on it, and a darker shade for the floor.
+const channels = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+export const tintInk = (hex) => { const [r, g, b] = channels(hex); return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 > 0.5 ? '#1c1c1e' : '#f5f5f7'; };
+export const tintShade = (hex) => `#${channels(hex).map((c) => Math.round(c * 0.45).toString(16).padStart(2, '0')).join('')}`;
 
 // Paint for the 2D plan: the floor fill and the wall outline. Without a finish: the old look (no fill, current text colour).
 export function planPaint(scene) {

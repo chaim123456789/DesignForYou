@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C16';
-import { applyFinish } from '../docs/app/finishes.js?v=C16';
-import { emptyScene } from '../docs/app/scene.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C17';
+import { applyFinish } from '../docs/app/finishes.js?v=C17';
+import { emptyScene } from '../docs/app/scene.js?v=C17';
 
 const mk = () => { const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };
 const open = async (p, room = 'living') => { const app = await loadApp({ hash: `#/workspace/${p.id}/${room}` }); app.click('[data-action="select-step"][data-id="materials"]'); app.click('[data-action="materials-tab"][data-id="materials"]'); return app; };
@@ -37,7 +37,7 @@ test('swatches_are_grouped_floors_and_walls_and_the_choice_is_saved_in_the_brows
   const p = mk();
   const app = await open(p);
   assert.equal(app.$$('[data-group="floor"] .swatch').length, 6);
-  assert.equal(app.$$('[data-group="wall"] .swatch').length, 6);
+  assert.equal(app.$$('[data-group="wall"] .swatch').length, 7);
   assert.equal(app.$('[data-group="floor"] h5').textContent, 'Floors');
   assert.equal(app.$('[data-group="wall"] h5').textContent, 'Walls');
   app.click('[data-action="apply-finish"][data-id="sage"]');

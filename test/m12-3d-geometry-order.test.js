@@ -2,10 +2,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { build3d, isBehind, sortParts } from '../docs/app/iso.js?v=C16';
-import { parts } from '../docs/app/shapes.js?v=C16';
-import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C16';
-import * as store from '../docs/app/project-store.js?v=C16';
+import { build3d, isBehind, sortParts } from '../docs/app/iso.js?v=C17';
+import { parts } from '../docs/app/shapes.js?v=C17';
+import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C17';
 
 const size = { w: 5, l: 4, h: 2.6 };
 const sofa = { id: 'sofa-1', type: 'sofa', x: 2.5, y: 2, rotation: 0, w: 2, d: 0.9, h: 0.8 };

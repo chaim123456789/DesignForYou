@@ -1,9 +1,9 @@
 // M6 (C10) Part D: buildExport is a pure function. The file is { app, exportVersion: 1, project: { name, rooms, roomSizes, scenes } }.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildExport, exportFileName, exportFor, EXPORT_VERSION } from '../docs/app/export.js?v=C16';
-import * as store from '../docs/app/project-store.js?v=C16';
-import { addItem } from '../docs/app/scene.js?v=C16';
+import { buildExport, exportFileName, exportFor, EXPORT_VERSION } from '../docs/app/export.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C17';
+import { addItem } from '../docs/app/scene.js?v=C17';
 
 const project = () => ({
   name: 'Flat', rooms: ['living', 'bedroom'],

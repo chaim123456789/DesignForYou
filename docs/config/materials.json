@@ -6,6 +6,7 @@
   { "id": "grey-tile", "label": "Grey tile", "kind": "floor", "colour": "#9a9da1" },
   { "id": "beige-carpet", "label": "Beige carpet", "kind": "floor", "colour": "#d9c7a7" },
   { "id": "warm-white", "label": "Warm white", "kind": "wall", "colour": "#f4efe6" },
+  { "id": "white", "label": "White", "kind": "wall", "colour": "#ffffff" },
   { "id": "sand", "label": "Sand", "kind": "wall", "colour": "#d8c3a0" },
   { "id": "sage", "label": "Sage", "kind": "wall", "colour": "#9caf88" },
   { "id": "charcoal", "label": "Charcoal", "kind": "wall", "colour": "#36393d" },

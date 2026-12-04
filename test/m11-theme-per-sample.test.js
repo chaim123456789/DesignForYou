@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { themeForProject, sampleTheme } from '../docs/app/theme.js?v=C16';
-import { saveProfile } from '../docs/app/profile-store.js?v=C16';
-import * as store from '../docs/app/project-store.js?v=C16';
+import { themeForProject, sampleTheme } from '../docs/app/theme.js?v=C17';
+import { saveProfile } from '../docs/app/profile-store.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C17';
 
 const theme = (app) => app.doc.documentElement.getAttribute('data-theme');
 

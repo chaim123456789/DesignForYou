@@ -1,9 +1,9 @@
 // M3 (C6) the Build 3D view without a library: a pure projection function. No page, no canvas, no storage.
 // The room is looked at from one corner (an isometric style view). The view turns in quarter turns (0 to 3). Everything is plain numbers;
 // views.js turns the result into inline SVG. Boxes only: each item is its w, d, h as a box.
-import { footprint } from './scene.js?v=C16';
-import { wallSolid } from './walls.js?v=C16';
-import { parts as itemParts } from './shapes.js?v=C16';
+import { footprint } from './scene.js?v=C17';
+import { wallSolid } from './walls.js?v=C17';
+import { parts as itemParts } from './shapes.js?v=C17';
 
 export const UNIT = 30; // drawing units per metre
 const COS = Math.sqrt(3) / 2;

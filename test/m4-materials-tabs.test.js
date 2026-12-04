@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C16';
-import { parseHash } from '../docs/app/routes.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C17';
+import { parseHash } from '../docs/app/routes.js?v=C17';
 
 const mk = (size = true) => { const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project; if (size) store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };
 
@@ -27,7 +27,7 @@ test('each_tab_shows_its_own_content', async () => {
   assert.equal(app.$$('#furniture-list li').length, 7);
   assert.equal(app.$('#inspiration-list'), null);
   app.click('[data-action="materials-tab"][data-id="materials"]');
-  assert.equal(app.$$('.swatch').length, 12);
+  assert.equal(app.$$('.swatch').length, 13);
   app.click('[data-action="materials-tab"][data-id="prompts"]');
   assert.equal(app.$$('#prompt-list li').length, 8);
   assert.equal(app.$('[data-action="materials-tab"][data-id="prompts"]').attrs['aria-pressed'], 'true');

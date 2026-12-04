@@ -1,20 +1,32 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C16';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C16';
-import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C16';
-import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C16';
-import { createState, MATERIALS_TABS } from './workspace-state.js?v=C16';
-import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C16';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C16';
-import { build3d, faceShading, wallShading } from './iso.js?v=C16';
-import { categoryOf } from './look.js?v=C16';
-import { outline2d } from './shapes.js?v=C16';
-import { wallLabel } from './walls.js?v=C16';
-import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C16';
-import { listTemplates } from './template-store.js?v=C16';
-import { canUndo, canRedo } from './project-store.js?v=C16';
-import { getProfile, NAME_MAX } from './profile-store.js?v=C16';
-import { FIELDS, sizeLabel } from './room-size.js?v=C16';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C17';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C17';
+import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C17';
+import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C17';
+import { createState, MATERIALS_TABS, getSampleLook } from './workspace-state.js?v=C17';
+import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C17';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C17';
+import { build3d, faceShading, wallShading } from './iso.js?v=C17';
+import { categoryOf } from './look.js?v=C17';
+import { outline2d } from './shapes.js?v=C17';
+import { wallLabel } from './walls.js?v=C17';
+import { materialById, materialsOfKind, planPaint, build3dPaint, lookTint, tintInk, tintShade } from './finishes.js?v=C17';
+import { LOOKS, lookOf, viewScene } from './looks.js?v=C17';
+import { listTemplates } from './template-store.js?v=C17';
+import { canUndo, canRedo } from './project-store.js?v=C17';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C17';
+import { FIELDS, sizeLabel } from './room-size.js?v=C17';
+
+// M13: the scene as drawn. A sample takes its in-memory viewing look (never stored); an own project already has its look in its finishes.
+const shownScene = (projectId, room) => {
+  const scene = getScene(projectId, room);
+  return scene && isSampleId(projectId) ? viewScene(scene, getSampleLook(projectId, room)) : scene;
+};
+// The look now shown for a room: the id of Warm, Dark or Bright, or null when the finishes are not one of the looks.
+export const currentLookId = (projectId, room) => lookOf(shownScene(projectId, room));
+
+// M13: the look tint of a scene with the text colour and the floor shade that go with it, or all null when the scene has no look.
+const tintOf = (scene) => { const tint = lookTint(scene); return tint ? { tint, ink: tintInk(tint), shade: tintShade(tint) } : { tint: null, ink: null, shade: null }; };
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -202,7 +214,7 @@ function itemShape(item) {
 }
 
 function planSvg(size, scene, { interactive, selectedId, wallStart = null, gridId = 'plan-grid' }) {
-  const paint = planPaint(scene);
+  const paint = { ...planPaint(scene), ...tintOf(scene) };
   const r2 = (n) => Math.round(n * 100) / 100;
   const W = r2(size.w * PLAN_K); const L = r2(size.l * PLAN_K);
   // M8: partition walls are thick lines (0.1 m is 4 drawing units); a wall being built shows its first point.
@@ -217,8 +229,9 @@ function planSvg(size, scene, { interactive, selectedId, wallStart = null, gridI
       + `<rect x="${r2(-item.w * PLAN_K / 2)}" y="${r2(-item.d * PLAN_K / 2)}" width="${r2(item.w * PLAN_K)}" height="${r2(item.d * PLAN_K)}" data-fw="${fw}" data-fd="${fd}" fill="none" stroke="currentColor" stroke-width="${on ? 3 : 1.5}"/>`
       + `${itemShape(item)}<text text-anchor="middle" dominant-baseline="middle" font-size="9" fill="currentColor" transform="rotate(${-item.rotation})">${esc(label)}</text></g>`;
   }).join('');
-  return `<svg id="plan-svg" viewBox="0 0 ${W + 20} ${L + 50}" width="100%" role="${interactive ? 'group' : 'img'}" aria-label="Room plan ${esc(sizeLabel(size))}">`
-    + `<defs><pattern id="${gridId}" x="${PLAN_MARGIN}" y="${PLAN_MARGIN}" width="${PLAN_K}" height="${PLAN_K}" patternUnits="userSpaceOnUse"><path class="plan-grid-line" d="M ${PLAN_K} 0 L 0 0 L 0 ${PLAN_K}" fill="none"/></pattern></defs>`
+  const bg = paint.tint ? `<rect class="look-bg" x="0" y="0" width="${W + 20}" height="${L + 50}" fill="${esc(paint.tint)}"/>` : '';
+  return `<svg id="plan-svg" viewBox="0 0 ${W + 20} ${L + 50}" width="100%"${paint.tint ? ` color="${esc(paint.ink)}" data-look-tint="${esc(paint.tint)}"` : ''} role="${interactive ? 'group' : 'img'}" aria-label="Room plan ${esc(sizeLabel(size))}">`
+    + `<defs><pattern id="${gridId}" x="${PLAN_MARGIN}" y="${PLAN_MARGIN}" width="${PLAN_K}" height="${PLAN_K}" patternUnits="userSpaceOnUse"><path class="plan-grid-line" d="M ${PLAN_K} 0 L 0 0 L 0 ${PLAN_K}" fill="none"/></pattern></defs>${bg}`
     + `<rect id="plan-rect" x="10" y="10" width="${W}" height="${L}" fill="${esc(paint.floorFill)}" stroke="${esc(paint.wallStroke)}" stroke-width="${paint.wallWidth}"/>`
     + `<path class="plan-grid" d="M ${PLAN_MARGIN} ${PLAN_MARGIN} h ${W} v ${L} h ${-W} z" fill="url(#${gridId})" pointer-events="none"/>${walls}${items}${start}`
     + `<text id="plan-label" x="${r2((W + 20) / 2)}" y="${r2(L + 35)}" text-anchor="middle" fill="currentColor">${esc(sizeLabel(size))}</text></svg>`;
@@ -233,7 +246,7 @@ function buildHtml(state, plan) {
   const wallLock = sample ? 'Make my own copy to build walls' : (!size ? 'Set the room size in Plan first' : null);
   const wallButton = `<button type="button" data-action="build-wall" id="build-wall" aria-pressed="${Boolean(state.wallMode)}"${wallLock ? ' disabled' : ''}>Build wall</button>`;
   if (!size) return `<p id="build-waiting">Set the room size in Plan first</p>${wallButton}${back}`;
-  const scene = getScene(project.id, room);
+  const scene = shownScene(project.id, room);
   const toggle = ['2d', '3d'].map((id) => `<button type="button" data-action="build-view" data-id="${id}" aria-pressed="${state.buildView === id}">${id.toUpperCase()}</button>`).join('');
   const header = `<div class="build-header" id="build-header"><div class="view-toggle" role="group" aria-label="View">${toggle}</div>${wallButton}${back}</div>`;
   const prompt = state.wallMode ? (state.wallStart ? 'Click the end point on the plan. Esc cancels.' : 'Click the start point on the plan. Esc cancels.') : '';
@@ -248,7 +261,7 @@ function buildHtml(state, plan) {
   const pct = open ? BUILD_VIEW.expanded : BUILD_VIEW.normal;
   const model = build3d(scene, size, state.viewTurn);
   const pts = (list) => list.map((p) => p.join(',')).join(' ');
-  const paint = build3dPaint(scene);
+  const paint = { ...build3dPaint(scene), ...tintOf(scene) };
   const shade = faceShading();
   const wallOpacity = wallShading();
   const shapes = model.items.map((i) => {
@@ -269,9 +282,13 @@ function buildHtml(state, plan) {
   const tools = '<div class="build-3d-tools"><button type="button" data-action="rotate-view" data-id="left">Rotate left</button> <button type="button" data-action="rotate-view" data-id="right">Rotate right</button> '
     + `<button type="button" data-action="toggle-build-expand" aria-expanded="${open}">${open ? 'Collapse' : 'Expand'}</button></div>`;
   const motion = state.build3dMotion ? ` class="motion-from-${state.build3dMotion}"` : '';
-  const svg = `<svg id="build-3d-svg"${motion} viewBox="${model.viewBox}" width="${pct}%" data-turn="${state.viewTurn}" role="img" aria-label="3D view of the room, turned ${state.viewTurn * 90} degrees">`
+  const [vx, vy, vw, vh] = model.viewBox.split(' ');
+  const bg = paint.tint ? `<rect class="look-bg" x="${vx}" y="${vy}" width="${vw}" height="${vh}" fill="${esc(paint.tint)}"/>` : '';
+  const svg = `<svg id="build-3d-svg"${motion}${paint.tint ? ` color="${esc(paint.ink)}" data-look-tint="${esc(paint.tint)}"` : ''} viewBox="${model.viewBox}" width="${pct}%" data-turn="${state.viewTurn}" role="img" aria-label="3D view of the room, turned ${state.viewTurn * 90} degrees">`
     + '<defs><filter id="b3-blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter></defs>'
+    + bg
     + `<polygon id="b3-floor" points="${pts(model.floor)}" fill="${esc(paint.floorFill)}" stroke="currentColor"/>`
+    + (paint.shade ? `<polygon class="b3-look-floor" points="${pts(model.floor)}" fill="${esc(paint.shade)}" fill-opacity="0.25" pointer-events="none"/>` : '')
     + model.walls.map((w, n) => `<polygon class="b3-wall" data-wall="${n}" points="${pts(w)}" fill="${esc(paint.wallFill)}" fill-opacity="${paint.wallOpacity}" stroke="${esc(paint.wallStroke)}"/>`).join('')
     + `${shapes}</svg>`;
   return `${header}${extras}<div id="build-3d" data-size="${open ? 'expanded' : 'normal'}" data-pct="${pct}">${tools}${svg}</div>`;
@@ -292,11 +309,15 @@ function topbarHtml(state, plan) {
   } else name += ` <button type="button" data-action="open-rename" id="rename-open" data-name="${esc(project.name)}">Rename</button>`;
   const buttons = `<button type="button" data-action="undo" id="undo"${undo ? '' : ' disabled'}>Undo</button> <button type="button" data-action="redo" id="redo"${redo ? '' : ' disabled'}>Redo</button> `
     + '<button type="button" data-action="open-template" id="template-open">Save as Template</button> <button type="button" data-action="export" id="export">Export</button>';
+  const own = !sample && !getRoomSize(project.id, room);
+  const now = currentLookId(project.id, room);
+  const lookButtons = `<button type="button" data-action="makeover" id="makeover"${own ? ' disabled' : ''}>Makeover</button> `
+    + LOOKS.map((l) => `<button type="button" class="look-chip" data-action="look" data-id="${esc(l.id)}" aria-label="${esc(l.label)}" aria-pressed="${now === l.id}"${own ? ' disabled' : ''}>${esc(l.label.split(' ')[0])}</button>`).join(' ');
   const tpl = state.templateOpen
     ? `<form id="template-form" novalidate aria-label="Save as Template"><label for="template-name">Template name</label> <input type="text" id="template-name" name="name" autocomplete="off" value="${esc(state.templateDraft)}" aria-describedby="template-error"${state.templateError ? ' aria-invalid="true"' : ''}> `
       + `<button type="submit" id="template-save">Save</button> <button type="button" data-action="cancel-template" id="template-cancel">Cancel</button><span class="form-error" id="template-error" role="alert">${esc(state.templateError)}</span></form>`
     : '';
-  return `<div class="topbar" id="topbar" role="group" aria-label="Project actions"><p id="topbar-title">${name} <span id="topbar-room">${esc(roomName)}</span></p><p id="topbar-buttons">${buttons}</p>${tpl}<p id="topbar-status" role="status">${esc(state.topNote)}</p></div>`;
+  return `<div class="topbar" id="topbar" role="group" aria-label="Project actions"><p id="topbar-title">${name} <span id="topbar-room">${esc(roomName)}</span></p><p id="topbar-buttons">${buttons}</p><p id="topbar-looks" role="group" aria-label="Looks">${lookButtons}</p>${tpl}<p id="topbar-status" role="status">${esc(state.topNote)}</p></div>`;
 }
 
 // M4 Materials step. Why editing is off for this room, or null when it is allowed: a sample, or a room with no size yet.
@@ -312,7 +333,7 @@ function materialsHtml(state, plan) {
   const lock = materialsLock(project.id, room);
   const off = lock ? ' disabled' : '';
   const size = getRoomSize(project.id, room);
-  const scene = getScene(project.id, room);
+  const scene = shownScene(project.id, room);
   const tabs = MATERIALS_TABS.map((t) => `<button type="button" class="materials-tab" data-action="materials-tab" data-id="${esc(t.id)}" aria-pressed="${t.id === state.materialsTab}">${esc(t.label)}</button>`).join('');
   const applied = (scene && scene.finishes) || {};
   let tab = '';
@@ -392,7 +413,7 @@ function planHtml(state, plan) {
   const changePanel = `<form id="change-plan-form" novalidate aria-label="Change plan"><h5>Change plan</h5>${changeLock ? `<p id="plan-change-note">${esc(changeLock)}</p>` : ''}${cfields}`
     + `<p><button type="button" data-action="preview-plan" id="plan-preview-btn"${changeLock ? ' disabled' : ''}>Preview</button> <button type="button" data-action="apply-plan" id="plan-apply"${canApply ? '' : ' disabled'}>Apply</button></p>`
     + `<p id="plan-preview" role="status">${preview ? esc(preview.text) : ''}</p></form>`;
-  const scene = getScene(project.id, room);
+  const scene = shownScene(project.id, room);
   const selected = !sample && size && state.selectedId && scene ? scene.items.find((i) => i.id === state.selectedId) || null : null;
   const area = size ? planSvg(size, scene, { interactive: !sample, selectedId: selected ? selected.id : null }) : '<p id="plan-waiting">Waiting for size</p>';
   const controls = selected

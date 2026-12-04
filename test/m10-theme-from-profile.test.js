@@ -3,10 +3,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { themeForProfile, THEMES, DEFAULT_THEME } from '../docs/app/theme.js?v=C16';
-import { saveProfile } from '../docs/app/profile-store.js?v=C16';
-import { resetAll } from '../docs/app/project-store.js?v=C16';
-import * as store from '../docs/app/project-store.js?v=C16';
+import { themeForProfile, THEMES, DEFAULT_THEME } from '../docs/app/theme.js?v=C17';
+import { saveProfile } from '../docs/app/profile-store.js?v=C17';
+import { resetAll } from '../docs/app/project-store.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C17';
 
 const theme = (app) => app.doc.documentElement.getAttribute('data-theme');
 const choose = (app, value) => { for (const r of app.$$('#profile-form input[name="style"]')) r.checked = r.attrs.value === value; };

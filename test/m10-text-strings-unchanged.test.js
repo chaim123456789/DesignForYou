@@ -3,10 +3,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=C16';
-import { parseHash } from '../docs/app/routes.js?v=C16';
-import * as profile from '../docs/app/profile-store.js?v=C16';
-import * as store from '../docs/app/project-store.js?v=C16';
+import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=C17';
+import { parseHash } from '../docs/app/routes.js?v=C17';
+import * as profile from '../docs/app/profile-store.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C17';
 
 const baseline = JSON.parse(readFileSync(new URL('./fixtures/m10-text-baseline.json', import.meta.url), 'utf8'));
 const text = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -35,11 +35,13 @@ function check(name, route) {
   const before = baseline.find((b) => b.name === name);
   assert.ok(before, name);
   const after = now(route);
+  // M13: the only addition on a workspace is the Makeover row in the top bar (button + 3 chips).
+  if (name.startsWith('workspace')) after.text = after.text.replace(' Makeover Warm Dark Bright', '');
   assert.equal(after.text, before.text, `${name}: the visible text`);
   // M11 only adds: the grid pattern id and a data-category on each plan item. Nothing is removed or renamed.
-  assert.deepEqual(after.ids.filter((i) => !before.ids.includes(i)), name.startsWith('workspace') ? ['plan-grid'] : [], `${name}: no id was added except the plan grid`);
+  assert.deepEqual(after.ids.filter((i) => !before.ids.includes(i)), name.startsWith('workspace') ? ['topbar-looks', 'makeover', 'plan-grid'] : [], `${name}: no id was added except the plan grid`);
   assert.deepEqual(before.ids.filter((i) => !after.ids.includes(i)), [], `${name}: no id was removed`);
-  assert.deepEqual(after.data.filter((d) => !d.startsWith('data-category=') && !d.startsWith('data-level=')), idless(before.data), `${name}: the data-* attributes (data-category is new)`);
+  assert.deepEqual(after.data.filter((d) => !d.startsWith('data-category=') && !d.startsWith('data-level=') && !/^data-action=(makeover|look)$/.test(d) && !/^data-id=(warm|dark|bright)$/.test(d) && !d.startsWith('data-look-tint=')), idless(before.data), `${name}: the data-* attributes (data-category is new)`);
   if (name.startsWith('home')) assert.deepEqual([before.crumbs, after.crumbs], ['Home', ''], `${name}: only the Home label is gone`);
   else assert.equal(after.crumbs, before.crumbs, `${name}: the breadcrumb`);
 }

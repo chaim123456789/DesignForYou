@@ -2,10 +2,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C16';
-import { createTemplateStore, listTemplates, TEMPLATES_KEY } from '../docs/app/template-store.js?v=C16';
-import { emptyScene } from '../docs/app/scene.js?v=C16';
-import { sampleScene } from '../docs/app/data.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C17';
+import { createTemplateStore, listTemplates, TEMPLATES_KEY } from '../docs/app/template-store.js?v=C17';
+import { emptyScene } from '../docs/app/scene.js?v=C17';
+import { sampleScene } from '../docs/app/data.js?v=C17';
 
 const SIZE = { w: 5, l: 4, h: 2.6 };
 const fake = () => { const d = {}; return { d, getItem: (k) => d[k] ?? null, setItem: (k, v) => { d[k] = v; } }; };
