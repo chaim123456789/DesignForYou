@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C18';
 
 test('living_and_bedroom_keep_separate_finishes_after_a_room_switch_and_a_reload', async () => {
   const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project;

@@ -2,10 +2,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C17';
-import { exportFor } from '../docs/app/export.js?v=C17';
-import { lookOf, LOOKS } from '../docs/app/looks.js?v=C17';
-import { addItem, roomCentre } from '../docs/app/scene.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C18';
+import { exportFor } from '../docs/app/export.js?v=C18';
+import { lookOf, LOOKS } from '../docs/app/looks.js?v=C18';
+import { addItem, roomCentre } from '../docs/app/scene.js?v=C18';
 
 const mk = () => {
   const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project;

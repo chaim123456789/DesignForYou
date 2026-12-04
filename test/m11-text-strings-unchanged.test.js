@@ -4,9 +4,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { screenHtml } from '../docs/app/views.js?v=C17';
-import { parseHash } from '../docs/app/routes.js?v=C17';
-import * as store from '../docs/app/project-store.js?v=C17';
+import { screenHtml } from '../docs/app/views.js?v=C18';
+import { parseHash } from '../docs/app/routes.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C18';
 
 const baseline = JSON.parse(readFileSync(new URL('./fixtures/m10-text-baseline.json', import.meta.url), 'utf8'));
 const text = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -17,7 +17,7 @@ test('the_plan_screens_have_the_same_text_and_keep_every_id', () => {
   for (const name of ['workspace-apartment-living']) {
     const before = baseline.find((b) => b.name === name);
     const html = screenHtml(parseHash('#/workspace/apartment/living'));
-    assert.equal(text(html).replace(' Makeover Warm Dark Bright', ''), before.text); // M13: the Makeover row is the one addition
+    assert.equal(text(html).replace(' Makeover Warm Dark Bright', '').replace(/ Why this works: .*? \(demo estimate\) Share/, ''), before.text); // M13: the Makeover row; M14: the three outcome lines under the room
     assert.deepEqual(before.ids.filter((i) => !ids(html).includes(i)), []);
     assert.deepEqual(ids(html).filter((i) => !before.ids.includes(i)), ['topbar-looks', 'makeover', 'plan-grid']);
   }

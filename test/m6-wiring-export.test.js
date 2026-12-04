@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C17';
-import { sampleScene } from '../docs/app/data.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C18';
+import { sampleScene } from '../docs/app/data.js?v=C18';
 
 async function withDownloads(run) {
   const made = []; const clicks = []; const revoked = [];

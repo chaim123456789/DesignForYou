@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { LOOKS, applyLook, lookOf, nextLook } from '../docs/app/looks.js?v=C17';
-import { materialById } from '../docs/app/finishes.js?v=C17';
-import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C17';
+import { LOOKS, applyLook, lookOf, nextLook } from '../docs/app/looks.js?v=C18';
+import { materialById } from '../docs/app/finishes.js?v=C18';
+import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C18';
 
 const file = JSON.parse(readFileSync(new URL('../docs/config/looks.json', import.meta.url), 'utf8'));
 const materials = JSON.parse(readFileSync(new URL('../docs/config/materials.json', import.meta.url), 'utf8'));
@@ -13,7 +13,7 @@ test('three_looks_exist_in_the_order_warm_dark_bright', () => {
   assert.deepEqual(file.map((l) => l.id), ['warm', 'dark', 'bright']);
   assert.deepEqual(file.map((l) => l.label), ['Warm', 'Dark Luxury', 'Bright']);
   assert.deepEqual(LOOKS.map((l) => l.id), ['warm', 'dark', 'bright'], 'none was dropped as incomplete');
-  for (const l of file) assert.deepEqual(Object.keys(l).sort(), ['floor', 'id', 'label', 'tint', 'wall']);
+  for (const l of file) assert.deepEqual(Object.keys(l).sort(), ['floor', 'id', 'label', 'tint', 'wall', 'why']);
 });
 
 test('every_floor_and_wall_id_exists_in_materials_json_with_the_right_kind', () => {

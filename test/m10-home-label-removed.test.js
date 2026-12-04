@@ -3,8 +3,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { breadcrumbHtml } from '../docs/app/views.js?v=C17';
-import { breadcrumb } from '../docs/app/routes.js?v=C17';
+import { breadcrumbHtml } from '../docs/app/views.js?v=C18';
+import { breadcrumb } from '../docs/app/routes.js?v=C18';
 
 test('the_breadcrumb_html_for_home_is_empty', () => {
   assert.equal(breadcrumbHtml({ name: 'home' }), '');

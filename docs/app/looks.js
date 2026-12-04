@@ -1,6 +1,6 @@
 // M13 looks: Warm, Dark Luxury, Bright. A look is a floor and a wall finish (docs/config/looks.json). Pure: no page, no storage, no network.
 // Applying a look only sets scene.finishes. Items and walls are copied unchanged.
-import { LOOKS, materialById } from './finishes.js?v=C17';
+import { LOOKS, materialById } from './finishes.js?v=C18';
 
 export { LOOKS };
 export const lookById = (id) => LOOKS.find((l) => l.id === id) || null;

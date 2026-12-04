@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C17';
-import { clampCentre, validateScene, addItem, emptyScene, footprint } from '../docs/app/scene.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C18';
+import { clampCentre, validateScene, addItem, emptyScene, footprint } from '../docs/app/scene.js?v=C18';
 import { readFileSync } from 'node:fs';
 
 const px = (m) => 10 + 40 * m;

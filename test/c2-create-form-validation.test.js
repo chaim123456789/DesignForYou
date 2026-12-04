@@ -1,10 +1,10 @@
 // C2: the create form needs a trimmed name of 1 to 60 characters and at least one of Living and Bedroom, and shows inline error text.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { validate, NAME_MAX } from '../docs/app/project-store.js?v=C17';
-import * as store from '../docs/app/project-store.js?v=C17';
-import { parseHash, toHash } from '../docs/app/routes.js?v=C17';
-import { screenHtml } from '../docs/app/views.js?v=C17';
+import { validate, NAME_MAX } from '../docs/app/project-store.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C18';
+import { parseHash, toHash } from '../docs/app/routes.js?v=C18';
+import { screenHtml } from '../docs/app/views.js?v=C18';
 
 test('name_rules', () => {
   assert.equal(NAME_MAX, 60);

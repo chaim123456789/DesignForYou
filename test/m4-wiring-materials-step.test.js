@@ -2,11 +2,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C17';
-import { parseHash, toHash } from '../docs/app/routes.js?v=C17';
-import { INSPIRATION, READY_PROMPTS } from '../docs/app/config.js?v=C17';
-import { MATERIALS } from '../docs/app/finishes.js?v=C17';
-import { stickersFor } from '../docs/app/scene.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C18';
+import { parseHash, toHash } from '../docs/app/routes.js?v=C18';
+import { INSPIRATION, READY_PROMPTS } from '../docs/app/config.js?v=C18';
+import { MATERIALS } from '../docs/app/finishes.js?v=C18';
+import { stickersFor } from '../docs/app/scene.js?v=C18';
 
 const original = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
 const tick = () => new Promise((r) => setTimeout(r, 0));
@@ -55,7 +55,7 @@ test('every_data_action_in_the_materials_step_is_one_the_app_handles', async () 
     app.click(`[data-action="materials-tab"][data-id="${tab}"]`);
     for (const b of app.$$('[data-step="materials"] [data-action]')) seen.add(b.attrs['data-action']);
   }
-  assert.deepEqual([...seen].sort(), ['add-furniture', 'apply-finish', 'clear-finish', 'copy-prompt', 'materials-tab', 'rate', 'use-prompt']);
+  assert.deepEqual([...seen].sort(), ['add-furniture', 'apply-finish', 'clear-finish', 'copy-prompt', 'materials-tab', 'rate', 'share', 'use-prompt']);
 });
 
 test('the_routes_are_the_same_four_and_the_steps_stay_on_the_workspace_route', () => {

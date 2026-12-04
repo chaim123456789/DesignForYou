@@ -2,17 +2,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { STICKERS, stickersFor, stickerById } from '../docs/app/scene.js?v=C17';
-import * as store from '../docs/app/project-store.js?v=C17';
-import { screenHtml } from '../docs/app/views.js?v=C17';
-import { parseHash } from '../docs/app/routes.js?v=C17';
+import { STICKERS, stickersFor, stickerById } from '../docs/app/scene.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C18';
+import { screenHtml } from '../docs/app/views.js?v=C18';
+import { parseHash } from '../docs/app/routes.js?v=C18';
 
 const file = JSON.parse(readFileSync(new URL('../docs/config/stickers.json', import.meta.url), 'utf8'));
 
 test('every_entry_has_id_label_rooms_size_and_a_box_shape', () => {
   assert.equal(file.length, 13);
   for (const s of file) {
-    assert.deepEqual(Object.keys(s).sort(), ['d', 'h', 'id', 'label', 'rooms', 'shape', 'w']);
+    assert.deepEqual(Object.keys(s).sort(), ['d', 'h', 'id', 'label', 'price', 'rooms', 'shape', 'w']);
     assert.match(s.id, /^[a-z-]+$/);
     assert.ok(s.label && s.rooms.length >= 1 && s.rooms.every((r) => ['living', 'bedroom'].includes(r)));
     for (const k of ['w', 'd', 'h']) assert.ok(typeof s[k] === 'number' && s[k] > 0 && s[k] < 5, `${s.id}.${k}`);

@@ -1,5 +1,5 @@
 [
-  { "id": "warm", "label": "Warm", "floor": "oak", "wall": "warm-white", "tint": "#f1dcb8" },
-  { "id": "dark", "label": "Dark Luxury", "floor": "dark-stone", "wall": "charcoal", "tint": "#26282c" },
-  { "id": "bright", "label": "Bright", "floor": "light-stone", "wall": "white", "tint": "#eaf3fb" }
+  { "id": "warm", "label": "Warm", "floor": "oak", "wall": "warm-white", "tint": "#f1dcb8", "why": "Warm wood and soft light make a cosy room." },
+  { "id": "dark", "label": "Dark Luxury", "floor": "dark-stone", "wall": "charcoal", "tint": "#26282c", "why": "Dark stone and charcoal make a calm, rich room." },
+  { "id": "bright", "label": "Bright", "floor": "light-stone", "wall": "white", "tint": "#eaf3fb", "why": "Pale floors and white walls make a small room feel larger." }
 ]

@@ -1,24 +1,25 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C17';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C17';
-import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C17';
-import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C17';
-import { createState, MATERIALS_TABS, getSampleLook } from './workspace-state.js?v=C17';
-import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C17';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C17';
-import { build3d, faceShading, wallShading } from './iso.js?v=C17';
-import { categoryOf } from './look.js?v=C17';
-import { outline2d } from './shapes.js?v=C17';
-import { wallLabel } from './walls.js?v=C17';
-import { materialById, materialsOfKind, planPaint, build3dPaint, lookTint, tintInk, tintShade } from './finishes.js?v=C17';
-import { LOOKS, lookOf, viewScene } from './looks.js?v=C17';
-import { listTemplates } from './template-store.js?v=C17';
-import { canUndo, canRedo } from './project-store.js?v=C17';
-import { getProfile, NAME_MAX } from './profile-store.js?v=C17';
-import { FIELDS, sizeLabel } from './room-size.js?v=C17';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C18';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C18';
+import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C18';
+import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C18';
+import { createState, MATERIALS_TABS, getSampleLook } from './workspace-state.js?v=C18';
+import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C18';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C18';
+import { build3d, faceShading, wallShading } from './iso.js?v=C18';
+import { categoryOf } from './look.js?v=C18';
+import { outline2d } from './shapes.js?v=C18';
+import { wallLabel } from './walls.js?v=C18';
+import { materialById, materialsOfKind, planPaint, build3dPaint, lookTint, tintInk, tintShade } from './finishes.js?v=C18';
+import { LOOKS, lookOf, viewScene } from './looks.js?v=C18';
+import { listTemplates } from './template-store.js?v=C18';
+import { canUndo, canRedo } from './project-store.js?v=C18';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C18';
+import { FIELDS, sizeLabel } from './room-size.js?v=C18';
+import { roomTotal, whyText, shareText, badgeLine, money, TOTAL_NOTE, BADGE_PANEL_LABEL } from './outcome.js?v=C18';
 
 // M13: the scene as drawn. A sample takes its in-memory viewing look (never stored); an own project already has its look in its finishes.
-const shownScene = (projectId, room) => {
+export const shownScene = (projectId, room) => {
   const scene = getScene(projectId, room);
   return scene && isSampleId(projectId) ? viewScene(scene, getSampleLook(projectId, room)) : scene;
 };
@@ -185,10 +186,30 @@ function chatBody(chat) {
     + `<button type="button" class="chat-clear" data-action="clear-chat"${chat.messages.length ? '' : ' disabled'}>Clear chat</button></form>`;
 }
 
-// M7: the eight agent badge slots, a strip under the top bar. They only say they are not active; there is no agent logic.
-function badgesHtml(state) {
-  const items = AGENT_BADGES.map((b) => `<li><button type="button" class="agent-badge" data-action="badge" data-id="${esc(b.id)}" data-state="${esc(b.state)}">${esc(b.label)}</button></li>`).join('');
-  return `<ul class="agent-badges" id="agent-badges" aria-label="Agent badges">${items}</ul><p id="badge-note" role="status">${esc(state.badgeNote)}</p>`;
+// M7: the eight agent badge slots, a strip under the top bar. M14: a click shows one line worked out from the real scene (no agent logic, no live AI).
+function badgesHtml(state, plan) {
+  const items = AGENT_BADGES.map((b) => `<li><button type="button" class="agent-badge" data-action="badge" data-id="${esc(b.id)}" data-state="${esc(b.state)}"${state.badgeId === b.id ? ' aria-pressed="true"' : ''}>${esc(b.label)}</button></li>`).join('');
+  const line = state.badgeId && plan ? badgeLine(state.badgeId, projectForOutcome(plan), plan.room, shownScene(plan.project.id, plan.room)) : '';
+  const inner = line ? `<span class="badge-panel-label">${esc(BADGE_PANEL_LABEL)}</span> <span class="badge-line">${esc(line)}</span>` : '';
+  return `<ul class="agent-badges" id="agent-badges" aria-label="Agent badges">${items}</ul><p id="badge-note" class="badge-panel" role="status">${inner}</p>`;
+}
+
+// M14: the project with the saved size of this room, for the pure outcome functions.
+function projectForOutcome(plan) {
+  const size = getRoomSize(plan.project.id, plan.room);
+  return { ...plan.project, roomSizes: size ? { [plan.room]: size } : {} };
+}
+
+// M14: under the room on Plan, Build and Materials: why it works, the total, and Share. Nothing is drawn while the room has no size.
+function outcomeHtml(state, plan, step) {
+  const { project, room } = plan;
+  if (!getRoomSize(project.id, room)) return '';
+  const scene = shownScene(project.id, room);
+  const p = projectForOutcome(plan);
+  const manual = state.shareManual && state.currentStep === step ? `<textarea readonly class="share-manual" rows="6" aria-label="Summary text, selected for copying">${esc(shareText(p, room, scene))}</textarea>` : '';
+  return `<section class="outcome" data-outcome="${esc(step)}" aria-label="Outcome"><p class="outcome-why">Why this works: ${esc(whyText(scene, p))}</p>`
+    + `<p class="outcome-total">Total: ${esc(money(roomTotal(scene)))} ${esc(TOTAL_NOTE)}</p>`
+    + `<p class="outcome-share"><button type="button" class="app-button" data-action="share" data-step="${esc(step)}">Share</button> <span class="share-note" role="status">${state.currentStep === step ? esc(state.shareNote) : ''}</span></p>${manual}</section>`;
 }
 
 // C1: one empty frame per step, built from the step list. Only the current step's frame is shown; the others carry the hidden attribute.
@@ -256,7 +277,7 @@ function buildHtml(state, plan) {
   const wallItems = walls.map((w, n) => `<li data-wall-id="${esc(w.id)}">${esc(wallLabel(w, n))} <button type="button" data-action="delete-wall" data-id="${esc(w.id)}"${wallLock ? ' disabled' : ''}>Delete</button></li>`).join('');
   const list = `<section id="walls" aria-label="Walls"><h4>Walls</h4>${walls.length ? `<ul id="wall-list">${wallItems}</ul>` : '<p id="no-walls">No walls yet.</p>'}</section>`;
   const extras = `${message}${status}${list}`;
-  if (state.buildView === '2d') return `${header}${extras}<div id="build-2d" data-wall-mode="${Boolean(state.wallMode)}">${planSvg(size, scene, { interactive: false, selectedId: null, wallStart: state.wallStart, gridId: 'build-grid' })}</div>`;
+  if (state.buildView === '2d') return `${header}${extras}<div id="build-2d" data-wall-mode="${Boolean(state.wallMode)}">${planSvg(size, scene, { interactive: false, selectedId: null, wallStart: state.wallStart, gridId: 'build-grid' })}</div>${outcomeHtml(state, plan, 'build')}`;
   const open = state.build3dExpanded;
   const pct = open ? BUILD_VIEW.expanded : BUILD_VIEW.normal;
   const model = build3d(scene, size, state.viewTurn);
@@ -291,7 +312,7 @@ function buildHtml(state, plan) {
     + (paint.shade ? `<polygon class="b3-look-floor" points="${pts(model.floor)}" fill="${esc(paint.shade)}" fill-opacity="0.25" pointer-events="none"/>` : '')
     + model.walls.map((w, n) => `<polygon class="b3-wall" data-wall="${n}" points="${pts(w)}" fill="${esc(paint.wallFill)}" fill-opacity="${paint.wallOpacity}" stroke="${esc(paint.wallStroke)}"/>`).join('')
     + `${shapes}</svg>`;
-  return `${header}${extras}<div id="build-3d" data-size="${open ? 'expanded' : 'normal'}" data-pct="${pct}">${tools}${svg}</div>`;
+  return `${header}${extras}<div id="build-3d" data-size="${open ? 'expanded' : 'normal'}" data-pct="${pct}">${tools}${svg}</div>${outcomeHtml(state, plan, 'build')}`;
 }
 
 // M6 top bar, above the step bar: project name, current room, Undo, Redo, Save as Template, Export. Samples show "Sample project", no Rename, and Undo and Redo stay disabled.
@@ -363,7 +384,7 @@ function materialsHtml(state, plan) {
   return `${note}<div class="materials-regions" id="materials-regions">`
     + `<section data-region="library" aria-label="Library"><div class="materials-tabs" role="group" aria-label="Library tabs">${tabs}</div><div id="materials-tab-body" data-tab="${esc(state.materialsTab)}">${tab}</div></section>`
     + `<section data-region="preview" aria-label="Room preview"><div id="preview-body">${preview}</div></section>`
-    + `<section data-region="applied" aria-label="Applied finishes"><h4>Applied finishes</h4><ul id="applied-list">${row('floor', 'Floor')}${row('wall', 'Walls')}</ul></section></div>`;
+    + `<section data-region="applied" aria-label="Applied finishes"><h4>Applied finishes</h4><ul id="applied-list">${row('floor', 'Floor')}${row('wall', 'Walls')}</ul></section></div>${outcomeHtml(state, plan, 'materials')}`;
 }
 
 // M2: the Plan step holds the three regions when the room is known. Build and Materials stay empty frames.
@@ -427,7 +448,7 @@ function planHtml(state, plan) {
     + panel('left', 'stickers', 'Stickers', `${stickers}<div id="stickers-empty" data-placeholder="empty"></div>`)
     + `<section data-region="plan2d" aria-label="2D plan"><div id="plan2d-body">${area}</div></section>`
     + panel('right', 'properties', 'Room properties', props + changePanel + controls)
-    + '</div>';
+    + `</div>${outcomeHtml(state, plan, 'plan')}`;
 }
 
 function viewBody(state, config, plan) {
@@ -444,7 +465,7 @@ export function workspaceHtml(state, config, plan) {
   const box = (id, label, body, extra = '') => `<section class="ws-box ws-${esc(id)}" data-box="${esc(id)}" aria-label="${esc(label)}"${extra}><h2>${esc(label)}</h2>${body}</section>`;
   const boxes = WORKSPACE_BOXES.map((b) => {
     if (b.id === 'ribbon') return box(b.id, b.label, ribbonBody(state, config), state.ribbonShown ? lock : ' hidden');
-    if (b.id === 'steps') return box(b.id, b.label, `${plan ? `${topbarHtml(state, plan)}${badgesHtml(state)}` : ''}${stepsBody(state, config)}`, lock);
+    if (b.id === 'steps') return box(b.id, b.label, `${plan ? `${topbarHtml(state, plan)}${badgesHtml(state, plan)}` : ''}${stepsBody(state, config)}`, lock);
     if (b.id === 'view') return box(b.id, b.label, viewBody(state, config, plan), state.expanded ? ' data-expanded="true"' : '');
     if (b.id === 'chat') return box(b.id, b.label, chatBody(state.chat), ` id="chat-dock" data-dock="${state.chatOpen ? 'open' : 'closed'}"`);
     return box(b.id, b.label, placeholder, lock);

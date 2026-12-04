@@ -3,17 +3,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=C17';
-import { parseHash } from '../docs/app/routes.js?v=C17';
-import * as profile from '../docs/app/profile-store.js?v=C17';
-import * as store from '../docs/app/project-store.js?v=C17';
+import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=C18';
+import { parseHash } from '../docs/app/routes.js?v=C18';
+import * as profile from '../docs/app/profile-store.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C18';
 
 const baseline = JSON.parse(readFileSync(new URL('./fixtures/m10-text-baseline.json', import.meta.url), 'utf8'));
 const text = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const ids = (h) => [...h.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
 const datas = (h) => [...h.matchAll(/\s(data-[\w-]+)(?:="([^"]*)")?/g)].map((m) => `${m[1]}=${m[2] ?? ''}`);
 const idless = (list) => list.map((d) => d.replace(/=p[a-z0-9]{8,}$/, '=ID')); // stored project ids are random
-const now = (route) => { const h = screenHtml(route); return { text: text(h), ids: ids(h), data: idless(datas(h)), crumbs: text(breadcrumbHtml(route)) }; };
+// M14: the outcome block under the room (Why this works, Total, Share) is the one addition; it is taken out before comparing, and its own text is tested in outcome-ui.test.js.
+const now = (route) => { const h = screenHtml(route).replace(/<section class="outcome"[\s\S]*?<\/section>/g, ''); return { text: text(h), ids: ids(h), data: idless(datas(h)), crumbs: text(breadcrumbHtml(route)) }; };
 
 const ROUTES = {
   'home-empty': () => ({ name: 'home' }),
@@ -35,7 +36,7 @@ function check(name, route) {
   const before = baseline.find((b) => b.name === name);
   assert.ok(before, name);
   const after = now(route);
-  // M13: the only addition on a workspace is the Makeover row in the top bar (button + 3 chips).
+  // M13: the Makeover row in the top bar (button + 3 chips). M14: the outcome block (Why this works, Total, Share) under the room.
   if (name.startsWith('workspace')) after.text = after.text.replace(' Makeover Warm Dark Bright', '');
   assert.equal(after.text, before.text, `${name}: the visible text`);
   // M11 only adds: the grid pattern id and a data-category on each plan item. Nothing is removed or renamed.
