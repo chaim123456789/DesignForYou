@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { whyText, NO_LOOK_WHY } from '../docs/app/outcome.js?v=C18';
-import { applyLook } from '../docs/app/looks.js?v=C18';
-import { sampleScene } from '../docs/app/data.js?v=C18';
+import { whyText, NO_LOOK_WHY } from '../docs/app/outcome.js?v=C19';
+import { applyLook } from '../docs/app/looks.js?v=C19';
+import { sampleScene } from '../docs/app/data.js?v=C19';
 
 const looks = JSON.parse(readFileSync(new URL('../docs/config/looks.json', import.meta.url), 'utf8'));
 const WHY = {

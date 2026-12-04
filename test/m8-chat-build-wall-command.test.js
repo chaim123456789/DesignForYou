@@ -2,8 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { parseBuildWall, USAGE } from '../docs/app/wall-command.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { resetAllSamples } from '../docs/app/sample-session.js?v=C19';
+import { parseBuildWall, USAGE } from '../docs/app/wall-command.js?v=C19';
 
 const mk = () => { const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };
 const say = (app, text) => { app.type('#chat-input', text); app.submit('#chat-form'); return app.$$('#chat-list li').at(-1).textContent; };
@@ -54,10 +55,12 @@ test('invalid_walls_reply_with_the_validation_message_and_create_nothing', async
   store.remove(p.id);
 });
 
-test('on_a_sample_the_reply_is_make_my_own_copy_to_build_walls_and_nothing_changes', async () => {
+test('on_a_sample_the_wall_is_built_in_memory_and_nothing_is_stored', async () => { // M15: was on_a_sample_the_reply_is_make_my_own_copy_to_build_walls_and_nothing_changes
+  resetAllSamples();
   const app = await loadApp({ hash: '#/workspace/villa/living' });
-  assert.equal(say(app, 'build wall from 2,0 to 2,3'), 'Chat Make my own copy to build walls.');
-  assert.equal(app.$$('.plan-wall').length, 0);
+  assert.equal(say(app, 'build wall from 2,0 to 2,3'), 'Chat Wall built.');
+  assert.equal(app.$$('.plan-wall').length, 1);
+  assert.equal('walls' in store.getScene('villa', 'living'), false, 'the original has no wall');
   assert.deepEqual(store.list(), []);
   store.resetAll();
 });

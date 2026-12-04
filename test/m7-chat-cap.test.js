@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { createChatStore } from '../docs/app/chat-store.js?v=C18';
-import { CHAT_MAX, createChat, sendMessage } from '../docs/app/chat.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { createChatStore } from '../docs/app/chat-store.js?v=C19';
+import { CHAT_MAX, createChat, sendMessage } from '../docs/app/chat.js?v=C19';
 
 test('the_cap_is_50', () => assert.equal(CHAT_MAX, 50));
 

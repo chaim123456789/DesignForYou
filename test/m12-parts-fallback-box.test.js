@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { parts, outline2d, shapeBoxes, SHAPES } from '../docs/app/shapes.js?v=C18';
-import { build3d } from '../docs/app/iso.js?v=C18';
-import * as store from '../docs/app/project-store.js?v=C18';
+import { parts, outline2d, shapeBoxes, SHAPES } from '../docs/app/shapes.js?v=C19';
+import { build3d } from '../docs/app/iso.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C19';
 
 test('a_type_that_is_not_in_the_catalogue_is_one_box_as_big_as_the_item', () => {
   const p = parts({ id: 'x-1', type: 'spaceship', x: 1, y: 1, rotation: 0, w: 1.2, d: 0.6, h: 0.5 });

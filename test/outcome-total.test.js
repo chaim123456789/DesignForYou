@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { roomTotal, money } from '../docs/app/outcome.js?v=C18';
-import { sampleScene } from '../docs/app/data.js?v=C18';
-import { STICKERS, addItem, deleteItem, roomCentre } from '../docs/app/scene.js?v=C18';
+import { roomTotal, money } from '../docs/app/outcome.js?v=C19';
+import { sampleScene } from '../docs/app/data.js?v=C19';
+import { STICKERS, addItem, deleteItem, roomCentre } from '../docs/app/scene.js?v=C19';
 
 const price = (id) => JSON.parse(readFileSync(new URL('../docs/config/stickers.json', import.meta.url), 'utf8')).find((s) => s.id === id).price;
 

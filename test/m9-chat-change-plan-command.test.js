@@ -2,10 +2,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { addItem } from '../docs/app/scene.js?v=C18';
-import { addWall } from '../docs/app/walls.js?v=C18';
-import { parseChangePlan } from '../docs/app/plan-command.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { resetAllSamples } from '../docs/app/sample-session.js?v=C19';
+import { addItem } from '../docs/app/scene.js?v=C19';
+import { addWall } from '../docs/app/walls.js?v=C19';
+import { parseChangePlan } from '../docs/app/plan-command.js?v=C19';
 
 const SIZE = { w: 5, l: 4, h: 2.6 };
 const mk = () => {
@@ -54,11 +55,13 @@ test('it_is_one_undo_step_that_restores_size_and_layout', async () => {
   store.remove(p.id);
 });
 
-test('on_a_sample_the_reply_is_make_my_own_copy_to_change_the_plan', async () => {
+test('on_a_sample_the_plan_changes_in_memory_and_nothing_is_stored', async () => { // M15: was on_a_sample_the_reply_is_make_my_own_copy_to_change_the_plan
+  resetAllSamples();
   const app = await loadApp({ hash: '#/workspace/villa/living' });
-  assert.equal(say(app, 'change plan to 6 x 4.5'), 'Chat Make my own copy to change the plan.');
+  assert.match(say(app, 'change plan to 6 x 4.5'), /Plan changed\.$/);
   assert.deepEqual(store.list(), []);
-  assert.equal(app.$('#plan-label').textContent, '7.5 × 5.5 m');
+  assert.equal(app.$('#plan-label').textContent, '6 × 4.5 m');
+  assert.deepEqual(store.getRoomSize('villa', 'living'), { w: 7.5, l: 5.5, h: 3 }, 'the original size is untouched');
   store.resetAll();
 });
 

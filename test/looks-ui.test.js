@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { resetSampleLooks } from '../docs/app/workspace-state.js?v=C18';
+import { resetSampleLooks } from '../docs/app/workspace-state.js?v=C19';
 
 const active = (app) => app.$$('#topbar-looks .look-chip').filter((c) => c.attrs['aria-pressed'] === 'true').map((c) => c.attrs['data-id']);
 

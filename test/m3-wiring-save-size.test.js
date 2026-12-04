@@ -2,7 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { resetAllSamples } from '../docs/app/sample-session.js?v=C19';
 
 const fill = (app, w, l, h) => { app.type('#size-w', w); app.type('#size-l', l); app.type('#size-h', h); };
 
@@ -62,11 +63,15 @@ test('a_second_valid_save_replaces_the_first_and_a_reload_keeps_it', async () =>
   store.remove(p.id);
 });
 
-test('on_a_sample_the_form_is_disabled_and_save_does_nothing', async () => {
+test('on_a_sample_the_form_is_enabled_and_save_changes_the_in_memory_copy_only', async () => { // M15: was on_a_sample_the_form_is_disabled_and_save_does_nothing
+  resetAllSamples();
   const app = await loadApp({ hash: '#/workspace/apartment/living' });
-  assert.equal(app.$('#size-w').disabled, true);
-  assert.equal(app.$('#size-save').disabled, true);
-  assert.equal(app.$('#sample-size-note').textContent, 'Sample sizes are fixed. Make your own copy to edit.');
-  assert.equal(app.click('#size-save'), null, 'a disabled button ignores a click');
+  assert.equal(app.$('#size-w').disabled, false);
+  assert.equal(app.$('#size-save').disabled, false);
+  fill(app, '6', '4.5', '2.6'); app.submit('#room-form');
+  assert.equal(app.$('#plan-label').textContent, '6 × 4.5 m');
+  assert.deepEqual(store.getRoomSize('apartment', 'living'), { w: 5, l: 4, h: 2.6 }, 'the original size is untouched');
   assert.deepEqual(store.list(), []);
+  assert.deepEqual(JSON.parse(app.storage.getItem('dfy.projects.v1') || '[]'), [], 'nothing was written to storage');
+  resetAllSamples();
 });

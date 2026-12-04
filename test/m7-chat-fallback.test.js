@@ -3,20 +3,21 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { replyTo, matchRule, EXAMPLES, FALLBACK, fallbackReply, RULES } from '../docs/app/chat-skills.js?v=C18';
+import { parseEdit } from '../docs/app/chat-edits.js?v=C19';
+import { replyTo, matchRule, EXAMPLES, FALLBACK, fallbackReply, RULES } from '../docs/app/chat-skills.js?v=C19';
 
 const raw = JSON.parse(readFileSync(new URL('../docs/config/chat-examples.json', import.meta.url), 'utf8'));
 
-test('the_examples_file_has_3_to_5_text_examples_and_the_page_reads_them', () => {
-  assert.ok(raw.length >= 3 && raw.length <= 5);
+test('the_examples_file_has_3_to_8_text_examples_and_the_page_reads_them', () => {
+  assert.ok(raw.length >= 3 && raw.length <= 8); // M15: was 3 to 5 (three chat-edit examples were added)
   for (const e of raw) assert.equal(typeof e, 'string');
   assert.deepEqual(EXAMPLES, raw);
 });
 
-test('every_example_is_answered_by_a_rule_not_by_the_fallback', () => {
+test('every_example_is_answered_by_a_rule_or_a_chat_edit_not_by_the_fallback', () => {
   for (const e of EXAMPLES) {
-    assert.ok(matchRule(e), e);
-    assert.doesNotMatch(replyTo(e, { room: 'living', size: { w: 5, l: 4, h: 2.6 }, scene: null }), new RegExp(FALLBACK), e);
+    assert.ok(matchRule(e) || parseEdit(e), e); // M15: a chat edit (make it cosier, ...) counts as an answer
+    if (!parseEdit(e)) assert.doesNotMatch(replyTo(e, { room: 'living', size: { w: 5, l: 4, h: 2.6 }, scene: null }), new RegExp(FALLBACK), e); // an edit is answered by the page, before the rules
   }
 });
 
@@ -47,4 +48,4 @@ test('in_the_page_an_unknown_question_shows_the_fallback_with_the_examples', asy
   for (const e of EXAMPLES) assert.ok(reply.includes(e));
   store_reset();
 });
-function store_reset() { import('../docs/app/project-store.js?v=C18').then((s) => s.resetAll()); }
+function store_reset() { import('../docs/app/project-store.js?v=C19').then((s) => s.resetAll()); }
