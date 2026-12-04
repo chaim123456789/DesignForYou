@@ -514,6 +514,24 @@ One entry per session.
 
 ## 2026-12-03, Session 46
 - **Kiro app used:** Web
+- **Kiro feature used:** None (plain code and tests).
+- **Result:** Category B, scope A (Living + Bedroom), branch `cat-b/construction-tools`, cache tag DFY-B-K1. Step 1 audit, then new pure JavaScript functions in `src/construction/` (metres, no AI, no random, no dates). Nothing existing was changed or overwritten; no Language app or Maths app files touched.
+
+  | Function | Exists before this session | File path |
+  |---|---|---|
+  | createFloor | NO | none (now `src/construction/construction.js`) |
+  | createRoom | NO | none (now `src/construction/construction.js`) |
+  | createWall | NO | none (now `src/construction/construction.js`) |
+  | createFloorSurface | NO | none (now `src/construction/construction.js`) |
+  | createStairs | NO | none (now `src/construction/construction.js`) |
+  | updateRoom | NO | none (now `src/construction/construction.js`) |
+  | Local "Material Store" MCP | NO | none (not modified) |
+  | "3D converter" MCP | NO | none (not modified) |
+
+  The only MCP mentions in the repo are planned SketchUp/Revit connections in steering and specs, not code.
+- **How it was verified:** `npm test`: 1122 tests, 1122 passed, 0 failed (1113 before). The 9 new tests in `test/construction.test.js` pass: createFloor_adds_level, createRoom_without_size_returns_waiting_for_size, createRoom_with_size_builds_four_walls, createFloorSurface_undefined_without_size, createStairs_straight_links_floors, createStairs_circle_links_floors, createStairs_without_size_waiting_for_size, updateRoom_adding_size_builds_room, same_input_same_output. Not checked: use from the browser app (not wired in).
+- **Credits used:** ___
+- **Next step:** The owner reviews and merges.
 - **Kiro feature used:** Steering (one new file, `.kiro/steering/designforyou-knowledge.md`, linking `Knowledge/INDEX.md` with `#[[file:...]]`). Otherwise plain code and tests.
 - **Result:** Category B, Skills Brain, branch `cat-b/skills-brain`, cache tag DFY-B-K2. Added: `Knowledge/INDEX.md` (the six areas, real paths, no folder renamed); `agents/skills-brain.md`; `src/agents/skillsBrain.js` (`loadKnowledge(area)`, `listQuizzes()`, `loadQuiz(id)`; a missing or unknown area, a `rules` folder, or a missing quiz returns `{status:'not_loaded'}`); `Knowledge/3-quizzes/quiz-template.json` and 9 static quizzes made once from the knowledge files (not at run time); `test/skills-brain.test.js` with the 8 named tests. No existing file was edited except `STATUS.md` and `KIRO_LOG.md`, and no existing steering file was touched.
   - **Quizzes (questions each):** general 6, category-colours 6, category-lighting 6, category-walls 6, category-layout 6, category-furniture 6, category-decor 6, particular-living 6, particular-bedroom 6. Every question names its source file. No category had too little material, so none has fewer than 6 questions.
