@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C12';
-import { build3d, UNIT } from '../docs/app/iso.js?v=C12';
-import { wallSolid, addWall } from '../docs/app/walls.js?v=C12';
+import * as store from '../docs/app/project-store.js?v=C13';
+import { build3d, UNIT } from '../docs/app/iso.js?v=C13';
+import { wallSolid, addWall } from '../docs/app/walls.js?v=C13';
 
 const size = { w: 5, l: 4, h: 2.6 };
 const scene = { version: 1, room: 'living', items: [{ id: 'sofa-1', type: 'sofa', x: 1, y: 1, rotation: 0, w: 2, d: 0.9, h: 0.8 }], walls: [{ id: 'wall-1', x1: 2, y1: 0, x2: 2, y2: 3 }, { id: 'wall-2', x1: 1, y1: 3.5, x2: 4, y2: 3.5 }] };

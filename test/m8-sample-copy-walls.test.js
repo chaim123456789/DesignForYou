@@ -1,11 +1,11 @@
 // M8 (C12) Part A: Make my own copy carries walls. Sample scenes have none.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C12';
-import { sampleScene, cloneScene, PROJECTS, SAMPLE } from '../docs/app/data.js?v=C12';
-import { validateScene } from '../docs/app/scene.js?v=C12';
-import { addWall } from '../docs/app/walls.js?v=C12';
-import { saveTemplate } from '../docs/app/template-store.js?v=C12';
+import * as store from '../docs/app/project-store.js?v=C13';
+import { sampleScene, cloneScene, PROJECTS, SAMPLE } from '../docs/app/data.js?v=C13';
+import { validateScene } from '../docs/app/scene.js?v=C13';
+import { addWall } from '../docs/app/walls.js?v=C13';
+import { saveTemplate } from '../docs/app/template-store.js?v=C13';
 
 test('no_sample_scene_has_walls_and_all_still_validate', () => {
   for (const p of PROJECTS) for (const room of p.rooms) {

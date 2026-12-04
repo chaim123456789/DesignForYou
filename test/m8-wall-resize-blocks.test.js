@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C12';
-import { addWall } from '../docs/app/walls.js?v=C12';
+import * as store from '../docs/app/project-store.js?v=C13';
+import { addWall } from '../docs/app/walls.js?v=C13';
 
 const mk = () => {
   const p = store.create({ name: 'Flat', rooms: ['living'] }).project;

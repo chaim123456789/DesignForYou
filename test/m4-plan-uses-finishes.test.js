@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C12';
-import { planPaint, finishColours, materialById } from '../docs/app/finishes.js?v=C12';
-import { emptyScene } from '../docs/app/scene.js?v=C12';
+import * as store from '../docs/app/project-store.js?v=C13';
+import { planPaint, finishColours, materialById } from '../docs/app/finishes.js?v=C13';
+import { emptyScene } from '../docs/app/scene.js?v=C13';
 
 test('planPaint_and_finishColours_are_pure_and_default_to_the_old_look', () => {
   assert.deepEqual(planPaint(emptyScene('living')), { floorFill: 'none', wallStroke: 'currentColor', wallWidth: 2 });

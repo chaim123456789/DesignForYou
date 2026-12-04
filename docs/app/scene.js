@@ -3,9 +3,9 @@
 // M4: finishes is optional (see finishes.js). M8: walls is optional (see walls.js). The scene version stays 1.
 // Units are metres. x and y are the item centre, measured from the room's top-left corner. rotation is 0, 90, 180 or 270.
 // The room size is NOT in the scene: it stays in roomSizes. Every function here is pure (no page, no storage, no network).
-import { validateFinishes } from './finishes.js?v=C12';
-import { validateWalls } from './walls.js?v=C12';
-import stickersRaw from '../config/stickers.json?v=C12' with { type: 'json' };
+import { validateFinishes } from './finishes.js?v=C13';
+import { validateWalls } from './walls.js?v=C13';
+import stickersRaw from '../config/stickers.json?v=C13' with { type: 'json' };
 
 export const VERSION = 1;
 export const SCENE_ROOMS = ['living', 'bedroom'];
@@ -34,7 +34,7 @@ export function footprint(item) {
   return { fw: turned ? item.d : item.w, fd: turned ? item.w : item.d };
 }
 
-const fitsIn = (item, size) => {
+export const fitsIn = (item, size) => {
   const { fw, fd } = footprint(item);
   return item.x - fw / 2 >= -EPS && item.x + fw / 2 <= size.w + EPS && item.y - fd / 2 >= -EPS && item.y + fd / 2 <= size.l + EPS;
 };

@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { MIC_NOTE, MIC_LABEL } from '../docs/app/chat.js?v=C12';
+import { MIC_NOTE, MIC_LABEL } from '../docs/app/chat.js?v=C13';
 
 const APP = new URL('../docs/app/', import.meta.url);
 const strip = (t) => t.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1');

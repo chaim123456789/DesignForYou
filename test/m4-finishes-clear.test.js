@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C12';
-import { applyFinish, clearFinish } from '../docs/app/finishes.js?v=C12';
-import { emptyScene } from '../docs/app/scene.js?v=C12';
+import * as store from '../docs/app/project-store.js?v=C13';
+import { applyFinish, clearFinish } from '../docs/app/finishes.js?v=C13';
+import { emptyScene } from '../docs/app/scene.js?v=C13';
 
 const mk = () => { const p = store.create({ name: 'Flat', rooms: ['living'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };
 
