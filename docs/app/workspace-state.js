@@ -1,9 +1,9 @@
 // B2 workspace state (M2 adds the two Plan side panels, open or closed, and the room size form draft; neither is remembered): ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
-import { createChat, sendMessage, clearChat, MIC_NOTE } from './chat.js?v=C11';
-import { AGENT_BADGES, READY_PROMPTS } from './config.js?v=C11';
-import { wrapQuarter } from './iso.js?v=C11';
-import { loadPrefs, savePrefs } from '../workspace/store.js?v=C11';
+import { createChat, sendMessage, clearChat, MIC_NOTE } from './chat.js?v=C12';
+import { AGENT_BADGES, READY_PROMPTS } from './config.js?v=C12';
+import { wrapQuarter } from './iso.js?v=C12';
+import { loadPrefs, savePrefs } from '../workspace/store.js?v=C12';
 
 // M4: the four tabs of the Materials library, in order.
 export const MATERIALS_TABS = [
@@ -38,6 +38,9 @@ export function createState(config) {
     templateError: '',
     topNote: '',
     badgeNote: '',
+    wallMode: false,
+    wallStart: null,
+    wallMessage: '',
   };
 }
 
@@ -140,6 +143,8 @@ export function dispatch(state, action, config) {
 // Esc returns from the expanded view. Returns true when something changed.
 export function handleKey(state, key, config) {
   if (key !== 'Escape') return false;
+  // M8: Esc first cancels wall mode.
+  if (state.wallMode) { state.wallMode = false; state.wallStart = null; state.wallMessage = ''; return true; }
   // M3: Esc first collapses the larger Build 3D view, then the 2D/3D area.
   if (state.build3dExpanded) { state.build3dExpanded = false; return true; }
   return dispatch(state, { type: 'collapse' }, config);

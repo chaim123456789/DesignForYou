@@ -1,10 +1,11 @@
 // M3 (C5) scene model. One scene per room, kept at project.scenes[room]:
-//   { version: 1, room: 'living', items: [ { id, type, x, y, rotation, w, d, h } ], finishes?: { floor: id, wall: id } }
-// M4: finishes is optional (see finishes.js); the scene version stays 1.
+//   { version: 1, room: 'living', items: [ { id, type, x, y, rotation, w, d, h } ], finishes?: { floor: id, wall: id }, walls?: [ { id, x1, y1, x2, y2 } ] }
+// M4: finishes is optional (see finishes.js). M8: walls is optional (see walls.js). The scene version stays 1.
 // Units are metres. x and y are the item centre, measured from the room's top-left corner. rotation is 0, 90, 180 or 270.
 // The room size is NOT in the scene: it stays in roomSizes. Every function here is pure (no page, no storage, no network).
-import { validateFinishes } from './finishes.js?v=C11';
-import stickersRaw from '../config/stickers.json?v=C11' with { type: 'json' };
+import { validateFinishes } from './finishes.js?v=C12';
+import { validateWalls } from './walls.js?v=C12';
+import stickersRaw from '../config/stickers.json?v=C12' with { type: 'json' };
 
 export const VERSION = 1;
 export const SCENE_ROOMS = ['living', 'bedroom'];
@@ -46,6 +47,11 @@ export function validateScene(scene, roomSize) {
   if (!SCENE_ROOMS.includes(scene.room)) errors.push('room must be living or bedroom.');
   for (const key of ['size', 'roomSize', 'width', 'length']) if (key in scene) errors.push(`${key} does not belong in a scene: the room size stays in roomSizes.`);
   if ('finishes' in scene) for (const e of validateFinishes(scene.finishes).errors) errors.push(e);
+  if ('walls' in scene) {
+    const size = roomSize && pos(roomSize.w) && pos(roomSize.l) ? roomSize : null;
+    if (Array.isArray(scene.walls) && scene.walls.length && !size) errors.push('The room has no size yet, so it cannot hold walls.');
+    else for (const e of validateWalls(scene.walls, size)) errors.push(e);
+  }
   if (!Array.isArray(scene.items)) { errors.push('items must be a list.'); return { ok: false, errors }; }
   const sizeOk = roomSize && pos(roomSize.w) && pos(roomSize.l);
   if (scene.items.length && !sizeOk) errors.push('The room has no size yet, so it cannot hold items.');

@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C11';
-import { clientToMetres } from '../docs/app/scene.js?v=C11';
+import * as store from '../docs/app/project-store.js?v=C12';
+import { clientToMetres } from '../docs/app/scene.js?v=C12';
 
 const px = (m) => 10 + 40 * m; // metres to client pixels (the stand-in svg is drawn 1 to 1)
 const ev = (x, y) => ({ clientX: x, clientY: y, pointerId: 1 });

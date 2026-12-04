@@ -1,4 +1,4 @@
-import sampleScenesRaw from '../config/sample-scenes.json?v=C11' with { type: 'json' };
+import sampleScenesRaw from '../config/sample-scenes.json?v=C12' with { type: 'json' };
 
 // B1 shell data. Plain lists, so later categories can change them without touching the screens (rule 7).
 // Workspace boxes are region names only. No ribbon tab, step or agent is named here.
@@ -53,14 +53,20 @@ export const WORKSPACE_BOXES = [
 ];
 
 // M3: the preset scene of each sample room (docs/config/sample-scenes.json). Read-only static data. sample-living uses the Apartment living scene.
+// A copy of a scene that shares nothing with the original: items, finishes and walls (M8).
+export function cloneScene(scene) {
+  const out = { ...scene, items: scene.items.map((i) => ({ ...i })) };
+  if (scene.finishes) out.finishes = { ...scene.finishes };
+  if (Array.isArray(scene.walls)) out.walls = scene.walls.map((w) => ({ ...w }));
+  return out;
+}
+
 export function sampleScene(id, room) {
   const key = id === SAMPLE.id ? 'apartment' : id;
   const scene = sampleScenesRaw[key] && sampleScenesRaw[key][room];
   const entry = id === SAMPLE.id ? SAMPLE : PROJECTS.find((p) => p.id === id);
   if (!scene || !entry || !entry.rooms.includes(room)) return null;
-  const out = { ...scene, items: scene.items.map((i) => ({ ...i })) };
-  if (scene.finishes) out.finishes = { ...scene.finishes };
-  return out;
+  return cloneScene(scene);
 }
 
 // M5: the Preferred style choices on the Profile page. `suggests` is the sample project that matches the style (null for "Not sure yet").

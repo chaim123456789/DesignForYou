@@ -1,7 +1,7 @@
 // C2: when storage is missing or refuses, the store keeps the list in memory and never throws.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore } from '../docs/app/project-store.js?v=C11';
+import { createStore } from '../docs/app/project-store.js?v=C12';
 
 const refuses = () => ({ getItem() { throw new Error('denied'); }, setItem() { throw new Error('quota'); } });
 const writeOnlyFails = () => ({ getItem: () => null, setItem() { throw new Error('quota'); } });
@@ -31,7 +31,7 @@ test('storage that only refuses writes: works in memory, no crash', () => {
 });
 
 test('the default store does not crash when there is no localStorage', async () => {
-  const mod = await import('../docs/app/project-store.js?v=C11&fallback');
+  const mod = await import('../docs/app/project-store.js?v=C12&fallback');
   assert.deepEqual(mod.list(), []);
   const r = mod.create({ name: 'Mem', rooms: ['living'] });
   assert.equal(r.ok, true);

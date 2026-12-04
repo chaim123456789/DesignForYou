@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { MATERIALS, materialsOfKind } from '../docs/app/finishes.js?v=C11';
+import { MATERIALS, materialsOfKind } from '../docs/app/finishes.js?v=C12';
 
 const raw = readFileSync(new URL('../docs/config/materials.json', import.meta.url), 'utf8');
 const list = JSON.parse(raw);

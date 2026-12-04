@@ -1,17 +1,18 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C11';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C11';
-import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C11';
-import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C11';
-import { createState, MATERIALS_TABS } from './workspace-state.js?v=C11';
-import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C11';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C11';
-import { build3d } from './iso.js?v=C11';
-import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C11';
-import { listTemplates } from './template-store.js?v=C11';
-import { canUndo, canRedo } from './project-store.js?v=C11';
-import { getProfile, NAME_MAX } from './profile-store.js?v=C11';
-import { FIELDS, sizeLabel } from './room-size.js?v=C11';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C12';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C12';
+import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C12';
+import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C12';
+import { createState, MATERIALS_TABS } from './workspace-state.js?v=C12';
+import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C12';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C12';
+import { build3d } from './iso.js?v=C12';
+import { wallLabel } from './walls.js?v=C12';
+import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C12';
+import { listTemplates } from './template-store.js?v=C12';
+import { canUndo, canRedo } from './project-store.js?v=C12';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C12';
+import { FIELDS, sizeLabel } from './room-size.js?v=C12';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -180,10 +181,13 @@ function badgesHtml(state) {
 // interactive: items can be picked up (Plan, not a sample). Otherwise they are plain shapes (samples, Build 2D).
 const PLAN_K = 40;
 const PLAN_MARGIN = 10;
-function planSvg(size, scene, { interactive, selectedId }) {
+function planSvg(size, scene, { interactive, selectedId, wallStart = null }) {
   const paint = planPaint(scene);
   const r2 = (n) => Math.round(n * 100) / 100;
   const W = r2(size.w * PLAN_K); const L = r2(size.l * PLAN_K);
+  // M8: partition walls are thick lines (0.1 m is 4 drawing units); a wall being built shows its first point.
+  const walls = (scene && Array.isArray(scene.walls) ? scene.walls : []).map((w) => `<line class="plan-wall" data-wall-id="${esc(w.id)}" x1="${r2(PLAN_MARGIN + w.x1 * PLAN_K)}" y1="${r2(PLAN_MARGIN + w.y1 * PLAN_K)}" x2="${r2(PLAN_MARGIN + w.x2 * PLAN_K)}" y2="${r2(PLAN_MARGIN + w.y2 * PLAN_K)}" stroke="currentColor" stroke-width="${r2(0.1 * PLAN_K)}"/>`).join('');
+  const start = wallStart ? `<circle id="wall-start" cx="${r2(PLAN_MARGIN + wallStart.x * PLAN_K)}" cy="${r2(PLAN_MARGIN + wallStart.y * PLAN_K)}" r="3" fill="currentColor"/>` : '';
   const items = (scene ? scene.items : []).map((item) => {
     const { fw, fd } = footprint(item);
     const label = (stickerById(item.type) || { label: item.type }).label;
@@ -194,7 +198,7 @@ function planSvg(size, scene, { interactive, selectedId }) {
       + `<text text-anchor="middle" dominant-baseline="middle" font-size="9" fill="currentColor" transform="rotate(${-item.rotation})">${esc(label)}</text></g>`;
   }).join('');
   return `<svg id="plan-svg" viewBox="0 0 ${W + 20} ${L + 50}" width="100%" role="${interactive ? 'group' : 'img'}" aria-label="Room plan ${esc(sizeLabel(size))}">`
-    + `<rect id="plan-rect" x="10" y="10" width="${W}" height="${L}" fill="${esc(paint.floorFill)}" stroke="${esc(paint.wallStroke)}" stroke-width="${paint.wallWidth}"/>${items}`
+    + `<rect id="plan-rect" x="10" y="10" width="${W}" height="${L}" fill="${esc(paint.floorFill)}" stroke="${esc(paint.wallStroke)}" stroke-width="${paint.wallWidth}"/>${walls}${items}${start}`
     + `<text id="plan-label" x="${r2((W + 20) / 2)}" y="${r2(L + 35)}" text-anchor="middle" fill="currentColor">${esc(sizeLabel(size))}</text></svg>`;
 }
 
@@ -203,17 +207,31 @@ function buildHtml(state, plan) {
   const { project, room } = plan;
   const size = getRoomSize(project.id, room);
   const back = '<button type="button" data-action="back-to-plan" id="back-to-plan">Back to Plan</button>';
-  if (!size) return `<p id="build-waiting">Set the room size in Plan first</p>${back}`;
+  const sample = isSampleId(project.id);
+  const wallLock = sample ? 'Make my own copy to build walls' : (!size ? 'Set the room size in Plan first' : null);
+  const wallButton = `<button type="button" data-action="build-wall" id="build-wall" aria-pressed="${Boolean(state.wallMode)}"${wallLock ? ' disabled' : ''}>Build wall</button>`;
+  if (!size) return `<p id="build-waiting">Set the room size in Plan first</p>${wallButton}${back}`;
   const scene = getScene(project.id, room);
   const toggle = ['2d', '3d'].map((id) => `<button type="button" data-action="build-view" data-id="${id}" aria-pressed="${state.buildView === id}">${id.toUpperCase()}</button>`).join('');
-  const header = `<div class="build-header" id="build-header"><div class="view-toggle" role="group" aria-label="View">${toggle}</div>${back}</div>`;
-  if (state.buildView === '2d') return `${header}<div id="build-2d">${planSvg(size, scene, { interactive: false, selectedId: null })}</div>`;
+  const header = `<div class="build-header" id="build-header"><div class="view-toggle" role="group" aria-label="View">${toggle}</div>${wallButton}${back}</div>`;
+  const prompt = state.wallMode ? (state.wallStart ? 'Click the end point on the plan. Esc cancels.' : 'Click the start point on the plan. Esc cancels.') : '';
+  const message = wallLock ? `<p id="wall-note">${esc(wallLock)}</p>` : '';
+  const status = `<p id="wall-message" role="status">${esc(state.wallMessage || prompt)}</p>`;
+  const walls = scene && Array.isArray(scene.walls) ? scene.walls : [];
+  const wallItems = walls.map((w, n) => `<li data-wall-id="${esc(w.id)}">${esc(wallLabel(w, n))} <button type="button" data-action="delete-wall" data-id="${esc(w.id)}"${wallLock ? ' disabled' : ''}>Delete</button></li>`).join('');
+  const list = `<section id="walls" aria-label="Walls"><h4>Walls</h4>${walls.length ? `<ul id="wall-list">${wallItems}</ul>` : '<p id="no-walls">No walls yet.</p>'}</section>`;
+  const extras = `${message}${status}${list}`;
+  if (state.buildView === '2d') return `${header}${extras}<div id="build-2d" data-wall-mode="${Boolean(state.wallMode)}">${planSvg(size, scene, { interactive: false, selectedId: null, wallStart: state.wallStart })}</div>`;
   const open = state.build3dExpanded;
   const pct = open ? BUILD_VIEW.expanded : BUILD_VIEW.normal;
   const model = build3d(scene, size, state.viewTurn);
   const pts = (list) => list.map((p) => p.join(',')).join(' ');
   const paint = build3dPaint(scene);
   const shapes = model.items.map((i) => {
+    if (i.kind === 'wall') {
+      return `<g class="b3-item b3-partition" data-b3-item="${esc(i.id)}" data-depth="${i.depth}"><polygon points="${pts(i.faces[0])}" fill="currentColor" fill-opacity="0.45" stroke="currentColor"/>`
+        + `<polygon points="${pts(i.faces[1])}" fill="currentColor" fill-opacity="0.3" stroke="currentColor"/><polygon points="${pts(i.top)}" fill="currentColor" fill-opacity="0.2" stroke="currentColor"/></g>`;
+    }
     const label = (stickerById(i.type) || { label: i.type }).label;
     return `<g class="b3-item" data-b3-item="${esc(i.id)}" data-depth="${i.depth}"><polygon points="${pts(i.faces[0])}" fill="currentColor" fill-opacity="0.3" stroke="currentColor"/>`
       + `<polygon points="${pts(i.faces[1])}" fill="currentColor" fill-opacity="0.18" stroke="currentColor"/><polygon points="${pts(i.top)}" fill="currentColor" fill-opacity="0.08" stroke="currentColor"/>`
@@ -225,7 +243,7 @@ function buildHtml(state, plan) {
     + `<polygon id="b3-floor" points="${pts(model.floor)}" fill="${esc(paint.floorFill)}" stroke="currentColor"/>`
     + model.walls.map((w, n) => `<polygon class="b3-wall" data-wall="${n}" points="${pts(w)}" fill="${esc(paint.wallFill)}" fill-opacity="${paint.wallOpacity}" stroke="${esc(paint.wallStroke)}"/>`).join('')
     + `${shapes}</svg>`;
-  return `${header}<div id="build-3d" data-size="${open ? 'expanded' : 'normal'}" data-pct="${pct}">${tools}${svg}</div>`;
+  return `${header}${extras}<div id="build-3d" data-size="${open ? 'expanded' : 'normal'}" data-pct="${pct}">${tools}${svg}</div>`;
 }
 
 // M6 top bar, above the step bar: project name, current room, Undo, Redo, Save as Template, Export. Samples show "Sample project", no Rename, and Undo and Redo stay disabled.

@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C11';
+import * as store from '../docs/app/project-store.js?v=C12';
 
 async function setup(w = '5', l = '4') {
   const p = store.create({ name: 'Flat', rooms: ['living'] }).project;
