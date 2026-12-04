@@ -489,13 +489,15 @@ const STORAGE_FILE = 'workspace/store.js';
 const PROJECT_STORE_FILE = 'app/project-store.js';
 // M5: and docs/app/profile-store.js, for the one profile record only (key dfy.profile.v1).
 const PROFILE_STORE_FILE = 'app/profile-store.js';
+// M6: and docs/app/template-store.js, for the saved templates only (key dfy.templates.v1).
+const TEMPLATE_STORE_FILE = 'app/template-store.js';
 function privacyProblems(files) {
   const problems = [];
   for (const { name, text } of files) {
     const noComments = name.endsWith('.js') ? text.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1') : text;
     for (const [what, pattern] of PRIVACY_RULES) {
       // In the storage file only the word localStorage is allowed; sessionStorage, indexedDB, cookies and the rest are still searched for.
-      const searched = what === 'browser storage' && (name === STORAGE_FILE || name === PROJECT_STORE_FILE || name === PROFILE_STORE_FILE) ? noComments.replace(/\blocalStorage\b/g, '') : noComments;
+      const searched = what === 'browser storage' && (name === STORAGE_FILE || name === PROJECT_STORE_FILE || name === PROFILE_STORE_FILE || name === TEMPLATE_STORE_FILE) ? noComments.replace(/\blocalStorage\b/g, '') : noComments;
       if (pattern.test(searched)) problems.push(`${name}: ${what}`);
     }
     if (name.endsWith('.js')) {

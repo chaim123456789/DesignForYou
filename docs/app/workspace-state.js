@@ -1,8 +1,8 @@
 // B2 workspace state (M2 adds the two Plan side panels, open or closed, and the room size form draft; neither is remembered): ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
-import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=C9';
-import { wrapQuarter } from './iso.js?v=C9';
-import { loadPrefs, savePrefs } from '../workspace/store.js?v=C9';
+import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=C10';
+import { wrapQuarter } from './iso.js?v=C10';
+import { loadPrefs, savePrefs } from '../workspace/store.js?v=C10';
 
 // M4: the four tabs of the Materials library, in order.
 export const MATERIALS_TABS = [
@@ -29,6 +29,13 @@ export function createState(config) {
     materialsTab: 'inspiration',
     copiedId: null,
     manualId: null,
+    renaming: false,
+    renameDraft: '',
+    renameError: '',
+    templateOpen: false,
+    templateDraft: '',
+    templateError: '',
+    topNote: '',
   };
 }
 
@@ -81,6 +88,18 @@ export function dispatch(state, action, config) {
       state.materialsTab = action.id;
       state.copiedId = null;
       state.manualId = null;
+      return true;
+    case 'open-rename':
+      state.renaming = true; state.renameError = ''; state.renameDraft = typeof action.name === 'string' ? action.name : state.renameDraft;
+      return true;
+    case 'cancel-rename':
+      state.renaming = false; state.renameError = '';
+      return true;
+    case 'open-template':
+      state.templateOpen = true; state.templateError = ''; state.topNote = '';
+      return true;
+    case 'cancel-template':
+      state.templateOpen = false; state.templateError = ''; state.templateDraft = '';
       return true;
     case 'expand':
       if (state.expanded) return false;

@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { READY_PROMPTS } from '../docs/app/config.js?v=C9';
+import { READY_PROMPTS } from '../docs/app/config.js?v=C10';
 
 const raw = readFileSync(new URL('../docs/config/ready-prompts.json', import.meta.url), 'utf8');
 const list = JSON.parse(raw);

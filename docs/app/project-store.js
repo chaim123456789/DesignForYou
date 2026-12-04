@@ -4,14 +4,17 @@
 // M4: inspiration is { <card id>: 'love' | 'like' | 'not-for-me' }, one choice per card, per project.
 // roomSizes is { living: { w, l, h }, bedroom: { ... } } in metres, one entry per room once a size is saved. No outside connections.
 export const STORAGE_KEY = 'dfy.projects.v1';
-import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C9';
-import { validateSize, cleanSize } from './room-size.js?v=C9';
-import { clearProfileMemory } from './profile-store.js?v=C9';
-import { INSPIRATION, RATINGS } from './config.js?v=C9';
-import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C9';
+import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C10';
+import { validateSize, cleanSize } from './room-size.js?v=C10';
+import { clearProfileMemory } from './profile-store.js?v=C10';
+import { getTemplate, clearTemplateMemory } from './template-store.js?v=C10';
+import { INSPIRATION, RATINGS } from './config.js?v=C10';
+import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C10';
 
 export const ROOM_IDS = ['living', 'bedroom'];
 export const NAME_MAX = 60;
+// M6: how many earlier scenes Undo can go back through, per project and room (kept in memory for the session only).
+export const HISTORY_LIMIT = 30;
 // Ids that belong to the static entries in data.js. A stored project can never use them.
 export const RESERVED_IDS = ['sample-living', 'apartment', 'villa'];
 
@@ -87,6 +90,10 @@ export function createStore(storage = browserStorage(), options = {}) {
   let memory = [];
   let usingMemory = !storage;
   let writeFailed = false; // the last write was refused: what is in memory is newer than what storage holds
+  const history = new Map(); // M6: `${id}/${room}` -> { undo: [scene], redo: [scene] }
+  const hist = (id, room) => { const k = `${id}/${room}`; if (!history.has(k)) history.set(k, { undo: [], redo: [] }); return history.get(k); };
+  const dropHistory = (id, room) => { for (const k of [...history.keys()]) if (k.startsWith(`${id}/`) && (!room || k === `${id}/${room}`)) history.delete(k); };
+  const keep = (list) => { while (list.length > HISTORY_LIMIT) list.shift(); };
 
   function read() {
     if (storage && !writeFailed) {
@@ -110,9 +117,40 @@ export function createStore(storage = browserStorage(), options = {}) {
     try { storage.setItem(STORAGE_KEY, JSON.stringify(list)); usingMemory = false; writeFailed = false; } catch { usingMemory = true; writeFailed = true; }
   }
 
+  // M6: moves one step back or forward. The scene it restores is checked against the saved room size; nothing is added to the history by the step itself.
+  function stepHistory(id, room, dir) {
+    const none = { ok: false, errors: { project: dir === 'undo' ? 'Nothing to undo.' : 'Nothing to redo.' } };
+    if (typeof id !== 'string' || isSampleId(id) || !SCENE_ROOMS.includes(room)) return none;
+    const list = read();
+    const found = list.find((p) => p.id === id);
+    const size = found && found.roomSizes ? found.roomSizes[room] : null;
+    const h = history.get(`${id}/${room}`);
+    const from = h ? (dir === 'undo' ? h.undo : h.redo) : [];
+    if (!found || !size || !found.rooms.includes(room) || !from.length) return none;
+    const target = from.pop();
+    if (!validateScene(target, size).ok || target.room !== room) return { ok: false, errors: { project: 'That step no longer fits the room.' } };
+    const current = found.scenes && found.scenes[room] ? JSON.parse(JSON.stringify(found.scenes[room])) : emptyScene(room);
+    const other = dir === 'undo' ? h.redo : h.undo;
+    other.push(current); keep(other);
+    write(list.map((p) => (p.id === id ? { ...p, scenes: { ...p.scenes, [room]: JSON.parse(JSON.stringify(target)) } } : p)));
+    return { ok: true, scene: JSON.parse(JSON.stringify(target)) };
+  }
+
   return {
     // Returns { ok: true, project } or { ok: false, errors }.
     create(input) {
+      // M6: input.template (a template id) makes a project with that one room, its size and its scene.
+      if (input && typeof input === 'object' && input.template) {
+        const tpl = getTemplate(input.template);
+        if (!tpl) return { ok: false, errors: { start: 'Template not found.' } };
+        const named = validate({ name: input.name, rooms: [tpl.room] });
+        if (!named.ok) return { ok: false, errors: named.errors };
+        const made = this.create({ name: input.name, rooms: [tpl.room] });
+        this.setRoomSize(made.project.id, tpl.room, tpl.size);
+        this.updateScene(made.project.id, tpl.room, () => tpl.scene);
+        dropHistory(made.project.id);
+        return { ok: true, project: this.get(made.project.id) };
+      }
       const check = validate(input);
       if (!check.ok) return { ok: false, errors: check.errors };
       const list = read();
@@ -152,6 +190,7 @@ export function createStore(storage = browserStorage(), options = {}) {
       if (moved && !moved.ok) return { ok: false, errors: { project: 'An item is bigger than this room size. Delete it or choose a bigger size.' } };
       const scenes = moved ? { ...found.scenes, [room]: moved.scene } : found.scenes;
       write(list.map((p) => (p.id === id ? { ...p, roomSizes: { ...p.roomSizes, [room]: check.value }, scenes } : p)));
+      dropHistory(id, room); // M6: a size change is not part of the history, and earlier scenes may no longer fit
       return { ok: true, size: { ...check.value } };
     },
     // M3: the scene of one room. A sample gives its preset scene (a copy). A stored project gives its scene, or an empty one. Unknown project or room: null.
@@ -180,6 +219,7 @@ export function createStore(storage = browserStorage(), options = {}) {
       const check = validateScene(after, size);
       if (!check.ok || after.room !== room) return { ok: false, errors: { project: `The change was not saved: ${check.errors[0] || 'wrong room'}` } };
       write(list.map((p) => (p.id === id ? { ...p, scenes: { ...p.scenes, [room]: after } } : p)));
+      const h = hist(id, room); h.undo.push(before); keep(h.undo); h.redo = []; // M6: the one place a scene change is recorded
       if (typeof options.onSceneChange === 'function') { try { options.onSceneChange({ projectId: id, room, before, after: JSON.parse(JSON.stringify(after)) }); } catch { /* a hook must never break saving */ } }
       return { ok: true, scene: after, changed: true };
     },
@@ -202,6 +242,22 @@ export function createStore(storage = browserStorage(), options = {}) {
       write(list.map((p) => (p.id === id ? { ...p, inspiration: now } : p)));
       return { ok: true, rating: now[cardId] || null };
     },
+    // M6: Undo and Redo. History is per project and room, in memory only, and a sample has none.
+    canUndo(id, room) { return !(typeof id === 'string' && isSampleId(id)) && (history.get(`${id}/${room}`) || { undo: [] }).undo.length > 0; },
+    canRedo(id, room) { return !(typeof id === 'string' && isSampleId(id)) && (history.get(`${id}/${room}`) || { redo: [] }).redo.length > 0; },
+    undo(id, room) { return stepHistory(id, room, 'undo'); },
+    redo(id, room) { return stepHistory(id, room, 'redo'); },
+    // M6: renames a stored project. The name is trimmed, 1 to 60 characters. A sample cannot be renamed.
+    rename(id, name) {
+      if (typeof id === 'string' && isSampleId(id)) return { ok: false, errors: { project: 'Sample project. Make my own copy to edit.' } };
+      const list = read();
+      const found = typeof id === 'string' ? list.find((p) => p.id === id) : null;
+      if (!found) return { ok: false, errors: { project: 'Project not found.' } };
+      const check = validate({ name, rooms: found.rooms });
+      if (check.errors.name) return { ok: false, errors: { name: check.errors.name } };
+      write(list.map((p) => (p.id === id ? { ...p, name: check.value.name } : p)));
+      return { ok: true, name: check.value.name };
+    },
     // M2: "Make my own copy" of Apartment or Villa. A new stored project named "Copy of <name>" with the same rooms and sizes. M3: and the same scenes.
     copySample(sampleId) {
       const sample = PROJECTS.find((p) => p.id === sampleId);
@@ -212,6 +268,7 @@ export function createStore(storage = browserStorage(), options = {}) {
         this.setRoomSize(made.project.id, room, sample.roomSizes[room]);
         this.updateScene(made.project.id, room, () => sampleScene(sample.id, room));
       }
+      dropHistory(made.project.id); // M6: the copy starts with no history
       return { ok: true, project: this.get(made.project.id) };
     },
     // Returns true when a stored project was removed. The sample and any unknown id return false.
@@ -219,10 +276,11 @@ export function createStore(storage = browserStorage(), options = {}) {
       const list = read();
       if (typeof id !== 'string' || !list.some((p) => p.id === id)) return false;
       write(list.filter((p) => p.id !== id));
+      dropHistory(id);
       return true;
     },
     // M5: forgets the list held in memory (used by resetAll).
-    clearMemory() { memory = []; writeFailed = false; },
+    clearMemory() { memory = []; writeFailed = false; history.clear(); },
     // True when the last storage access failed and the list is kept in memory only.
     get inMemory() { return usingMemory; },
   };
@@ -239,6 +297,11 @@ export const getScene = (id, room) => store.getScene(id, room);
 export const getInspiration = (id) => store.getInspiration(id);
 export const rateInspiration = (id, cardId, rating) => store.rateInspiration(id, cardId, rating);
 export const updateScene = (id, room, fn) => store.updateScene(id, room, fn);
+export const canUndo = (id, room) => store.canUndo(id, room);
+export const canRedo = (id, room) => store.canRedo(id, room);
+export const undo = (id, room) => store.undo(id, room);
+export const redo = (id, room) => store.redo(id, room);
+export const rename = (id, name) => store.rename(id, name);
 export const copySample = (sampleId) => store.copySample(sampleId);
 export const inMemory = () => store.inMemory;
 
@@ -257,5 +320,6 @@ export function resetAll(storage = browserStorage()) {
   }
   store.clearMemory();
   clearProfileMemory();
+  clearTemplateMemory();
   return removed;
 }

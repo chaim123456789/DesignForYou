@@ -2,11 +2,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C9';
-import { parseHash, toHash } from '../docs/app/routes.js?v=C9';
-import { INSPIRATION, READY_PROMPTS } from '../docs/app/config.js?v=C9';
-import { MATERIALS } from '../docs/app/finishes.js?v=C9';
-import { stickersFor } from '../docs/app/scene.js?v=C9';
+import * as store from '../docs/app/project-store.js?v=C10';
+import { parseHash, toHash } from '../docs/app/routes.js?v=C10';
+import { INSPIRATION, READY_PROMPTS } from '../docs/app/config.js?v=C10';
+import { MATERIALS } from '../docs/app/finishes.js?v=C10';
+import { stickersFor } from '../docs/app/scene.js?v=C10';
 
 const original = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
 const tick = () => new Promise((r) => setTimeout(r, 0));

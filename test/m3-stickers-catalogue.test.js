@@ -2,10 +2,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { STICKERS, stickersFor, stickerById } from '../docs/app/scene.js?v=C9';
-import * as store from '../docs/app/project-store.js?v=C9';
-import { screenHtml } from '../docs/app/views.js?v=C9';
-import { parseHash } from '../docs/app/routes.js?v=C9';
+import { STICKERS, stickersFor, stickerById } from '../docs/app/scene.js?v=C10';
+import * as store from '../docs/app/project-store.js?v=C10';
+import { screenHtml } from '../docs/app/views.js?v=C10';
+import { parseHash } from '../docs/app/routes.js?v=C10';
 
 const file = JSON.parse(readFileSync(new URL('../docs/config/stickers.json', import.meta.url), 'utf8'));
 

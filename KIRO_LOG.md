@@ -651,3 +651,18 @@ One entry per session.
 - **How it was verified:** `npm test`: 1533 tests, 1533 passed, 0 failed (1480 before, plus 53). **No browser test was run.**
 - **Credits used:** ___
 - **Next step:** The owner checks Profile, Home, Projects and Settings in a browser and merges.
+
+## 2026-12-04, Session 53
+- **Kiro app used:** Web
+- **Kiro feature used:** Repo editing and test runs.
+- **Result:** M6 (C10), branch `track-c/m6-top-bar`, cache tag `?v=C10` ([REPO ONLY]). Scope A only. Files changed: `docs/app/`, the page tags, tests and the two logs. No CSS change, routes unchanged.
+  - **Top bar:** in the steps box above the step list, on every step: project name, current room, Undo, Redo, Save as Template, Export. A stored project has an inline Rename (trimmed, 1 to 60 characters, inline error; the heading, breadcrumb and Projects list follow). A sample shows its name and "Sample project" with no Rename.
+  - **Undo / Redo:** in `project-store.js`, in memory only, per project and room, limit 30. `updateScene` is the one place that records the previous scene (finishes included); `undo` and `redo` restore scenes (checked against the saved size) and add nothing. Always off on samples. Ctrl/Cmd+Z and Shift+Ctrl/Cmd+Z, ignored in boxes. A room size change drops that room's history; a copy or a template project starts with none.
+  - **Templates:** `docs/app/template-store.js`, key `dfy.templates.v1`, max 20 with a clear message, `{ id, name, room, size, scene, createdAt }`. Save as Template works on samples. Projects page has a third section "My templates" with Delete (inline Yes / No). The Create form has "Start from" (Blank or a template); a template makes a project with that one room, its size and its scene. "Reset demo data" clears templates too.
+  - **Export:** `docs/app/export.js`: pure `buildExport(project)` gives `{ app: "DesignForYou", exportVersion: 1, project: { name, rooms, roomSizes, scenes } }`; the button downloads `<name>.json` through a Blob and an anchor. Samples export their preset data.
+  - **Scene writes:** all scene changes go through `updateScene`; the only other writers are `setRoomSize` (moves items inside a new size) and the Undo/Redo step itself. No other module needed a change.
+  - **Old assertions changed:** see the pull request.
+  - **New tests (20 files, 94 tests):** the 20 `m6-*` files named in the prompt.
+- **How it was verified:** `npm test`: 1627 tests, 1627 passed, 0 failed (1533 before, plus 94). **No browser test was run:** the real download, focus, key events and layout are untested.
+- **Credits used:** ___
+- **Next step:** The owner checks the top bar, templates and Export in a browser and merges. Walls, chat and styling are later prompts.

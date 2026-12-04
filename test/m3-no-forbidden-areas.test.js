@@ -52,7 +52,7 @@ test('materials_step_is_now_built_in_m4', async () => {
 
 test('the_later_features_are_not_built_yet', () => {
   const views = readFileSync(new URL('docs/app/views.js', root), 'utf8').replace(/\/\/.*$/gm, '');
-  assert.doesNotMatch(views, /\bUndo\b|Save as Template|\bExport\b/, 'no top bar actions');
+  // M6: the top bar (Undo, Redo, Save as Template, Export) is built now, so it is no longer forbidden here.
   assert.doesNotMatch(views, /Build wall|Add wall|\bdoor\b|\bwindow\b/i, 'no wall, door or window actions');
   const stickers = readFileSync(new URL('docs/config/stickers.json', root), 'utf8');
   assert.doesNotMatch(stickers, /wall|door|window/i);

@@ -1,16 +1,18 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C9';
-import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C9';
-import { CONFIG } from './config.js?v=C9';
-import { startMic } from './chat.js?v=C9';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C9';
-import * as projects from './project-store.js?v=C9';
-import * as profile from './profile-store.js?v=C9';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C9';
-import { wrapQuarter } from './iso.js?v=C9';
-import { applyFinish, clearFinish } from './finishes.js?v=C9';
-import { READY_PROMPTS } from './config.js?v=C9';
-import { loadTheme } from '../workspace/store.js?v=C9';
+import { parseHash, toHash } from './routes.js?v=C10';
+import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C10';
+import { CONFIG } from './config.js?v=C10';
+import { startMic } from './chat.js?v=C10';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C10';
+import * as projects from './project-store.js?v=C10';
+import * as profile from './profile-store.js?v=C10';
+import { saveTemplate, removeTemplate } from './template-store.js?v=C10';
+import { exportFor } from './export.js?v=C10';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C10';
+import { wrapQuarter } from './iso.js?v=C10';
+import { applyFinish, clearFinish } from './finishes.js?v=C10';
+import { READY_PROMPTS } from './config.js?v=C10';
+import { loadTheme } from '../workspace/store.js?v=C10';
 
 // The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
 document.documentElement.setAttribute('data-theme', loadTheme());
@@ -70,10 +72,12 @@ function redraw(focusSelector) {
 function submitCreate() {
   const name = document.getElementById('project-name').value;
   const rooms = Array.from(document.querySelectorAll('#create-form input[name="rooms"]')).filter((box) => box.checked).map((box) => box.value);
-  const made = projects.create({ name, rooms });
+  const startBox = document.getElementById('start-from');
+  const start = startBox ? startBox.value : '';
+  const made = projects.create(start ? { name, rooms, template: start } : { name, rooms });
   if (made.ok) { location.hash = toHash({ name: 'project', project: made.project.id }); return; }
-  ui.form = { name, rooms, errors: made.errors };
-  redraw(made.errors.name ? '#project-name' : '#rooms-error');
+  ui.form = { name, rooms, start, errors: made.errors };
+  redraw(made.errors.name ? '#project-name' : (made.errors.start ? '#start-from' : '#rooms-error'));
 }
 
 function projectsClick(event) {
@@ -83,6 +87,9 @@ function projectsClick(event) {
   if (el.dataset.act === 'delete') { ui.confirmDelete = id; redraw(`[data-act="delete-yes"][data-id="${id}"]`); }
   if (el.dataset.act === 'delete-no') { ui.confirmDelete = null; redraw(`[data-act="delete"][data-id="${id}"]`); }
   if (el.dataset.act === 'copy-sample') copySample(id);
+  if (el.dataset.act === 'tpl-delete') { ui.confirmTemplate = id; redraw(`[data-act="tpl-delete-yes"][data-id="${id}"]`); }
+  if (el.dataset.act === 'tpl-delete-no') { ui.confirmTemplate = null; redraw(`[data-act="tpl-delete"][data-id="${id}"]`); }
+  if (el.dataset.act === 'tpl-delete-yes') { removeTemplate(id); ui.confirmTemplate = null; redraw('#my-templates'); }
   if (el.dataset.act === 'delete-yes') { projects.remove(id); ui.confirmDelete = null; redraw('#screen-heading'); }
 }
 
@@ -114,6 +121,100 @@ function settingsClick(event) {
 function copySample(id) {
   const made = projects.copySample(id);
   if (made.ok) location.hash = toHash({ name: 'project', project: made.project.id });
+}
+
+// ---- M6: the top bar. Undo and Redo, Rename, Save as Template and Export. ----
+function afterHistory(made, kind) {
+  if (made.ok) {
+    if (state.selectedId && !made.scene.items.some((i) => i.id === state.selectedId)) state.selectedId = null;
+    drawWorkspace();
+    const button = document.getElementById(kind);
+    const next = button && !button.disabled ? button : document.querySelector(`[data-action="select-step"][data-id="${state.currentStep}"]`);
+    if (next) next.focus({ preventScroll: true });
+  }
+}
+function doHistory(kind) {
+  if (!state || route.name !== 'workspace') return false;
+  afterHistory(kind === 'undo' ? projects.undo(route.project, route.room) : projects.redo(route.project, route.room), kind);
+  return true;
+}
+
+function submitRename() {
+  const box = document.getElementById('rename-input');
+  const value = box ? box.value : '';
+  const made = projects.rename(route.project, value);
+  if (made.ok) {
+    state.renaming = false; state.renameError = ''; state.renameDraft = '';
+    show(crumbs, breadcrumbHtml(route));
+    redraw('#rename-open');
+    return;
+  }
+  state.renameDraft = value;
+  state.renameError = made.errors.name || made.errors.project;
+  drawWorkspace();
+  const el = document.getElementById('rename-input'); if (el) el.focus({ preventScroll: true });
+}
+
+function submitTemplate() {
+  const box = document.getElementById('template-name');
+  const value = box ? box.value : '';
+  const made = saveTemplate({ name: value, room: route.room, size: roomSize(), scene: projects.getScene(route.project, route.room) });
+  if (made.ok) {
+    state.templateOpen = false; state.templateError = ''; state.templateDraft = '';
+    state.topNote = `Template saved: ${made.template.name}`;
+    drawWorkspace();
+    const el = document.getElementById('template-open'); if (el) el.focus({ preventScroll: true });
+    return;
+  }
+  state.templateDraft = value;
+  state.templateError = made.errors.limit || made.errors.name || made.errors.size;
+  drawWorkspace();
+  const el = document.getElementById('template-name'); if (el) el.focus({ preventScroll: true });
+}
+
+// Downloads text as a file through a Blob and an anchor. Nothing is sent anywhere.
+function downloadFile(fileName, text) {
+  const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = fileName;
+  const host = document.body || null;
+  if (host && host.appendChild) host.appendChild(link);
+  link.click();
+  if (host && link.remove) link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 0);
+}
+
+function doExport() {
+  const out = exportFor(route.project);
+  if (!out) return;
+  downloadFile(out.fileName, out.text);
+  state.topNote = `Exported ${out.fileName}`;
+  drawWorkspace();
+  const el = document.getElementById('export'); if (el) el.focus({ preventScroll: true });
+}
+
+// Returns true when the click was a top bar button.
+function topbarClick(event) {
+  const el = event.target && event.target.closest ? event.target.closest('[data-action]') : null;
+  if (!el || route.name !== 'workspace' || !el.closest('#topbar')) return false;
+  const action = el.dataset.action;
+  if (action === 'undo' || action === 'redo') { if (!el.disabled) doHistory(action); return true; }
+  if (action === 'export') { doExport(); return true; }
+  if (action === 'open-rename') {
+    const own = projects.get(route.project); // a sample has no stored record, so it has no Rename
+    if (!own) return true;
+    state.renameDraft = own.name; dispatch(state, { type: 'open-rename' }, CONFIG); drawWorkspace();
+    const box = document.getElementById('rename-input'); if (box) box.focus({ preventScroll: true });
+    return true;
+  }
+  if (action === 'open-template' || action === 'cancel-template' || action === 'cancel-rename') {
+    dispatch(state, { type: action }, CONFIG); drawWorkspace();
+    const next = document.querySelector(action === 'open-template' ? '#template-name' : (action === 'cancel-rename' ? '#rename-open' : '#template-open'));
+    if (next) next.focus({ preventScroll: true });
+    return true;
+  }
+  return false;
 }
 
 // M2: Save size. Reads the three boxes, saves through the store, and draws the workspace again with the status or the inline errors.
@@ -323,6 +424,8 @@ function act(action) {
 // Typing is remembered as it happens, so the words survive a redraw (for example when Expand is pressed).
 screen.addEventListener('input', (event) => {
   if (state && event.target.id === 'chat-input') state.chat.draft = event.target.value;
+  if (state && event.target.id === 'rename-input') state.renameDraft = event.target.value;
+  if (state && event.target.id === 'template-name') state.templateDraft = event.target.value;
   // M2: typed size values are remembered, so they survive a redraw (for example when a side panel is collapsed).
   if (state && route.name === 'workspace' && event.target.closest && event.target.closest('#room-form')) {
     const prior = state.sizeForm && state.sizeForm.room === route.room ? state.sizeForm : { room: route.room, values: { w: '', l: '', h: '' }, errors: {} };
@@ -335,6 +438,8 @@ screen.addEventListener('submit', (event) => {
   if (route.name === 'projects' && event.target.id === 'create-form') { submitCreate(); return; }
   if (route.name === 'profile' && event.target.id === 'profile-form') { submitProfile(); return; }
   if (state && route.name === 'workspace' && event.target.id === 'room-form') { submitSize(); return; }
+  if (state && route.name === 'workspace' && event.target.id === 'rename-form') { submitRename(); return; }
+  if (state && route.name === 'workspace' && event.target.id === 'template-form') { submitTemplate(); return; }
   if (state && event.target.id === 'chat-form') act({ type: 'send', text: document.getElementById('chat-input').value });
 });
 
@@ -346,6 +451,7 @@ screen.addEventListener('pointercancel', scenePointerCancel);
 screen.addEventListener('click', (event) => {
   projectsClick(event);
   settingsClick(event);
+  if (state && topbarClick(event)) return;
   if (state && materialsClick(event)) return;
   if (state && sceneClick(event)) return;
   const el = state && event.target.closest ? event.target.closest('[data-action]') : null;
@@ -358,7 +464,18 @@ screen.addEventListener('click', (event) => {
   if (dispatch(state, { type: action, id: el.dataset.id }, CONFIG)) { drawWorkspace(); focusAfter(action, el.dataset.id); }
 });
 
+// M6: Ctrl or Cmd + Z is Undo; with Shift it is Redo. Ignored while typing in a box.
+function historyKey(event) {
+  if (!state || route.name !== 'workspace' || !(event.ctrlKey || event.metaKey) || event.altKey || String(event.key).toLowerCase() !== 'z') return false;
+  const tag = event.target && event.target.tagName ? String(event.target.tagName).toLowerCase() : '';
+  if (tag === 'input' || tag === 'textarea' || tag === 'select') return false;
+  doHistory(event.shiftKey ? 'redo' : 'undo');
+  if (event.preventDefault) event.preventDefault();
+  return true;
+}
+
 document.addEventListener('keydown', (event) => {
+  if (historyKey(event)) return;
   if (sceneKey(event)) return;
   const wasBuildExpanded = Boolean(state && state.build3dExpanded);
   if (state && handleKey(state, event.key, CONFIG)) { drawWorkspace(); focusAfter(wasBuildExpanded ? 'toggle-build-expand' : 'collapse'); }

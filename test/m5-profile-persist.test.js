@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { resetAll } from '../docs/app/project-store.js?v=C9';
+import { resetAll } from '../docs/app/project-store.js?v=C10';
 
 const checkedValue = (app) => app.$$('#profile-form input[name="style"]').filter((r) => r.checked).map((r) => r.attrs.value);
 const choose = (app, value) => { for (const r of app.$$('#profile-form input[name="style"]')) r.checked = r.attrs.value === value; };
