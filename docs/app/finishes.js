@@ -1,6 +1,6 @@
 // M4 finishes: the floor and wall finish of a room, kept in the scene as the optional field finishes: { floor: id, wall: id }.
 // The materials come from docs/config/materials.json. Every function here is pure (no page, no storage, no network).
-import materialsRaw from '../config/materials.json?v=C8' with { type: 'json' };
+import materialsRaw from '../config/materials.json?v=C9' with { type: 'json' };
 
 export const KINDS = ['floor', 'wall'];
 const HEX = /^#[0-9a-fA-F]{6}$/;

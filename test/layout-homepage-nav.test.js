@@ -14,7 +14,7 @@ test('home_nav_shows_exactly_profile_projects_settings', () => {
   assert.deepEqual(again, ['Profile', 'Projects', 'Settings']);
 });
 
-test('home_nav_targets_are_placeholder_pages_with_a_title', () => {
+test('home_nav_targets_are_pages_with_a_title', () => {
   for (const [hash, title] of [['#/profile', 'Profile'], ['#/projects', 'Projects'], ['#/settings', 'Settings']]) {
     const route = parseHash(hash);
     assert.notEqual(route.name, 'notfound', hash);
@@ -22,7 +22,8 @@ test('home_nav_targets_are_placeholder_pages_with_a_title', () => {
     assert.match(html, new RegExp(`<h1[^>]*>${title}</h1>`));
     assert.match(breadcrumbHtml(route), new RegExp(`<li aria-current="page">${title}</li>`));
   }
-  assert.match(screenHtml(parseHash('#/profile')), /Placeholder — built later/);
-  assert.match(screenHtml(parseHash('#/settings')), /Placeholder — built later/);
+  // M5: Profile and Settings are real pages now (form, Live AI line, reset), no longer placeholders.
+  assert.match(screenHtml(parseHash('#/profile')), /<form id="profile-form"/);
+  assert.match(screenHtml(parseHash('#/settings')), /Live AI: OFF in this demo/);
   assert.equal(parseHash('#/profile/x').name, 'notfound');
 });

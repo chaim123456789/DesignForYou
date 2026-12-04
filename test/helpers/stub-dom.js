@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 
 // Browser storage stand-in, installed when this file is first loaded, so a test that imports this helper BEFORE the project store gets a store that writes to it.
 const memory = new Map();
-export const sharedStorage = { getItem: (k) => (memory.has(k) ? memory.get(k) : null), setItem: (k, v) => memory.set(k, String(v)), removeItem: (k) => memory.delete(k) };
+export const sharedStorage = { getItem: (k) => (memory.has(k) ? memory.get(k) : null), setItem: (k, v) => memory.set(k, String(v)), removeItem: (k) => memory.delete(k), key: (i) => [...memory.keys()][i] ?? null, get length() { return memory.size; } };
 if (!globalThis.localStorage) Object.defineProperty(globalThis, 'localStorage', { configurable: true, writable: true, value: sharedStorage });
 
 const VOID = new Set(['input', 'br', 'hr', 'img', 'meta', 'link']);
@@ -169,7 +169,7 @@ export async function loadApp({ hash = '#/home', storage } = {}) {
   }
   Object.assign(globalThis, { document: doc, window: win, location, DOMParser: DOMParserStub });
   const stamp = `${Date.now()}-${Math.random()}`;
-  await import(`../../docs/app/app.js?v=C8&load=${stamp}`);
+  await import(`../../docs/app/app.js?v=C9&load=${stamp}`);
   const screen = doc.getElementById('app-screen');
   const crumbs = doc.getElementById('breadcrumb');
 

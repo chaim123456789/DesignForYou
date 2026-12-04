@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C8';
-import { READY_PROMPTS } from '../docs/app/config.js?v=C8';
+import * as store from '../docs/app/project-store.js?v=C9';
+import { READY_PROMPTS } from '../docs/app/config.js?v=C9';
 
 const original = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
 const setNavigator = (value) => Object.defineProperty(globalThis, 'navigator', { value, configurable: true, writable: true });

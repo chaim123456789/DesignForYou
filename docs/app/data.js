@@ -1,4 +1,4 @@
-import sampleScenesRaw from '../config/sample-scenes.json?v=C8' with { type: 'json' };
+import sampleScenesRaw from '../config/sample-scenes.json?v=C9' with { type: 'json' };
 
 // B1 shell data. Plain lists, so later categories can change them without touching the screens (rule 7).
 // Workspace boxes are region names only. No ribbon tab, step or agent is named here.
@@ -32,6 +32,7 @@ export const NAV = [
 ];
 export const CARD_TEXT = {
   profile: 'Start your profile',
+  profileEdit: 'Edit your profile',
   createFirst: 'Create your first project',
   create: 'Create a project',
   yourProjects: 'Your projects',
@@ -61,3 +62,10 @@ export function sampleScene(id, room) {
   if (scene.finishes) out.finishes = { ...scene.finishes };
   return out;
 }
+
+// M5: the Preferred style choices on the Profile page. `suggests` is the sample project that matches the style (null for "Not sure yet").
+export const PROFILE_STYLES = [
+  { id: 'warm-timeless', label: 'Warm timeless', suggests: 'apartment' },
+  { id: 'dark-luxury', label: 'Dark luxury', suggests: 'villa' },
+  { id: 'not-sure', label: 'Not sure yet', suggests: null },
+];
