@@ -1,9 +1,9 @@
 // M3 (C5): each of the four sample rooms has a preset scene of 4 to 7 items that validates against its fixed room size.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { PROJECTS, sampleScene, SAMPLE } from '../docs/app/data.js?v=C6';
-import { validateScene, stickersFor } from '../docs/app/scene.js?v=C6';
-import * as store from '../docs/app/project-store.js?v=C6';
+import { PROJECTS, sampleScene, SAMPLE } from '../docs/app/data.js?v=C8';
+import { validateScene, stickersFor } from '../docs/app/scene.js?v=C8';
+import * as store from '../docs/app/project-store.js?v=C8';
 
 const ROOMS = ['living', 'bedroom'];
 
@@ -17,7 +17,7 @@ test('all_four_sample_scenes_validate_against_their_room_sizes', () => {
     assert.equal(scene.version, 1);
     assert.equal(scene.room, room);
     assert.ok(scene.items.length >= 4 && scene.items.length <= 7, `${sample.id} ${room}: ${scene.items.length} items`);
-    assert.deepEqual(Object.keys(scene).sort(), ['items', 'room', 'version'], 'no room size inside the scene');
+    assert.deepEqual(Object.keys(scene).sort(), ['finishes', 'items', 'room', 'version'], 'only the optional finishes field was added; no room size inside the scene');
     n += 1;
   }
   assert.equal(n, 4);

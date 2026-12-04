@@ -1,8 +1,8 @@
 // C2: with zero stored projects, Home shows "Create your first project", no "Your projects" list, and the static sample link.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C6';
-import { screenHtml } from '../docs/app/views.js?v=C6';
+import * as store from '../docs/app/project-store.js?v=C8';
+import { screenHtml } from '../docs/app/views.js?v=C8';
 
 test('first_time_home_is_driven_by_an_empty_store', () => {
   assert.deepEqual(store.list(), []);

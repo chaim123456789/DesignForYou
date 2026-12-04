@@ -1,13 +1,15 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C6';
-import { breadcrumbHtml, screenHtml } from './views.js?v=C6';
-import { CONFIG } from './config.js?v=C6';
-import { startMic } from './chat.js?v=C6';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C6';
-import * as projects from './project-store.js?v=C6';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C6';
-import { wrapQuarter } from './iso.js?v=C6';
-import { loadTheme } from '../workspace/store.js?v=C6';
+import { parseHash, toHash } from './routes.js?v=C8';
+import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C8';
+import { CONFIG } from './config.js?v=C8';
+import { startMic } from './chat.js?v=C8';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C8';
+import * as projects from './project-store.js?v=C8';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C8';
+import { wrapQuarter } from './iso.js?v=C8';
+import { applyFinish, clearFinish } from './finishes.js?v=C8';
+import { READY_PROMPTS } from './config.js?v=C8';
+import { loadTheme } from '../workspace/store.js?v=C8';
 
 // The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
 document.documentElement.setAttribute('data-theme', loadTheme());
@@ -124,7 +126,14 @@ function afterSceneChange(selectId, focusSelector) {
 
 function addSticker(stickerId, x, y) {
   const size = roomSize();
-  if (!size || state.currentStep !== 'plan') return;
+  if (!size || (state.currentStep !== 'plan' && state.currentStep !== 'materials')) return;
+  if (state.currentStep === 'materials') {
+    // M4: the Furniture tab uses this same function. The new item is not selected; the focus stays on the button.
+    if (materialsLock(route.project, route.room)) return;
+    const done = projects.updateScene(route.project, route.room, (scene) => addItem(scene, stickerId, roomCentre(size).x, roomCentre(size).y, size));
+    if (done.ok && done.changed) afterSceneChange(state.selectedId, `[data-action="add-furniture"][data-id="${stickerId}"]`);
+    return;
+  }
   const at = x === undefined ? roomCentre(size) : { x, y };
   const made = projects.updateScene(route.project, route.room, (scene) => addItem(scene, stickerId, at.x, at.y, size));
   if (made.ok && made.changed) afterSceneChange(made.scene.items[made.scene.items.length - 1].id);
@@ -159,6 +168,46 @@ function sceneClick(event) {
   // A click on empty floor puts the item down (nothing selected).
   if (target.closest('#plan-svg') && state.selectedId) { afterSceneChange(null); return true; }
   return false;
+}
+
+// ---- M4: the Materials step. Finishes go through projects.updateScene. Everything that edits stops when materialsLock gives a reason. ----
+function finishChange(fn, focusSelector) {
+  if (materialsLock(route.project, route.room)) return;
+  const made = projects.updateScene(route.project, route.room, fn);
+  if (made.ok) { drawWorkspace(); const el = document.querySelector(focusSelector); if (el) el.focus({ preventScroll: true }); }
+}
+
+function copyPrompt(id) {
+  const prompt = READY_PROMPTS.find((p) => p.id === id);
+  if (!prompt) return;
+  const board = typeof navigator !== 'undefined' && navigator ? navigator.clipboard : null;
+  const manual = () => { state.copiedId = null; state.manualId = id; drawWorkspace(); const box = document.getElementById('prompt-manual'); if (box) { if (box.focus) box.focus({ preventScroll: true }); if (box.select) box.select(); } };
+  if (!board || typeof board.writeText !== 'function') { manual(); return; }
+  const shown = state;
+  let pending;
+  try { pending = Promise.resolve(board.writeText(prompt.text)); } catch { manual(); return; }
+  pending.then(() => {
+    if (state !== shown) return;
+    state.copiedId = id; state.manualId = null; drawWorkspace();
+    const el = document.querySelector(`[data-action="copy-prompt"][data-id="${id}"]`); if (el) el.focus({ preventScroll: true });
+  }, () => { if (state === shown) manual(); });
+}
+
+// Returns true when the click was a Materials button.
+function materialsClick(event) {
+  const el = event.target && event.target.closest ? event.target.closest('[data-action="apply-finish"],[data-action="clear-finish"],[data-action="rate"],[data-action="add-furniture"],[data-action="copy-prompt"]') : null;
+  if (!el || route.name !== 'workspace' || state.currentStep !== 'materials') return false;
+  const d = el.dataset;
+  if (el.dataset.action === 'apply-finish') finishChange((scene) => applyFinish(scene, d.id), `[data-action="apply-finish"][data-id="${d.id}"]`);
+  else if (el.dataset.action === 'clear-finish') finishChange((scene) => clearFinish(scene, d.kind), `[data-action="select-step"][data-id="materials"]`);
+  else if (el.dataset.action === 'rate') {
+    if (!materialsLock(route.project, route.room) && projects.rateInspiration(route.project, d.card, d.rating).ok) {
+      drawWorkspace();
+      const next = document.querySelector(`[data-action="rate"][data-card="${d.card}"][data-rating="${d.rating}"]`); if (next) next.focus({ preventScroll: true });
+    }
+  } else if (el.dataset.action === 'add-furniture') addSticker(d.id);
+  else copyPrompt(d.id);
+  return true;
 }
 
 function scenePointerDown(event) {
@@ -267,6 +316,7 @@ screen.addEventListener('pointercancel', scenePointerCancel);
 
 screen.addEventListener('click', (event) => {
   projectsClick(event);
+  if (state && materialsClick(event)) return;
   if (state && sceneClick(event)) return;
   const el = state && event.target.closest ? event.target.closest('[data-action]') : null;
   if (!el) return;

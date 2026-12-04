@@ -1,0 +1,10 @@
+[
+  { "id": "warmer", "label": "Warmer", "text": "Make this living room feel warmer." },
+  { "id": "more-space", "label": "More space", "text": "Make this room feel bigger without adding anything." },
+  { "id": "calmer", "label": "Calmer", "text": "Make this room calmer and quieter to relax in." },
+  { "id": "darker", "label": "Darker and richer", "text": "Give this room a darker, richer look with deeper wall colours." },
+  { "id": "lighter", "label": "Lighter and fresher", "text": "Make this room lighter and fresher using pale floors and walls." },
+  { "id": "cosy-bedroom", "label": "Cosier bedroom", "text": "Make this bedroom cosier for sleeping." },
+  { "id": "better-flow", "label": "Better flow", "text": "Rearrange the furniture so it is easier to walk around the room." },
+  { "id": "match-style", "label": "Match my taste", "text": "Suggest finishes that match the styles I rated Love." }
+]

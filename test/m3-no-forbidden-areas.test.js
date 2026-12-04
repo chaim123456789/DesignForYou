@@ -1,4 +1,4 @@
-// M3: nothing changed in Knowledge/, src/construction/, Language, Maths or the Skills Brain; Materials is still an empty frame; no new dependency in package.json.
+// M3: nothing changed in Knowledge/, src/construction/, Language, Maths or the Skills Brain; no new dependency in package.json.
 // The changed-file check compares with main (or origin/main). If git or both refs are missing, that part says so and is skipped, not passed silently.
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -39,14 +39,15 @@ test('only_docs_app_docs_config_tests_and_the_two_logs_changed', (t) => {
   assert.deepEqual(files.filter((p) => !allowed(p)), []);
 });
 
-test('materials_is_still_an_empty_frame', async () => {
+test('materials_step_is_now_built_in_m4', async () => {
   const app = await loadApp({ hash: '#/workspace/apartment/living' });
   app.click('[data-action="select-step"][data-id="materials"]');
   const frame = app.$('[data-step="materials"]');
   assert.equal(frame.hidden, false);
-  assert.deepEqual(frame.children.map((c) => c.tagName), ['h3', 'p']);
-  assert.equal(frame.textContent, 'MaterialsMaterials: placeholder, built later');
-  assert.equal(frame.querySelectorAll('button, svg, form, input').length, 0);
+  // M4: the frame is no longer empty. It still has its heading, and the other two step frames are unchanged placeholders.
+  assert.equal(frame.children[0].tagName, 'h3');
+  assert.equal(frame.querySelectorAll('[data-action="materials-tab"]').length, 4);
+  assert.equal(app.$('[data-step="build"]').textContent, 'BuildBuild: placeholder, built later');
 });
 
 test('the_later_features_are_not_built_yet', () => {

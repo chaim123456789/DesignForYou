@@ -1,7 +1,7 @@
 // C2: projects are written to localStorage under dfy.projects.v1 and read back by a new store. Uses a fake storage object.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore, STORAGE_KEY } from '../docs/app/project-store.js?v=C6';
+import { createStore, STORAGE_KEY } from '../docs/app/project-store.js?v=C8';
 
 const fake = (start = {}) => { const data = new Map(Object.entries(start)); const calls = []; return { getItem: (k) => { calls.push(['get', k]); return data.has(k) ? data.get(k) : null; }, setItem: (k, v) => { calls.push(['set', k]); data.set(k, String(v)); }, data, calls }; };
 

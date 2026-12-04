@@ -124,6 +124,11 @@ html { scroll-behavior: smooth; }
 /* M3: pointer drag must reach the page on touch screens, so the draggable parts opt out of scrolling and text selection. Nothing else. */
 .sticker, .plan-item, #build-3d-svg { touch-action: none; user-select: none; }
 
+/* M4: the three Materials regions sit side by side. Layout only; no look. */
+.materials-regions { display: flex; gap: var(--space-3); align-items: flex-start; }
+.materials-regions > [data-region] { flex: 0 1 auto; min-width: 0; }
+.materials-regions > [data-region="preview"] { flex: 1 1 auto; }
+
 /* M2: the three Plan regions sit side by side. Layout only; no look. */
 .plan-regions { display: flex; gap: var(--space-3); align-items: flex-start; }
 .plan-regions > [data-region] { flex: 0 1 auto; min-width: 0; }

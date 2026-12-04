@@ -1,4 +1,4 @@
-import sampleScenesRaw from '../config/sample-scenes.json?v=C6' with { type: 'json' };
+import sampleScenesRaw from '../config/sample-scenes.json?v=C8' with { type: 'json' };
 
 // B1 shell data. Plain lists, so later categories can change them without touching the screens (rule 7).
 // Workspace boxes are region names only. No ribbon tab, step or agent is named here.
@@ -57,5 +57,7 @@ export function sampleScene(id, room) {
   const scene = sampleScenesRaw[key] && sampleScenesRaw[key][room];
   const entry = id === SAMPLE.id ? SAMPLE : PROJECTS.find((p) => p.id === id);
   if (!scene || !entry || !entry.rooms.includes(room)) return null;
-  return { ...scene, items: scene.items.map((i) => ({ ...i })) };
+  const out = { ...scene, items: scene.items.map((i) => ({ ...i })) };
+  if (scene.finishes) out.finishes = { ...scene.finishes };
+  return out;
 }

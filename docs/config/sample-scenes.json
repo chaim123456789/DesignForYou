@@ -3,6 +3,10 @@
     "living": {
       "version": 1,
       "room": "living",
+      "finishes": {
+        "floor": "oak",
+        "wall": "warm-white"
+      },
       "items": [
         {
           "id": "rug-1",
@@ -10,7 +14,7 @@
           "x": 2.5,
           "y": 2.3,
           "rotation": 0,
-          "w": 2.0,
+          "w": 2,
           "d": 1.4,
           "h": 0.02
         },
@@ -20,7 +24,7 @@
           "x": 2.5,
           "y": 3.4,
           "rotation": 0,
-          "w": 2.0,
+          "w": 2,
           "d": 0.9,
           "h": 0.8
         },
@@ -79,15 +83,19 @@
     "bedroom": {
       "version": 1,
       "room": "bedroom",
+      "finishes": {
+        "floor": "oak",
+        "wall": "warm-white"
+      },
       "items": [
         {
           "id": "double-bed-1",
           "type": "double-bed",
-          "x": 2.0,
+          "x": 2,
           "y": 1.1,
           "rotation": 0,
           "w": 1.6,
-          "d": 2.0,
+          "d": 2,
           "h": 0.5
         },
         {
@@ -113,17 +121,17 @@
         {
           "id": "rug-1",
           "type": "rug",
-          "x": 2.0,
+          "x": 2,
           "y": 2.4,
           "rotation": 0,
-          "w": 2.0,
+          "w": 2,
           "d": 1.4,
           "h": 0.02
         },
         {
           "id": "wardrobe-1",
           "type": "wardrobe",
-          "x": 2.0,
+          "x": 2,
           "y": 3.2,
           "rotation": 0,
           "w": 1.8,
@@ -134,7 +142,7 @@
           "id": "dresser-1",
           "type": "dresser",
           "x": 3.7,
-          "y": 2.0,
+          "y": 2,
           "rotation": 90,
           "w": 1.2,
           "d": 0.5,
@@ -147,14 +155,18 @@
     "living": {
       "version": 1,
       "room": "living",
+      "finishes": {
+        "floor": "dark-stone",
+        "wall": "charcoal"
+      },
       "items": [
         {
           "id": "rug-1",
           "type": "rug",
           "x": 3.8,
-          "y": 3.0,
+          "y": 3,
           "rotation": 0,
-          "w": 2.0,
+          "w": 2,
           "d": 1.4,
           "h": 0.02
         },
@@ -164,7 +176,7 @@
           "x": 3.8,
           "y": 4.7,
           "rotation": 0,
-          "w": 2.0,
+          "w": 2,
           "d": 0.9,
           "h": 0.8
         },
@@ -172,7 +184,7 @@
           "id": "coffee-table-1",
           "type": "coffee-table",
           "x": 3.8,
-          "y": 3.0,
+          "y": 3,
           "rotation": 0,
           "w": 1.1,
           "d": 0.6,
@@ -182,7 +194,7 @@
           "id": "armchair-1",
           "type": "armchair",
           "x": 1.6,
-          "y": 3.0,
+          "y": 3,
           "rotation": 90,
           "w": 0.9,
           "d": 0.9,
@@ -192,7 +204,7 @@
           "id": "armchair-2",
           "type": "armchair",
           "x": 5.9,
-          "y": 3.0,
+          "y": 3,
           "rotation": 270,
           "w": 0.9,
           "d": 0.9,
@@ -223,6 +235,10 @@
     "bedroom": {
       "version": 1,
       "room": "bedroom",
+      "finishes": {
+        "floor": "dark-stone",
+        "wall": "charcoal"
+      },
       "items": [
         {
           "id": "double-bed-1",
@@ -231,7 +247,7 @@
           "y": 1.2,
           "rotation": 0,
           "w": 1.6,
-          "d": 2.0,
+          "d": 2,
           "h": 0.5
         },
         {
@@ -267,7 +283,7 @@
         {
           "id": "desk-1",
           "type": "desk",
-          "x": 4.0,
+          "x": 4,
           "y": 4.1,
           "rotation": 0,
           "w": 1.2,
@@ -290,7 +306,7 @@
           "x": 2.5,
           "y": 2.9,
           "rotation": 0,
-          "w": 2.0,
+          "w": 2,
           "d": 1.4,
           "h": 0.02
         }
