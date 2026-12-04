@@ -1,7 +1,7 @@
 // M9 (C13) Part A: scalePlan is a pure function. Item centres and wall end points move in proportion and snap to 0.1 m; item sizes do not change.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { scalePlan } from '../docs/app/plan-scale.js?v=C14';
+import { scalePlan } from '../docs/app/plan-scale.js?v=C15';
 
 const old = { w: 5, l: 4, h: 2.6 };
 const item = (id, type, x, y, o = {}) => ({ id, type, x, y, rotation: 0, w: 1, d: 1, h: 1, ...o });

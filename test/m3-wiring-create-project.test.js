@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C14';
+import * as store from '../docs/app/project-store.js?v=C15';
 
 const STORE_KEY = 'dfy.projects.v1';
 

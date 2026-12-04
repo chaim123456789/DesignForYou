@@ -3,10 +3,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=C14';
-import { parseHash } from '../docs/app/routes.js?v=C14';
-import * as profile from '../docs/app/profile-store.js?v=C14';
-import * as store from '../docs/app/project-store.js?v=C14';
+import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=C15';
+import { parseHash } from '../docs/app/routes.js?v=C15';
+import * as profile from '../docs/app/profile-store.js?v=C15';
+import * as store from '../docs/app/project-store.js?v=C15';
 
 const baseline = JSON.parse(readFileSync(new URL('./fixtures/m10-text-baseline.json', import.meta.url), 'utf8'));
 const text = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -36,8 +36,10 @@ function check(name, route) {
   assert.ok(before, name);
   const after = now(route);
   assert.equal(after.text, before.text, `${name}: the visible text`);
-  assert.deepEqual(after.ids, before.ids, `${name}: the ids`);
-  assert.deepEqual(after.data, idless(before.data), `${name}: the data-* attributes`);
+  // M11 only adds: the grid pattern id and a data-category on each plan item. Nothing is removed or renamed.
+  assert.deepEqual(after.ids.filter((i) => !before.ids.includes(i)), name.startsWith('workspace') ? ['plan-grid'] : [], `${name}: no id was added except the plan grid`);
+  assert.deepEqual(before.ids.filter((i) => !after.ids.includes(i)), [], `${name}: no id was removed`);
+  assert.deepEqual(after.data.filter((d) => !d.startsWith('data-category=')), idless(before.data), `${name}: the data-* attributes (data-category is new)`);
   if (name.startsWith('home')) assert.deepEqual([before.crumbs, after.crumbs], ['Home', ''], `${name}: only the Home label is gone`);
   else assert.equal(after.crumbs, before.crumbs, `${name}: the breadcrumb`);
 }

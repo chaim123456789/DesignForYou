@@ -195,6 +195,103 @@ fieldset label { display: inline-flex; align-items: center; gap: var(--space-2);
 /* M3: pointer drag must reach the page on touch screens, so the draggable parts opt out of scrolling and text selection. Nothing else. */
 .sticker, .plan-item, #build-3d-svg { touch-action: none; user-select: none; }
 
+/* ------------------------------------------------------------------ M11 styling B: the workspace look. Tokens only: no colour, size, radius or shadow of its own. */
+/* Category colours: the agent colours of the token file, with --agent-ink for the labels on them (contrast 4.5 to 1 in every theme). Plan and 3D use the same ones. */
+[data-category="seating"] { --item-fill: var(--agent-furniture); }
+[data-category="beds"] { --item-fill: var(--agent-decor); }
+[data-category="tables"] { --item-fill: var(--agent-floors); }
+[data-category="storage"] { --item-fill: var(--agent-walls); }
+[data-category="lighting"] { --item-fill: var(--agent-lighting); }
+[data-category="soft"], [data-category="other"] { --item-fill: var(--agent-style); }
+/* Chrome: top bar, badge strip, step bar, room switch */
+.ws-box { border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); }
+#topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-4); margin: var(--space-2) 0 var(--space-3); padding: var(--space-3) var(--space-4); border: var(--line-width) solid var(--line); border-radius: var(--radius); background: var(--bar-bg); color: var(--bar-text); }
+#topbar p { margin: 0; }
+#topbar-name { font-size: var(--text-lead); font-weight: var(--weight-title); }
+#topbar-room { display: inline-block; padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--accent-soft); color: var(--text); }
+#topbar-buttons { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+#topbar form { flex: 1 1 100%; }
+#agent-badges { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-3); padding: 0; list-style: none; }
+.agent-badge { min-height: var(--badge-size-large); padding: 0 var(--space-3); border-color: var(--line-control); background: var(--accent-soft); color: var(--text); }
+.steps { margin-bottom: var(--space-2); }
+.step { min-width: var(--rail-width); }
+.step.current { box-shadow: var(--shadow-2); }
+.room-switch ul { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-3); padding: 0; list-style: none; }
+.room-switch a { display: inline-flex; align-items: center; min-height: var(--control-height); padding: 0 var(--space-4); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); text-decoration: none; }
+.room-switch a[aria-current="page"] { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); font-weight: var(--weight-strong); }
+/* Panels as cards */
+[data-region] { box-sizing: border-box; padding: var(--space-3); border: var(--line-width) solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-1); }
+[data-region] > h4 { margin: 0 0 var(--space-2); }
+[data-region] h5 { margin: 0 0 var(--space-2); font-size: var(--text-base); font-weight: var(--weight-title); }
+#walls { padding: var(--space-3); border: var(--line-width) solid var(--line); border-radius: var(--radius); background: var(--surface); }
+#wall-list, #applied-list { margin: 0; padding: 0; list-style: none; }
+#wall-list > li, #applied-list > li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); padding: var(--space-2) 0; border-bottom: var(--line-width) solid var(--line); }
+.build-header { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin: 0 0 var(--space-3); }
+.view-toggle { display: flex; gap: var(--space-1); }
+.build-3d-tools { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-2); }
+/* Plan: the 2D area, a 1 m grid, items filled by category, a clear selection, the drop highlight, sticker cards */
+#plan2d-body, #preview-body, #build-2d { padding: var(--space-2); border: var(--line-width) solid transparent; border-radius: var(--radius); background: var(--surface-2); }
+#plan2d-body.drop-target { border-color: var(--focus); border-style: dashed; background: var(--accent-soft); outline: var(--focus-width) dashed var(--focus); outline-offset: var(--focus-offset); }
+.plan-grid-line { fill: none; stroke: var(--line-control); stroke-width: var(--line-width); stroke-opacity: 0.4; }
+.plan-grid { stroke: none; }
+.plan-wall { stroke: var(--text); }
+.plan-item rect { fill: var(--item-fill, var(--agent-style)); stroke: var(--shade-ink); stroke-width: var(--line-width-strong); }
+.plan-item text { fill: var(--agent-ink); font-weight: var(--weight-strong); }
+.plan-item[data-selected="true"] rect { stroke: var(--focus); stroke-width: var(--line-width-bar); filter: drop-shadow(0 0 var(--space-1) var(--focus)); }
+.plan-item[data-item] { cursor: grab; }
+#wall-start { fill: var(--accent); stroke: var(--focus); stroke-width: var(--line-width-strong); }
+#sticker-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 7rem), 1fr)); gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.sticker { width: 100%; min-height: var(--bar-height); border-radius: var(--radius); background: var(--surface-2); box-shadow: var(--shadow-1); cursor: grab; text-align: center; }
+/* Build 3D: shaded faces, soft shadows, finishes on the floor and walls, a smooth Expand and Collapse */
+#build-3d { overflow: hidden; padding: var(--space-3); border-radius: var(--radius); background: var(--surface-2); }
+#build-3d-svg { display: block; margin: 0 auto; max-width: 100%; transform-origin: top left; }
+#b3-floor[fill="none"] { fill: var(--surface-3); stroke: var(--line-control); }
+.b3-wall[fill="none"] { fill: var(--surface-3); fill-opacity: 0.5; stroke: var(--line-control); }
+.b3-shadow { fill: var(--shade-ink); fill-opacity: 0.35; stroke: none; pointer-events: none; }
+.b3-face { fill: var(--item-fill, var(--agent-style)); stroke: var(--shade-ink); stroke-width: var(--line-width); stroke-linejoin: round; }
+.b3-shade { fill: var(--shade-ink); stroke: none; pointer-events: none; }
+.b3-item text { fill: var(--agent-ink); font-weight: var(--weight-strong); }
+.b3-partition .b3-face { fill: var(--accent); stroke: var(--line-control); }
+#build-3d-svg { transition: transform var(--dur-slow) var(--ease-calm), opacity var(--dur-slow) var(--ease-calm); }
+#build-3d-svg.motion-from-expand { transform: scale(0.62); opacity: 0.6; }
+#build-3d-svg.motion-from-collapse { transform: scale(1.6); opacity: 0.6; }
+/* Materials: tab bar, swatch grid with a selected ring, Love / Like / Not for me, Applied finishes */
+.materials-tabs { display: flex; flex-wrap: wrap; gap: var(--space-1); margin: 0 0 var(--space-3); padding: var(--space-1); border-radius: var(--radius-pill); background: var(--surface-2); }
+.materials-tab { border-color: transparent; background: transparent; }
+[data-group] > ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); gap: var(--space-2); margin: 0 0 var(--space-3); padding: 0; list-style: none; }
+.swatch { display: flex; align-items: center; gap: var(--space-2); width: 100%; border-radius: var(--radius); text-align: left; }
+.swatch[aria-pressed="true"] { border-color: var(--focus); background: var(--surface); color: var(--text); box-shadow: 0 0 0 var(--focus-width) var(--focus); }
+#inspiration-list, #furniture-list, #prompt-list { display: grid; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
+#inspiration-list > li, #furniture-list > li, #prompt-list > li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: var(--space-3); border: var(--line-width) solid var(--line); border-radius: var(--radius); background: var(--surface-2); }
+.rate-group { display: flex; flex-wrap: wrap; gap: var(--space-2); flex: 1 1 100%; }
+[data-rating="love"][aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+[data-rating="like"][aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--text); box-shadow: 0 0 0 var(--line-width-strong) var(--accent); }
+[data-rating="not-for-me"][aria-pressed="true"] { border-color: var(--danger-line); background: var(--danger-bg); color: var(--text); }
+/* Chat dock: bubbles, the banner as a chip, the mic, the input row */
+.ws-chat { border-radius: var(--radius); }
+#chat-header { margin: 0 0 var(--space-2); }
+#chat-banner { align-self: flex-start; margin: 0 0 var(--space-2); padding: var(--space-1) var(--space-3); border: var(--line-width) solid var(--note-line); border-radius: var(--radius-pill); background: var(--note-bg); color: var(--note-text); font-size: var(--text-small); }
+.chat-list { display: flex; flex-direction: column; gap: var(--space-2); }
+.msg { box-sizing: border-box; max-width: 85%; padding: var(--space-2) var(--space-3); border-radius: var(--radius); }
+.msg-you { align-self: flex-end; background: var(--accent); color: var(--accent-ink); }
+.msg-chat { align-self: flex-start; background: var(--surface-3); color: var(--text); }
+.chat-form { flex-wrap: wrap; align-items: stretch; }
+.chat-mic { min-width: var(--control-height); padding: 0; }
+/* Empty states, notes, inline errors and success messages */
+#plan-waiting, #build-waiting, #preview-waiting, #no-walls, #stickers-empty:not(:empty) { padding: var(--space-4); border: var(--line-width) dashed var(--line-control); border-radius: var(--radius); background: var(--surface-2); color: var(--text-muted); text-align: center; }
+#stickers-note, #materials-note, #wall-note, #plan-change-note, #sample-size-note { margin: 0 0 var(--space-3); padding: var(--space-2) var(--space-3); border: var(--line-width) solid var(--note-line); border-radius: var(--radius-sm); background: var(--note-bg); color: var(--note-text); }
+#size-status, #wall-message, #plan-preview, #topbar-status, #badge-note, #chat-mic-note { margin: var(--space-2) 0; padding: var(--space-1) var(--space-3); border-radius: var(--radius-sm); background: var(--note-bg); color: var(--note-text); }
+#size-status:empty, #wall-message:empty, #plan-preview:empty, #topbar-status:empty, #badge-note:empty, #chat-mic-note:empty { display: none; }
+/* Narrow screens (390 px): panels stack, the top bar and the build header wrap, nothing scrolls sideways */
+@media (max-width: 36rem) {
+  #topbar { flex-direction: column; align-items: stretch; }
+  .step { min-width: 0; flex: 1 1 auto; }
+  .msg { max-width: 95%; }
+  #build-3d, #plan2d-body, #preview-body, #build-2d { padding: var(--space-1); }
+  [data-region] { padding: var(--space-2); }
+  #sticker-list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 6rem), 1fr)); }
+}
+
 /* M4: the three Materials regions sit side by side. Layout only; no look. */
 .materials-regions { display: flex; gap: var(--space-3); align-items: flex-start; }
 .materials-regions > [data-region] { flex: 0 1 auto; min-width: 0; }

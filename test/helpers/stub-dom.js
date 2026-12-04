@@ -169,7 +169,7 @@ export async function loadApp({ hash = '#/home', storage } = {}) {
   }
   Object.assign(globalThis, { document: doc, window: win, location, DOMParser: DOMParserStub });
   const stamp = `${Date.now()}-${Math.random()}`;
-  await import(`../../docs/app/app.js?v=C14&load=${stamp}`);
+  await import(`../../docs/app/app.js?v=C15&load=${stamp}`);
   const screen = doc.getElementById('app-screen');
   const crumbs = doc.getElementById('breadcrumb');
 

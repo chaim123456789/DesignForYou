@@ -1,12 +1,22 @@
 // M3 (C6) the Build 3D view without a library: a pure projection function. No page, no canvas, no storage.
 // The room is looked at from one corner (an isometric style view). The view turns in quarter turns (0 to 3). Everything is plain numbers;
 // views.js turns the result into inline SVG. Boxes only: each item is its w, d, h as a box.
-import { footprint } from './scene.js?v=C14';
-import { wallSolid } from './walls.js?v=C14';
+import { footprint } from './scene.js?v=C15';
+import { wallSolid } from './walls.js?v=C15';
 
 export const UNIT = 30; // drawing units per metre
 const COS = Math.sqrt(3) / 2;
 const r2 = (n) => Math.round(n * 100) / 100;
+
+// M11 face shading (pure). How dark each face of a box is drawn, from 0 (none) to 1. The top is the lightest; the left and right sides are darker
+// (the light comes from above and to the left, so the right side is the darkest). The page draws it as a dark overlay with this opacity.
+export function faceShading() {
+  return { top: 0, left: 0.22, right: 0.4 };
+}
+// The opacity of the faces of a wall (they are see-through): the top is the lightest, the sides are more solid.
+export function wallShading() {
+  return { top: 0.3, left: 0.45, right: 0.6 };
+}
 
 export const wrapQuarter = (q) => ((Math.round(q) % 4) + 4) % 4;
 
@@ -56,10 +66,12 @@ export function build3d(scene, size, quarter = 0) {
         [iso(x1, y0, 0), iso(x1, y1, 0), iso(x1, y1, h), iso(x1, y0, h)],
         [iso(x0, y1, 0), iso(x1, y1, 0), iso(x1, y1, h), iso(x0, y1, h)],
       ],
+      // M11: a soft shadow on the floor, a little larger than the footprint and pushed to the front and right.
+      shadow: [iso(x0 + 0.1, y0 + 0.1, 0), iso(x1 + 0.25, y0 + 0.1, 0), iso(x1 + 0.25, y1 + 0.25, 0), iso(x0 + 0.1, y1 + 0.25, 0)],
       labelAt: iso(c.x, c.y, h),
     };
   }).sort((a, b) => a.depth - b.depth || (a.id < b.id ? -1 : 1));
-  const points = [...floor, ...walls.flat(), ...items.flatMap((i) => [...i.top, ...i.faces.flat()])];
+  const points = [...floor, ...walls.flat(), ...items.flatMap((i) => [...i.top, ...i.faces.flat(), ...i.shadow])];
   const xs = points.map((p) => p[0]); const ys = points.map((p) => p[1]);
   const pad = 12;
   const minX = Math.min(...xs) - pad; const minY = Math.min(...ys) - pad;

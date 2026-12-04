@@ -32,7 +32,8 @@ test('every_transition_and_every_hover_rule_moves_only_transform_or_opacity', ()
 });
 
 test('the_new_m10_rules_added_no_animation_of_their_own', () => {
-  const block = css.slice(css.indexOf('\n:focus-visible {'), css.indexOf('/* M3: pointer drag'));
+  const raw = readFileSync(new URL('../docs/app/app.css', import.meta.url), 'utf8'); // with its comments, so the markers can be found
+  const block = raw.slice(raw.indexOf('\n:focus-visible {'), raw.indexOf('/* M3: pointer drag')).replace(/\/\*[\s\S]*?\*\//g, '');
   assert.ok(block.length > 3000);
   assert.doesNotMatch(block, /animation|transition|@keyframes|:hover/);
 });

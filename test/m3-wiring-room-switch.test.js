@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C14';
+import * as store from '../docs/app/project-store.js?v=C15';
 
 test('choosing_the_other_room_changes_the_route_and_the_current_room', async () => {
   const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project;

@@ -1,9 +1,9 @@
 // B2 workspace state (M2 adds the two Plan side panels, open or closed, and the room size form draft; neither is remembered): ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
-import { createChat, sendMessage, clearChat, MIC_NOTE } from './chat.js?v=C14';
-import { AGENT_BADGES, READY_PROMPTS } from './config.js?v=C14';
-import { wrapQuarter } from './iso.js?v=C14';
-import { loadPrefs, savePrefs } from '../workspace/store.js?v=C14';
+import { createChat, sendMessage, clearChat, MIC_NOTE } from './chat.js?v=C15';
+import { AGENT_BADGES, READY_PROMPTS } from './config.js?v=C15';
+import { wrapQuarter } from './iso.js?v=C15';
+import { loadPrefs, savePrefs } from '../workspace/store.js?v=C15';
 
 // M4: the four tabs of the Materials library, in order.
 export const MATERIALS_TABS = [
@@ -42,6 +42,7 @@ export function createState(config) {
     wallStart: null,
     wallMessage: '',
     planChange: null,
+    build3dMotion: null,
   };
 }
 
