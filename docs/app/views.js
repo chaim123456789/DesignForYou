@@ -1,18 +1,18 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C12';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C12';
-import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C12';
-import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C12';
-import { createState, MATERIALS_TABS } from './workspace-state.js?v=C12';
-import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C12';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C12';
-import { build3d } from './iso.js?v=C12';
-import { wallLabel } from './walls.js?v=C12';
-import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C12';
-import { listTemplates } from './template-store.js?v=C12';
-import { canUndo, canRedo } from './project-store.js?v=C12';
-import { getProfile, NAME_MAX } from './profile-store.js?v=C12';
-import { FIELDS, sizeLabel } from './room-size.js?v=C12';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C13';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C13';
+import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C13';
+import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C13';
+import { createState, MATERIALS_TABS } from './workspace-state.js?v=C13';
+import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C13';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C13';
+import { build3d } from './iso.js?v=C13';
+import { wallLabel } from './walls.js?v=C13';
+import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C13';
+import { listTemplates } from './template-store.js?v=C13';
+import { canUndo, canRedo } from './project-store.js?v=C13';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C13';
+import { FIELDS, sizeLabel } from './room-size.js?v=C13';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -350,6 +350,17 @@ function planHtml(state, plan) {
   const formError = errors.project ? `<p class="form-error" id="err-form" role="alert">${esc(errors.project)}</p>` : '';
   const sampleText = sample ? '<p id="sample-size-note">Sample sizes are fixed. Make your own copy to edit.</p>' : '';
   const props = `<form id="room-form" novalidate aria-label="Room size">${fields}${formError}<p><button type="submit" id="size-save"${sample ? ' disabled' : ''}>Save size</button></p></form>${sampleText}<p id="size-status" role="status">${esc(status)}</p>`;
+  // M9: the Change plan panel under the room form: new Width, Length, Height, Preview and Apply. Apply needs a valid preview of the same numbers.
+  const pc = state.planChange && state.planChange.room === room ? state.planChange : null;
+  const changeLock = sample ? 'Make my own copy to change the plan' : (!size ? 'Set the room size in Plan first' : null);
+  const cvalues = pc ? pc.values : (size ? { w: String(size.w), l: String(size.l), h: String(size.h) } : { w: '', l: '', h: '' });
+  const cerrors = pc ? pc.errors : {};
+  const cfields = FIELDS.map((f) => `<p><label for="plan-${f.key}">New ${esc(f.label)}</label> <input type="text" inputmode="decimal" id="plan-${f.key}" name="${f.key}" autocomplete="off" value="${esc(cvalues[f.key])}" aria-describedby="plan-err-${f.key}"${cerrors[f.key] ? ' aria-invalid="true"' : ''}${changeLock ? ' disabled' : ''}></p><p class="form-error" id="plan-err-${f.key}" role="alert">${cerrors[f.key] ? esc(cerrors[f.key]) : ''}</p>`).join('');
+  const preview = pc && pc.preview ? pc.preview : null;
+  const canApply = !changeLock && preview && preview.valid;
+  const changePanel = `<form id="change-plan-form" novalidate aria-label="Change plan"><h5>Change plan</h5>${changeLock ? `<p id="plan-change-note">${esc(changeLock)}</p>` : ''}${cfields}`
+    + `<p><button type="button" data-action="preview-plan" id="plan-preview-btn"${changeLock ? ' disabled' : ''}>Preview</button> <button type="button" data-action="apply-plan" id="plan-apply"${canApply ? '' : ' disabled'}>Apply</button></p>`
+    + `<p id="plan-preview" role="status">${preview ? esc(preview.text) : ''}</p></form>`;
   const scene = getScene(project.id, room);
   const selected = !sample && size && state.selectedId && scene ? scene.items.find((i) => i.id === state.selectedId) || null : null;
   const area = size ? planSvg(size, scene, { interactive: !sample, selectedId: selected ? selected.id : null }) : '<p id="plan-waiting">Waiting for size</p>';
@@ -363,7 +374,7 @@ function planHtml(state, plan) {
   return `${roomSwitch}<div class="plan-regions" id="plan-regions">`
     + panel('left', 'stickers', 'Stickers', `${stickers}<div id="stickers-empty" data-placeholder="empty"></div>`)
     + `<section data-region="plan2d" aria-label="2D plan"><div id="plan2d-body">${area}</div></section>`
-    + panel('right', 'properties', 'Room properties', props + controls)
+    + panel('right', 'properties', 'Room properties', props + changePanel + controls)
     + '</div>';
 }
 

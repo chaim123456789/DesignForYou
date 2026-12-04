@@ -1,9 +1,9 @@
 // M2 (C4): a room with no saved width and length shows "Waiting for size" in the properties region and in the plan2d area, with no room shape.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C12';
-import { screenHtml } from '../docs/app/views.js?v=C12';
-import { parseHash } from '../docs/app/routes.js?v=C12';
+import * as store from '../docs/app/project-store.js?v=C13';
+import { screenHtml } from '../docs/app/views.js?v=C13';
+import { parseHash } from '../docs/app/routes.js?v=C13';
 
 const region = (html, name) => new RegExp(`<section data-region="${name}"[\\s\\S]*?</section>`).exec(html)[0];
 

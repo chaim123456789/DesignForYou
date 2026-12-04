@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C12';
-import { sampleScene } from '../docs/app/data.js?v=C12';
+import * as store from '../docs/app/project-store.js?v=C13';
+import { sampleScene } from '../docs/app/data.js?v=C13';
 
 test('the_sample_items_are_drawn', async () => {
   for (const [id, room] of [['apartment', 'living'], ['apartment', 'bedroom'], ['villa', 'living'], ['villa', 'bedroom']]) {

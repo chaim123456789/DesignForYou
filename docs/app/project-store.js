@@ -4,14 +4,15 @@
 // M4: inspiration is { <card id>: 'love' | 'like' | 'not-for-me' }, one choice per card, per project.
 // roomSizes is { living: { w, l, h }, bedroom: { ... } } in metres, one entry per room once a size is saved. No outside connections.
 export const STORAGE_KEY = 'dfy.projects.v1';
-import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C12';
-import { validateSize, cleanSize } from './room-size.js?v=C12';
-import { clearProfileMemory } from './profile-store.js?v=C12';
-import { clearChatFor, clearChatMemory } from './chat-store.js?v=C12';
-import { getTemplate, clearTemplateMemory } from './template-store.js?v=C12';
-import { INSPIRATION, RATINGS } from './config.js?v=C12';
-import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C12';
-import { firstWallOutside, wallLabel } from './walls.js?v=C12';
+import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C13';
+import { validateSize, cleanSize } from './room-size.js?v=C13';
+import { clearProfileMemory } from './profile-store.js?v=C13';
+import { clearChatFor, clearChatMemory } from './chat-store.js?v=C13';
+import { getTemplate, clearTemplateMemory } from './template-store.js?v=C13';
+import { INSPIRATION, RATINGS } from './config.js?v=C13';
+import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C13';
+import { firstWallOutside, wallLabel } from './walls.js?v=C13';
+import { scalePlan } from './plan-scale.js?v=C13';
 
 export const ROOM_IDS = ['living', 'bedroom'];
 export const NAME_MAX = 60;
@@ -129,13 +130,16 @@ export function createStore(storage = browserStorage(), options = {}) {
     const h = history.get(`${id}/${room}`);
     const from = h ? (dir === 'undo' ? h.undo : h.redo) : [];
     if (!found || !size || !found.rooms.includes(room) || !from.length) return none;
-    const target = from.pop();
-    if (!validateScene(target, size).ok || target.room !== room) return { ok: false, errors: { project: 'That step no longer fits the room.' } };
+    // M9: an entry is { scene } or, for a Change plan step, { scene, size }. A step with a size restores the size and the scene together.
+    const entry = from.pop();
+    const target = entry.scene;
+    const targetSize = entry.size || size;
+    if (!validateScene(target, targetSize).ok || target.room !== room) return { ok: false, errors: { project: 'That step no longer fits the room.' } };
     const current = found.scenes && found.scenes[room] ? JSON.parse(JSON.stringify(found.scenes[room])) : emptyScene(room);
     const other = dir === 'undo' ? h.redo : h.undo;
-    other.push(current); keep(other);
-    write(list.map((p) => (p.id === id ? { ...p, scenes: { ...p.scenes, [room]: JSON.parse(JSON.stringify(target)) } } : p)));
-    return { ok: true, scene: JSON.parse(JSON.stringify(target)) };
+    other.push(entry.size ? { scene: current, size: { ...size } } : { scene: current }); keep(other);
+    write(list.map((p) => (p.id === id ? { ...p, scenes: { ...p.scenes, [room]: JSON.parse(JSON.stringify(target)) }, roomSizes: entry.size ? { ...p.roomSizes, [room]: { ...entry.size } } : p.roomSizes } : p)));
+    return { ok: true, scene: JSON.parse(JSON.stringify(target)), size: entry.size ? { ...entry.size } : { ...size } };
   }
 
   return {
@@ -224,7 +228,7 @@ export function createStore(storage = browserStorage(), options = {}) {
       const check = validateScene(after, size);
       if (!check.ok || after.room !== room) return { ok: false, errors: { project: `The change was not saved: ${check.errors[0] || 'wrong room'}` } };
       write(list.map((p) => (p.id === id ? { ...p, scenes: { ...p.scenes, [room]: after } } : p)));
-      const h = hist(id, room); h.undo.push(before); keep(h.undo); h.redo = []; // M6: the one place a scene change is recorded
+      const h = hist(id, room); h.undo.push({ scene: before }); keep(h.undo); h.redo = []; // M6: the one place a scene change is recorded
       if (typeof options.onSceneChange === 'function') { try { options.onSceneChange({ projectId: id, room, before, after: JSON.parse(JSON.stringify(after)) }); } catch { /* a hook must never break saving */ } }
       return { ok: true, scene: after, changed: true };
     },
@@ -246,6 +250,25 @@ export function createStore(storage = browserStorage(), options = {}) {
       if (now[cardId] === rating) delete now[cardId]; else now[cardId] = rating;
       write(list.map((p) => (p.id === id ? { ...p, inspiration: now } : p)));
       return { ok: true, rating: now[cardId] || null };
+    },
+    // M9: Change plan. Saves a new room size and the scene scaled to it together, as ONE history entry that also carries the old size.
+    // Returns { ok: true, size, scene, text } or { ok: false, errors: { w?, l?, h?, project? } }. A sample cannot be changed; the room needs a saved size.
+    changePlan(id, room, input) {
+      if (typeof id === 'string' && isSampleId(id)) return { ok: false, errors: { project: 'Make my own copy to change the plan' } };
+      const list = read();
+      const found = typeof id === 'string' ? list.find((p) => p.id === id) : null;
+      if (!found) return { ok: false, errors: { project: 'Project not found.' } };
+      if (!SCENE_ROOMS.includes(room) || !found.rooms.includes(room)) return { ok: false, errors: { project: 'This project does not have that room.' } };
+      const oldSize = found.roomSizes && found.roomSizes[room] ? found.roomSizes[room] : null;
+      if (!oldSize) return { ok: false, errors: { project: 'Set the room size in Plan first' } };
+      const check = validateSize(input);
+      if (!check.ok) return { ok: false, errors: check.errors };
+      const before = found.scenes && found.scenes[room] ? JSON.parse(JSON.stringify(found.scenes[room])) : emptyScene(room);
+      const scaled = scalePlan(oldSize, check.value, before);
+      if (!scaled.ok) return { ok: false, errors: { project: scaled.text } };
+      write(list.map((p) => (p.id === id ? { ...p, roomSizes: { ...p.roomSizes, [room]: check.value }, scenes: { ...p.scenes, [room]: scaled.scene } } : p)));
+      const h = hist(id, room); h.undo.push({ scene: before, size: { ...oldSize } }); keep(h.undo); h.redo = [];
+      return { ok: true, size: { ...check.value }, scene: JSON.parse(JSON.stringify(scaled.scene)), text: scaled.text };
     },
     // M6: Undo and Redo. History is per project and room, in memory only, and a sample has none.
     canUndo(id, room) { return !(typeof id === 'string' && isSampleId(id)) && (history.get(`${id}/${room}`) || { undo: [] }).undo.length > 0; },
@@ -305,6 +328,7 @@ export const rateInspiration = (id, cardId, rating) => store.rateInspiration(id,
 export const updateScene = (id, room, fn) => store.updateScene(id, room, fn);
 export const canUndo = (id, room) => store.canUndo(id, room);
 export const canRedo = (id, room) => store.canRedo(id, room);
+export const changePlan = (id, room, input) => store.changePlan(id, room, input);
 export const undo = (id, room) => store.undo(id, room);
 export const redo = (id, room) => store.redo(id, room);
 export const rename = (id, name) => store.rename(id, name);

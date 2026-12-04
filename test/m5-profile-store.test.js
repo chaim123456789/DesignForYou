@@ -1,7 +1,7 @@
 // M5 (C9) Part A: the profile store. Key dfy.profile.v1, try/catch around storage, in-memory fallback.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createProfileStore, PROFILE_KEY, DEFAULT_STYLE } from '../docs/app/profile-store.js?v=C12';
+import { createProfileStore, PROFILE_KEY, DEFAULT_STYLE } from '../docs/app/profile-store.js?v=C13';
 
 const fake = () => { const d = {}; return { d, getItem: (k) => (k in d ? d[k] : null), setItem: (k, v) => { d[k] = String(v); } }; };
 

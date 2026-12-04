@@ -1,9 +1,9 @@
 // M2 (C4): the plan2d area draws a plain rectangle in inline SVG, in the right proportion, labelled "W × L m".
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C12';
-import { screenHtml } from '../docs/app/views.js?v=C12';
-import { parseHash } from '../docs/app/routes.js?v=C12';
+import * as store from '../docs/app/project-store.js?v=C13';
+import { screenHtml } from '../docs/app/views.js?v=C13';
+import { parseHash } from '../docs/app/routes.js?v=C13';
 
 function draw(w, l) {
   const p = store.create({ name: 'R', rooms: ['living'] }).project;

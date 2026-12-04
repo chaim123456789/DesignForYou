@@ -1,10 +1,10 @@
 // M2: samples are never written to the store, never counted in Your projects or in the Home first-time check.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore } from '../docs/app/project-store.js?v=C12';
-import * as store from '../docs/app/project-store.js?v=C12';
-import { screenHtml } from '../docs/app/views.js?v=C12';
-import { parseHash } from '../docs/app/routes.js?v=C12';
+import { createStore } from '../docs/app/project-store.js?v=C13';
+import * as store from '../docs/app/project-store.js?v=C13';
+import { screenHtml } from '../docs/app/views.js?v=C13';
+import { parseHash } from '../docs/app/routes.js?v=C13';
 
 test('viewing_the_samples_writes_nothing', () => {
   const writes = [];

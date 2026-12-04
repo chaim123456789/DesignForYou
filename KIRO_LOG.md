@@ -696,3 +696,17 @@ One entry per session.
 - **How it was verified:** `npm test`: 1807 tests, 1807 passed, 0 failed (1716 before, plus 91). **No browser test was run:** real pointer clicks on the plan, focus and the look of the walls are untested.
 - **Credits used:** ___
 - **Next step:** The owner checks Build wall in a browser and merges. Doors, windows and collision checks are later prompts.
+
+## 2026-12-04, Session 56
+- **Kiro app used:** Web
+- **Kiro feature used:** Repo editing and test runs.
+- **Result:** M9 (C13), branch `track-c/m9-change-plan`, cache tag `?v=C13` ([REPO ONLY]). Scope A only. Files changed: `docs/app/`, the page tags, tests and the two logs. No CSS change, routes unchanged. The Skills Brain, `Knowledge/`, `src/construction/`, Language and Maths are untouched. The M6 history, the M7 chat and the M8 walls were all present.
+  - **Scaling:** `docs/app/plan-scale.js` (pure): `scalePlan(oldSize, newSize, scene)` moves every item centre and wall end point in proportion (x by new width / old width, y by new length / old length), snaps to 0.1 m, keeps item sizes and wall direction, and says what does not fit ("Cannot apply: Sofa does not fit"). Preview text: "3 items will move, 1 wall will move".
+  - **Plan step:** a "Change plan" panel under the room form: new Width, Length, Height (same limits and messages as the room form), Preview, Apply. Apply is on only after a valid preview of the same numbers. Disabled on samples ("Make my own copy to change the plan") and when waiting for size.
+  - **History:** extended in place, not rewritten. An entry is `{ scene }` or, for a plan change, `{ scene, size }`. `changePlan` in `project-store.js` saves the new size and the scaled scene as ONE entry; Undo restores the old size and scene together, Redo the new ones. Save size stays outside history (and still drops it).
+  - **Chat:** `docs/app/plan-command.js` parses "change plan to 6 x 4.5" (or "x 2.8"), before the local reply rules. It replies with the preview text and "Plan changed." when valid, or the "Cannot apply" reason; on samples "Make my own copy to change the plan."
+  - **Old assertions changed:** see the pull request.
+  - **New tests (14 files, 79 tests):** the 14 `m9-*` files named in the prompt.
+- **How it was verified:** `npm test`: 1886 tests, 1886 passed, 0 failed (1807 before, plus 79). **No browser test was run:** typing in the panel, focus and the look are untested.
+- **Credits used:** ___
+- **Next step:** The owner checks Change plan in a browser and merges.
