@@ -1,8 +1,8 @@
 // M2: with no stored projects, Your projects says "No projects yet" and has a Create button.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C10';
-import { screenHtml } from '../docs/app/views.js?v=C10';
+import * as store from '../docs/app/project-store.js?v=C11';
+import { screenHtml } from '../docs/app/views.js?v=C11';
 
 test('empty_store_shows_no_projects_yet_and_a_create_button_in_your_projects', () => {
   assert.deepEqual(store.list(), []);

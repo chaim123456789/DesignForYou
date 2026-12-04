@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C10';
-import { listTemplates } from '../docs/app/template-store.js?v=C10';
+import * as store from '../docs/app/project-store.js?v=C11';
+import { listTemplates } from '../docs/app/template-store.js?v=C11';
 
 test('save_then_projects_then_create_from_it_then_delete_it', async () => {
   store.resetAll();

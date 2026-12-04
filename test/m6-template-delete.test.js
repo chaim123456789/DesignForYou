@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C10';
-import { saveTemplate, listTemplates, removeTemplate } from '../docs/app/template-store.js?v=C10';
-import { emptyScene } from '../docs/app/scene.js?v=C10';
+import * as store from '../docs/app/project-store.js?v=C11';
+import { saveTemplate, listTemplates, removeTemplate } from '../docs/app/template-store.js?v=C11';
+import { emptyScene } from '../docs/app/scene.js?v=C11';
 
 const seed = (name) => saveTemplate({ name, room: 'living', size: { w: 5, l: 4, h: 2.6 }, scene: emptyScene('living') }).template;
 

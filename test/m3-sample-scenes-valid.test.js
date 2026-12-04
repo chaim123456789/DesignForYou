@@ -1,9 +1,9 @@
 // M3 (C5): each of the four sample rooms has a preset scene of 4 to 7 items that validates against its fixed room size.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { PROJECTS, sampleScene, SAMPLE } from '../docs/app/data.js?v=C10';
-import { validateScene, stickersFor } from '../docs/app/scene.js?v=C10';
-import * as store from '../docs/app/project-store.js?v=C10';
+import { PROJECTS, sampleScene, SAMPLE } from '../docs/app/data.js?v=C11';
+import { validateScene, stickersFor } from '../docs/app/scene.js?v=C11';
+import * as store from '../docs/app/project-store.js?v=C11';
 
 const ROOMS = ['living', 'bedroom'];
 

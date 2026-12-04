@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C10';
+import * as store from '../docs/app/project-store.js?v=C11';
 
 const fill = (app, w, l, h) => { app.type('#size-w', w); app.type('#size-l', l); app.type('#size-h', h); };
 

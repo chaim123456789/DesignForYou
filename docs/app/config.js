@@ -1,10 +1,11 @@
 // B2 config. The ribbon tabs and the steps come from two plain JSON files (docs/config/ribbon.json and steps.json), read as JSON modules,
 // not as web requests. Rename or add entries there; no name is written anywhere else (rule 7).
-import ribbonRaw from '../config/ribbon.json?v=C10' with { type: 'json' };
-import buildViewRaw from '../config/build-view.json?v=C10' with { type: 'json' };
-import inspirationRaw from '../config/inspiration.json?v=C10' with { type: 'json' };
-import promptsRaw from '../config/ready-prompts.json?v=C10' with { type: 'json' };
-import stepsRaw from '../config/steps.json?v=C10' with { type: 'json' };
+import ribbonRaw from '../config/ribbon.json?v=C11' with { type: 'json' };
+import buildViewRaw from '../config/build-view.json?v=C11' with { type: 'json' };
+import inspirationRaw from '../config/inspiration.json?v=C11' with { type: 'json' };
+import promptsRaw from '../config/ready-prompts.json?v=C11' with { type: 'json' };
+import badgesRaw from '../config/agent-badges.json?v=C11' with { type: 'json' };
+import stepsRaw from '../config/steps.json?v=C11' with { type: 'json' };
 
 const clean = (list) => (Array.isArray(list) ? list : []).filter((e) => e && typeof e.id === 'string' && e.id && typeof e.label === 'string');
 
@@ -38,3 +39,10 @@ export const RATINGS = [
   { id: 'like', label: 'Like' },
   { id: 'not-for-me', label: 'Not for me' },
 ];
+
+// M7: the agent badge slots (docs/config/agent-badges.json): id, label and state "idle". The labels are placeholders. No agent logic.
+export const AGENT_BADGES = (() => {
+  const ids = new Set();
+  return (Array.isArray(badgesRaw) ? badgesRaw : []).filter((b) => b && typeof b.id === 'string' && b.id && typeof b.label === 'string' && b.label && !ids.has(b.id) && ids.add(b.id))
+    .map((b) => ({ id: b.id, label: b.label, state: 'idle' }));
+})();

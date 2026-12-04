@@ -666,3 +666,18 @@ One entry per session.
 - **How it was verified:** `npm test`: 1627 tests, 1627 passed, 0 failed (1533 before, plus 94). **No browser test was run:** the real download, focus, key events and layout are untested.
 - **Credits used:** ___
 - **Next step:** The owner checks the top bar, templates and Export in a browser and merges. Walls, chat and styling are later prompts.
+
+## 2026-12-04, Session 54
+- **Kiro app used:** Web
+- **Kiro feature used:** Repo editing and test runs.
+- **Result:** M7 (C11), branch `track-c/m7-chat-badges`, cache tag `?v=C11` ([REPO ONLY]). Scope A only. Files changed: `docs/app/`, `docs/config/`, the page tags, tests and the two logs. No CSS change, routes unchanged. The Skills Brain, `Knowledge/`, `src/construction/`, Language and Maths are untouched.
+  - **Deviation (approved):** replies do NOT come from the Skills Brain. It is Node-only (imports `node:fs`, `node:path`, `node:url` and reads `Knowledge/` from disk) and has no question interface (`loadKnowledge`, `listQuizzes`, `loadQuiz` only). Replies come from hand-written keyword rules in `docs/config/chat-skills.json`, matched in `docs/app/chat-skills.js`. "Built-in local skills" in the banner now means those rules.
+  - **Chat dock (still closed at the start, on every step):** header "Assistant", the banner "Live AI is OFF in this demo. Replies come from built-in local skills.", message list, text box, Send (Enter also sends), Clear chat. `replyTo(message, { room, size, scene })` fills `{room}`, `{size}`, `{items}`, `{finishes}` from the open project's current room, saved size and scene summary. No match gives a fixed fallback and the examples from `docs/config/chat-examples.json` (4). Messages are saved per project in `dfy.chat.v1` (`chat-store.js`), newest 50, removed with the project and by Reset demo data. Works on samples.
+  - **Mic:** a placeholder with the label "Microphone (demo only)". Click shows "Voice input is not active in this demo. Please type." The old browser speech code (`startMic` and the mic error messages) is gone; no speech, microphone or audio API appears in `docs/`.
+  - **Ready Prompts:** "Use in chat" beside Copy opens the dock and fills the input without sending.
+  - **Agent badges:** `docs/config/agent-badges.json` (8 placeholder entries, state idle) as a strip under the top bar. A click shows "<label> is not active in this demo." No agent logic.
+  - **Old assertions changed:** see the pull request.
+  - **New tests (16 files, 89 tests):** the 16 `m7-*` files named in the prompt.
+- **How it was verified:** `npm test`: 1716 tests, 1716 passed, 0 failed (1627 before, plus 89). **No browser test was run:** real typing and Enter, focus, the dock layout and the look are untested.
+- **Credits used:** ___
+- **Next step:** The owner checks the dock, Mic, Use in chat and the badge strip in a browser and merges. A browser-readable export of the Skills Brain would be its own prompt.

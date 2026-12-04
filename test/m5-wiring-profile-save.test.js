@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { resetAll } from '../docs/app/project-store.js?v=C10';
+import { resetAll } from '../docs/app/project-store.js?v=C11';
 
 test('home_card_opens_profile_save_goes_back_home_and_projects_shows_the_suggestion', async () => {
   resetAll();
