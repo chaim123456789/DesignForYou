@@ -1,7 +1,7 @@
 // M8 (C12): both points snap to 0.1 m and the end point snaps to the dominant axis.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { axisSnap, buildWall, snap } from '../docs/app/walls.js?v=C15';
+import { axisSnap, buildWall, snap } from '../docs/app/walls.js?v=C16';
 
 const size = { w: 5, l: 4, h: 2.6 };
 

@@ -3,9 +3,9 @@
 // M4: finishes is optional (see finishes.js). M8: walls is optional (see walls.js). The scene version stays 1.
 // Units are metres. x and y are the item centre, measured from the room's top-left corner. rotation is 0, 90, 180 or 270.
 // The room size is NOT in the scene: it stays in roomSizes. Every function here is pure (no page, no storage, no network).
-import { validateFinishes } from './finishes.js?v=C15';
-import { validateWalls } from './walls.js?v=C15';
-import stickersRaw from '../config/stickers.json?v=C15' with { type: 'json' };
+import { validateFinishes } from './finishes.js?v=C16';
+import { validateWalls } from './walls.js?v=C16';
+import stickersRaw from '../config/stickers.json?v=C16' with { type: 'json' };
 
 export const VERSION = 1;
 export const SCENE_ROOMS = ['living', 'bedroom'];
@@ -20,7 +20,7 @@ const r2 = (v) => Math.round(v * 100) / 100;
 
 // The sticker catalogue (docs/config/stickers.json). An entry that is not complete is left out, so a typo cannot stop the page.
 export const STICKERS = (Array.isArray(stickersRaw) ? stickersRaw : []).filter((s) => s && typeof s.id === 'string' && s.id && typeof s.label === 'string'
-  && Array.isArray(s.rooms) && s.rooms.length > 0 && s.rooms.every((r) => SCENE_ROOMS.includes(r)) && pos(s.w) && pos(s.d) && pos(s.h) && s.shape === 'box')
+  && Array.isArray(s.rooms) && s.rooms.length > 0 && s.rooms.every((r) => SCENE_ROOMS.includes(r)) && pos(s.w) && pos(s.d) && pos(s.h) && typeof s.shape === 'string' && s.shape !== '')
   .map((s) => ({ id: s.id, label: s.label, rooms: [...s.rooms], w: s.w, d: s.d, h: s.h, shape: s.shape }));
 export const stickerById = (id) => STICKERS.find((s) => s.id === id) || null;
 export const stickersFor = (room) => STICKERS.filter((s) => s.rooms.includes(room));

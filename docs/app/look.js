@@ -1,6 +1,6 @@
 // M11 look helpers. Pure: no page, no storage, no network.
 // Items are filled by category. The categories come from docs/config/item-categories.json; a type that is in no category is "other".
-import categoriesRaw from '../config/item-categories.json?v=C15' with { type: 'json' };
+import categoriesRaw from '../config/item-categories.json?v=C16' with { type: 'json' };
 
 export const CATEGORIES = ['seating', 'beds', 'tables', 'storage', 'lighting', 'soft', 'other'];
 const BY_TYPE = new Map();

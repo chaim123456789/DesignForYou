@@ -1,10 +1,10 @@
 // M9 (C13): walls scale with the layout, stay straight, and one that gets too short or leaves the room blocks the change by name.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { scalePlan } from '../docs/app/plan-scale.js?v=C15';
-import { checkWall } from '../docs/app/walls.js?v=C15';
-import * as store from '../docs/app/project-store.js?v=C15';
-import { addWall } from '../docs/app/walls.js?v=C15';
+import { scalePlan } from '../docs/app/plan-scale.js?v=C16';
+import { checkWall } from '../docs/app/walls.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C16';
+import { addWall } from '../docs/app/walls.js?v=C16';
 
 const old = { w: 5, l: 4, h: 2.6 };
 const base = (walls) => ({ version: 1, room: 'living', items: [], walls });

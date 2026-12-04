@@ -1,9 +1,9 @@
 // M8 (C12): a wall is added through updateScene and saved with the project.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C15';
-import { addWall, buildWall } from '../docs/app/walls.js?v=C15';
-import { addItem } from '../docs/app/scene.js?v=C15';
+import * as store from '../docs/app/project-store.js?v=C16';
+import { addWall, buildWall } from '../docs/app/walls.js?v=C16';
+import { addItem } from '../docs/app/scene.js?v=C16';
 
 const size = { w: 5, l: 4, h: 2.6 };
 const mk = () => { const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };

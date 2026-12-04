@@ -236,7 +236,11 @@ fieldset label { display: inline-flex; align-items: center; gap: var(--space-2);
 .plan-grid { stroke: none; }
 .plan-wall { stroke: var(--text); }
 .plan-item rect { fill: var(--item-fill, var(--agent-style)); stroke: var(--shade-ink); stroke-width: var(--line-width-strong); }
-.plan-item text { fill: var(--agent-ink); font-weight: var(--weight-strong); }
+/* M12: the parts of a 2D shape are drawn as dark overlays on the item colour: a low part (a base, a leg, an arm) is lighter, a high part (a back, a top, a shade) is darker. */
+.plan-item .plan-part { fill: var(--shade-ink); stroke: var(--shade-ink); stroke-width: var(--line-width); pointer-events: none; }
+.plan-item .plan-part[data-level="0"] { fill-opacity: 0.1; }
+.plan-item .plan-part[data-level="1"] { fill-opacity: 0.2; }
+.plan-item text { fill: var(--agent-ink); font-weight: var(--weight-strong); paint-order: stroke; stroke: var(--item-fill, var(--agent-style)); stroke-width: var(--focus-width); }
 .plan-item[data-selected="true"] rect { stroke: var(--focus); stroke-width: var(--line-width-bar); filter: drop-shadow(0 0 var(--space-1) var(--focus)); }
 .plan-item[data-item] { cursor: grab; }
 #wall-start { fill: var(--accent); stroke: var(--focus); stroke-width: var(--line-width-strong); }

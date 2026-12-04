@@ -1,10 +1,10 @@
 // M2 (C4): a valid save shows "Size saved" and a rectangle; sizes are stored in project.roomSizes and survive a reload.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore, STORAGE_KEY } from '../docs/app/project-store.js?v=C15';
-import * as store from '../docs/app/project-store.js?v=C15';
-import { screenHtml } from '../docs/app/views.js?v=C15';
-import { parseHash } from '../docs/app/routes.js?v=C15';
+import { createStore, STORAGE_KEY } from '../docs/app/project-store.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C16';
+import { screenHtml } from '../docs/app/views.js?v=C16';
+import { parseHash } from '../docs/app/routes.js?v=C16';
 
 const fake = () => { const data = {}; return { data, getItem: (k) => (k in data ? data[k] : null), setItem: (k, v) => { data[k] = String(v); } }; };
 

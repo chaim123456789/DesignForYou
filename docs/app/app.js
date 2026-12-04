@@ -1,24 +1,24 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C15';
-import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C15';
-import { CONFIG } from './config.js?v=C15';
-import { replyTo } from './chat-skills.js?v=C15';
-import { loadChat, saveChat } from './chat-store.js?v=C15';
-import { buildWall, addWall, deleteWall } from './walls.js?v=C15';
-import { validateSize } from './room-size.js?v=C15';
-import { scalePlan } from './plan-scale.js?v=C15';
-import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C15';
-import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C15';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C15';
-import * as projects from './project-store.js?v=C15';
-import * as profile from './profile-store.js?v=C15';
-import { saveTemplate, removeTemplate } from './template-store.js?v=C15';
-import { exportFor } from './export.js?v=C15';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C15';
-import { wrapQuarter } from './iso.js?v=C15';
-import { applyFinish, clearFinish } from './finishes.js?v=C15';
-import { READY_PROMPTS } from './config.js?v=C15';
-import { themeForProject } from './theme.js?v=C15';
+import { parseHash, toHash } from './routes.js?v=C16';
+import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C16';
+import { CONFIG } from './config.js?v=C16';
+import { replyTo } from './chat-skills.js?v=C16';
+import { loadChat, saveChat } from './chat-store.js?v=C16';
+import { buildWall, addWall, deleteWall } from './walls.js?v=C16';
+import { validateSize } from './room-size.js?v=C16';
+import { scalePlan } from './plan-scale.js?v=C16';
+import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C16';
+import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C16';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C16';
+import * as projects from './project-store.js?v=C16';
+import * as profile from './profile-store.js?v=C16';
+import { saveTemplate, removeTemplate } from './template-store.js?v=C16';
+import { exportFor } from './export.js?v=C16';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C16';
+import { wrapQuarter } from './iso.js?v=C16';
+import { applyFinish, clearFinish } from './finishes.js?v=C16';
+import { READY_PROMPTS } from './config.js?v=C16';
+import { themeForProject } from './theme.js?v=C16';
 
 // M10: the look follows the saved profile style (Warm timeless: warm, Dark luxury: dark, otherwise warm). Applied on every route and after a profile save. M11: a workspace follows its project.
 function applyTheme() {

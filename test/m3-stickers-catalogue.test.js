@@ -2,10 +2,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { STICKERS, stickersFor, stickerById } from '../docs/app/scene.js?v=C15';
-import * as store from '../docs/app/project-store.js?v=C15';
-import { screenHtml } from '../docs/app/views.js?v=C15';
-import { parseHash } from '../docs/app/routes.js?v=C15';
+import { STICKERS, stickersFor, stickerById } from '../docs/app/scene.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C16';
+import { screenHtml } from '../docs/app/views.js?v=C16';
+import { parseHash } from '../docs/app/routes.js?v=C16';
 
 const file = JSON.parse(readFileSync(new URL('../docs/config/stickers.json', import.meta.url), 'utf8'));
 
@@ -16,7 +16,7 @@ test('every_entry_has_id_label_rooms_size_and_a_box_shape', () => {
     assert.match(s.id, /^[a-z-]+$/);
     assert.ok(s.label && s.rooms.length >= 1 && s.rooms.every((r) => ['living', 'bedroom'].includes(r)));
     for (const k of ['w', 'd', 'h']) assert.ok(typeof s[k] === 'number' && s[k] > 0 && s[k] < 5, `${s.id}.${k}`);
-    assert.equal(s.shape, 'box');
+    assert.equal(s.shape, s.id); // M12: a shape id (the same as the type), no longer the placeholder "box"
   }
   assert.equal(new Set(file.map((s) => s.id)).size, file.length, 'ids are unique');
   assert.deepEqual(STICKERS.map((s) => s.id), file.map((s) => s.id), 'the code reads every entry of the file');
@@ -45,5 +45,5 @@ test('the_stickers_region_lists_only_the_current_rooms_stickers', () => {
 });
 
 test('a_broken_entry_is_left_out_not_a_crash', () => {
-  assert.ok(STICKERS.every((s) => s.shape === 'box' && s.w > 0));
+  assert.ok(STICKERS.every((s) => s.shape === s.id && s.w > 0)); // M12: shape ids
 });

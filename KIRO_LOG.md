@@ -757,3 +757,18 @@ One entry per session.
 - **How it was verified:** `npm test`: 2034 tests, 2034 passed, 0 failed (1961 before, plus 73). **No browser test was run:** how it looks, the drag highlight, the Expand motion, shading and the 390 px layout are untested.
 - **Credits used:** ___
 - **Next step:** The owner looks at the workspace (Plan, Build 3D, Materials, chat) in a browser in both themes and at 390 px, and merges.
+
+## 2026-12-04, Session 59
+- **Kiro app used:** Web
+- **Kiro feature used:** Repo editing and test runs.
+- **Result:** M12 (C16), branch `track-c/m12-furniture-shapes`, cache tag `?v=C16` ([REPO ONLY]). Scope A only. No scene schema change (the shape comes from the item's type), no new dependency, no 3D library, no network. The Skills Brain, `Knowledge/`, `src/construction/`, Language and Maths are untouched.
+  - **Catalogue:** every sticker in `docs/config/stickers.json` has its own shape id (the 13 ids you listed) instead of "box". `docs/config/furniture-shapes.json` holds each shape as boxes written as fractions of the footprint and height. An unknown shape id, a type that is not in the catalogue, or a shape that cannot be built is one plain box.
+  - **3D parts:** `docs/app/shapes.js` (pure): `parts(item)` gives the boxes (sofa: back, seat, two arms; double bed: headboard, base, two pillows; coffee table and desk: top and four legs; rug: one 0.02 m box; floor lamp: stand and shade; bookshelf: back, two sides, three boards; wardrobe: body and two doors with a gap; plus chair, dresser, tv unit, bedside table). Rotation applies to all parts; a test checks every part of every item stays inside the footprint and height after all four rotations, and that parts of one item never overlap.
+  - **Sorting:** `build3d` returns each item with its parts, drawn back to front. Centre depth alone put an arm before the back of a sofa, so parts use an "is behind" rule (ends before the other starts along x, along y or going up), with centre depth as the tie-break. Items are still sorted as whole pieces and walls take part as before.
+  - **2D:** each item is drawn as its shape inside the footprint (rectangles, a circle for a lamp shade, rounded table tops) as token-coloured overlays; the footprint rectangle and the label stay; the label has a halo in the item colour so its contrast holds. Part D: if drawing a shape fails, nothing is added and the labelled rectangle is the drawing.
+  - **Part counts:** sample rooms are 24, 16, 26 and 21 parts. A room you fill yourself can pass 30 (a test with 49 parts draws every part once); the picture stays readable because each part is plain faces with the same shading.
+  - **Old assertions changed:** see the pull request.
+  - **New tests (10 files, 88 tests):** the 10 `m12-*` files named in the prompt.
+- **How it was verified:** `npm test`: 2122 tests, 2122 passed, 0 failed (2034 before, plus 88). **No browser test was run:** how the shapes look, their order on a real screen and the label halo are untested.
+- **Credits used:** ___
+- **Next step:** The owner looks at Plan and Build 3D in a browser, with items turned and with the view turned, and merges.

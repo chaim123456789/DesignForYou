@@ -1,7 +1,7 @@
 // M5 (C9) Part D: resetAll removes only keys that start with "dfy." Every other key survives.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { resetAll, RESET_PREFIX } from '../docs/app/project-store.js?v=C15';
+import { resetAll, RESET_PREFIX } from '../docs/app/project-store.js?v=C16';
 import { loadApp } from './helpers/stub-dom.js';
 
 const fakeStorage = (initial) => {

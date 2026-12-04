@@ -36,7 +36,7 @@ test('local_storage_is_used_only_by_the_store_files_and_only_dfy_keys_are_writte
 
 test('no_new_css_file_and_no_script_tag_added', () => {
   const html = read('app.html');
-  assert.deepEqual(html.match(/href="[^"]*\.css[^"]*"/g), ['href="tokens.css?v=C15"', 'href="app/app.css?v=C15"']);
-  assert.deepEqual(html.match(/<script[^>]*>/g), ['<script type="module" src="app/app.js?v=C15">']);
+  assert.deepEqual(html.match(/href="[^"]*\.css[^"]*"/g), ['href="tokens.css?v=C16"', 'href="app/app.css?v=C16"']);
+  assert.deepEqual(html.match(/<script[^>]*>/g), ['<script type="module" src="app/app.js?v=C16">']);
   assert.deepEqual(readdirSync(new URL('../docs/app/', import.meta.url)).filter((f) => f.endsWith('.css')), ['app.css']);
 });

@@ -1,9 +1,9 @@
 // M8 (C12) Part A: Export includes walls (inside each scene).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildExport, exportFor } from '../docs/app/export.js?v=C15';
-import * as store from '../docs/app/project-store.js?v=C15';
-import { addWall } from '../docs/app/walls.js?v=C15';
+import { buildExport, exportFor } from '../docs/app/export.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C16';
+import { addWall } from '../docs/app/walls.js?v=C16';
 
 test('buildExport_keeps_the_walls_of_each_scene_and_is_still_pure', () => {
   const project = { name: 'Flat', rooms: ['living', 'bedroom'], roomSizes: { living: { w: 5, l: 4, h: 2.6 } }, scenes: { living: { version: 1, room: 'living', items: [], walls: [{ id: 'wall-1', x1: 2, y1: 0, x2: 2, y2: 3 }] } } };
