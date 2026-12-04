@@ -4,10 +4,11 @@
 // M4: inspiration is { <card id>: 'love' | 'like' | 'not-for-me' }, one choice per card, per project.
 // roomSizes is { living: { w, l, h }, bedroom: { ... } } in metres, one entry per room once a size is saved. No outside connections.
 export const STORAGE_KEY = 'dfy.projects.v1';
-import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C8';
-import { validateSize, cleanSize } from './room-size.js?v=C8';
-import { INSPIRATION, RATINGS } from './config.js?v=C8';
-import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C8';
+import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C9';
+import { validateSize, cleanSize } from './room-size.js?v=C9';
+import { clearProfileMemory } from './profile-store.js?v=C9';
+import { INSPIRATION, RATINGS } from './config.js?v=C9';
+import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C9';
 
 export const ROOM_IDS = ['living', 'bedroom'];
 export const NAME_MAX = 60;
@@ -220,6 +221,8 @@ export function createStore(storage = browserStorage(), options = {}) {
       write(list.filter((p) => p.id !== id));
       return true;
     },
+    // M5: forgets the list held in memory (used by resetAll).
+    clearMemory() { memory = []; writeFailed = false; },
     // True when the last storage access failed and the list is kept in memory only.
     get inMemory() { return usingMemory; },
   };
@@ -238,3 +241,21 @@ export const rateInspiration = (id, cardId, rating) => store.rateInspiration(id,
 export const updateScene = (id, room, fn) => store.updateScene(id, room, fn);
 export const copySample = (sampleId) => store.copySample(sampleId);
 export const inMemory = () => store.inMemory;
+
+// M5: "Reset demo data". Removes every browser storage key that starts with "dfy." (and only those), then forgets what the stores hold in memory.
+// Other keys (for example the theme and ribbon choices, which use the "designforyou." names) are left alone. Returns the list of removed keys.
+export const RESET_PREFIX = 'dfy.';
+export function resetAll(storage = browserStorage()) {
+  const removed = [];
+  if (storage) {
+    try {
+      const keys = [];
+      const count = Number(storage.length) || 0;
+      for (let i = 0; i < count; i += 1) { const k = storage.key(i); if (typeof k === 'string') keys.push(k); }
+      for (const k of keys) if (k.startsWith(RESET_PREFIX)) { try { storage.removeItem(k); removed.push(k); } catch { /* a key that cannot be removed stays */ } }
+    } catch { /* storage is not readable: only the memory is cleared */ }
+  }
+  store.clearMemory();
+  clearProfileMemory();
+  return removed;
+}

@@ -1,14 +1,15 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote, isSampleId } from './data.js?v=C8';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C8';
-import { ANSWER_LATER } from './chat.js?v=C8';
-import { CONFIG, BUILD_VIEW, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C8';
-import { createState, MATERIALS_TABS } from './workspace-state.js?v=C8';
-import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C8';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C8';
-import { build3d } from './iso.js?v=C8';
-import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C8';
-import { FIELDS, sizeLabel } from './room-size.js?v=C8';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C9';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C9';
+import { ANSWER_LATER } from './chat.js?v=C9';
+import { CONFIG, BUILD_VIEW, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C9';
+import { createState, MATERIALS_TABS } from './workspace-state.js?v=C9';
+import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C9';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C9';
+import { build3d } from './iso.js?v=C9';
+import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C9';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C9';
+import { FIELDS, sizeLabel } from './room-size.js?v=C9';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -21,28 +22,31 @@ export function breadcrumbHtml(route) {
 
 // C2 Home: top nav, two cards, the sample entry. The saved projects come from the store; a test may pass its own list of { id, name } as savedProjects.
 // Empty means the first-time state ("Create your first project"); one or more means the returning state ("Create a project" and the "Your projects" list).
-function homeHtml(savedProjects) {
+function homeHtml(savedProjects, notice) {
   const given = Array.isArray(savedProjects) ? savedProjects : (savedProjects === undefined ? storedProjects() : []);
   const saved = given.filter((p) => p && typeof p.id === 'string' && typeof p.name === 'string');
   const nav = NAV.map((n) => `<li><a href="${esc(toHash({ name: n.id }))}">${esc(n.label)}</a></li>`).join('');
+  const profile = getProfile();
+  const named = profile && profile.name ? profile.name : '';
+  const profileTitle = named ? CARD_TEXT.profileEdit : CARD_TEXT.profile;
+  const welcome = named ? `<p id="welcome">Welcome, ${esc(named)}</p>` : '';
+  const note = notice ? `<p id="home-notice" role="status">${esc(notice)}</p>` : '';
   const createTitle = saved.length ? CARD_TEXT.create : CARD_TEXT.createFirst;
   const cards = `<ul class="app-cards home-cards" id="home-cards">`
-    + `<li><a class="app-card" id="card-profile" href="${toHash({ name: 'profile' })}"><strong>${esc(CARD_TEXT.profile)}</strong></a></li>`
+    + `<li><a class="app-card" id="card-profile" href="${toHash({ name: 'profile' })}"><strong>${esc(profileTitle)}</strong></a></li>`
     + `<li><a class="app-card" id="card-create" href="${toHash({ name: 'projects', create: true })}"><strong>${esc(createTitle)}</strong></a></li></ul>`;
   const list = saved.length
     ? `<section id="your-projects" aria-label="${esc(CARD_TEXT.yourProjects)}"><h2>${esc(CARD_TEXT.yourProjects)}</h2><ul class="app-cards">${saved.map((p) => `<li><a class="app-card" href="${esc(toHash({ name: 'project', project: p.id }))}"><strong>${esc(p.name)}</strong></a></li>`).join('')}</ul></section>`
     : '';
   const sample = `<a class="app-button" id="open-sample" href="${toHash({ name: 'workspace', project: SAMPLE.id, room: SAMPLE.room })}">${esc(SAMPLE.label)}</a>`;
-  return `<nav id="top-nav" aria-label="Main"><ul class="top-nav">${nav}</ul></nav><h1 id="screen-heading" tabindex="-1">DesignForYou</h1>\n<p class="lead">Picture the room. We build it.</p>${cards}${list}<p>${sample}</p>`;
+  return `<nav id="top-nav" aria-label="Main"><ul class="top-nav">${nav}</ul></nav><h1 id="screen-heading" tabindex="-1">DesignForYou</h1>\n<p class="lead">Picture the room. We build it.</p>${note}${welcome}${cards}${list}<p>${sample}</p>`;
 }
 
 // For the workspace, ctx is { state, config }. Without it the workspace is drawn in its starting state.
 export function screenHtml(route, ctx = {}) {
-  if (route.name === 'home') return homeHtml(ctx.savedProjects);
-  if (route.name === 'profile' || route.name === 'settings') {
-    const title = NAV.find((n) => n.id === route.name).label;
-    return `<h1 id="screen-heading" tabindex="-1">${esc(title)}</h1><p>${esc(PLACEHOLDER_TEXT)}</p>`;
-  }
+  if (route.name === 'home') return homeHtml(ctx.savedProjects, ctx.notice);
+  if (route.name === 'profile') return profileHtml(ctx);
+  if (route.name === 'settings') return settingsHtml(ctx);
   if (route.name === 'projects') return projectsHtml(route, ctx);
   if (route.name === 'project') {
     const project = projectById(route.project);
@@ -61,11 +65,38 @@ export function screenHtml(route, ctx = {}) {
   return `<h1 id="screen-heading" tabindex="-1">${title}</h1><a class="app-button" href="#/home">Go to Home</a>`;
 }
 
+// M5 Profile page: Display name (optional, max 40, trimmed) and Preferred style (radio). ctx.profileForm is { name, style, errors } after a failed save; ctx.profileSaved shows "Profile saved".
+function profileHtml(ctx) {
+  const saved = getProfile();
+  const f = ctx.profileForm || {};
+  const errors = f.errors || {};
+  const name = f.name !== undefined ? f.name : (saved ? saved.name : '');
+  const style = f.style !== undefined ? f.style : (saved ? saved.style : 'not-sure');
+  const radios = PROFILE_STYLES.map((o) => `<label><input type="radio" name="style" value="${esc(o.id)}"${o.id === style ? ' checked' : ''}> ${esc(o.label)}</label>`).join(' ');
+  const nameError = `<p class="form-error" id="profile-name-error" role="alert">${errors.name ? esc(errors.name) : ''}</p>`;
+  const styleError = `<p class="form-error" id="profile-style-error" role="alert">${errors.style ? esc(errors.style) : ''}</p>`;
+  const status = `<p id="profile-status" role="status">${ctx.profileSaved ? 'Profile saved' : ''}</p>`;
+  return `<h1 id="screen-heading" tabindex="-1">Profile</h1><form id="profile-form" novalidate aria-label="Profile">`
+    + `<p><label for="profile-name">Display name (optional, up to ${NAME_MAX} characters)</label> <input type="text" id="profile-name" name="name" autocomplete="off" value="${esc(name)}" aria-describedby="profile-name-error"${errors.name ? ' aria-invalid="true"' : ''}></p>${nameError}`
+    + `<fieldset><legend>Preferred style</legend>${radios}</fieldset>${styleError}`
+    + `<p><button type="submit" class="app-button" id="profile-save">Save</button></p></form>${status}`;
+}
+
+// M5 Settings page: the Live AI line and "Reset demo data" with an in-place "Delete everything? Yes / No" question (ctx.confirmReset).
+function settingsHtml(ctx) {
+  const ask = ctx.confirmReset
+    ? '<span class="delete-confirm" id="reset-confirm" role="group" aria-label="Reset demo data">Delete everything? <button type="button" data-act="reset-yes">Yes</button> <button type="button" data-act="reset-no">No</button></span>'
+    : '<button type="button" id="reset-demo" data-act="reset-demo">Reset demo data</button>';
+  return `<h1 id="screen-heading" tabindex="-1">Settings</h1><p id="live-ai-line">Live AI: OFF in this demo. Replies use built-in local skills.</p><p>${ask}</p>`;
+}
+
 // C2 Projects page, M2 sections. "Your projects" holds the stored projects (each with a link and Delete that asks "Delete? Yes / No" in place) and the Create button.
 // "Sample projects" holds the two fixed samples: a "Sample" label, Open, and "Make my own copy". A sample has no Delete and is never in the store.
 // ctx.confirmDelete is the id waiting for an answer. ctx.form is { name, rooms, errors } for the create form, shown when the route is #/projects?new.
 function projectsHtml(route, ctx) {
   const saved = storedProjects();
+  const profile = getProfile();
+  const suggested = profile ? (PROFILE_STYLES.find((o) => o.id === profile.style) || {}).suggests || null : null;
   const items = saved.map((p) => {
     const link = `<a class="app-card" data-project="${esc(p.id)}" href="${esc(toHash({ name: 'project', project: p.id }))}"><strong>${esc(p.name)}</strong><span>${esc(p.rooms.map((r) => roomById(r).name).join(', '))}</span></a>`;
     const ask = ctx.confirmDelete === p.id
@@ -76,7 +107,7 @@ function projectsHtml(route, ctx) {
   const listHtml = saved.length ? `<ul class="app-cards" id="project-list">${items.join('')}</ul>` : '<p id="no-projects">No projects yet.</p>';
   const create = `<p><a class="app-button" id="create-project" href="${toHash({ name: 'projects', create: true })}">Create</a></p>`;
   const mine = `<section id="your-projects" aria-label="Your projects"><h2>Your projects</h2>${listHtml}${create}${route.create ? createFormHtml(ctx.form) : ''}</section>`;
-  const samples = PROJECTS.map((p) => `<li data-sample="${esc(p.id)}"><div class="sample-card"><strong>${esc(p.name)}</strong><span>${esc(p.style)}</span> <span class="sample-label">Sample</span></div>`
+  const samples = PROJECTS.map((p) => `<li data-sample="${esc(p.id)}"><div class="sample-card"><strong>${esc(p.name)}</strong><span>${esc(p.style)}</span> <span class="sample-label">Sample</span>${p.id === suggested ? ' <span class="suggested-label">Suggested for your style</span>' : ''}</div>`
     + `<a class="app-button" data-act="open-sample" href="${esc(toHash({ name: 'project', project: p.id }))}" aria-label="Open ${esc(p.name)}">Open</a> `
     + `<button type="button" data-act="copy-sample" data-id="${esc(p.id)}" aria-label="Make my own copy of ${esc(p.name)}">Make my own copy</button></li>`).join('');
   const sampleSection = `<section id="sample-projects" aria-label="Sample projects"><h2>Sample projects</h2><ul class="app-cards" id="sample-list">${samples}</ul></section>`;

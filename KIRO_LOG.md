@@ -636,3 +636,18 @@ One entry per session.
 - **How it was verified:** `npm test`: 1480 tests, 1480 passed, 0 failed (1404 before, plus 76). **No browser test was run:** the clipboard, text selection, focus, the three-region layout and the real look of the colours are untested.
 - **Credits used:** ___
 - **Next step:** The owner checks the Materials step in a browser and merges. Walls, Undo, templates, chat and styling are later prompts.
+
+## 2026-12-04, Session 52
+- **Kiro app used:** Web
+- **Kiro feature used:** Repo editing and test runs.
+- **Result:** M5 (C9), branch `track-c/m5-profile-settings`, cache tag `?v=C9` ([REPO ONLY]). Scope A only. Files changed: `docs/app/`, the two page tags, tests and the two logs. The Profile and Settings routes already existed; the router is unchanged.
+  - **Profile:** `docs/app/profile-store.js` (key `dfy.profile.v1`, try/catch, memory fallback, `validateProfile`, `getProfile`, `saveProfile`). Profile page form: Display name (optional, trimmed, max 40, inline error) and Preferred style radios (Warm timeless, Dark luxury, Not sure yet). Save shows "Profile saved".
+  - **Home:** a saved name shows "Welcome, <name>" and the card title "Edit your profile"; otherwise "Start your profile". Project states unchanged.
+  - **Projects:** the sample that matches the style gets the text "Suggested for your style" (Apartment for Warm timeless, Villa for Dark luxury; nothing for Not sure yet or no profile).
+  - **Settings:** the static Live AI line and "Reset demo data" with an in-place "Delete everything? Yes / No". Yes calls `resetAll()` (new, in `project-store.js`): removes only storage keys that start with `dfy.`, clears the in-memory copies, goes to `#/home` and shows "Demo data cleared" once.
+  - **Note:** the theme, ribbon and agent-settings keys use the `designforyou.` names, so they are NOT removed by the reset (the prompt says only `dfy.` keys).
+  - **Old assertions changed:** see the pull request (cache tag, the browser-storage allowlist, the placeholder text of Profile and Settings).
+  - **New tests (12 files, 53 tests):** the 12 `m5-*` files named in the prompt.
+- **How it was verified:** `npm test`: 1533 tests, 1533 passed, 0 failed (1480 before, plus 53). **No browser test was run.**
+- **Credits used:** ___
+- **Next step:** The owner checks Profile, Home, Projects and Settings in a browser and merges.

@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import * as store from '../docs/app/project-store.js?v=C8';
-import { screenHtml } from '../docs/app/views.js?v=C8';
+import * as store from '../docs/app/project-store.js?v=C9';
+import { screenHtml } from '../docs/app/views.js?v=C9';
 
 test('empty_store_shows_no_list_and_a_create_button', () => {
   const html = screenHtml({ name: 'projects' });

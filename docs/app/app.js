@@ -1,15 +1,16 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C8';
-import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C8';
-import { CONFIG } from './config.js?v=C8';
-import { startMic } from './chat.js?v=C8';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C8';
-import * as projects from './project-store.js?v=C8';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C8';
-import { wrapQuarter } from './iso.js?v=C8';
-import { applyFinish, clearFinish } from './finishes.js?v=C8';
-import { READY_PROMPTS } from './config.js?v=C8';
-import { loadTheme } from '../workspace/store.js?v=C8';
+import { parseHash, toHash } from './routes.js?v=C9';
+import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C9';
+import { CONFIG } from './config.js?v=C9';
+import { startMic } from './chat.js?v=C9';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C9';
+import * as projects from './project-store.js?v=C9';
+import * as profile from './profile-store.js?v=C9';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C9';
+import { wrapQuarter } from './iso.js?v=C9';
+import { applyFinish, clearFinish } from './finishes.js?v=C9';
+import { READY_PROMPTS } from './config.js?v=C9';
+import { loadTheme } from '../workspace/store.js?v=C9';
 
 // The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
 document.documentElement.setAttribute('data-theme', loadTheme());
@@ -19,6 +20,7 @@ const screen = document.getElementById('app-screen');
 let route = { name: 'home' };
 let state = null;
 let ui = {};
+let pendingNotice = null; // M5: shown once on Home after "Reset demo data"
 
 // The markup comes from views.js: fixed lists and the config files, escaped. The page rules ban innerHTML, so it is parsed and adopted here.
 function show(target, markup) {
@@ -45,6 +47,8 @@ function render() {
   if (!location.hash) { location.replace(toHash({ name: 'home' })); return; }
   route = parseHash(location.hash);
   ui = {};
+  if (route.name === 'home' && pendingNotice) ui.notice = pendingNotice;
+  pendingNotice = null;
   state = route.name === 'workspace' ? createState(CONFIG) : null;
   show(crumbs, breadcrumbHtml(route));
   show(screen, screenHtml(route, { state, config: CONFIG, ...ui }));
@@ -80,6 +84,30 @@ function projectsClick(event) {
   if (el.dataset.act === 'delete-no') { ui.confirmDelete = null; redraw(`[data-act="delete"][data-id="${id}"]`); }
   if (el.dataset.act === 'copy-sample') copySample(id);
   if (el.dataset.act === 'delete-yes') { projects.remove(id); ui.confirmDelete = null; redraw('#screen-heading'); }
+}
+
+// M5: Profile Save and the Settings reset question.
+function submitProfile() {
+  const checked = Array.from(document.querySelectorAll('#profile-form input[name="style"]')).find((r) => r.checked);
+  const values = { name: document.getElementById('profile-name').value, style: checked ? checked.value : undefined };
+  const made = profile.saveProfile(values);
+  if (made.ok) { ui.profileForm = undefined; ui.profileSaved = true; redraw('#profile-status'); return; }
+  ui.profileSaved = false;
+  ui.profileForm = { name: values.name, style: values.style, errors: made.errors };
+  redraw(made.errors.name ? '#profile-name' : '#profile-save');
+}
+
+function settingsClick(event) {
+  const el = event.target.closest ? event.target.closest('[data-act]') : null;
+  if (!el || route.name !== 'settings') return;
+  if (el.dataset.act === 'reset-demo') { ui.confirmReset = true; redraw('[data-act="reset-yes"]'); }
+  if (el.dataset.act === 'reset-no') { ui.confirmReset = false; redraw('#reset-demo'); }
+  if (el.dataset.act === 'reset-yes') {
+    projects.resetAll();
+    ui.confirmReset = false;
+    pendingNotice = 'Demo data cleared';
+    if (location.hash === toHash({ name: 'home' })) render(); else location.hash = toHash({ name: 'home' });
+  }
 }
 
 // M2: "Make my own copy" makes a stored project from a sample and opens it.
@@ -305,6 +333,7 @@ screen.addEventListener('input', (event) => {
 screen.addEventListener('submit', (event) => {
   event.preventDefault();
   if (route.name === 'projects' && event.target.id === 'create-form') { submitCreate(); return; }
+  if (route.name === 'profile' && event.target.id === 'profile-form') { submitProfile(); return; }
   if (state && route.name === 'workspace' && event.target.id === 'room-form') { submitSize(); return; }
   if (state && event.target.id === 'chat-form') act({ type: 'send', text: document.getElementById('chat-input').value });
 });
@@ -316,6 +345,7 @@ screen.addEventListener('pointercancel', scenePointerCancel);
 
 screen.addEventListener('click', (event) => {
   projectsClick(event);
+  settingsClick(event);
   if (state && materialsClick(event)) return;
   if (state && sceneClick(event)) return;
   const el = state && event.target.closest ? event.target.closest('[data-action]') : null;
