@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C10';
+import * as store from '../docs/app/project-store.js?v=C11';
 
 const mk = () => { const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };
 const labels = (app) => app.$$('#topbar-buttons button').map((b) => b.textContent);
@@ -22,7 +22,7 @@ test('the_top_bar_is_in_the_steps_box_above_the_step_list', async () => {
   const p = mk();
   const app = await loadApp({ hash: `#/workspace/${p.id}/living` });
   const box = app.$('[data-box="steps"]');
-  assert.deepEqual(box.children.map((c) => c.attrs.id || c.attrs.class || c.tagName), ['h2', 'topbar', 'steps']);
+  assert.deepEqual(box.children.map((c) => c.attrs.id || c.attrs.class || c.tagName), ['h2', 'topbar', 'agent-badges', 'badge-note', 'steps']); // M7: the badge strip and its note sit under the top bar
   assert.equal(app.$$('#topbar').length, 1);
   assert.equal(app.$('#topbar').attrs.role, 'group');
   store.remove(p.id);

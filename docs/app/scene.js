@@ -3,8 +3,8 @@
 // M4: finishes is optional (see finishes.js); the scene version stays 1.
 // Units are metres. x and y are the item centre, measured from the room's top-left corner. rotation is 0, 90, 180 or 270.
 // The room size is NOT in the scene: it stays in roomSizes. Every function here is pure (no page, no storage, no network).
-import { validateFinishes } from './finishes.js?v=C10';
-import stickersRaw from '../config/stickers.json?v=C10' with { type: 'json' };
+import { validateFinishes } from './finishes.js?v=C11';
+import stickersRaw from '../config/stickers.json?v=C11' with { type: 'json' };
 
 export const VERSION = 1;
 export const SCENE_ROOMS = ['living', 'bedroom'];

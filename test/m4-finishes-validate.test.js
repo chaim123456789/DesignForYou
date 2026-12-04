@@ -1,9 +1,9 @@
 // M4 (C8) Part B: the optional finishes field of a scene. The scene version stays 1; ids are checked when present.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { validateFinishes } from '../docs/app/finishes.js?v=C10';
-import { validateScene, emptyScene, VERSION } from '../docs/app/scene.js?v=C10';
-import { createStore } from '../docs/app/project-store.js?v=C10';
+import { validateFinishes } from '../docs/app/finishes.js?v=C11';
+import { validateScene, emptyScene, VERSION } from '../docs/app/scene.js?v=C11';
+import { createStore } from '../docs/app/project-store.js?v=C11';
 
 const size = { w: 5, l: 4, h: 2.6 };
 const fake = () => { const d = {}; return { getItem: (k) => d[k] ?? null, setItem: (k, v) => { d[k] = v; } }; };

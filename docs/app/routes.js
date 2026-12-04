@@ -1,7 +1,7 @@
 // B1 hash routes: #/home, #/profile, #/projects, #/settings, #/project/<id>, #/workspace/<id>/<room>.
 // Pure functions, no browser needed. An unknown project or room gives { name: 'notfound' }.
-import { PROJECTS, ROOMS, SAMPLE } from './data.js?v=C10';
-import { get as storedProject } from './project-store.js?v=C10';
+import { PROJECTS, ROOMS, SAMPLE } from './data.js?v=C11';
+import { get as storedProject } from './project-store.js?v=C11';
 
 // A saved project, or one of the fixed entries (the sample and the two B1 projects). Anything else is null.
 export const projectById = (id) => storedProject(id) || PROJECTS.find((p) => p.id === id) || (id === SAMPLE.id ? SAMPLE : null);

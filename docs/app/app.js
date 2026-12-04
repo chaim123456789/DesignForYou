@@ -1,18 +1,19 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C10';
-import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C10';
-import { CONFIG } from './config.js?v=C10';
-import { startMic } from './chat.js?v=C10';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C10';
-import * as projects from './project-store.js?v=C10';
-import * as profile from './profile-store.js?v=C10';
-import { saveTemplate, removeTemplate } from './template-store.js?v=C10';
-import { exportFor } from './export.js?v=C10';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C10';
-import { wrapQuarter } from './iso.js?v=C10';
-import { applyFinish, clearFinish } from './finishes.js?v=C10';
-import { READY_PROMPTS } from './config.js?v=C10';
-import { loadTheme } from '../workspace/store.js?v=C10';
+import { parseHash, toHash } from './routes.js?v=C11';
+import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C11';
+import { CONFIG } from './config.js?v=C11';
+import { replyTo } from './chat-skills.js?v=C11';
+import { loadChat, saveChat } from './chat-store.js?v=C11';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C11';
+import * as projects from './project-store.js?v=C11';
+import * as profile from './profile-store.js?v=C11';
+import { saveTemplate, removeTemplate } from './template-store.js?v=C11';
+import { exportFor } from './export.js?v=C11';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C11';
+import { wrapQuarter } from './iso.js?v=C11';
+import { applyFinish, clearFinish } from './finishes.js?v=C11';
+import { READY_PROMPTS } from './config.js?v=C11';
+import { loadTheme } from '../workspace/store.js?v=C11';
 
 // The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
 document.documentElement.setAttribute('data-theme', loadTheme());
@@ -39,7 +40,7 @@ function drawWorkspace() {
 }
 
 function focusAfter(action, id) {
-  const next = { send: '#chat-input', 'mic-text': '#chat-input', 'mic-failed': '#chat-input', 'mic-listening': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]', 'toggle-chat': '[data-action="toggle-chat"]', 'back-to-plan': '[data-action="select-step"][data-id="plan"]', 'toggle-build-expand': '[data-action="toggle-build-expand"]' }[action]
+  const next = { send: '#chat-input', 'mic-note': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]', 'toggle-chat': '[data-action="toggle-chat"]', 'back-to-plan': '[data-action="select-step"][data-id="plan"]', 'toggle-build-expand': '[data-action="toggle-build-expand"]' }[action]
     || `[data-action="${action}"][data-id="${id}"]`;
   const el = document.querySelector(next);
   if (el) el.focus({ preventScroll: true });
@@ -52,6 +53,7 @@ function render() {
   if (route.name === 'home' && pendingNotice) ui.notice = pendingNotice;
   pendingNotice = null;
   state = route.name === 'workspace' ? createState(CONFIG) : null;
+  if (state) state.chat.messages = loadChat(route.project); // M7: the messages of this project
   show(crumbs, breadcrumbHtml(route));
   show(screen, screenHtml(route, { state, config: CONFIG, ...ui }));
   screen.classList.remove('fade');
@@ -324,7 +326,7 @@ function copyPrompt(id) {
 
 // Returns true when the click was a Materials button.
 function materialsClick(event) {
-  const el = event.target && event.target.closest ? event.target.closest('[data-action="apply-finish"],[data-action="clear-finish"],[data-action="rate"],[data-action="add-furniture"],[data-action="copy-prompt"]') : null;
+  const el = event.target && event.target.closest ? event.target.closest('[data-action="apply-finish"],[data-action="clear-finish"],[data-action="rate"],[data-action="add-furniture"],[data-action="copy-prompt"],[data-action="use-prompt"]') : null;
   if (!el || route.name !== 'workspace' || state.currentStep !== 'materials') return false;
   const d = el.dataset;
   if (el.dataset.action === 'apply-finish') finishChange((scene) => applyFinish(scene, d.id), `[data-action="apply-finish"][data-id="${d.id}"]`);
@@ -335,6 +337,7 @@ function materialsClick(event) {
       const next = document.querySelector(`[data-action="rate"][data-card="${d.card}"][data-rating="${d.rating}"]`); if (next) next.focus({ preventScroll: true });
     }
   } else if (el.dataset.action === 'add-furniture') addSticker(d.id);
+  else if (el.dataset.action === 'use-prompt') { if (dispatch(state, { type: 'use-prompt', id: d.id }, CONFIG)) { drawWorkspace(); const box = document.getElementById('chat-input'); if (box) box.focus({ preventScroll: true }); } }
   else copyPrompt(d.id);
   return true;
 }
@@ -417,6 +420,18 @@ function sceneKey(event) {
   return did;
 }
 
+// M7: the reply comes from the local rules, using the current room, its saved size and its scene. The messages are saved per project.
+function chatContext() {
+  return { room: route.room, size: projects.getRoomSize(route.project, route.room), scene: projects.getScene(route.project, route.room) };
+}
+function sendChat(text) {
+  if (!state || route.name !== 'workspace') return;
+  const clean = String(text ?? '').trim();
+  if (!clean) return;
+  act({ type: 'send', text: clean, reply: replyTo(clean, chatContext()) });
+  saveChat(route.project, state.chat.messages);
+}
+
 function act(action) {
   if (state && dispatch(state, action, CONFIG)) { drawWorkspace(); focusAfter(action.type, action.id); }
 }
@@ -440,7 +455,7 @@ screen.addEventListener('submit', (event) => {
   if (state && route.name === 'workspace' && event.target.id === 'room-form') { submitSize(); return; }
   if (state && route.name === 'workspace' && event.target.id === 'rename-form') { submitRename(); return; }
   if (state && route.name === 'workspace' && event.target.id === 'template-form') { submitTemplate(); return; }
-  if (state && event.target.id === 'chat-form') act({ type: 'send', text: document.getElementById('chat-input').value });
+  if (state && event.target.id === 'chat-form') sendChat(document.getElementById('chat-input').value);
 });
 
 screen.addEventListener('pointerdown', scenePointerDown);
@@ -457,10 +472,8 @@ screen.addEventListener('click', (event) => {
   const el = state && event.target.closest ? event.target.closest('[data-action]') : null;
   if (!el) return;
   const action = el.dataset.action;
-  if (action === 'mic') {
-    startMic(window, { onText: (text) => act({ type: 'mic-text', text }), onFail: (code) => act({ type: 'mic-failed', code }), onListening: () => act({ type: 'mic-listening' }) });
-    return;
-  }
+  if (action === 'mic') { act({ type: 'mic-note' }); return; }
+  if (action === 'clear-chat') { if (!el.disabled && dispatch(state, { type: action }, CONFIG)) { saveChat(route.project, state.chat.messages); drawWorkspace(); focusAfter(action, el.dataset.id); } return; }
   if (dispatch(state, { type: action, id: el.dataset.id }, CONFIG)) { drawWorkspace(); focusAfter(action, el.dataset.id); }
 });
 
@@ -475,6 +488,12 @@ function historyKey(event) {
 }
 
 document.addEventListener('keydown', (event) => {
+  // M7: Enter in the chat box sends (the same as Send).
+  if (state && route.name === 'workspace' && event.key === 'Enter' && !event.shiftKey && !event.isComposing && event.target && event.target.id === 'chat-input') {
+    if (event.preventDefault) event.preventDefault();
+    sendChat(event.target.value);
+    return;
+  }
   if (historyKey(event)) return;
   if (sceneKey(event)) return;
   const wasBuildExpanded = Boolean(state && state.build3dExpanded);

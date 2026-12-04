@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { BUILD_VIEW } from '../docs/app/config.js?v=C10';
+import { BUILD_VIEW } from '../docs/app/config.js?v=C11';
 
 const file = JSON.parse(readFileSync(new URL('../docs/config/build-view.json', import.meta.url), 'utf8'));
 async function setup() {

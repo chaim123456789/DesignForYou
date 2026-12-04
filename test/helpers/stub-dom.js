@@ -169,15 +169,17 @@ export async function loadApp({ hash = '#/home', storage } = {}) {
   }
   Object.assign(globalThis, { document: doc, window: win, location, DOMParser: DOMParserStub });
   const stamp = `${Date.now()}-${Math.random()}`;
-  await import(`../../docs/app/app.js?v=C10&load=${stamp}`);
+  await import(`../../docs/app/app.js?v=C11&load=${stamp}`);
   const screen = doc.getElementById('app-screen');
   const crumbs = doc.getElementById('breadcrumb');
 
   // Bubbling events, like a browser: target first, then its parents, then the document.
   const fire = (target, type, props = {}) => {
     const event = { type, target, defaultPrevented: false, preventDefault() { this.defaultPrevented = true; }, stopPropagation() {}, key: '', shiftKey: false, ...props };
-    for (let e = target; e; e = e.parent) { for (const fn of e.listeners[type] || []) fn(event); }
-    if (target !== doc) for (const fn of doc.listeners[type] || []) fn(event);
+    let reachedDoc = false;
+    for (let e = target; e; e = e.parent) { if (e === doc) reachedDoc = true; for (const fn of e.listeners[type] || []) fn(event); }
+    // The loop above reaches the document when the target is still in the page; a detached target (a redrawn element) still gets the document's listeners once.
+    if (!reachedDoc) for (const fn of doc.listeners[type] || []) fn(event);
     return event;
   };
   return {

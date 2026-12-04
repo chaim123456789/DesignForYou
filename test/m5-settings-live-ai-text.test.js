@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { screenHtml } from '../docs/app/views.js?v=C10';
+import { screenHtml } from '../docs/app/views.js?v=C11';
 
 const LINE = 'Live AI: OFF in this demo. Replies use built-in local skills.';
 

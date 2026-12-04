@@ -1,17 +1,17 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C10';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C10';
-import { ANSWER_LATER } from './chat.js?v=C10';
-import { CONFIG, BUILD_VIEW, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C10';
-import { createState, MATERIALS_TABS } from './workspace-state.js?v=C10';
-import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C10';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C10';
-import { build3d } from './iso.js?v=C10';
-import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C10';
-import { listTemplates } from './template-store.js?v=C10';
-import { canUndo, canRedo } from './project-store.js?v=C10';
-import { getProfile, NAME_MAX } from './profile-store.js?v=C10';
-import { FIELDS, sizeLabel } from './room-size.js?v=C10';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C11';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C11';
+import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C11';
+import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C11';
+import { createState, MATERIALS_TABS } from './workspace-state.js?v=C11';
+import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C11';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C11';
+import { build3d } from './iso.js?v=C11';
+import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C11';
+import { listTemplates } from './template-store.js?v=C11';
+import { canUndo, canRedo } from './project-store.js?v=C11';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C11';
+import { FIELDS, sizeLabel } from './room-size.js?v=C11';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -161,10 +161,17 @@ function chatBody(chat) {
     ? `<li class="msg msg-you"><span class="who">You</span> ${esc(m.text)}</li>`
     : `<li class="msg msg-chat"><span class="who">Chat</span> ${esc(m.text)}<p class="why" hidden></p></li>`));
   const note = chat.micNote ? esc(chat.micNote) : '';
-  return `<p class="chat-label">Chat / Ask. ${esc(ANSWER_LATER)}.</p><ul class="chat-list" id="chat-list" aria-live="polite">${items.join('')}</ul>`
+  return `<h3 id="chat-header">Assistant</h3><p class="chat-label" id="chat-banner" role="note">${esc(LIVE_AI_BANNER)}</p><ul class="chat-list" id="chat-list" aria-live="polite">${items.join('')}</ul>`
     + `<p class="chat-mic-note" id="chat-mic-note" role="status">${note}</p>`
     + `<form class="chat-form" id="chat-form" novalidate><input type="text" id="chat-input" name="message" maxlength="500" autocomplete="off" aria-label="Type a message" value="${esc(chat.draft)}">`
-    + '<button type="submit" class="chat-send">Send</button><button type="button" class="chat-mic" data-action="mic" aria-label="Speak a message">Mic</button></form>';
+    + `<button type="submit" class="chat-send">Send</button><button type="button" class="chat-mic" data-action="mic" aria-label="${esc(MIC_LABEL)}">Mic</button>`
+    + `<button type="button" class="chat-clear" data-action="clear-chat"${chat.messages.length ? '' : ' disabled'}>Clear chat</button></form>`;
+}
+
+// M7: the eight agent badge slots, a strip under the top bar. They only say they are not active; there is no agent logic.
+function badgesHtml(state) {
+  const items = AGENT_BADGES.map((b) => `<li><button type="button" class="agent-badge" data-action="badge" data-id="${esc(b.id)}" data-state="${esc(b.state)}">${esc(b.label)}</button></li>`).join('');
+  return `<ul class="agent-badges" id="agent-badges" aria-label="Agent badges">${items}</ul><p id="badge-note" role="status">${esc(state.badgeNote)}</p>`;
 }
 
 // C1: one empty frame per step, built from the step list. Only the current step's frame is shown; the others carry the hidden attribute.
@@ -274,7 +281,7 @@ function materialsHtml(state, plan) {
   } else {
     tab = `<ul id="prompt-list">${READY_PROMPTS.map((p) => {
       const manual = state.manualId === p.id ? `<textarea readonly id="prompt-manual" rows="3" aria-label="Prompt text, selected for copying">${esc(p.text)}</textarea>` : '';
-      return `<li data-prompt="${esc(p.id)}"><strong>${esc(p.label)}</strong> <span>${esc(p.text)}</span> <button type="button" data-action="copy-prompt" data-id="${esc(p.id)}">${state.copiedId === p.id ? 'Copied' : 'Copy'}</button>${manual}</li>`;
+      return `<li data-prompt="${esc(p.id)}"><strong>${esc(p.label)}</strong> <span>${esc(p.text)}</span> <button type="button" data-action="copy-prompt" data-id="${esc(p.id)}">${state.copiedId === p.id ? 'Copied' : 'Copy'}</button> <button type="button" data-action="use-prompt" data-id="${esc(p.id)}">Use in chat</button>${manual}</li>`;
     }).join('')}</ul>`;
   }
   const row = (kind, title) => {
@@ -356,7 +363,7 @@ export function workspaceHtml(state, config, plan) {
   const box = (id, label, body, extra = '') => `<section class="ws-box ws-${esc(id)}" data-box="${esc(id)}" aria-label="${esc(label)}"${extra}><h2>${esc(label)}</h2>${body}</section>`;
   const boxes = WORKSPACE_BOXES.map((b) => {
     if (b.id === 'ribbon') return box(b.id, b.label, ribbonBody(state, config), state.ribbonShown ? lock : ' hidden');
-    if (b.id === 'steps') return box(b.id, b.label, `${plan ? topbarHtml(state, plan) : ''}${stepsBody(state, config)}`, lock);
+    if (b.id === 'steps') return box(b.id, b.label, `${plan ? `${topbarHtml(state, plan)}${badgesHtml(state)}` : ''}${stepsBody(state, config)}`, lock);
     if (b.id === 'view') return box(b.id, b.label, viewBody(state, config, plan), state.expanded ? ' data-expanded="true"' : '');
     if (b.id === 'chat') return box(b.id, b.label, chatBody(state.chat), ` id="chat-dock" data-dock="${state.chatOpen ? 'open' : 'closed'}"`);
     return box(b.id, b.label, placeholder, lock);
