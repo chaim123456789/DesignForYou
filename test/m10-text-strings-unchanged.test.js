@@ -15,7 +15,11 @@ const ids = (h) => [...h.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
 const datas = (h) => [...h.matchAll(/\s(data-[\w-]+)(?:="([^"]*)")?/g)].map((m) => `${m[1]}=${m[2] ?? ''}`);
 const idless = (list) => list.map((d) => d.replace(/=p[a-z0-9]{8,}$/, '=ID')); // stored project ids are random
 // M14: the outcome block under the room (Why this works, Total, Share) is the one addition; it is taken out before comparing, and its own text is tested in outcome-ui.test.js.
-const now = (route) => { const h = screenHtml(route).replace(/<section class="outcome"[\s\S]*?<\/section>/g, ''); return { text: text(h), ids: ids(h), data: idless(datas(h)), crumbs: text(breadcrumbHtml(route)) }; };
+// Ghost guide: its lines are additions; they are taken out before comparing.
+const noGhost = (h) => h.replace(/<p id="no-projects" class="ghost-line">[\s\S]*?<\/p>/g, '<p id="no-projects">No projects yet.</p>').replace(/<p class="ghost-line"[^>]*>[\s\S]*?<\/p>/g, '').replace(/ data-project="villa"/g, '');
+// The Mic placeholder and the placeholder ribbon (its Hide ribbon / Show ribbon toggle) were removed; the ribbon box stays in the page, hidden.
+const noMic = (b) => ({ ...b, text: b.text.replace(' Send Mic Clear chat', ' Send Clear chat').replace(/(Sample project|Apartment: Living|Flat: Living) Hide ribbon /, '$1 '), ids: b.ids.filter((i) => i !== 'chat-mic-note'), data: b.data && b.data.filter((d) => d !== 'data-action=mic' && d !== 'data-action=toggle-ribbon').map((d) => (d === 'data-ribbon=shown' ? 'data-ribbon=hidden' : d)) });
+const now = (route) => { const h = noGhost(screenHtml(route)).replace(/<section class="outcome"[\s\S]*?<\/section>/g, ''); return { text: text(h), ids: ids(h), data: idless(datas(h)), crumbs: text(breadcrumbHtml(route)) }; };
 
 const ROUTES = {
   'home-empty': () => ({ name: 'home' }),
@@ -36,6 +40,7 @@ const WITH_PROFILE = {
 function check(name, route) {
   let before = baseline.find((b) => b.name === name);
   assert.ok(before, name);
+  before = noMic(before);
   const after = now(route);
   // M13: the Makeover row in the top bar (button + 3 chips). M14: the outcome block (Why this works, Total, Share) under the room.
   if (name.startsWith('workspace')) after.text = after.text.replace(' Makeover Warm Dark Bright', '');

@@ -1,5 +1,5 @@
-// Category B fix: the shell is the app, "Start my own" is a roadmap message, and the mic is a placeholder with one plain note (M7).
-// What these tests CANNOT show: how the landing page looks, a real click, a real microphone or browser speech error.
+// Category B fix: the shell is the app, "Start my own" is a roadmap message,.
+// What these tests CANNOT show: how the landing page looks, a real click .
 // Pending owner check in a real browser.
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -9,7 +9,6 @@ import { CONFIG } from '../docs/app/config.js?v=design-tokens-only';
 import { parseHash } from '../docs/app/routes.js?v=design-tokens-only';
 import { createState, dispatch } from '../docs/app/workspace-state.js?v=design-tokens-only';
 import { screenHtml, workspaceHtml } from '../docs/app/views.js?v=design-tokens-only';
-import { MIC_NOTE } from '../docs/app/chat.js?v=design-tokens-only';
 
 const landing = readDoc('index.html');
 const chatInput = (html) => /<input type="text" id="chat-input"[^>]*>/.exec(html)[0];
@@ -71,8 +70,8 @@ test('start_my_own_shows_roadmap_message', async () => {
   assert.doesNotMatch(readDoc('app/landing.js').replace(/\/\/.*$/gm, ''), /location|window\.open|fetch|import\s/);
 });
 
-// M7: there is no voice input any more (the Mic button is a placeholder). The three tests that covered the real microphone now cover what remains:
-// words put in the text box are not sent until Send, the Mic note is plain text, and typing always works.
+// M7: there is no voice input.
+// Words put in the text box are not sent until Send.
 test('words_in_the_text_box_are_not_sent_until_send', () => {
   withStorage(() => {
     const state = createState(CONFIG);
@@ -87,30 +86,6 @@ test('words_in_the_text_box_are_not_sent_until_send', () => {
     assert.equal(dispatch(state, { type: 'send', text: state.chat.draft, reply: 'ok' }, CONFIG), true);
     assert.equal(state.chat.messages[0].text, 'Make this living room feel warmer. a little');
     assert.equal(state.chat.draft, '');
-  });
-});
-
-test('mic_note_is_one_plain_message', () => {
-  assert.equal(MIC_NOTE, 'Voice input is not active in this demo. Please type.');
-  withStorage(() => {
-    const state = createState(CONFIG);
-    assert.equal(dispatch(state, { type: 'mic-note' }, CONFIG), true);
-    assert.equal(state.chat.micNote, MIC_NOTE);
-    assert.equal(note(workspaceHtml(state, CONFIG)), MIC_NOTE);
-  });
-});
-
-test('typing_works_after_the_mic_note', () => {
-  withStorage(() => {
-    const state = createState(CONFIG);
-    dispatch(state, { type: 'mic-note' }, CONFIG);
-    assert.notEqual(state.chat.micNote, '');
-    const html = workspaceHtml(state, CONFIG);
-    assert.doesNotMatch(chatInput(html), /readonly|disabled/);
-    assert.doesNotMatch(/<button type="submit" class="chat-send"[^>]*>/.exec(html)[0], /disabled/);
-    state.chat.draft = 'typed words';
-    assert.equal(dispatch(state, { type: 'send', text: state.chat.draft, reply: 'a reply' }, CONFIG), true);
-    assert.deepEqual(state.chat.messages.map((m) => m.text), ['typed words', 'a reply']);
   });
 });
 

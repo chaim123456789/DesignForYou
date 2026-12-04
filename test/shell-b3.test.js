@@ -8,7 +8,7 @@ import { readDoc } from '../test-helpers/fake-page.js';
 import { CONFIG } from '../docs/app/config.js?v=design-tokens-only';
 import { createState, dispatch } from '../docs/app/workspace-state.js?v=design-tokens-only';
 import { workspaceHtml } from '../docs/app/views.js?v=design-tokens-only';
-import { createChat, sendMessage, LIVE_AI_BANNER, MIC_NOTE } from '../docs/app/chat.js?v=design-tokens-only';
+import { createChat, sendMessage, LIVE_AI_BANNER } from '../docs/app/chat.js?v=design-tokens-only';
 
 const BANNER = 'Demo mode: live AI generation is built but switched off to avoid API charges during judging. These samples are real outputs from the same engine, and every change you make here runs live in your browser.';
 const count = (html, re) => (html.match(re) || []).length;
@@ -33,11 +33,6 @@ test('chat_panel_visible_in_workspace', () => {
     assert.match(box, /<ul class="chat-list" id="chat-list"/);
     assert.match(box, /<input type="text" id="chat-input"/);
     assert.match(box, /<button type="submit" class="chat-send">Send<\/button>/);
-    assert.match(box, /<button type="button" class="chat-mic" data-action="mic"/);
-    // Still there when the ribbon is hidden.
-    const state = createState(CONFIG);
-    dispatch(state, { type: 'toggle-ribbon' }, CONFIG);
-    assert.doesNotMatch(chatBox(workspaceHtml(state, CONFIG)), /\sinert|\shidden\b(?! ?>)/);
     // M7: a reply is shown as given; each reply has an empty hidden "why" slot.
     const sent = createState(CONFIG);
     dispatch(sent, { type: 'send', text: 'hello', reply: 'A local reply' }, CONFIG);
@@ -55,7 +50,7 @@ test('chat_panel_visible_when_3d_expanded', () => {
     assert.doesNotMatch(box, /\sinert/, 'the chat can still be used while expanded');
     assert.match(box, /id="chat-input"/);
     // The other boxes are locked, the chat is not.
-    assert.equal(count(html, / inert/g) >= 4, true);
+    assert.equal(count(html, / inert/g) >= 3, true); // the ribbon toolbar was removed
     // What was typed and sent before expanding is still there.
     const s2 = createState(CONFIG);
     dispatch(s2, { type: 'send', text: 'kept words' }, CONFIG);
@@ -92,21 +87,6 @@ test('typing_sends_message_without_mic', () => {
   assert.match(readDoc('app/app.js'), /addEventListener\('submit'/);
 });
 
-test('mic_is_a_placeholder_and_typing_still_works', () => {
-  // M7: there is no voice input. The Mic button only shows a note; typing always works.
-  assert.equal(MIC_NOTE, 'Voice input is not active in this demo. Please type.');
-  assert.equal(LIVE_AI_BANNER, 'Live AI is OFF in this demo. Replies come from built-in local skills.');
-  withStorage(() => {
-    const state = createState(CONFIG);
-    assert.equal(dispatch(state, { type: 'mic-note' }, CONFIG), true);
-    assert.match(chatBox(workspaceHtml(state, CONFIG)), /<p class="chat-mic-note" id="chat-mic-note" role="status">Voice input is not active in this demo\. Please type\.<\/p>/);
-    assert.equal(dispatch(state, { type: 'send', text: 'typed instead', reply: 'ok' }, CONFIG), true);
-    const after = chatBox(workspaceHtml(state, CONFIG));
-    assert.match(after, /typed instead/);
-    assert.match(after, /id="chat-mic-note" role="status"><\/p>/, 'sending clears the note');
-  });
-});
-
 test('no_network_call_from_chat', () => {
   // The chat code has no way to reach the network.
   const code = stripComments(readDoc('app/chat.js'));
@@ -123,7 +103,6 @@ test('no_network_call_from_chat', () => {
     withStorage(() => {
       const state = createState(CONFIG);
       dispatch(state, { type: 'send', text: 'hello' }, CONFIG);
-      dispatch(state, { type: 'mic-note' }, CONFIG);
       workspaceHtml(state, CONFIG);
     });
   } finally {

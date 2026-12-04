@@ -56,5 +56,5 @@ test('the_style_sheet_has_no_font_rule_and_the_pages_have_no_inline_style', () =
 
 test('the_look_still_has_the_parts_the_prompt_names', () => {
   for (const re of [/#topbar \{/, /\.agent-badge \{/, /\.step\.current \{/, /\.room-switch a\[aria-current="page"\]/, /\.sticker \{/, /\.swatch\[aria-pressed="true"\] \{[^}]*box-shadow: 0 0 0 var\(--focus-width\) var\(--focus\)/,
-    /\[data-rating="love"\]\[aria-pressed="true"\]/, /\[data-rating="like"\]\[aria-pressed="true"\]/, /\[data-rating="not-for-me"\]\[aria-pressed="true"\]/, /\.msg-you \{/, /\.msg-chat \{/, /#chat-banner \{/, /\.chat-mic \{/, /#plan-waiting, #build-waiting/]) assert.match(css, re, String(re));
+    /\[data-rating="love"\]\[aria-pressed="true"\]/, /\[data-rating="like"\]\[aria-pressed="true"\]/, /\[data-rating="not-for-me"\]\[aria-pressed="true"\]/, /\.msg-you \{/, /\.msg-chat \{/, /#chat-banner \{/, /#plan-waiting, #build-waiting/]) assert.match(css, re, String(re));
 });

@@ -37,7 +37,7 @@ test('the_download_uses_a_blob_and_an_anchor_and_the_blob_address_is_released', 
 
 test('local_storage_is_used_only_by_the_three_store_files_and_the_template_key_is_dfy_prefixed', () => {
   for (const f of ALL) {
-    if (['project-store.js', 'profile-store.js', 'template-store.js', 'chat-store.js'].includes(f)) continue;
+    if (['project-store.js', 'profile-store.js', 'template-store.js', 'chat-store.js', 'ghost-store.js'].includes(f)) continue;
     assert.doesNotMatch(code(f), /localStorage|sessionStorage|indexedDB|document\.cookie/, f);
   }
   assert.match(code('template-store.js'), /'dfy\.templates\.v1'/);
