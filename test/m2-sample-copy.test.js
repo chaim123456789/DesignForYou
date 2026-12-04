@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import * as store from '../docs/app/project-store.js?v=C14';
-import { PROJECTS, sampleScene } from '../docs/app/data.js?v=C14';
-import { screenHtml } from '../docs/app/views.js?v=C14';
+import * as store from '../docs/app/project-store.js?v=C15';
+import { PROJECTS, sampleScene } from '../docs/app/data.js?v=C15';
+import { screenHtml } from '../docs/app/views.js?v=C15';
 
 test('each_sample_has_a_copy_button', () => {
   const html = screenHtml({ name: 'projects' });

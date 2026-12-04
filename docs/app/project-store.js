@@ -4,15 +4,16 @@
 // M4: inspiration is { <card id>: 'love' | 'like' | 'not-for-me' }, one choice per card, per project.
 // roomSizes is { living: { w, l, h }, bedroom: { ... } } in metres, one entry per room once a size is saved. No outside connections.
 export const STORAGE_KEY = 'dfy.projects.v1';
-import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C14';
-import { validateSize, cleanSize } from './room-size.js?v=C14';
-import { clearProfileMemory } from './profile-store.js?v=C14';
-import { clearChatFor, clearChatMemory } from './chat-store.js?v=C14';
-import { getTemplate, clearTemplateMemory } from './template-store.js?v=C14';
-import { INSPIRATION, RATINGS } from './config.js?v=C14';
-import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C14';
-import { firstWallOutside, wallLabel } from './walls.js?v=C14';
-import { scalePlan } from './plan-scale.js?v=C14';
+import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C15';
+import { validateSize, cleanSize } from './room-size.js?v=C15';
+import { clearProfileMemory } from './profile-store.js?v=C15';
+import { clearChatFor, clearChatMemory } from './chat-store.js?v=C15';
+import { getTemplate, clearTemplateMemory } from './template-store.js?v=C15';
+import { INSPIRATION, RATINGS } from './config.js?v=C15';
+import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C15';
+import { firstWallOutside, wallLabel } from './walls.js?v=C15';
+import { scalePlan } from './plan-scale.js?v=C15';
+import { THEMES, sampleTheme } from './theme.js?v=C15';
 
 export const ROOM_IDS = ['living', 'bedroom'];
 export const NAME_MAX = 60;
@@ -46,7 +47,9 @@ const wellFormed = (p) => p && typeof p === 'object' && typeof p.id === 'string'
 function clean(p) {
   const rooms = ROOM_IDS.filter((r) => p.rooms.includes(r));
   const roomSizes = cleanSizes(p.roomSizes, p.rooms);
-  return { id: p.id, name: p.name, rooms, createdAt: typeof p.createdAt === 'string' ? p.createdAt : '', scenes: cleanScenes(p.scenes, rooms, roomSizes), roomSizes, inspiration: cleanInspiration(p.inspiration) };
+  const out = { id: p.id, name: p.name, rooms, createdAt: typeof p.createdAt === 'string' ? p.createdAt : '', scenes: cleanScenes(p.scenes, rooms, roomSizes), roomSizes, inspiration: cleanInspiration(p.inspiration) };
+  if (THEMES.includes(p.theme)) out.theme = p.theme; // M11: a copy of a sample keeps the sample's theme
+  return out;
 }
 
 // M4: keeps only known cards with a known choice.
@@ -297,6 +300,8 @@ export function createStore(storage = browserStorage(), options = {}) {
         this.updateScene(made.project.id, room, () => sampleScene(sample.id, room));
       }
       dropHistory(made.project.id); // M6: the copy starts with no history
+      const theme = sampleTheme(sample.id);
+      if (theme) write(read().map((p) => (p.id === made.project.id ? { ...p, theme } : p))); // M11: the copy keeps the theme of its sample
       return { ok: true, project: this.get(made.project.id) };
     },
     // Returns true when a stored project was removed. The sample and any unknown id return false.

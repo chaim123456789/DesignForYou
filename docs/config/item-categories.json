@@ -1,0 +1,8 @@
+{
+  "seating": ["sofa", "armchair", "chair"],
+  "beds": ["double-bed"],
+  "tables": ["coffee-table", "desk", "bedside-table"],
+  "storage": ["tv-unit", "bookshelf", "wardrobe", "dresser"],
+  "lighting": ["floor-lamp"],
+  "soft": ["rug"]
+}

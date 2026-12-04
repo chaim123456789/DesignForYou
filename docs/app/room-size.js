@@ -1,6 +1,6 @@
 // M2 (C4) room size rules. The limits come from docs/config/room-limits.json (read as a JSON module, not a web request).
 // A size is { w, l, h } in metres: width, length, height. Each value is a number with at most 2 decimals, inside its limits.
-import limitsRaw from '../config/room-limits.json?v=C14' with { type: 'json' };
+import limitsRaw from '../config/room-limits.json?v=C15' with { type: 'json' };
 
 export const LIMITS = {
   w: { min: limitsRaw.width.min, max: limitsRaw.width.max },

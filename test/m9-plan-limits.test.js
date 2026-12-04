@@ -3,9 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C14';
-import { LIMITS, ERRORS } from '../docs/app/room-size.js?v=C14';
-import { parseChangePlan } from '../docs/app/plan-command.js?v=C14';
+import * as store from '../docs/app/project-store.js?v=C15';
+import { LIMITS, ERRORS } from '../docs/app/room-size.js?v=C15';
+import { parseChangePlan } from '../docs/app/plan-command.js?v=C15';
 
 const limits = JSON.parse(readFileSync(new URL('../docs/config/room-limits.json', import.meta.url), 'utf8'));
 const mk = () => { const p = store.create({ name: 'Flat', rooms: ['living'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };

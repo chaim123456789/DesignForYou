@@ -1,28 +1,31 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C14';
-import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C14';
-import { CONFIG } from './config.js?v=C14';
-import { replyTo } from './chat-skills.js?v=C14';
-import { loadChat, saveChat } from './chat-store.js?v=C14';
-import { buildWall, addWall, deleteWall } from './walls.js?v=C14';
-import { validateSize } from './room-size.js?v=C14';
-import { scalePlan } from './plan-scale.js?v=C14';
-import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C14';
-import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C14';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C14';
-import * as projects from './project-store.js?v=C14';
-import * as profile from './profile-store.js?v=C14';
-import { saveTemplate, removeTemplate } from './template-store.js?v=C14';
-import { exportFor } from './export.js?v=C14';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C14';
-import { wrapQuarter } from './iso.js?v=C14';
-import { applyFinish, clearFinish } from './finishes.js?v=C14';
-import { READY_PROMPTS } from './config.js?v=C14';
-import { themeForProfile } from './theme.js?v=C14';
+import { parseHash, toHash } from './routes.js?v=C15';
+import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C15';
+import { CONFIG } from './config.js?v=C15';
+import { replyTo } from './chat-skills.js?v=C15';
+import { loadChat, saveChat } from './chat-store.js?v=C15';
+import { buildWall, addWall, deleteWall } from './walls.js?v=C15';
+import { validateSize } from './room-size.js?v=C15';
+import { scalePlan } from './plan-scale.js?v=C15';
+import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C15';
+import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C15';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C15';
+import * as projects from './project-store.js?v=C15';
+import * as profile from './profile-store.js?v=C15';
+import { saveTemplate, removeTemplate } from './template-store.js?v=C15';
+import { exportFor } from './export.js?v=C15';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C15';
+import { wrapQuarter } from './iso.js?v=C15';
+import { applyFinish, clearFinish } from './finishes.js?v=C15';
+import { READY_PROMPTS } from './config.js?v=C15';
+import { themeForProject } from './theme.js?v=C15';
 
-// M10: the look follows the saved profile style (Warm timeless: warm, Dark luxury: dark, otherwise warm). Applied at the start, on every route and after a profile save.
-const applyTheme = () => document.documentElement.setAttribute('data-theme', themeForProfile(profile.getProfile()));
-applyTheme();
+// M10: the look follows the saved profile style (Warm timeless: warm, Dark luxury: dark, otherwise warm). Applied on every route and after a profile save. M11: a workspace follows its project.
+function applyTheme() {
+  // M11: in a workspace the project decides (Apartment warm, Villa dark, a copy keeps its sample's theme); everywhere else, and for other projects, the profile style does.
+  const project = route.name === 'workspace' ? (projects.get(route.project) || { id: route.project }) : null;
+  document.documentElement.setAttribute('data-theme', themeForProject(project, profile.getProfile()));
+}
 
 const crumbs = document.getElementById('breadcrumb');
 const screen = document.getElementById('app-screen');
@@ -480,9 +483,16 @@ function dragTarget(held, event) {
   return clampCentre(held.item, held.size, held.item.x + (now.x - held.start.x), held.item.y + (now.y - held.start.y));
 }
 
+// M11: while a sticker is dragged over the plan, the plan area is highlighted (a class only; nothing is redrawn).
+function setDropTarget(on) {
+  const area = document.getElementById('plan2d-body');
+  if (area && area.classList) { if (on) area.classList.add('drop-target'); else area.classList.remove('drop-target'); }
+}
+
 function scenePointerMove(event) {
   if (!drag) return;
   if (!drag.moved && Math.hypot(event.clientX - drag.x0, event.clientY - drag.y0) > MOVE_AFTER) drag.moved = true;
+  if (drag.kind === 'sticker' && drag.moved) { const over = planPoint(event); setDropTarget(Boolean(over && over.inside)); }
   if (drag.kind === 'item' && drag.moved) {
     const at = dragTarget(drag, event);
     if (at) drag.el.setAttribute('transform', `translate(${Math.round((PLAN_MARGIN + at.x * PLAN_K) * 100) / 100} ${Math.round((PLAN_MARGIN + at.y * PLAN_K) * 100) / 100}) rotate(${drag.item.rotation})`);
@@ -491,6 +501,7 @@ function scenePointerMove(event) {
 
 function scenePointerUp(event) {
   if (!drag) return;
+  setDropTarget(false);
   const done = drag;
   drag = null;
   if (!done.moved) return;
@@ -514,6 +525,7 @@ function scenePointerUp(event) {
 }
 
 function scenePointerCancel() {
+  setDropTarget(false);
   if (drag && drag.kind === 'item' && drag.moved) drawWorkspace();
   drag = null;
 }
@@ -556,6 +568,16 @@ function sendChat(text) {
   if (!clean) return;
   act({ type: 'send', text: clean, reply: chatReply(clean) });
   saveChat(route.project, state.chat.messages);
+}
+
+// M11: Expand and Collapse of the 3D view are smooth. The new picture is drawn once at the old size (a class), then the class is taken away so the style sheet
+// moves it to the new size (transform and opacity only). Rotating the view does not replay it. Reduced motion switches the transition off in the style sheet.
+function redrawWithMotion(from) {
+  state.build3dMotion = from;
+  drawWorkspace();
+  state.build3dMotion = null;
+  const svg = document.getElementById('build-3d-svg');
+  if (svg && svg.classList) { if (svg.getBoundingClientRect) svg.getBoundingClientRect(); svg.classList.remove(`motion-from-${from}`); }
 }
 
 function act(action) {
@@ -607,7 +629,7 @@ screen.addEventListener('click', (event) => {
   const action = el.dataset.action;
   if (action === 'mic') { act({ type: 'mic-note' }); return; }
   if (action === 'clear-chat') { if (!el.disabled && dispatch(state, { type: action }, CONFIG)) { saveChat(route.project, state.chat.messages); drawWorkspace(); focusAfter(action, el.dataset.id); } return; }
-  if (dispatch(state, { type: action, id: el.dataset.id }, CONFIG)) { drawWorkspace(); focusAfter(action, el.dataset.id); }
+  if (dispatch(state, { type: action, id: el.dataset.id }, CONFIG)) { if (action === 'toggle-build-expand') redrawWithMotion(state.build3dExpanded ? 'expand' : 'collapse'); else drawWorkspace(); focusAfter(action, el.dataset.id); }
 });
 
 // M6: Ctrl or Cmd + Z is Undo; with Shift it is Redo. Ignored while typing in a box.
@@ -631,7 +653,7 @@ document.addEventListener('keydown', (event) => {
   if (sceneKey(event)) return;
   const wasBuildExpanded = Boolean(state && state.build3dExpanded);
   const wasWallMode = Boolean(state && state.wallMode);
-  if (state && handleKey(state, event.key, CONFIG)) { drawWorkspace(); if (wasWallMode) { const el = document.getElementById('build-wall'); if (el) el.focus({ preventScroll: true }); } else focusAfter(wasBuildExpanded ? 'toggle-build-expand' : 'collapse'); }
+  if (state && handleKey(state, event.key, CONFIG)) { if (wasBuildExpanded && !wasWallMode) redrawWithMotion('collapse'); else drawWorkspace(); if (wasWallMode) { const el = document.getElementById('build-wall'); if (el) el.focus({ preventScroll: true }); } else focusAfter(wasBuildExpanded ? 'toggle-build-expand' : 'collapse'); }
 });
 
 window.addEventListener('hashchange', render);

@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C14';
+import * as store from '../docs/app/project-store.js?v=C15';
 
 const at = (x, y) => ({ clientX: 10 + x * 40, clientY: 10 + y * 40 });
 

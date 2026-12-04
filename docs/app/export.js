@@ -1,8 +1,8 @@
 // M6 Export. buildExport is a pure function: a project in, the file content out. No page, no storage, no network.
 // The file is { app: "DesignForYou", exportVersion: 1, project: { name, rooms, roomSizes, scenes } }.
-import { PROJECTS, SAMPLE, isSampleId, sampleScene, sampleSize } from './data.js?v=C14';
-import { get as storedProject } from './project-store.js?v=C14';
-import { emptyScene } from './scene.js?v=C14';
+import { PROJECTS, SAMPLE, isSampleId, sampleScene, sampleSize } from './data.js?v=C15';
+import { get as storedProject } from './project-store.js?v=C15';
+import { emptyScene } from './scene.js?v=C15';
 
 export const EXPORT_VERSION = 1;
 const copy = (v) => JSON.parse(JSON.stringify(v));

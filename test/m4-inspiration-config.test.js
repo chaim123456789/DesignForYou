@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { INSPIRATION } from '../docs/app/config.js?v=C14';
+import { INSPIRATION } from '../docs/app/config.js?v=C15';
 
 const raw = readFileSync(new URL('../docs/config/inspiration.json', import.meta.url), 'utf8');
 const list = JSON.parse(raw);

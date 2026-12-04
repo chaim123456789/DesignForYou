@@ -742,3 +742,18 @@ One entry per session.
 - **How it was verified:** `npm test`: 1961 tests, 1961 passed, 0 failed (1886 before, plus 75). **No browser test was run:** the real look, the 390 px layout, focus rings, the contrast of the drawn page and the brief dark-to-warm switch at load are untested.
 - **Credits used:** ___
 - **Next step:** The owner looks at Home, Projects, Profile and Settings in a browser at 390 px and at desktop width, in both themes, and merges. Styling the workspace steps is a later prompt.
+
+## 2026-12-04, Session 58
+- **Kiro app used:** Web
+- **Kiro feature used:** Repo editing and test runs.
+- **Result:** M11 (C15), branch `track-c/m11-styling-workspace`, cache tag `?v=C15` ([REPO ONLY]). Scope A only. A look-only change: no route, behaviour, visible text or existing id/data attribute changed. The Skills Brain, `Knowledge/`, `src/construction/`, Language and Maths are untouched.
+  - **Sample themes:** `themeForProject` in `docs/app/theme.js`: Apartment (and the Home sample) warm, Villa dark, a stored `theme` field wins, otherwise the profile style (default warm). `copySample` stores `theme` on the copy. The tokens are defined on the html element, so `data-theme` is set there (not on the workspace wrapper).
+  - **Chrome and panels:** top bar, badge strip, step bar (clear active step), room switch, region panels as cards, all from tokens.
+  - **Plan:** a 1 m grid as an SVG pattern (own id per picture), items filled by category (`docs/config/item-categories.json`, `docs/app/look.js`) with the agent colour tokens and `--agent-ink` labels (4.5:1 in every theme), a clear selected outline, a `drop-target` class on the plan area while a sticker is dragged over it, sticker cards.
+  - **Build 3D:** pure `faceShading()` (top lightest, left and right darker) and `wallShading()`; a blurred soft shadow under each item; floor and walls keep the finish colours (a tone from the style sheet when no finish); walls as semi-transparent faces; Expand / Collapse as a transform and opacity transition (a start class is drawn, then removed), off under reduced motion. New token `--shade-ink` in dark, light and warm.
+  - **Materials, chat, messages:** tab bar, swatch grid with a selected ring, distinct Love / Like / Not for me states, Applied finishes; chat bubbles, the banner as a chip, mic and input row; styled empty states, notes, inline errors and status messages; 390 px rules.
+  - **Old assertions changed:** see the pull request.
+  - **New tests (13 files, 73 tests):** the 13 `m11-*` files named in the prompt.
+- **How it was verified:** `npm test`: 2034 tests, 2034 passed, 0 failed (1961 before, plus 73). **No browser test was run:** how it looks, the drag highlight, the Expand motion, shading and the 390 px layout are untested.
+- **Credits used:** ___
+- **Next step:** The owner looks at the workspace (Plan, Build 3D, Materials, chat) in a browser in both themes and at 390 px, and merges.

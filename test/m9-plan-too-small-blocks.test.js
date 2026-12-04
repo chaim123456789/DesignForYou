@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C14';
-import { addItem } from '../docs/app/scene.js?v=C14';
+import * as store from '../docs/app/project-store.js?v=C15';
+import { addItem } from '../docs/app/scene.js?v=C15';
 
 const SIZE = { w: 5, l: 4, h: 2.6 };
 const mk = (types = ['sofa']) => {

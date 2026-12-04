@@ -3,9 +3,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { themeForProfile, THEMES, DEFAULT_THEME } from '../docs/app/theme.js?v=C14';
-import { saveProfile } from '../docs/app/profile-store.js?v=C14';
-import { resetAll } from '../docs/app/project-store.js?v=C14';
+import { themeForProfile, THEMES, DEFAULT_THEME } from '../docs/app/theme.js?v=C15';
+import { saveProfile } from '../docs/app/profile-store.js?v=C15';
+import { resetAll } from '../docs/app/project-store.js?v=C15';
+import * as store from '../docs/app/project-store.js?v=C15';
 
 const theme = (app) => app.doc.documentElement.getAttribute('data-theme');
 const choose = (app, value) => { for (const r of app.$$('#profile-form input[name="style"]')) r.checked = r.attrs.value === value; };
@@ -54,7 +55,8 @@ test('saving_the_profile_changes_the_theme_at_once_without_a_reload', async () =
 test('the_theme_follows_the_route_and_reset_demo_data_goes_back_to_warm', async () => {
   resetAll();
   saveProfile({ name: '', style: 'dark-luxury' });
-  const app = await loadApp({ hash: '#/workspace/apartment/living' });
+  const own = store.create({ name: 'Mine', rooms: ['living'] }).project; // M11: a sample workspace has its own theme, so a project of your own is used here
+  const app = await loadApp({ hash: `#/workspace/${own.id}/living` });
   assert.equal(theme(app), 'dark');
   app.go('#/settings');
   app.click('#reset-demo'); app.click('[data-act="reset-yes"]');
