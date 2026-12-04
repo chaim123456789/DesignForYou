@@ -1,22 +1,24 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C13';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C13';
-import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C13';
-import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C13';
-import { createState, MATERIALS_TABS } from './workspace-state.js?v=C13';
-import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C13';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C13';
-import { build3d } from './iso.js?v=C13';
-import { wallLabel } from './walls.js?v=C13';
-import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C13';
-import { listTemplates } from './template-store.js?v=C13';
-import { canUndo, canRedo } from './project-store.js?v=C13';
-import { getProfile, NAME_MAX } from './profile-store.js?v=C13';
-import { FIELDS, sizeLabel } from './room-size.js?v=C13';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C14';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C14';
+import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C14';
+import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C14';
+import { createState, MATERIALS_TABS } from './workspace-state.js?v=C14';
+import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C14';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C14';
+import { build3d } from './iso.js?v=C14';
+import { wallLabel } from './walls.js?v=C14';
+import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C14';
+import { listTemplates } from './template-store.js?v=C14';
+import { canUndo, canRedo } from './project-store.js?v=C14';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C14';
+import { FIELDS, sizeLabel } from './room-size.js?v=C14';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+// M10: the small "Home" label is gone: on Home itself the breadcrumb is empty (every other screen keeps its trail, starting with a Home link).
 export function breadcrumbHtml(route) {
+  if (route.name === 'home') return '';
   const items = breadcrumb(route).map((c) => (c.current
     ? `<li aria-current="page">${esc(c.label)}</li>`
     : `<li><a href="${esc(c.hash)}">${esc(c.label)}</a></li>`));

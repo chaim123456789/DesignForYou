@@ -1,35 +1,39 @@
 /* The shell. Every colour, font, spacing, time and image treatment comes from tokens.css (loaded once, before this file).
    This file says where things go. Look-only changes (design tokens task): soft tonal lines, calm headings, slow fade-and-rise, gentle hover, no layout change. */
-body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-text); line-height: var(--leading-text); }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-text); font-size: var(--text-base); line-height: var(--leading-text); }
 #honest-banner { position: sticky; top: 0; z-index: 20; margin: 0; padding: var(--space-2) var(--space-4); background: var(--accent-soft); color: var(--text); border-bottom: var(--line-width-strong) solid var(--line); font-size: var(--text-small); }
 #breadcrumb { padding: var(--space-3) var(--space-4); border-bottom: var(--line-width) solid var(--line); background: var(--surface); }
+#breadcrumb:empty { display: none; }
 #breadcrumb ol { display: flex; flex-wrap: wrap; gap: var(--space-1); margin: 0; padding: 0; list-style: none; }
 #breadcrumb li + li::before { content: "/"; margin-right: var(--space-1); color: var(--text-faint); }
 #breadcrumb a, .app-button, .app-card { color: var(--accent); }
-#app-screen { padding: var(--space-5) var(--space-4); max-width: var(--page-max); margin: 0 auto; }
+#app-screen { box-sizing: border-box; padding: var(--space-6) var(--space-4); max-width: var(--page-max); margin: 0 auto; overflow-wrap: break-word; }
 /* Headings: calm. Light or regular weight, wide letters, a generous line. */
-h1 { font-family: var(--font-display); font-weight: var(--weight-display); letter-spacing: var(--tracking-heading); line-height: var(--leading-heading); margin: 0 0 var(--space-4); }
+h1 { font-size: var(--text-h1); font-family: var(--font-display); font-weight: var(--weight-display); letter-spacing: var(--tracking-heading); line-height: var(--leading-heading); margin: 0 0 var(--space-4); }
 #landing-heading { letter-spacing: var(--tracking-heading-long); }
+h2 { font-size: var(--text-h2); }
+h3 { font-size: var(--text-h3); }
 h2, h3 { font-weight: var(--weight-heading); letter-spacing: var(--tracking-heading); line-height: var(--leading-heading); }
 .lead { font-size: var(--text-lead); color: var(--text-muted); }
-.app-button { display: inline-flex; align-items: center; min-height: var(--control-height); padding: 0 1.25rem; border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: var(--weight-strong); }
-.app-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
-.app-card { display: flex; flex-direction: column; gap: var(--space-1); padding: 1.25rem; border: var(--line-width-strong) solid var(--line); border-radius: var(--radius); background: var(--surface-2); text-decoration: none; box-shadow: var(--shadow-1); }
+.app-button { display: inline-flex; align-items: center; min-height: var(--control-height); padding: 0 var(--space-5); border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: var(--weight-strong); }
+.app-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+.app-card { display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-5); border: var(--line-width-strong) solid var(--line); border-radius: var(--radius); background: var(--surface-2); color: var(--text); text-decoration: none; box-shadow: var(--shadow-1); }
 .app-card strong { color: var(--text); font-size: var(--text-lead); font-weight: var(--weight-title); letter-spacing: var(--tracking-heading); }
 .app-card span { color: var(--text-muted); }
-a:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
+a:focus-visible { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
 /* The width of the 2D/3D area in the normal view. Change this one value (60% to 70% is the plan). */
 :root { --view-width: 65%; --app-chrome: 17rem; --chat-width: 22rem; --chat-height: 18rem; }
 [hidden] { display: none !important; }
 .workspace-wrap { position: relative; }
 /* C1: the chat dock. Closed at the start; the button stays bottom-right of the workspace on every step. */
-.workspace-wrap { padding-bottom: 3.5rem; }
-.chat-dock-toggle { position: absolute; right: 0.5rem; bottom: 0.5rem; z-index: 7; min-height: var(--control-height); padding: 0 1rem; border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-ink); font: inherit; font-weight: var(--weight-strong); cursor: pointer; }
+.workspace-wrap { padding-bottom: var(--bar-height); }
+.chat-dock-toggle { position: absolute; right: 0.5rem; bottom: 0.5rem; z-index: 7; min-height: var(--control-height); padding: 0 var(--space-4); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-ink); font: inherit; font-weight: var(--weight-strong); cursor: pointer; }
 .workspace-wrap[data-chat="closed"] .ws-chat { display: none; }
-.step-frame { margin-top: 0.5rem; padding: 0.75rem; border: var(--line-width) dashed var(--line-control); border-radius: var(--radius-sm); }
+.step-frame { margin-top: var(--space-2); padding: var(--space-3); border: var(--line-width) dashed var(--line-control); border-radius: var(--radius-sm); }
 .step-frame h3 { margin: 0; font-size: var(--text-base); }
-.top-nav { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0 0 1rem; padding: 0; list-style: none; }
-.home-cards .app-card { min-height: 8rem; }
+/* M10 nav: Profile / Projects / Settings spread evenly and centred in a container with a maximum width. */
+#top-nav { max-width: var(--measure); margin: 0 auto var(--space-5); }
+.top-nav { display: flex; justify-content: space-evenly; gap: var(--space-3); max-width: var(--measure); margin: 0 auto; padding: 0; list-style: none; }
 .ws-tools { margin-bottom: var(--space-2); }
 .workspace-grid { display: grid; gap: var(--space-3); grid-template-columns: 1fr; grid-template-areas: "ribbon" "steps" "view" "agents" "chat" "libraries"; }
 .ws-box { position: relative; border: var(--line-width-strong) solid var(--line); border-radius: var(--radius-sm); padding: var(--space-3); background: var(--surface); min-height: 4rem; }
@@ -44,7 +48,7 @@ a:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offse
 .ribbon-tabs, .steps, .ribbon-items { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0 0; padding: 0; list-style: none; }
 .ribbon-item { padding: var(--space-1) var(--space-3); border: var(--line-width) solid var(--line); border-radius: var(--radius-sm); color: var(--text-muted); }
 .view-expand, .view-close { position: absolute; top: var(--space-2); right: var(--space-2); }
-button:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
+button:focus-visible { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
 /* Expanded: the 2D/3D area covers the workspace area inside the page. It never uses the browser's full screen. */
 .ws-view[data-expanded="true"] { position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: 5; min-height: 0; background: var(--bg); }
 .workspace-wrap[data-expanded="true"] { min-height: 36rem; }
@@ -61,7 +65,7 @@ button:focus-visible { outline: var(--focus-width) solid var(--accent); outline-
 .chat-form { display: flex; gap: var(--space-2); }
 .chat-form input { flex: 1 1 auto; min-width: 0; min-height: var(--control-height); padding: 0 var(--space-3); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font: inherit; }
 .chat-send, .chat-mic { min-height: var(--control-height); padding: 0 var(--space-4); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
-input:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
+input:focus-visible { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
 @media (min-width: 56rem) {
   .workspace-grid { height: calc(100dvh - var(--app-chrome)); min-height: 32rem; grid-template-columns: minmax(0, 1fr) var(--view-width) minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 2fr) minmax(0, 1fr); grid-template-areas: "ribbon ribbon ribbon" "steps steps steps" "libraries view agents" "libraries chat agents"; }
   .workspace-grid[data-ribbon="hidden"] { grid-template-rows: auto minmax(0, 2fr) minmax(0, 1fr); grid-template-areas: "steps steps steps" "libraries view agents" "libraries chat agents"; }
@@ -120,6 +124,73 @@ html { scroll-behavior: smooth; }
 }
 :root[data-reduce-motion="yes"] *, :root[data-reduce-motion="yes"] *::before, :root[data-reduce-motion="yes"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 :root[data-reduce-motion="yes"] .app-card:hover { transform: none; }
+
+/* ------------------------------------------------------------------ M10 styling A: the global look. Tokens only: no colour, size, radius or shadow of its own. */
+:focus-visible { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
+a { color: var(--accent); text-underline-offset: var(--space-1); }
+svg, img, textarea, select, input { max-width: 100%; }
+/* Buttons */
+button { min-height: var(--control-height); padding: 0 var(--space-4); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+button:disabled, input:disabled, select:disabled, textarea:disabled { cursor: not-allowed; border-color: var(--line); background: var(--surface-2); color: var(--text-faint); }
+/* Inputs, radios, checkboxes */
+input[type="text"], select, textarea { box-sizing: border-box; width: 100%; max-width: var(--measure); min-height: var(--control-height); padding: 0 var(--space-3); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font: inherit; }
+input[aria-invalid="true"] { border-color: var(--danger-line); }
+input[type="radio"], input[type="checkbox"] { flex: none; width: var(--badge-size-small); height: var(--badge-size-small); margin: 0; accent-color: var(--accent); }
+fieldset { min-width: 0; margin: 0 0 var(--space-4); padding: var(--space-3) var(--space-4); border: var(--line-width) solid var(--line); border-radius: var(--radius); background: var(--surface); }
+legend { padding: 0 var(--space-2); color: var(--text-muted); }
+fieldset label { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--control-height); margin: 0 var(--space-4) 0 0; }
+.form-error { margin: var(--space-1) 0 var(--space-2); color: var(--danger); }
+.form-error:empty, #profile-status:empty, #home-notice:empty { display: none; }
+/* Cards, badges, notes */
+.sample-label, .suggested-label { display: inline-block; padding: var(--space-1) var(--space-3); border: var(--line-width) solid var(--line-control); border-radius: var(--radius-pill); background: var(--accent-soft); color: var(--text); font-size: var(--text-small); }
+.delete-confirm { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-3); border: var(--line-width) solid var(--danger-line); border-radius: var(--radius-sm); background: var(--danger-bg); color: var(--text); }
+#live-ai-line, #home-notice, #profile-status { max-width: var(--measure); padding: var(--space-3) var(--space-4); border: var(--line-width) solid var(--note-line); border-radius: var(--radius-sm); background: var(--note-bg); color: var(--note-text); }
+#reset-demo { border-color: var(--danger-line); color: var(--danger); }
+/* Top nav items */
+.top-nav li { flex: 1 1 0; min-width: 0; text-align: center; }
+.top-nav a { display: block; padding: var(--space-3) var(--space-2); border: var(--line-width) solid var(--line); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); text-decoration: none; }
+/* Home: a clear heading, two large cards, and the sample entry as a distinct card */
+#top-nav + #screen-heading { margin: var(--space-6) 0 var(--space-2); font-size: var(--text-hero); text-align: center; }
+#top-nav + #screen-heading + .lead { margin: 0 0 var(--space-5); text-align: center; }
+#welcome { margin: 0 0 var(--space-4); font-size: var(--text-h2); text-align: center; color: var(--text); }
+#home-notice { margin: 0 auto var(--space-4); text-align: center; }
+.home-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); margin: 0 0 var(--space-5); }
+.home-cards .app-card { min-height: 12rem; align-items: center; justify-content: center; padding: var(--space-6); text-align: center; box-shadow: var(--shadow-2); }
+.home-cards .app-card strong { font-size: var(--text-h2); }
+#open-sample { display: flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: var(--bar-height); padding: var(--space-5); border: var(--line-width-strong) dashed var(--accent); border-radius: var(--radius-lg); background: var(--accent-soft); color: var(--text); font-size: var(--text-lead); text-align: center; }
+#your-projects h2 + .app-cards { margin-bottom: var(--space-5); }
+/* Projects: three sections as card grids */
+#your-projects, #sample-projects, #my-templates { margin: 0 0 var(--space-7); }
+#your-projects > h2, #sample-projects > h2, #my-templates > h2 { margin: 0 0 var(--space-4); padding-bottom: var(--space-2); border-bottom: var(--line-width) solid var(--line); }
+#project-list > li { display: flex; flex-direction: column; align-items: stretch; gap: var(--space-2); }
+#project-list > li > .app-card { flex: 1 1 auto; }
+#sample-list > li, #template-list > li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: var(--space-4); border: var(--line-width-strong) solid var(--line); border-radius: var(--radius); background: var(--surface-2); box-shadow: var(--shadow-1); }
+.sample-card { display: flex; flex: 1 1 100%; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+.sample-card strong { font-size: var(--text-lead); font-weight: var(--weight-title); }
+.sample-card span:not(.sample-label):not(.suggested-label) { color: var(--text-muted); }
+#template-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+#template-list > li { flex-direction: column; align-items: flex-start; }
+#no-projects, #no-templates { padding: var(--space-4); border: var(--line-width) dashed var(--line-control); border-radius: var(--radius); color: var(--text-muted); }
+#room-list .app-card { min-height: 8rem; justify-content: center; }
+/* Forms: Create, Profile, Settings */
+#create-form, #profile-form { box-sizing: border-box; max-width: var(--measure); margin: var(--space-4) 0; padding: var(--space-5); border: var(--line-width) solid var(--line); border-radius: var(--radius-lg); background: var(--surface); box-shadow: var(--shadow-1); }
+#create-form label[for], #profile-form label[for] { display: block; margin-bottom: var(--space-1); color: var(--text-muted); }
+#create-form p, #profile-form p { margin: 0 0 var(--space-3); }
+#screen-heading + #live-ai-line { margin-top: 0; }
+#live-ai-line { margin: 0 0 var(--space-5); }
+/* Narrow screens (390 px): one column, no sideways scroll */
+@media (max-width: 36rem) {
+  #app-screen { padding: var(--space-4) var(--space-3); }
+  .top-nav { gap: var(--space-2); }
+  .top-nav a { padding: var(--space-3) var(--space-1); }
+  #top-nav + #screen-heading { font-size: var(--text-h1); }
+  .home-cards { grid-template-columns: minmax(0, 1fr); }
+  .home-cards .app-card { min-height: 8rem; padding: var(--space-5); }
+  #create-form, #profile-form { padding: var(--space-4); }
+  fieldset label { margin-right: var(--space-3); }
+  .plan-regions, .materials-regions { flex-direction: column; align-items: stretch; }
+}
 
 /* M3: pointer drag must reach the page on touch screens, so the draggable parts opt out of scrolling and text selection. Nothing else. */
 .sticker, .plan-item, #build-3d-svg { touch-action: none; user-select: none; }

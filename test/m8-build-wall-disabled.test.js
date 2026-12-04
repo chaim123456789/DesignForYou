@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C13';
+import * as store from '../docs/app/project-store.js?v=C14';
 
 test('on_every_sample_the_button_is_disabled_with_the_message_and_forced_clicks_do_nothing', async () => {
   for (const hash of ['#/workspace/apartment/living', '#/workspace/villa/bedroom', '#/workspace/sample-living/living']) {

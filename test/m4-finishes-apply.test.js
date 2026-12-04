@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C13';
-import { applyFinish } from '../docs/app/finishes.js?v=C13';
-import { emptyScene } from '../docs/app/scene.js?v=C13';
+import * as store from '../docs/app/project-store.js?v=C14';
+import { applyFinish } from '../docs/app/finishes.js?v=C14';
+import { emptyScene } from '../docs/app/scene.js?v=C14';
 
 const mk = () => { const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };
 const open = async (p, room = 'living') => { const app = await loadApp({ hash: `#/workspace/${p.id}/${room}` }); app.click('[data-action="select-step"][data-id="materials"]'); app.click('[data-action="materials-tab"][data-id="materials"]'); return app; };

@@ -1,8 +1,8 @@
 // M8 (C12) Part A: the optional walls field. Axis-aligned, 0.1 m grid, at least 0.5 m long, inside the room. The scene version stays 1.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { checkWall, validateWalls, WALL_MIN, WALL_THICKNESS, MESSAGES } from '../docs/app/walls.js?v=C13';
-import { validateScene, emptyScene, VERSION } from '../docs/app/scene.js?v=C13';
+import { checkWall, validateWalls, WALL_MIN, WALL_THICKNESS, MESSAGES } from '../docs/app/walls.js?v=C14';
+import { validateScene, emptyScene, VERSION } from '../docs/app/scene.js?v=C14';
 
 const size = { w: 5, l: 4, h: 2.6 };
 const wall = (o = {}) => ({ id: 'wall-1', x1: 2, y1: 0, x2: 2, y2: 3, ...o });

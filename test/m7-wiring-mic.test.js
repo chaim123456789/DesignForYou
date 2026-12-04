@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C13';
+import * as store from '../docs/app/project-store.js?v=C14';
 
 test('mic_then_type_then_send_then_mic_again', async () => {
   const app = await loadApp({ hash: '#/workspace/apartment/living' });

@@ -10,7 +10,7 @@ test('home_shows_the_home_screen_and_sets_the_title', async () => {
   assert.ok(app.$('#top-nav') && app.$('#card-create'));
   assert.equal(app.$('#card-create').textContent, 'Create your first project');
   assert.equal(app.doc.title, 'Home - DesignForYou');
-  assert.equal(app.doc.documentElement.getAttribute('data-theme'), 'dark');
+  assert.equal(app.doc.documentElement.getAttribute('data-theme'), 'warm'); // M10: no profile style gives the warm theme
 });
 
 test('an_empty_hash_goes_to_home', async () => {
@@ -46,7 +46,7 @@ test('the_breadcrumb_follows_the_route', async () => {
   const app = await loadApp({ hash: '#/workspace/apartment/living' });
   assert.deepEqual(app.crumbs.querySelectorAll('li').map((li) => li.textContent), ['Home', 'Projects', 'Apartment', 'Living']);
   app.go('#/home');
-  assert.deepEqual(app.crumbs.querySelectorAll('li').map((li) => li.textContent), ['Home']);
+  assert.deepEqual(app.crumbs.querySelectorAll('li').map((li) => li.textContent), [], 'M10: the small Home label is gone on Home');
 });
 
 test('a_new_route_resets_the_workspace_state', async () => {

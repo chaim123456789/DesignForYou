@@ -1,10 +1,10 @@
 // M7 local reply rules. The reply to a chat message comes from hand-written keyword rules in docs/config/chat-skills.json.
 // It uses the current room, the room size and a summary of the scene to fill in the reply. If no rule matches, a fixed fallback with the example questions is used.
 // These rules are NOT the Node Skills Brain (that reads files from disk and has no question interface). No AI, no network.
-import rulesRaw from '../config/chat-skills.json?v=C13' with { type: 'json' };
-import examplesRaw from '../config/chat-examples.json?v=C13' with { type: 'json' };
-import { stickerById } from './scene.js?v=C13';
-import { materialById } from './finishes.js?v=C13';
+import rulesRaw from '../config/chat-skills.json?v=C14' with { type: 'json' };
+import examplesRaw from '../config/chat-examples.json?v=C14' with { type: 'json' };
+import { stickerById } from './scene.js?v=C14';
+import { materialById } from './finishes.js?v=C14';
 
 export const RULES = (Array.isArray(rulesRaw) ? rulesRaw : []).filter((r) => r && typeof r.id === 'string' && r.id && Array.isArray(r.keywords) && r.keywords.length
   && r.keywords.every((k) => typeof k === 'string' && k.trim()) && typeof r.reply === 'string' && r.reply)

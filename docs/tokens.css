@@ -281,3 +281,81 @@
   --three-floor-tile: #e6e0d3;
   --three-floor-grout: #a99f8f;
 }
+
+/* ---------------------------------------------------------------- Warm theme (warm timeless: the look the app starts with, and the one a "Warm timeless" profile gets) */
+:root[data-theme="warm"] {
+  color-scheme: light;
+
+  /* Warm cream, never pure white or grey. Text is a warm dark brown-black (not #000). Accents: warm beige, soft stone, muted wood. */
+  --bg: #f3eee4;
+  --bg-glow: #e8dfcf;
+  --surface: #f9f6ee;
+  --surface-2: #ede6d8;
+  --surface-3: #e3dac9;
+  --line: #ddd3c1;
+  --line-control: #85796a;
+  --text: #2b2520;
+  --text-muted: #5a4f45;
+  --text-faint: #6a5e52;
+  --accent: #7d5c3c;
+  --accent-ink: #f9f6ee;
+  --accent-soft: #e6dac6;
+  --focus: #5a3d22;
+
+  --bar-bg: #f9f6ee;
+  --bar-text: #2b2520;
+
+  --shadow-1: 0 1px 2px rgba(60, 44, 28, 0.08);
+  --shadow-2: 0 14px 36px rgba(60, 44, 28, 0.14);
+
+  --danger: #b3261e;
+  --danger-bg: #f7e3df;
+  --danger-line: #b3261e;
+  --note-bg: #ece3d2;
+  --note-line: #7d5c3c;
+  --note-text: #3d3024;
+
+  /* Light mode: the hover and reveal only fade and zoom; nothing lifts. */
+  --hover-lift: 0rem;
+  --reveal-shift: 0rem;
+
+  --img-tone: sepia(0.08) saturate(0.95);
+  --img-shadow: 0 8px 24px rgba(60, 44, 28, 0.12);
+
+  --agent-walls: #a85200;
+  --agent-doors: #0b6fa4;
+  --agent-floors: #00704f;
+  --agent-lighting: #6b6200;
+  --agent-furniture: #4b46c8;
+  --agent-decor: #a8467f;
+  --agent-style: #6d6457;
+  --agent-reviewer: #2b2520;
+  --agent-ink: #f9f6ee;
+  --agent-neutral: #75695c;
+
+  --plan-room-fill: #f9f6ee;
+  --plan-room-line: #3a322a;
+  --plan-locked-fill: #e9dcc4;
+  --plan-locked-line: #7d5c3c;
+  --plan-unsure-fill: #f3e2c6;
+  --plan-unsure-line: #8a4b00;
+  --plan-ink: #2b2520;
+
+  --three-background: #e8e1d3;
+  --three-slab: #f1ece0;
+  --three-slab-edge: #b8ad9a;
+  --three-room: #85796a;
+  --three-clash: #d4001a;
+  --three-door-edge: #5a3a1a;
+  --three-window-edge: #fbf8f1;
+  --three-locked-edge: #2b2520;
+  --three-sky: #fbf3e4;
+  --three-ground: #cbc1ae;
+  --three-neutral: #8f8576;
+  --three-warm: #ffe9c8;
+  --three-glass: #aab5ac;
+  --three-floor-wood: #c19a6b;
+  --three-floor-wood-dark: #8f6a45;
+  --three-floor-tile: #e6e0d3;
+  --three-floor-grout: #a99f8f;
+}

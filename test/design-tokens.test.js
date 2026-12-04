@@ -97,7 +97,7 @@ test('tokens.theme.switch.test: one token file loaded once per page; both modes 
   // The switch is the one that was already there: dark with no attribute at all, light with data-theme="light".
   assert.match(tokensText, /:root,\s*:root\[data-theme="dark"\] \{/);
   assert.match(tokensText, /:root\[data-theme="light"\] \{/);
-  assert.deepEqual([...new Set([...tokensText.matchAll(/data-theme="([\w-]+)"/g)].map((m) => m[1]))].sort(), ['dark', 'light']);
+  assert.deepEqual([...new Set([...tokensText.matchAll(/data-theme="([\w-]+)"/g)].map((m) => m[1]))].sort(), ['dark', 'light', 'warm']); // M10: the warm theme was added
 
   // Both modes define every token. A name set in only one mode (apart from the shared block) would be missing in the other.
   const block = (selector) => new Set([...(new RegExp(`${selector}\\s*\\{([^}]*)\\}`).exec(tokensText) || [, ''])[1].matchAll(/(--[\w-]+)\s*:/g)].map((m) => m[1]));

@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { replyTo, matchRule, EXAMPLES, FALLBACK, fallbackReply, RULES } from '../docs/app/chat-skills.js?v=C13';
+import { replyTo, matchRule, EXAMPLES, FALLBACK, fallbackReply, RULES } from '../docs/app/chat-skills.js?v=C14';
 
 const raw = JSON.parse(readFileSync(new URL('../docs/config/chat-examples.json', import.meta.url), 'utf8'));
 
@@ -47,4 +47,4 @@ test('in_the_page_an_unknown_question_shows_the_fallback_with_the_examples', asy
   for (const e of EXAMPLES) assert.ok(reply.includes(e));
   store_reset();
 });
-function store_reset() { import('../docs/app/project-store.js?v=C13').then((s) => s.resetAll()); }
+function store_reset() { import('../docs/app/project-store.js?v=C14').then((s) => s.resetAll()); }
