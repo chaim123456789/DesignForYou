@@ -1,9 +1,9 @@
 // M2 (C4): sample sizes are fixed demo values. The form is disabled with a note, "Sample project" is shown, and a sample never waits for size.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C9';
-import { screenHtml } from '../docs/app/views.js?v=C9';
-import { parseHash } from '../docs/app/routes.js?v=C9';
+import * as store from '../docs/app/project-store.js?v=C10';
+import { screenHtml } from '../docs/app/views.js?v=C10';
+import { parseHash } from '../docs/app/routes.js?v=C10';
 
 const FIXED = {
   apartment: { living: [5, 4, 2.6], bedroom: [4, 3.5, 2.6] },
@@ -48,14 +48,14 @@ test('the_workspace_says_sample_project_for_samples_only', () => {
   }
   const p = store.create({ name: 'Mine', rooms: ['living'] }).project;
   const mine = screenHtml(parseHash(`#/workspace/${p.id}/living`));
-  assert.doesNotMatch(mine, /Sample project|sample-size-note|disabled/);
+  assert.doesNotMatch(mine, /Sample project|sample-size-note|<input[^>]*disabled|id="size-save"[^>]*disabled/); // M6: Undo and Redo are disabled with nothing to undo, so the check is on the size form
   store.remove(p.id);
 });
 
 test('a_copy_is_editable_and_not_a_sample', () => {
   const p = store.copySample('villa').project;
   const html = screenHtml(parseHash(`#/workspace/${p.id}/living`));
-  assert.doesNotMatch(html, /Sample project|disabled/);
+  assert.doesNotMatch(html, /Sample project|<input[^>]*disabled|id="size-save"[^>]*disabled/); // M6: Undo and Redo may be disabled
   assert.match(html, /Size saved/);
   assert.match(html, /7\.5 × 5\.5 m/);
   store.remove(p.id);

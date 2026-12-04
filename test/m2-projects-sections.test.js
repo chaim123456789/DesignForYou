@@ -1,14 +1,14 @@
 // M2: #/projects has two labelled sections: Your projects (stored only) and Sample projects (Apartment, Villa), each sample with a "Sample" label and an Open button.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C9';
-import { screenHtml } from '../docs/app/views.js?v=C9';
+import * as store from '../docs/app/project-store.js?v=C10';
+import { screenHtml } from '../docs/app/views.js?v=C10';
 
 const section = (html, id) => new RegExp(`<section id="${id}"[\\s\\S]*?</section>`).exec(html)[0];
 
-test('two_labelled_sections_in_order', () => {
+test('three_labelled_sections_in_order', () => {
   const html = screenHtml({ name: 'projects' });
-  assert.deepEqual([...html.matchAll(/<h2>([^<]*)<\/h2>/g)].map((m) => m[1]), ['Your projects', 'Sample projects']);
+  assert.deepEqual([...html.matchAll(/<h2>([^<]*)<\/h2>/g)].map((m) => m[1]), ['Your projects', 'Sample projects', 'My templates']); // M6: My templates is the third section
   assert.ok(html.indexOf('id="your-projects"') < html.indexOf('id="sample-projects"'));
 });
 

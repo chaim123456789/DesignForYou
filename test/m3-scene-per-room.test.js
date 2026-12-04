@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { createStore, STORAGE_KEY } from '../docs/app/project-store.js?v=C9';
-import * as store from '../docs/app/project-store.js?v=C9';
-import { addItem } from '../docs/app/scene.js?v=C9';
+import { createStore, STORAGE_KEY } from '../docs/app/project-store.js?v=C10';
+import * as store from '../docs/app/project-store.js?v=C10';
+import { addItem } from '../docs/app/scene.js?v=C10';
 
 test('a_change_in_the_living_room_does_not_touch_the_bedroom', () => {
   const data = {};

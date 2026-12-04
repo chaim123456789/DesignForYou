@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import * as store from '../docs/app/project-store.js?v=C9';
-import { screenHtml } from '../docs/app/views.js?v=C9';
-import { parseHash } from '../docs/app/routes.js?v=C9';
+import * as store from '../docs/app/project-store.js?v=C10';
+import { screenHtml } from '../docs/app/views.js?v=C10';
+import { parseHash } from '../docs/app/routes.js?v=C10';
 
 
 test('three_regions_in_order_inside_the_plan_step', () => {
@@ -43,5 +43,5 @@ test('regions_sit_side_by_side_with_only_minimum_layout_css', () => {
 
 test('no_new_css_file_and_tokens_untouched', () => {
   const html = readFileSync(new URL('../docs/app.html', import.meta.url), 'utf8');
-  assert.deepEqual(html.match(/href="[^"]*\.css[^"]*"/g), ['href="tokens.css?v=C9"', 'href="app/app.css?v=C9"']);
+  assert.deepEqual(html.match(/href="[^"]*\.css[^"]*"/g), ['href="tokens.css?v=C10"', 'href="app/app.css?v=C10"']);
 });

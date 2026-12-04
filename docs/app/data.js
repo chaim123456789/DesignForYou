@@ -1,4 +1,4 @@
-import sampleScenesRaw from '../config/sample-scenes.json?v=C9' with { type: 'json' };
+import sampleScenesRaw from '../config/sample-scenes.json?v=C10' with { type: 'json' };
 
 // B1 shell data. Plain lists, so later categories can change them without touching the screens (rule 7).
 // Workspace boxes are region names only. No ribbon tab, step or agent is named here.

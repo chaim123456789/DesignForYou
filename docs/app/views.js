@@ -1,15 +1,17 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C9';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C9';
-import { ANSWER_LATER } from './chat.js?v=C9';
-import { CONFIG, BUILD_VIEW, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C9';
-import { createState, MATERIALS_TABS } from './workspace-state.js?v=C9';
-import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C9';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C9';
-import { build3d } from './iso.js?v=C9';
-import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C9';
-import { getProfile, NAME_MAX } from './profile-store.js?v=C9';
-import { FIELDS, sizeLabel } from './room-size.js?v=C9';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C10';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C10';
+import { ANSWER_LATER } from './chat.js?v=C10';
+import { CONFIG, BUILD_VIEW, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C10';
+import { createState, MATERIALS_TABS } from './workspace-state.js?v=C10';
+import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C10';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C10';
+import { build3d } from './iso.js?v=C10';
+import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C10';
+import { listTemplates } from './template-store.js?v=C10';
+import { canUndo, canRedo } from './project-store.js?v=C10';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C10';
+import { FIELDS, sizeLabel } from './room-size.js?v=C10';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -111,7 +113,16 @@ function projectsHtml(route, ctx) {
     + `<a class="app-button" data-act="open-sample" href="${esc(toHash({ name: 'project', project: p.id }))}" aria-label="Open ${esc(p.name)}">Open</a> `
     + `<button type="button" data-act="copy-sample" data-id="${esc(p.id)}" aria-label="Make my own copy of ${esc(p.name)}">Make my own copy</button></li>`).join('');
   const sampleSection = `<section id="sample-projects" aria-label="Sample projects"><h2>Sample projects</h2><ul class="app-cards" id="sample-list">${samples}</ul></section>`;
-  return `<h1 id="screen-heading" tabindex="-1">Projects</h1>${mine}${sampleSection}`;
+  const tpls = listTemplates();
+  const tplItems = tpls.map((t) => {
+    const ask = ctx.confirmTemplate === t.id
+      ? `<span class="delete-confirm" role="group" aria-label="Delete ${esc(t.name)}?">Delete? <button type="button" data-act="tpl-delete-yes" data-id="${esc(t.id)}">Yes</button> <button type="button" data-act="tpl-delete-no" data-id="${esc(t.id)}">No</button></span>`
+      : `<button type="button" data-act="tpl-delete" data-id="${esc(t.id)}" aria-label="Delete template ${esc(t.name)}">Delete</button>`;
+    return `<li data-template="${esc(t.id)}"><strong>${esc(t.name)}</strong> <span>${esc((roomById(t.room) || { name: t.room }).name)}, ${esc(sizeLabel(t.size))}</span> ${ask}</li>`;
+  });
+  const tplBody = tpls.length ? `<ul id="template-list">${tplItems.join('')}</ul>` : '<p id="no-templates">No templates yet.</p>';
+  const tplSection = `<section id="my-templates" aria-label="My templates"><h2>My templates</h2>${tplBody}</section>`;
+  return `<h1 id="screen-heading" tabindex="-1">Projects</h1>${mine}${sampleSection}${tplSection}`;
 }
 
 function createFormHtml(form) {
@@ -124,6 +135,8 @@ function createFormHtml(form) {
   return `<form id="create-form" novalidate aria-label="Create a project"><p><label for="project-name">Project name</label> `
     + `<input type="text" id="project-name" name="name" autocomplete="off" value="${esc(f.name || '')}" aria-describedby="name-error"${errors.name ? ' aria-invalid="true"' : ''}></p>${nameError}`
     + `<fieldset><legend>Rooms</legend>${boxes}</fieldset>${roomsError}`
+    + `<p><label for="start-from">Start from</label> <select id="start-from" name="start"><option value=""${f.start ? '' : ' selected'}>Blank</option>${listTemplates().map((t) => `<option value="${esc(t.id)}"${f.start === t.id ? ' selected' : ''}>${esc(t.name)} (${esc((roomById(t.room) || { name: t.room }).name)})</option>`).join('')}</select></p>`
+    + `<p class="form-error" id="start-error" role="alert">${errors.start ? esc(errors.start) : ''}</p>`
     + `<p><button type="submit" class="app-button" id="create-submit">Create project</button> <a id="create-cancel" href="#/projects">Cancel</a></p></form>`;
 }
 
@@ -206,6 +219,28 @@ function buildHtml(state, plan) {
     + model.walls.map((w, n) => `<polygon class="b3-wall" data-wall="${n}" points="${pts(w)}" fill="${esc(paint.wallFill)}" fill-opacity="${paint.wallOpacity}" stroke="${esc(paint.wallStroke)}"/>`).join('')
     + `${shapes}</svg>`;
   return `${header}<div id="build-3d" data-size="${open ? 'expanded' : 'normal'}" data-pct="${pct}">${tools}${svg}</div>`;
+}
+
+// M6 top bar, above the step bar: project name, current room, Undo, Redo, Save as Template, Export. Samples show "Sample project", no Rename, and Undo and Redo stay disabled.
+function topbarHtml(state, plan) {
+  const { project, room } = plan;
+  const sample = isSampleId(project.id);
+  const roomName = (roomById(room) || { name: room }).name;
+  const undo = !sample && canUndo(project.id, room);
+  const redo = !sample && canRedo(project.id, room);
+  let name = `<strong id="topbar-name">${esc(project.name)}</strong>`;
+  if (sample) name += ' <span id="topbar-sample" class="sample-label">Sample project</span>';
+  else if (state.renaming) {
+    name = `<form id="rename-form" novalidate aria-label="Rename project"><label for="rename-input">Project name</label> <input type="text" id="rename-input" name="name" autocomplete="off" value="${esc(state.renameDraft)}" aria-describedby="rename-error"${state.renameError ? ' aria-invalid="true"' : ''}> `
+      + `<button type="submit" id="rename-save">Save name</button> <button type="button" data-action="cancel-rename" id="rename-cancel">Cancel</button><span class="form-error" id="rename-error" role="alert">${esc(state.renameError)}</span></form>`;
+  } else name += ` <button type="button" data-action="open-rename" id="rename-open" data-name="${esc(project.name)}">Rename</button>`;
+  const buttons = `<button type="button" data-action="undo" id="undo"${undo ? '' : ' disabled'}>Undo</button> <button type="button" data-action="redo" id="redo"${redo ? '' : ' disabled'}>Redo</button> `
+    + '<button type="button" data-action="open-template" id="template-open">Save as Template</button> <button type="button" data-action="export" id="export">Export</button>';
+  const tpl = state.templateOpen
+    ? `<form id="template-form" novalidate aria-label="Save as Template"><label for="template-name">Template name</label> <input type="text" id="template-name" name="name" autocomplete="off" value="${esc(state.templateDraft)}" aria-describedby="template-error"${state.templateError ? ' aria-invalid="true"' : ''}> `
+      + `<button type="submit" id="template-save">Save</button> <button type="button" data-action="cancel-template" id="template-cancel">Cancel</button><span class="form-error" id="template-error" role="alert">${esc(state.templateError)}</span></form>`
+    : '';
+  return `<div class="topbar" id="topbar" role="group" aria-label="Project actions"><p id="topbar-title">${name} <span id="topbar-room">${esc(roomName)}</span></p><p id="topbar-buttons">${buttons}</p>${tpl}<p id="topbar-status" role="status">${esc(state.topNote)}</p></div>`;
 }
 
 // M4 Materials step. Why editing is off for this room, or null when it is allowed: a sample, or a room with no size yet.
@@ -321,7 +356,7 @@ export function workspaceHtml(state, config, plan) {
   const box = (id, label, body, extra = '') => `<section class="ws-box ws-${esc(id)}" data-box="${esc(id)}" aria-label="${esc(label)}"${extra}><h2>${esc(label)}</h2>${body}</section>`;
   const boxes = WORKSPACE_BOXES.map((b) => {
     if (b.id === 'ribbon') return box(b.id, b.label, ribbonBody(state, config), state.ribbonShown ? lock : ' hidden');
-    if (b.id === 'steps') return box(b.id, b.label, stepsBody(state, config), lock);
+    if (b.id === 'steps') return box(b.id, b.label, `${plan ? topbarHtml(state, plan) : ''}${stepsBody(state, config)}`, lock);
     if (b.id === 'view') return box(b.id, b.label, viewBody(state, config, plan), state.expanded ? ' data-expanded="true"' : '');
     if (b.id === 'chat') return box(b.id, b.label, chatBody(state.chat), ` id="chat-dock" data-dock="${state.chatOpen ? 'open' : 'closed'}"`);
     return box(b.id, b.label, placeholder, lock);
