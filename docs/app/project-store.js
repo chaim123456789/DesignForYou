@@ -4,16 +4,16 @@
 // M4: inspiration is { <card id>: 'love' | 'like' | 'not-for-me' }, one choice per card, per project.
 // roomSizes is { living: { w, l, h }, bedroom: { ... } } in metres, one entry per room once a size is saved. No outside connections.
 export const STORAGE_KEY = 'dfy.projects.v1';
-import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C17';
-import { validateSize, cleanSize } from './room-size.js?v=C17';
-import { clearProfileMemory } from './profile-store.js?v=C17';
-import { clearChatFor, clearChatMemory } from './chat-store.js?v=C17';
-import { getTemplate, clearTemplateMemory } from './template-store.js?v=C17';
-import { INSPIRATION, RATINGS } from './config.js?v=C17';
-import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C17';
-import { firstWallOutside, wallLabel } from './walls.js?v=C17';
-import { scalePlan } from './plan-scale.js?v=C17';
-import { THEMES, sampleTheme } from './theme.js?v=C17';
+import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C18';
+import { validateSize, cleanSize } from './room-size.js?v=C18';
+import { clearProfileMemory } from './profile-store.js?v=C18';
+import { clearChatFor, clearChatMemory } from './chat-store.js?v=C18';
+import { getTemplate, clearTemplateMemory } from './template-store.js?v=C18';
+import { INSPIRATION, RATINGS } from './config.js?v=C18';
+import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C18';
+import { firstWallOutside, wallLabel } from './walls.js?v=C18';
+import { scalePlan } from './plan-scale.js?v=C18';
+import { THEMES, sampleTheme } from './theme.js?v=C18';
 
 export const ROOM_IDS = ['living', 'bedroom'];
 export const NAME_MAX = 60;

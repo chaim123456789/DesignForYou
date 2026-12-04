@@ -1,9 +1,9 @@
 // B2 workspace state (M2 adds the two Plan side panels, open or closed, and the room size form draft; neither is remembered): ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
-import { createChat, sendMessage, clearChat, MIC_NOTE } from './chat.js?v=C17';
-import { AGENT_BADGES, READY_PROMPTS } from './config.js?v=C17';
-import { wrapQuarter } from './iso.js?v=C17';
-import { loadPrefs, savePrefs } from '../workspace/store.js?v=C17';
+import { createChat, sendMessage, clearChat, MIC_NOTE } from './chat.js?v=C18';
+import { AGENT_BADGES, READY_PROMPTS } from './config.js?v=C18';
+import { wrapQuarter } from './iso.js?v=C18';
+import { loadPrefs, savePrefs } from '../workspace/store.js?v=C18';
 
 // M4: the four tabs of the Materials library, in order.
 export const MATERIALS_TABS = [
@@ -43,7 +43,9 @@ export function createState(config) {
     templateDraft: '',
     templateError: '',
     topNote: '',
-    badgeNote: '',
+    badgeId: '',
+    shareNote: '',
+    shareManual: false,
     wallMode: false,
     wallStart: null,
     wallMessage: '',
@@ -66,6 +68,7 @@ export function dispatch(state, action, config) {
     case 'select-step':
       if (!config.steps.some((s) => s.id === action.id) || state.currentStep === action.id) return false;
       state.currentStep = action.id;
+      state.shareNote = ''; state.shareManual = false;
       return true;
     case 'toggle-chat':
       state.chatOpen = !state.chatOpen;
@@ -140,7 +143,7 @@ export function dispatch(state, action, config) {
     case 'badge': {
       const badge = AGENT_BADGES.find((b) => b.id === action.id);
       if (!badge) return false;
-      state.badgeNote = `${badge.label} is not active in this demo.`;
+      state.badgeId = badge.id; // M14: the line is worked out from the scene when the page is drawn
       return true;
     }
     default:

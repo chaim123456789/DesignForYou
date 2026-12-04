@@ -8,7 +8,8 @@
     "w": 2.0,
     "d": 0.9,
     "h": 0.8,
-    "shape": "sofa"
+    "shape": "sofa",
+    "price": 650
   },
   {
     "id": "armchair",
@@ -19,7 +20,8 @@
     "w": 0.9,
     "d": 0.9,
     "h": 0.8,
-    "shape": "armchair"
+    "shape": "armchair",
+    "price": 320
   },
   {
     "id": "coffee-table",
@@ -30,7 +32,8 @@
     "w": 1.1,
     "d": 0.6,
     "h": 0.4,
-    "shape": "coffee-table"
+    "shape": "coffee-table",
+    "price": 180
   },
   {
     "id": "tv-unit",
@@ -41,7 +44,8 @@
     "w": 1.6,
     "d": 0.4,
     "h": 0.5,
-    "shape": "tv-unit"
+    "shape": "tv-unit",
+    "price": 240
   },
   {
     "id": "rug",
@@ -53,7 +57,8 @@
     "w": 2.0,
     "d": 1.4,
     "h": 0.02,
-    "shape": "rug"
+    "shape": "rug",
+    "price": 150
   },
   {
     "id": "floor-lamp",
@@ -64,7 +69,8 @@
     "w": 0.4,
     "d": 0.4,
     "h": 1.6,
-    "shape": "floor-lamp"
+    "shape": "floor-lamp",
+    "price": 70
   },
   {
     "id": "bookshelf",
@@ -75,7 +81,8 @@
     "w": 0.9,
     "d": 0.35,
     "h": 1.9,
-    "shape": "bookshelf"
+    "shape": "bookshelf",
+    "price": 210
   },
   {
     "id": "double-bed",
@@ -86,7 +93,8 @@
     "w": 1.6,
     "d": 2.0,
     "h": 0.5,
-    "shape": "double-bed"
+    "shape": "double-bed",
+    "price": 780
   },
   {
     "id": "bedside-table",
@@ -97,7 +105,8 @@
     "w": 0.45,
     "d": 0.4,
     "h": 0.5,
-    "shape": "bedside-table"
+    "shape": "bedside-table",
+    "price": 90
   },
   {
     "id": "wardrobe",
@@ -108,7 +117,8 @@
     "w": 1.8,
     "d": 0.6,
     "h": 2.1,
-    "shape": "wardrobe"
+    "shape": "wardrobe",
+    "price": 520
   },
   {
     "id": "desk",
@@ -119,7 +129,8 @@
     "w": 1.2,
     "d": 0.6,
     "h": 0.75,
-    "shape": "desk"
+    "shape": "desk",
+    "price": 260
   },
   {
     "id": "chair",
@@ -130,7 +141,8 @@
     "w": 0.5,
     "d": 0.5,
     "h": 0.9,
-    "shape": "chair"
+    "shape": "chair",
+    "price": 85
   },
   {
     "id": "dresser",
@@ -141,6 +153,7 @@
     "w": 1.2,
     "d": 0.5,
     "h": 0.85,
-    "shape": "dresser"
+    "shape": "dresser",
+    "price": 340
   }
 ]

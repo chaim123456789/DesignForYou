@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { STICKERS } from '../docs/app/scene.js?v=C17';
-import { SHAPES, shapeIdOf, shapeBoxes, BOX_SHAPE } from '../docs/app/shapes.js?v=C17';
+import { STICKERS } from '../docs/app/scene.js?v=C18';
+import { SHAPES, shapeIdOf, shapeBoxes, BOX_SHAPE } from '../docs/app/shapes.js?v=C18';
 
 const stickers = JSON.parse(readFileSync(new URL('../docs/config/stickers.json', import.meta.url), 'utf8'));
 const shapes = JSON.parse(readFileSync(new URL('../docs/config/furniture-shapes.json', import.meta.url), 'utf8'));
@@ -16,7 +16,7 @@ test('the_catalogue_has_the_thirteen_items_each_with_its_own_shape_id', () => {
 });
 
 test('the_schema_of_a_sticker_is_unchanged', () => {
-  for (const s of stickers) assert.deepEqual(Object.keys(s).sort(), ['d', 'h', 'id', 'label', 'rooms', 'shape', 'w']);
+  for (const s of stickers) assert.deepEqual(Object.keys(s).sort(), ['d', 'h', 'id', 'label', 'price', 'rooms', 'shape', 'w']);
 });
 
 test('every_catalogue_shape_exists_in_the_shape_file_and_the_file_has_a_box', () => {

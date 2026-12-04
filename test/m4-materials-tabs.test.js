@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C17';
-import { parseHash } from '../docs/app/routes.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C18';
+import { parseHash } from '../docs/app/routes.js?v=C18';
 
 const mk = (size = true) => { const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project; if (size) store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };
 

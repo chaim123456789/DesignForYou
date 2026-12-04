@@ -1,9 +1,9 @@
 // M2 (C4): sample sizes are fixed demo values. The form is disabled with a note, "Sample project" is shown, and a sample never waits for size.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C17';
-import { screenHtml } from '../docs/app/views.js?v=C17';
-import { parseHash } from '../docs/app/routes.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C18';
+import { screenHtml } from '../docs/app/views.js?v=C18';
+import { parseHash } from '../docs/app/routes.js?v=C18';
 
 const FIXED = {
   apartment: { living: [5, 4, 2.6], bedroom: [4, 3.5, 2.6] },

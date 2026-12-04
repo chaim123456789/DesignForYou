@@ -1,11 +1,11 @@
 // B2 config. The ribbon tabs and the steps come from two plain JSON files (docs/config/ribbon.json and steps.json), read as JSON modules,
 // not as web requests. Rename or add entries there; no name is written anywhere else (rule 7).
-import ribbonRaw from '../config/ribbon.json?v=C17' with { type: 'json' };
-import buildViewRaw from '../config/build-view.json?v=C17' with { type: 'json' };
-import inspirationRaw from '../config/inspiration.json?v=C17' with { type: 'json' };
-import promptsRaw from '../config/ready-prompts.json?v=C17' with { type: 'json' };
-import badgesRaw from '../config/agent-badges.json?v=C17' with { type: 'json' };
-import stepsRaw from '../config/steps.json?v=C17' with { type: 'json' };
+import ribbonRaw from '../config/ribbon.json?v=C18' with { type: 'json' };
+import buildViewRaw from '../config/build-view.json?v=C18' with { type: 'json' };
+import inspirationRaw from '../config/inspiration.json?v=C18' with { type: 'json' };
+import promptsRaw from '../config/ready-prompts.json?v=C18' with { type: 'json' };
+import badgesRaw from '../config/agent-badges.json?v=C18' with { type: 'json' };
+import stepsRaw from '../config/steps.json?v=C18' with { type: 'json' };
 
 const clean = (list) => (Array.isArray(list) ? list : []).filter((e) => e && typeof e.id === 'string' && e.id && typeof e.label === 'string');
 

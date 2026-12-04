@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C17';
-import { saveTemplate } from '../docs/app/template-store.js?v=C17';
-import { emptyScene } from '../docs/app/scene.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C18';
+import { saveTemplate } from '../docs/app/template-store.js?v=C18';
+import { emptyScene } from '../docs/app/scene.js?v=C18';
 
 test('the_third_section_comes_after_your_projects_and_sample_projects', async () => {
   store.resetAll();

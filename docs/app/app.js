@@ -1,26 +1,27 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C17';
-import { breadcrumbHtml, screenHtml, materialsLock, currentLookId } from './views.js?v=C17';
-import { CONFIG } from './config.js?v=C17';
-import { replyTo } from './chat-skills.js?v=C17';
-import { loadChat, saveChat } from './chat-store.js?v=C17';
-import { buildWall, addWall, deleteWall } from './walls.js?v=C17';
-import { validateSize } from './room-size.js?v=C17';
-import { scalePlan } from './plan-scale.js?v=C17';
-import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C17';
-import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C17';
-import { createState, dispatch, handleKey, setSampleLook } from './workspace-state.js?v=C17';
-import * as projects from './project-store.js?v=C17';
-import * as profile from './profile-store.js?v=C17';
-import { saveTemplate, removeTemplate } from './template-store.js?v=C17';
-import { exportFor } from './export.js?v=C17';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C17';
-import { wrapQuarter } from './iso.js?v=C17';
-import { applyFinish, clearFinish } from './finishes.js?v=C17';
-import { READY_PROMPTS } from './config.js?v=C17';
-import { themeForProject } from './theme.js?v=C17';
-import { applyLook, lookOf, nextLook } from './looks.js?v=C17';
-import { isSampleId } from './data.js?v=C17';
+import { parseHash, toHash, projectById } from './routes.js?v=C18';
+import { breadcrumbHtml, screenHtml, materialsLock, currentLookId, shownScene } from './views.js?v=C18';
+import { CONFIG } from './config.js?v=C18';
+import { replyTo } from './chat-skills.js?v=C18';
+import { loadChat, saveChat } from './chat-store.js?v=C18';
+import { buildWall, addWall, deleteWall } from './walls.js?v=C18';
+import { validateSize } from './room-size.js?v=C18';
+import { scalePlan } from './plan-scale.js?v=C18';
+import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C18';
+import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C18';
+import { createState, dispatch, handleKey, setSampleLook } from './workspace-state.js?v=C18';
+import * as projects from './project-store.js?v=C18';
+import * as profile from './profile-store.js?v=C18';
+import { saveTemplate, removeTemplate } from './template-store.js?v=C18';
+import { exportFor } from './export.js?v=C18';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C18';
+import { wrapQuarter } from './iso.js?v=C18';
+import { applyFinish, clearFinish } from './finishes.js?v=C18';
+import { READY_PROMPTS } from './config.js?v=C18';
+import { themeForProject } from './theme.js?v=C18';
+import { applyLook, lookOf, nextLook } from './looks.js?v=C18';
+import { isSampleId } from './data.js?v=C18';
+import { shareText, shareOut, SHARE_NOTES } from './outcome.js?v=C18';
 
 // M10: the look follows the saved profile style (Warm timeless: warm, Dark luxury: dark, otherwise warm). Applied on every route and after a profile save. M11: a workspace follows its project.
 function applyTheme() {
@@ -320,6 +321,28 @@ function setLook(lookId, selector) {
   drawWorkspace();
   const el = document.querySelector(selector);
   if (el) el.focus({ preventScroll: true });
+}
+
+// ---- M14: Share. The share sheet first, then the clipboard, then the text shown selected in a box. Nothing is sent anywhere by the page. ----
+function shareClick(event) {
+  const el = event.target && event.target.closest ? event.target.closest('[data-action="share"]') : null;
+  if (!el || route.name !== 'workspace') return false;
+  const project = projectById(route.project) || { id: route.project, name: 'My project' };
+  const size = projects.getRoomSize(route.project, route.room);
+  const text = shareText({ ...project, roomSizes: size ? { [route.room]: size } : {} }, route.room, shownScene(route.project, route.room));
+  const shown = state;
+  const step = el.dataset.step;
+  shown.shareNote = ''; shown.shareManual = false;
+  shareOut(text).then((result) => {
+    if (state !== shown) return;
+    shown.shareNote = SHARE_NOTES[result] || '';
+    shown.shareManual = result === 'manual';
+    drawWorkspace();
+    const box = document.querySelector(`[data-outcome="${step}"] .share-manual`);
+    if (box) { if (box.focus) box.focus({ preventScroll: true }); if (box.select) box.select(); return; }
+    const again = document.querySelector(`[data-outcome="${step}"] [data-action="share"]`); if (again) again.focus({ preventScroll: true });
+  });
+  return true;
 }
 
 // Returns true when the click was a top bar button.
@@ -634,6 +657,7 @@ screen.addEventListener('click', (event) => {
   settingsClick(event);
   if (state && planChangeClick(event)) return;
   if (state && wallClick(event)) return;
+  if (state && shareClick(event)) return;
   if (state && topbarClick(event)) return;
   if (state && materialsClick(event)) return;
   if (state && sceneClick(event)) return;

@@ -1,7 +1,7 @@
 // M6 template store. A template is { id, name, room, size, scene, createdAt }, kept in this browser only (localStorage, key dfy.templates.v1), at most 20.
 // Every storage access is wrapped in try/catch; without storage the list is kept in memory. No outside connections.
-import { cleanSize } from './room-size.js?v=C17';
-import { validateScene, SCENE_ROOMS } from './scene.js?v=C17';
+import { cleanSize } from './room-size.js?v=C18';
+import { validateScene, SCENE_ROOMS } from './scene.js?v=C18';
 
 export const TEMPLATES_KEY = 'dfy.templates.v1';
 export const TEMPLATE_MAX = 20;

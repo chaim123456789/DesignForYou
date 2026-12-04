@@ -1,6 +1,6 @@
 // M5 profile store. One small record { name, style } kept in this browser only (localStorage, key dfy.profile.v1).
 // Every storage access is wrapped in try/catch. When storage is missing or refuses, the record is kept in memory and nothing crashes. No outside connections.
-import { PROFILE_STYLES } from './data.js?v=C17';
+import { PROFILE_STYLES } from './data.js?v=C18';
 
 export const PROFILE_KEY = 'dfy.profile.v1';
 export const NAME_MAX = 40;

@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C18';
 
 test('full_flow_from_the_home_nav_to_a_cleared_home', async () => {
   store.resetAll();
