@@ -4,13 +4,14 @@
 // M4: inspiration is { <card id>: 'love' | 'like' | 'not-for-me' }, one choice per card, per project.
 // roomSizes is { living: { w, l, h }, bedroom: { ... } } in metres, one entry per room once a size is saved. No outside connections.
 export const STORAGE_KEY = 'dfy.projects.v1';
-import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C11';
-import { validateSize, cleanSize } from './room-size.js?v=C11';
-import { clearProfileMemory } from './profile-store.js?v=C11';
-import { clearChatFor, clearChatMemory } from './chat-store.js?v=C11';
-import { getTemplate, clearTemplateMemory } from './template-store.js?v=C11';
-import { INSPIRATION, RATINGS } from './config.js?v=C11';
-import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C11';
+import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C12';
+import { validateSize, cleanSize } from './room-size.js?v=C12';
+import { clearProfileMemory } from './profile-store.js?v=C12';
+import { clearChatFor, clearChatMemory } from './chat-store.js?v=C12';
+import { getTemplate, clearTemplateMemory } from './template-store.js?v=C12';
+import { INSPIRATION, RATINGS } from './config.js?v=C12';
+import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C12';
+import { firstWallOutside, wallLabel } from './walls.js?v=C12';
 
 export const ROOM_IDS = ['living', 'bedroom'];
 export const NAME_MAX = 60;
@@ -187,6 +188,9 @@ export function createStore(storage = browserStorage(), options = {}) {
       if (!check.ok) return { ok: false, errors: check.errors };
       // M3: items that fall outside the new size are moved inside. An item bigger than the new room stops the save.
       const scene = found.scenes && found.scenes[room];
+      // M8: a wall that would fall outside the new size stops the save, and the message names the wall.
+      const badWall = scene ? firstWallOutside(scene.walls, check.value) : null;
+      if (badWall) return { ok: false, errors: { project: `${wallLabel(badWall.wall, badWall.n)} would be outside this room size. Delete it or choose a bigger size.` } };
       const moved = scene ? clampScene(scene, check.value) : null;
       if (moved && !moved.ok) return { ok: false, errors: { project: 'An item is bigger than this room size. Delete it or choose a bigger size.' } };
       const scenes = moved ? { ...found.scenes, [room]: moved.scene } : found.scenes;
@@ -292,6 +296,7 @@ export const create = (input) => store.create(input);
 export const list = () => store.list();
 export const get = (id) => store.get(id);
 export const remove = (id) => { const removed = store.remove(id); if (removed) clearChatFor(id); return removed; };
+export const isSample = (id) => typeof id === 'string' && isSampleId(id);
 export const getRoomSize = (id, room) => store.getRoomSize(id, room);
 export const setRoomSize = (id, room, input) => store.setRoomSize(id, room, input);
 export const getScene = (id, room) => store.getScene(id, room);

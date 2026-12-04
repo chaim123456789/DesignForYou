@@ -31,6 +31,6 @@ test('no_canvas_or_3d_library_and_the_svg_has_no_outside_address', () => {
 
 test('no_new_css_file_and_no_script_tag_added', () => {
   const html = read('app.html');
-  assert.deepEqual(html.match(/href="[^"]*\.css[^"]*"/g), ['href="tokens.css?v=C11"', 'href="app/app.css?v=C11"']);
-  assert.deepEqual(html.match(/<script[^>]*>/g), ['<script type="module" src="app/app.js?v=C11">']);
+  assert.deepEqual(html.match(/href="[^"]*\.css[^"]*"/g), ['href="tokens.css?v=C12"', 'href="app/app.css?v=C12"']);
+  assert.deepEqual(html.match(/<script[^>]*>/g), ['<script type="module" src="app/app.js?v=C12">']);
 });

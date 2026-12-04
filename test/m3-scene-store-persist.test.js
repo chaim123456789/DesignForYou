@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { createStore, STORAGE_KEY } from '../docs/app/project-store.js?v=C11';
-import { addItem } from '../docs/app/scene.js?v=C11';
+import { createStore, STORAGE_KEY } from '../docs/app/project-store.js?v=C12';
+import { addItem } from '../docs/app/scene.js?v=C12';
 
 const fake = () => { const data = {}; return { data, getItem: (k) => (k in data ? data[k] : null), setItem: (k, v) => { data[k] = String(v); } }; };
 const SIZE = { w: '5', l: '4', h: '2.6' };

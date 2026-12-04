@@ -1,10 +1,10 @@
 // M2 (C4): Living and Bedroom keep separate sizes, per project.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore } from '../docs/app/project-store.js?v=C11';
-import * as store from '../docs/app/project-store.js?v=C11';
-import { screenHtml } from '../docs/app/views.js?v=C11';
-import { parseHash } from '../docs/app/routes.js?v=C11';
+import { createStore } from '../docs/app/project-store.js?v=C12';
+import * as store from '../docs/app/project-store.js?v=C12';
+import { screenHtml } from '../docs/app/views.js?v=C12';
+import { parseHash } from '../docs/app/routes.js?v=C12';
 
 const fake = () => { const data = {}; return { getItem: (k) => (k in data ? data[k] : null), setItem: (k, v) => { data[k] = String(v); } }; };
 

@@ -681,3 +681,18 @@ One entry per session.
 - **How it was verified:** `npm test`: 1716 tests, 1716 passed, 0 failed (1627 before, plus 89). **No browser test was run:** real typing and Enter, focus, the dock layout and the look are untested.
 - **Credits used:** ___
 - **Next step:** The owner checks the dock, Mic, Use in chat and the badge strip in a browser and merges. A browser-readable export of the Skills Brain would be its own prompt.
+
+## 2026-12-04, Session 55
+- **Kiro app used:** Web
+- **Kiro feature used:** Repo editing and test runs.
+- **Result:** M8 (C12), branch `track-c/m8-build-wall`, cache tag `?v=C12` ([REPO ONLY]). Scope A only. Files changed: `docs/app/`, the page tags, tests and the two logs. No CSS change, routes unchanged. The Skills Brain, `Knowledge/`, `src/construction/`, Language and Maths are untouched. M6 Undo and M7 chat were present and used as they are.
+  - **Wall model:** optional scene field `walls: [{ id, x1, y1, x2, y2 }]` (version stays 1). Axis-aligned, 0.1 m grid, at least 0.5 m, both ends inside the room (thickness 0.1 m and room height are fixed, not stored). `docs/app/walls.js` (pure): `checkWall`, `buildWall`, `axisSnap`, `addWall`, `deleteWall`, `validateWalls`, `wallLabel`, `firstWallOutside`, `wallSolid`. `validateScene` checks walls. All changes go through `updateScene`, so Undo/Redo cover them. Samples have none; copies, templates and Export carry walls.
+  - **Build step:** "Build wall" in the header: click a start point, click an end point (snaps to the dominant axis), the wall is made and the mode ends; Esc cancels; short or out-of-room walls show an inline message and are not made. A "Walls" list ("Wall 1: 2.0,0.0 to 2.0,3.0") with Delete. Disabled on samples ("Make my own copy to build walls") and when waiting for size.
+  - **Drawing:** thick lines in the 2D views (Plan, Build 2D, Materials preview); thin boxes as high as the room in 3D, sorted back to front with the items.
+  - **Resize:** Save size is blocked when a wall would fall outside the room, and the message names the wall.
+  - **Chat:** `docs/app/wall-command.js` parses "build wall from 2,0 to 2,3" (also "build a wall ...") before the local reply rules; replies "Wall built.", the validation message, or "Make my own copy to build walls." on samples.
+  - **Old assertions changed:** see the pull request.
+  - **New tests (18 files, 91 tests):** the 18 `m8-*` files named in the prompt.
+- **How it was verified:** `npm test`: 1807 tests, 1807 passed, 0 failed (1716 before, plus 91). **No browser test was run:** real pointer clicks on the plan, focus and the look of the walls are untested.
+- **Credits used:** ___
+- **Next step:** The owner checks Build wall in a browser and merges. Doors, windows and collision checks are later prompts.

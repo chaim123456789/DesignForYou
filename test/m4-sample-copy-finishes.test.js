@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C11';
-import { sampleScene } from '../docs/app/data.js?v=C11';
+import * as store from '../docs/app/project-store.js?v=C12';
+import { sampleScene } from '../docs/app/data.js?v=C12';
 
 test('the_copy_has_the_same_finishes_in_every_room', () => {
   for (const [sample, want] of [['apartment', { floor: 'oak', wall: 'warm-white' }], ['villa', { floor: 'dark-stone', wall: 'charcoal' }]]) {

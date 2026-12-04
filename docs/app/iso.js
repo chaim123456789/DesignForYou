@@ -1,7 +1,8 @@
 // M3 (C6) the Build 3D view without a library: a pure projection function. No page, no canvas, no storage.
 // The room is looked at from one corner (an isometric style view). The view turns in quarter turns (0 to 3). Everything is plain numbers;
 // views.js turns the result into inline SVG. Boxes only: each item is its w, d, h as a box.
-import { footprint } from './scene.js?v=C11';
+import { footprint } from './scene.js?v=C12';
+import { wallSolid } from './walls.js?v=C12';
 
 export const UNIT = 30; // drawing units per metre
 const COS = Math.sqrt(3) / 2;
@@ -36,7 +37,9 @@ export function build3d(scene, size, quarter = 0) {
     [iso(0, 0, 0), iso(W, 0, 0), iso(W, 0, H), iso(0, 0, H)],
     [iso(0, 0, 0), iso(0, L, 0), iso(0, L, H), iso(0, 0, H)],
   ];
-  const items = (scene && Array.isArray(scene.items) ? scene.items : []).map((item) => {
+  // M8: partition walls are boxes too (thin, as high as the room), sorted back to front together with the items.
+  const solids = [...(scene && Array.isArray(scene.items) ? scene.items : []), ...(scene && Array.isArray(scene.walls) ? scene.walls.map((w) => wallSolid(w, size.h)) : [])];
+  const items = solids.map((item) => {
     const c = turnPoint(item.x, item.y, size, q);
     const { fw, fd } = footprint(item);
     const vw = q % 2 ? fd : fw;
@@ -46,6 +49,7 @@ export function build3d(scene, size, quarter = 0) {
     return {
       id: item.id,
       type: item.type,
+      kind: item.kind === 'wall' ? 'wall' : 'item',
       depth: r2(c.x + c.y),
       top: [iso(x0, y0, h), iso(x1, y0, h), iso(x1, y1, h), iso(x0, y1, h)],
       faces: [

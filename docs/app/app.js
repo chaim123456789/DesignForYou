@@ -1,19 +1,21 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C11';
-import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C11';
-import { CONFIG } from './config.js?v=C11';
-import { replyTo } from './chat-skills.js?v=C11';
-import { loadChat, saveChat } from './chat-store.js?v=C11';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C11';
-import * as projects from './project-store.js?v=C11';
-import * as profile from './profile-store.js?v=C11';
-import { saveTemplate, removeTemplate } from './template-store.js?v=C11';
-import { exportFor } from './export.js?v=C11';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C11';
-import { wrapQuarter } from './iso.js?v=C11';
-import { applyFinish, clearFinish } from './finishes.js?v=C11';
-import { READY_PROMPTS } from './config.js?v=C11';
-import { loadTheme } from '../workspace/store.js?v=C11';
+import { parseHash, toHash } from './routes.js?v=C12';
+import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C12';
+import { CONFIG } from './config.js?v=C12';
+import { replyTo } from './chat-skills.js?v=C12';
+import { loadChat, saveChat } from './chat-store.js?v=C12';
+import { buildWall, addWall, deleteWall } from './walls.js?v=C12';
+import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C12';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C12';
+import * as projects from './project-store.js?v=C12';
+import * as profile from './profile-store.js?v=C12';
+import { saveTemplate, removeTemplate } from './template-store.js?v=C12';
+import { exportFor } from './export.js?v=C12';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C12';
+import { wrapQuarter } from './iso.js?v=C12';
+import { applyFinish, clearFinish } from './finishes.js?v=C12';
+import { READY_PROMPTS } from './config.js?v=C12';
+import { loadTheme } from '../workspace/store.js?v=C12';
 
 // The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
 document.documentElement.setAttribute('data-theme', loadTheme());
@@ -123,6 +125,55 @@ function settingsClick(event) {
 function copySample(id) {
   const made = projects.copySample(id);
   if (made.ok) location.hash = toHash({ name: 'project', project: made.project.id });
+}
+
+// ---- M8: walls. The Build wall button, two clicks on the 2D plan, the Walls list and the chat command all create walls through the same code. ----
+const wallLock = () => (projects.isSample(route.project) ? 'Make my own copy to build walls' : (!roomSize() ? 'Set the room size in Plan first' : null));
+
+// Creates a wall from two points (metres) through updateScene. Returns { ok: true } or { ok: false, error }.
+function createWall(start, end) {
+  const size = roomSize();
+  const made = buildWall(start, end, size);
+  if (!made.ok) return { ok: false, error: made.error };
+  const saved = projects.updateScene(route.project, route.room, (scene) => addWall(scene, made.wall));
+  return saved.ok ? { ok: true } : { ok: false, error: saved.errors.project };
+}
+
+function wallClick(event) {
+  const target = event.target;
+  if (!state || !target || !target.closest || route.name !== 'workspace') return false;
+  const button = target.closest('[data-action="build-wall"],[data-action="delete-wall"]');
+  if (button && button.closest('#build-header, #walls')) {
+    if (button.disabled || wallLock()) return true;
+    if (button.dataset.action === 'delete-wall') {
+      projects.updateScene(route.project, route.room, (scene) => deleteWall(scene, button.dataset.id));
+      state.wallMessage = '';
+      drawWorkspace();
+      const next = document.getElementById('build-wall'); if (next) next.focus({ preventScroll: true });
+      return true;
+    }
+    state.wallMode = !state.wallMode; state.wallStart = null; state.wallMessage = '';
+    if (state.wallMode) state.buildView = '2d';
+    drawWorkspace();
+    const el = document.getElementById('build-wall'); if (el) el.focus({ preventScroll: true });
+    return true;
+  }
+  if (!state.wallMode || state.currentStep !== 'build' || !target.closest('#build-2d')) return false;
+  const svg = target.closest('svg');
+  if (!svg) return true;
+  const at = clientToMetres({ x: event.clientX, y: event.clientY }, svg.getBoundingClientRect(), svg.getAttribute('viewBox'), PLAN_K, PLAN_MARGIN);
+  const point = { x: Math.round(at.x * 10) / 10, y: Math.round(at.y * 10) / 10 };
+  const size = roomSize();
+  if (!state.wallStart) {
+    if (point.x < 0 || point.y < 0 || point.x > size.w || point.y > size.l) state.wallMessage = 'A wall must be inside the room.';
+    else { state.wallStart = point; state.wallMessage = ''; }
+  } else {
+    const made = createWall(state.wallStart, point);
+    state.wallStart = null;
+    if (made.ok) { state.wallMode = false; state.wallMessage = 'Wall built.'; } else state.wallMessage = made.error;
+  }
+  drawWorkspace();
+  return true;
 }
 
 // ---- M6: the top bar. Undo and Redo, Rename, Save as Template and Export. ----
@@ -424,11 +475,22 @@ function sceneKey(event) {
 function chatContext() {
   return { room: route.room, size: projects.getRoomSize(route.project, route.room), scene: projects.getScene(route.project, route.room) };
 }
+// M8: "build wall from 2,0 to 2,3" is checked first and uses the same creation as the Build wall button. Everything else goes to the local reply rules.
+function chatReply(text) {
+  const command = parseBuildWall(text);
+  if (!command) return replyTo(text, chatContext());
+  if (command.kind === 'usage') return USAGE;
+  if (projects.isSample(route.project)) return SAMPLE_REPLY;
+  if (!roomSize()) return 'Set the room size in Plan first.';
+  const made = createWall(command.start, command.end);
+  return made.ok ? BUILT_REPLY : made.error;
+}
+
 function sendChat(text) {
   if (!state || route.name !== 'workspace') return;
   const clean = String(text ?? '').trim();
   if (!clean) return;
-  act({ type: 'send', text: clean, reply: replyTo(clean, chatContext()) });
+  act({ type: 'send', text: clean, reply: chatReply(clean) });
   saveChat(route.project, state.chat.messages);
 }
 
@@ -466,6 +528,7 @@ screen.addEventListener('pointercancel', scenePointerCancel);
 screen.addEventListener('click', (event) => {
   projectsClick(event);
   settingsClick(event);
+  if (state && wallClick(event)) return;
   if (state && topbarClick(event)) return;
   if (state && materialsClick(event)) return;
   if (state && sceneClick(event)) return;
@@ -497,7 +560,8 @@ document.addEventListener('keydown', (event) => {
   if (historyKey(event)) return;
   if (sceneKey(event)) return;
   const wasBuildExpanded = Boolean(state && state.build3dExpanded);
-  if (state && handleKey(state, event.key, CONFIG)) { drawWorkspace(); focusAfter(wasBuildExpanded ? 'toggle-build-expand' : 'collapse'); }
+  const wasWallMode = Boolean(state && state.wallMode);
+  if (state && handleKey(state, event.key, CONFIG)) { drawWorkspace(); if (wasWallMode) { const el = document.getElementById('build-wall'); if (el) el.focus({ preventScroll: true }); } else focusAfter(wasBuildExpanded ? 'toggle-build-expand' : 'collapse'); }
 });
 
 window.addEventListener('hashchange', render);
