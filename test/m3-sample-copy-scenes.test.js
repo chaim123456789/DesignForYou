@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C6';
-import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C6';
-import { validateScene } from '../docs/app/scene.js?v=C6';
+import * as store from '../docs/app/project-store.js?v=C8';
+import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C8';
+import { validateScene } from '../docs/app/scene.js?v=C8';
 
 test('the_copy_has_the_same_scene_in_every_room', () => {
   for (const sample of PROJECTS) {

@@ -1,13 +1,14 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote, isSampleId } from './data.js?v=C6';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C6';
-import { ANSWER_LATER } from './chat.js?v=C6';
-import { CONFIG, BUILD_VIEW } from './config.js?v=C6';
-import { createState } from './workspace-state.js?v=C6';
-import { list as storedProjects, getRoomSize, getScene } from './project-store.js?v=C6';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C6';
-import { build3d } from './iso.js?v=C6';
-import { FIELDS, sizeLabel } from './room-size.js?v=C6';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, stepNote, isSampleId } from './data.js?v=C8';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C8';
+import { ANSWER_LATER } from './chat.js?v=C8';
+import { CONFIG, BUILD_VIEW, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C8';
+import { createState, MATERIALS_TABS } from './workspace-state.js?v=C8';
+import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C8';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C8';
+import { build3d } from './iso.js?v=C8';
+import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C8';
+import { FIELDS, sizeLabel } from './room-size.js?v=C8';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -129,6 +130,7 @@ function chatBody(chat) {
 const PLAN_K = 40;
 const PLAN_MARGIN = 10;
 function planSvg(size, scene, { interactive, selectedId }) {
+  const paint = planPaint(scene);
   const r2 = (n) => Math.round(n * 100) / 100;
   const W = r2(size.w * PLAN_K); const L = r2(size.l * PLAN_K);
   const items = (scene ? scene.items : []).map((item) => {
@@ -141,7 +143,7 @@ function planSvg(size, scene, { interactive, selectedId }) {
       + `<text text-anchor="middle" dominant-baseline="middle" font-size="9" fill="currentColor" transform="rotate(${-item.rotation})">${esc(label)}</text></g>`;
   }).join('');
   return `<svg id="plan-svg" viewBox="0 0 ${W + 20} ${L + 50}" width="100%" role="${interactive ? 'group' : 'img'}" aria-label="Room plan ${esc(sizeLabel(size))}">`
-    + `<rect id="plan-rect" x="10" y="10" width="${W}" height="${L}" fill="none" stroke="currentColor" stroke-width="2"/>${items}`
+    + `<rect id="plan-rect" x="10" y="10" width="${W}" height="${L}" fill="${esc(paint.floorFill)}" stroke="${esc(paint.wallStroke)}" stroke-width="${paint.wallWidth}"/>${items}`
     + `<text id="plan-label" x="${r2((W + 20) / 2)}" y="${r2(L + 35)}" text-anchor="middle" fill="currentColor">${esc(sizeLabel(size))}</text></svg>`;
 }
 
@@ -159,6 +161,7 @@ function buildHtml(state, plan) {
   const pct = open ? BUILD_VIEW.expanded : BUILD_VIEW.normal;
   const model = build3d(scene, size, state.viewTurn);
   const pts = (list) => list.map((p) => p.join(',')).join(' ');
+  const paint = build3dPaint(scene);
   const shapes = model.items.map((i) => {
     const label = (stickerById(i.type) || { label: i.type }).label;
     return `<g class="b3-item" data-b3-item="${esc(i.id)}" data-depth="${i.depth}"><polygon points="${pts(i.faces[0])}" fill="currentColor" fill-opacity="0.3" stroke="currentColor"/>`
@@ -168,10 +171,56 @@ function buildHtml(state, plan) {
   const tools = '<div class="build-3d-tools"><button type="button" data-action="rotate-view" data-id="left">Rotate left</button> <button type="button" data-action="rotate-view" data-id="right">Rotate right</button> '
     + `<button type="button" data-action="toggle-build-expand" aria-expanded="${open}">${open ? 'Collapse' : 'Expand'}</button></div>`;
   const svg = `<svg id="build-3d-svg" viewBox="${model.viewBox}" width="${pct}%" data-turn="${state.viewTurn}" role="img" aria-label="3D view of the room, turned ${state.viewTurn * 90} degrees">`
-    + `<polygon id="b3-floor" points="${pts(model.floor)}" fill="none" stroke="currentColor"/>`
-    + model.walls.map((w, n) => `<polygon class="b3-wall" data-wall="${n}" points="${pts(w)}" fill="none" stroke="currentColor"/>`).join('')
+    + `<polygon id="b3-floor" points="${pts(model.floor)}" fill="${esc(paint.floorFill)}" stroke="currentColor"/>`
+    + model.walls.map((w, n) => `<polygon class="b3-wall" data-wall="${n}" points="${pts(w)}" fill="${esc(paint.wallFill)}" fill-opacity="${paint.wallOpacity}" stroke="${esc(paint.wallStroke)}"/>`).join('')
     + `${shapes}</svg>`;
   return `${header}<div id="build-3d" data-size="${open ? 'expanded' : 'normal'}" data-pct="${pct}">${tools}${svg}</div>`;
+}
+
+// M4 Materials step. Why editing is off for this room, or null when it is allowed: a sample, or a room with no size yet.
+export function materialsLock(projectId, room) {
+  if (isSampleId(projectId)) return 'Sample project. Make my own copy to edit.';
+  if (!getRoomSize(projectId, room)) return 'Set the room size in Plan first';
+  return null;
+}
+
+// Left: the library with four tabs. Centre: the read-only room preview. Right: Applied finishes. Anything that edits is disabled when materialsLock gives a reason.
+function materialsHtml(state, plan) {
+  const { project, room } = plan;
+  const lock = materialsLock(project.id, room);
+  const off = lock ? ' disabled' : '';
+  const size = getRoomSize(project.id, room);
+  const scene = getScene(project.id, room);
+  const tabs = MATERIALS_TABS.map((t) => `<button type="button" class="materials-tab" data-action="materials-tab" data-id="${esc(t.id)}" aria-pressed="${t.id === state.materialsTab}">${esc(t.label)}</button>`).join('');
+  const applied = (scene && scene.finishes) || {};
+  let tab = '';
+  if (state.materialsTab === 'inspiration') {
+    const ratings = project && !isSampleId(project.id) ? getInspiration(project.id) : {};
+    tab = `<ul id="inspiration-list">${INSPIRATION.map((c) => `<li data-card="${esc(c.id)}"><strong>${esc(c.label)}</strong> <span>${esc(c.text)}</span> <span class="rate-group" role="group" aria-label="${esc(c.label)}">`
+      + RATINGS.map((r) => `<button type="button" data-action="rate" data-card="${esc(c.id)}" data-rating="${esc(r.id)}" aria-pressed="${ratings[c.id] === r.id}"${off}>${esc(r.label)}</button>`).join(' ')
+      + '</span></li>').join('')}</ul>`;
+  } else if (state.materialsTab === 'furniture') {
+    tab = `<ul id="furniture-list">${stickersFor(room).map((st) => `<li data-furniture="${esc(st.id)}">${esc(st.label)} <button type="button" data-action="add-furniture" data-id="${esc(st.id)}" aria-label="Add ${esc(st.label)} to room"${off}>Add to room</button></li>`).join('')}</ul>`;
+  } else if (state.materialsTab === 'materials') {
+    const group = (kind, title) => `<section data-group="${kind}" aria-label="${title}"><h5>${title}</h5><ul>${materialsOfKind(kind).map((m) => `<li><button type="button" class="swatch" data-action="apply-finish" data-kind="${kind}" data-id="${esc(m.id)}" data-colour="${esc(m.colour)}" aria-pressed="${applied[kind] === m.id}"${off}>`
+      + `<svg width="20" height="20" aria-hidden="true"><rect width="20" height="20" fill="${esc(m.colour)}" stroke="currentColor"/></svg> ${esc(m.label)}</button></li>`).join('')}</ul></section>`;
+    tab = `${group('floor', 'Floors')}${group('wall', 'Walls')}`;
+  } else {
+    tab = `<ul id="prompt-list">${READY_PROMPTS.map((p) => {
+      const manual = state.manualId === p.id ? `<textarea readonly id="prompt-manual" rows="3" aria-label="Prompt text, selected for copying">${esc(p.text)}</textarea>` : '';
+      return `<li data-prompt="${esc(p.id)}"><strong>${esc(p.label)}</strong> <span>${esc(p.text)}</span> <button type="button" data-action="copy-prompt" data-id="${esc(p.id)}">${state.copiedId === p.id ? 'Copied' : 'Copy'}</button>${manual}</li>`;
+    }).join('')}</ul>`;
+  }
+  const row = (kind, title) => {
+    const m = materialById(applied[kind]);
+    return `<li data-applied="${kind}"><span>${title}: <span class="applied-name">${m ? esc(m.label) : 'None'}</span></span> <button type="button" data-action="clear-finish" data-kind="${kind}"${lock || !m ? ' disabled' : ''}>Clear</button></li>`;
+  };
+  const preview = size ? planSvg(size, scene, { interactive: false, selectedId: null }).replace(/id="plan-(svg|rect|label)"/g, 'id="preview-$1"') : '<p id="preview-waiting">Waiting for size</p>';
+  const note = lock ? `<p id="materials-note" role="status">${esc(lock)}</p>` : '';
+  return `${note}<div class="materials-regions" id="materials-regions">`
+    + `<section data-region="library" aria-label="Library"><div class="materials-tabs" role="group" aria-label="Library tabs">${tabs}</div><div id="materials-tab-body" data-tab="${esc(state.materialsTab)}">${tab}</div></section>`
+    + `<section data-region="preview" aria-label="Room preview"><div id="preview-body">${preview}</div></section>`
+    + `<section data-region="applied" aria-label="Applied finishes"><h4>Applied finishes</h4><ul id="applied-list">${row('floor', 'Floor')}${row('wall', 'Walls')}</ul></section></div>`;
 }
 
 // M2: the Plan step holds the three regions when the room is known. Build and Materials stay empty frames.
@@ -181,6 +230,7 @@ function stepFrames(state, config, plan) {
     let inner = `<p class="step-note">${esc(stepNote(s.label))}</p>`;
     if (s.id === 'plan' && plan) inner = planHtml(state, plan);
     else if (s.id === 'build' && plan && state.currentStep === 'build') inner = buildHtml(state, plan);
+    else if (s.id === 'materials' && plan && state.currentStep === 'materials') inner = materialsHtml(state, plan);
     return `<div class="step-frame" data-step="${esc(s.id)}"${s.id === state.currentStep ? '' : ' hidden'}><h3>${esc(s.label)}</h3>${inner}</div>`;
   }).join('');
 }

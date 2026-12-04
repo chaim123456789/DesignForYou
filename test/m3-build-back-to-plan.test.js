@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C6';
+import * as store from '../docs/app/project-store.js?v=C8';
 
 test('back_to_plan_shows_the_plan_step_of_the_same_room', async () => {
   const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project;
@@ -37,9 +37,11 @@ test('back_to_plan_also_works_from_the_3D_view_and_closes_the_larger_view', asyn
   store.remove(p.id);
 });
 
-test('the_steps_bar_still_moves_between_the_three_steps_and_materials_stays_empty', async () => {
+test('the_steps_bar_still_moves_between_the_three_steps_and_materials_is_now_the_library_step', async () => {
   const app = await loadApp({ hash: '#/workspace/apartment/living' });
   app.click('[data-action="select-step"][data-id="materials"]');
   assert.equal(app.$('[data-step="materials"]').hidden, false);
-  assert.equal(app.$('[data-step="materials"]').textContent, 'MaterialsMaterials: placeholder, built later');
+  // M4: Materials is no longer an empty frame; it holds the four-tab library, the preview and Applied finishes.
+  assert.equal(app.$$('[data-step="materials"] [data-action="materials-tab"]').length, 4);
+  assert.ok(app.$('[data-step="materials"] [data-region="applied"]'));
 });

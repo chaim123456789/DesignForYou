@@ -1,8 +1,10 @@
 // B2 config. The ribbon tabs and the steps come from two plain JSON files (docs/config/ribbon.json and steps.json), read as JSON modules,
 // not as web requests. Rename or add entries there; no name is written anywhere else (rule 7).
-import ribbonRaw from '../config/ribbon.json?v=C6' with { type: 'json' };
-import buildViewRaw from '../config/build-view.json?v=C6' with { type: 'json' };
-import stepsRaw from '../config/steps.json?v=C6' with { type: 'json' };
+import ribbonRaw from '../config/ribbon.json?v=C8' with { type: 'json' };
+import buildViewRaw from '../config/build-view.json?v=C8' with { type: 'json' };
+import inspirationRaw from '../config/inspiration.json?v=C8' with { type: 'json' };
+import promptsRaw from '../config/ready-prompts.json?v=C8' with { type: 'json' };
+import stepsRaw from '../config/steps.json?v=C8' with { type: 'json' };
 
 const clean = (list) => (Array.isArray(list) ? list : []).filter((e) => e && typeof e.id === 'string' && e.id && typeof e.label === 'string');
 
@@ -21,3 +23,18 @@ export const CONFIG = buildConfig(ribbonRaw, stepsRaw);
 // M3 Build view: how large the 3D view is, as a percentage (docs/config/build-view.json). Anything that is not a number from 10 to 100 falls back to the first value.
 const pct = (v, fallback) => (typeof v === 'number' && v >= 10 && v <= 100 ? v : fallback);
 export const BUILD_VIEW = { normal: pct(buildViewRaw && buildViewRaw.normal, 40), expanded: pct(buildViewRaw && buildViewRaw.expanded, 65) };
+
+// M4: the style cards (docs/config/inspiration.json) and the ready prompts (docs/config/ready-prompts.json). Incomplete or repeated entries are left out.
+const textList = (raw) => {
+  const ids = new Set();
+  return (Array.isArray(raw) ? raw : []).filter((e) => e && typeof e.id === 'string' && e.id && typeof e.label === 'string' && typeof e.text === 'string' && !ids.has(e.id) && ids.add(e.id))
+    .map((e) => ({ id: e.id, label: e.label, text: e.text }));
+};
+export const INSPIRATION = textList(inspirationRaw);
+export const READY_PROMPTS = textList(promptsRaw);
+// The three choices on an inspiration card, in order.
+export const RATINGS = [
+  { id: 'love', label: 'Love' },
+  { id: 'like', label: 'Like' },
+  { id: 'not-for-me', label: 'Not for me' },
+];

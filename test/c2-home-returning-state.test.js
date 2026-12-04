@@ -1,8 +1,8 @@
 // C2: with one or more stored projects, Home shows "Create a project" and a "Your projects" list that links to each project.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C6';
-import { screenHtml } from '../docs/app/views.js?v=C6';
+import * as store from '../docs/app/project-store.js?v=C8';
+import { screenHtml } from '../docs/app/views.js?v=C8';
 
 test('returning_home_follows_the_store', () => {
   assert.doesNotMatch(screenHtml({ name: 'home' }), /Your projects/);

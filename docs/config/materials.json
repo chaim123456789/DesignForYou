@@ -1,0 +1,14 @@
+[
+  { "id": "oak", "label": "Oak", "kind": "floor", "colour": "#c19a6b" },
+  { "id": "walnut", "label": "Walnut", "kind": "floor", "colour": "#5c4033" },
+  { "id": "light-stone", "label": "Light stone", "kind": "floor", "colour": "#d8d2c4" },
+  { "id": "dark-stone", "label": "Dark stone", "kind": "floor", "colour": "#4a4a4d" },
+  { "id": "grey-tile", "label": "Grey tile", "kind": "floor", "colour": "#9a9da1" },
+  { "id": "beige-carpet", "label": "Beige carpet", "kind": "floor", "colour": "#d9c7a7" },
+  { "id": "warm-white", "label": "Warm white", "kind": "wall", "colour": "#f4efe6" },
+  { "id": "sand", "label": "Sand", "kind": "wall", "colour": "#d8c3a0" },
+  { "id": "sage", "label": "Sage", "kind": "wall", "colour": "#9caf88" },
+  { "id": "charcoal", "label": "Charcoal", "kind": "wall", "colour": "#36393d" },
+  { "id": "navy", "label": "Navy", "kind": "wall", "colour": "#1f2d4d" },
+  { "id": "terracotta", "label": "Terracotta", "kind": "wall", "colour": "#c1633f" }
+]

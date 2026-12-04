@@ -1,11 +1,13 @@
 // C2 project store: create, list, get, remove. Projects live in this browser only (localStorage, key dfy.projects.v1).
 // Every storage access is wrapped in try/catch. When storage is missing or refuses, the store keeps the list in memory and nothing crashes.
 // A project is { id, name, rooms, createdAt, scenes, roomSizes }. scenes is { living: scene, bedroom: scene } (see scene.js); a room with no scene yet has none.
+// M4: inspiration is { <card id>: 'love' | 'like' | 'not-for-me' }, one choice per card, per project.
 // roomSizes is { living: { w, l, h }, bedroom: { ... } } in metres, one entry per room once a size is saved. No outside connections.
 export const STORAGE_KEY = 'dfy.projects.v1';
-import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C6';
-import { validateSize, cleanSize } from './room-size.js?v=C6';
-import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C6';
+import { PROJECTS, isSampleId, sampleSize, sampleScene } from './data.js?v=C8';
+import { validateSize, cleanSize } from './room-size.js?v=C8';
+import { INSPIRATION, RATINGS } from './config.js?v=C8';
+import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C8';
 
 export const ROOM_IDS = ['living', 'bedroom'];
 export const NAME_MAX = 60;
@@ -37,7 +39,15 @@ const wellFormed = (p) => p && typeof p === 'object' && typeof p.id === 'string'
 function clean(p) {
   const rooms = ROOM_IDS.filter((r) => p.rooms.includes(r));
   const roomSizes = cleanSizes(p.roomSizes, p.rooms);
-  return { id: p.id, name: p.name, rooms, createdAt: typeof p.createdAt === 'string' ? p.createdAt : '', scenes: cleanScenes(p.scenes, rooms, roomSizes), roomSizes };
+  return { id: p.id, name: p.name, rooms, createdAt: typeof p.createdAt === 'string' ? p.createdAt : '', scenes: cleanScenes(p.scenes, rooms, roomSizes), roomSizes, inspiration: cleanInspiration(p.inspiration) };
+}
+
+// M4: keeps only known cards with a known choice.
+function cleanInspiration(raw) {
+  const out = {};
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
+  for (const card of INSPIRATION) if (RATINGS.some((r) => r.id === raw[card.id])) out[card.id] = raw[card.id];
+  return out;
 }
 
 // M3: keeps only the scenes that pass validateScene against the room's saved size, for rooms the project has.
@@ -62,7 +72,7 @@ function cleanSizes(sizes, rooms) {
   return out;
 }
 
-const copy = (p) => ({ ...p, rooms: [...p.rooms], scenes: JSON.parse(JSON.stringify(p.scenes || {})), roomSizes: Object.fromEntries(Object.entries(p.roomSizes || {}).map(([k, v]) => [k, { ...v }])) });
+const copy = (p) => ({ ...p, inspiration: { ...(p.inspiration || {}) }, rooms: [...p.rooms], scenes: JSON.parse(JSON.stringify(p.scenes || {})), roomSizes: Object.fromEntries(Object.entries(p.roomSizes || {}).map(([k, v]) => [k, { ...v }])) });
 
 function browserStorage() {
   try { return globalThis.localStorage || null; } catch { return null; }
@@ -107,7 +117,7 @@ export function createStore(storage = browserStorage(), options = {}) {
       const list = read();
       let id = newId();
       while (RESERVED_IDS.includes(id) || list.some((p) => p.id === id)) id = newId();
-      const project = { id, name: check.value.name, rooms: check.value.rooms, createdAt: now(), scenes: {}, roomSizes: {} };
+      const project = { id, name: check.value.name, rooms: check.value.rooms, createdAt: now(), scenes: {}, roomSizes: {}, inspiration: {} };
       write([...list, project]);
       return { ok: true, project: copy(project) };
     },
@@ -172,6 +182,25 @@ export function createStore(storage = browserStorage(), options = {}) {
       if (typeof options.onSceneChange === 'function') { try { options.onSceneChange({ projectId: id, room, before, after: JSON.parse(JSON.stringify(after)) }); } catch { /* a hook must never break saving */ } }
       return { ok: true, scene: after, changed: true };
     },
+    // M4: the inspiration choices of a project, { cardId: rating }. A sample has none. Never writes.
+    getInspiration(id) {
+      if (typeof id !== 'string' || isSampleId(id)) return {};
+      const found = read().find((p) => p.id === id);
+      return found ? { ...(found.inspiration || {}) } : {};
+    },
+    // M4: one choice per card. Choosing the same rating again clears it. Returns { ok: true, rating } (rating is null when cleared) or { ok: false, errors: { project } }.
+    rateInspiration(id, cardId, rating) {
+      if (typeof id === 'string' && isSampleId(id)) return { ok: false, errors: { project: 'Sample project. Make my own copy to edit.' } };
+      const list = read();
+      const found = typeof id === 'string' ? list.find((p) => p.id === id) : null;
+      if (!found) return { ok: false, errors: { project: 'Project not found.' } };
+      if (!INSPIRATION.some((c) => c.id === cardId)) return { ok: false, errors: { project: 'Unknown card.' } };
+      if (!RATINGS.some((r) => r.id === rating)) return { ok: false, errors: { project: 'Unknown choice.' } };
+      const now = { ...(found.inspiration || {}) };
+      if (now[cardId] === rating) delete now[cardId]; else now[cardId] = rating;
+      write(list.map((p) => (p.id === id ? { ...p, inspiration: now } : p)));
+      return { ok: true, rating: now[cardId] || null };
+    },
     // M2: "Make my own copy" of Apartment or Villa. A new stored project named "Copy of <name>" with the same rooms and sizes. M3: and the same scenes.
     copySample(sampleId) {
       const sample = PROJECTS.find((p) => p.id === sampleId);
@@ -204,6 +233,8 @@ export const remove = (id) => store.remove(id);
 export const getRoomSize = (id, room) => store.getRoomSize(id, room);
 export const setRoomSize = (id, room, input) => store.setRoomSize(id, room, input);
 export const getScene = (id, room) => store.getScene(id, room);
+export const getInspiration = (id) => store.getInspiration(id);
+export const rateInspiration = (id, cardId, rating) => store.rateInspiration(id, cardId, rating);
 export const updateScene = (id, room, fn) => store.updateScene(id, room, fn);
 export const copySample = (sampleId) => store.copySample(sampleId);
 export const inMemory = () => store.inMemory;

@@ -1,8 +1,16 @@
 // B2 workspace state (M2 adds the two Plan side panels, open or closed, and the room size form draft; neither is remembered): ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
-import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=C6';
-import { wrapQuarter } from './iso.js?v=C6';
-import { loadPrefs, savePrefs } from '../workspace/store.js?v=C6';
+import { createChat, sendMessage, micMessage, MIC_LISTENING } from './chat.js?v=C8';
+import { wrapQuarter } from './iso.js?v=C8';
+import { loadPrefs, savePrefs } from '../workspace/store.js?v=C8';
+
+// M4: the four tabs of the Materials library, in order.
+export const MATERIALS_TABS = [
+  { id: 'inspiration', label: 'Inspiration' },
+  { id: 'furniture', label: 'Furniture' },
+  { id: 'materials', label: 'Materials' },
+  { id: 'prompts', label: 'Ready Prompts' },
+];
 
 export function createState(config) {
   return {
@@ -18,6 +26,9 @@ export function createState(config) {
     buildView: '2d',
     viewTurn: 0,
     build3dExpanded: false,
+    materialsTab: 'inspiration',
+    copiedId: null,
+    manualId: null,
   };
 }
 
@@ -64,6 +75,12 @@ export function dispatch(state, action, config) {
       return true;
     case 'toggle-build-expand':
       state.build3dExpanded = !state.build3dExpanded;
+      return true;
+    case 'materials-tab':
+      if (!MATERIALS_TABS.some((t) => t.id === action.id) || state.materialsTab === action.id) return false;
+      state.materialsTab = action.id;
+      state.copiedId = null;
+      state.manualId = null;
       return true;
     case 'expand':
       if (state.expanded) return false;
