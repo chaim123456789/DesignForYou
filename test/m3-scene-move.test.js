@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C13';
-import { moveItem, emptyScene, addItem } from '../docs/app/scene.js?v=C13';
+import * as store from '../docs/app/project-store.js?v=C14';
+import { moveItem, emptyScene, addItem } from '../docs/app/scene.js?v=C14';
 
 const px = (m) => 10 + 40 * m;
 const ev = (x, y) => ({ clientX: x, clientY: y, pointerId: 7 });

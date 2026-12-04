@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C13';
-import { addItem, validateScene } from '../docs/app/scene.js?v=C13';
+import * as store from '../docs/app/project-store.js?v=C14';
+import { addItem, validateScene } from '../docs/app/scene.js?v=C14';
 
 const BIG = { w: 8, l: 6, h: 2.6 };
 function setup() {

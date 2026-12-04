@@ -728,3 +728,17 @@ One entry per session.
 - **How it was verified:** `npm test`: 1886 tests, 1886 passed, 0 failed (1807 before, plus 79). **No browser test was run:** typing in the panel, focus and the look are untested.
 - **Credits used:** ___
 - **Next step:** The owner checks Change plan in a browser and merges.
+
+## 2026-12-04, Session 57
+- **Kiro app used:** Web
+- **Kiro feature used:** Repo editing and test runs.
+- **Result:** M10 (C14), branch `track-c/m10-styling-global`, cache tag `?v=C14` ([REPO ONLY]). Scope A only. A look-only change: no route, element id, `data-*` attribute or visible text changed (a baseline test proves it); the one markup change is the removed small "Home" label on Home. The Skills Brain, `Knowledge/`, `src/construction/`, Language and Maths are untouched.
+  - **Step 0:** the token file `docs/tokens.css` (from the design-tokens branch) is on main. Note: PR #48 on GitHub is "Category B: construction tools", not the tokens; the tokens came in earlier through the design-tokens work (`design/design-tokens-only`). So the stop condition did not apply.
+  - **Tokens:** added `:root[data-theme="warm"]` (warm timeless) next to the existing dark and light blocks, with the same token names and the same values as light. Dark stays the dark luxury theme.
+  - **Theme from profile:** `docs/app/theme.js` (`themeForProfile`): Warm timeless gives warm, Dark luxury gives dark, anything else gives warm. `app.js` sets `data-theme` on the html element at the start, on every route and right after a profile save. The old theme switch of the shell is no longer read.
+  - **Look (`docs/app/app.css`, tokens only):** base look for buttons, inputs, radios, checkboxes, fieldsets, links, headings, cards, with visible `:focus-visible` (the `--focus` token) and disabled states; nav spread evenly and centred in a max-width container; Home heading, two large cards, the sample entry as a distinct dashed card; Projects sections as card grids, "Sample" and "Suggested for your style" as small badges, room cards, Create / Profile / Settings laid out; a 36 rem narrow-screen block (one column, panels stack, grids use `min(100%, ...)`); reduced motion unchanged.
+  - **Old assertions changed:** see the pull request.
+  - **New tests (12 files, 75 tests):** the 12 `m10-*` files named in the prompt, plus the baseline fixture `test/fixtures/m10-text-baseline.json`.
+- **How it was verified:** `npm test`: 1961 tests, 1961 passed, 0 failed (1886 before, plus 75). **No browser test was run:** the real look, the 390 px layout, focus rings, the contrast of the drawn page and the brief dark-to-warm switch at load are untested.
+- **Credits used:** ___
+- **Next step:** The owner looks at Home, Projects, Profile and Settings in a browser at 390 px and at desktop width, in both themes, and merges. Styling the workspace steps is a later prompt.

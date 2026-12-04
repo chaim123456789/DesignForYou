@@ -1,8 +1,8 @@
 // M9 Change plan. A pure function that scales a whole layout to a new room size. No page, no storage, no network.
 // Every item centre and every wall end point moves in proportion (x by new width / old width, y by new length / old length) and is snapped to 0.1 m.
 // Item sizes do not change. Walls stay horizontal or vertical. The result is valid only if every item and wall fits in the new room; otherwise the names of what does not fit are returned.
-import { stickerById, fitsIn, validateScene } from './scene.js?v=C13';
-import { checkWall, snap } from './walls.js?v=C13';
+import { stickerById, fitsIn, validateScene } from './scene.js?v=C14';
+import { checkWall, snap } from './walls.js?v=C14';
 
 const same = (a, b) => Math.abs(a - b) < 1e-9;
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;

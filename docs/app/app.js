@@ -1,27 +1,28 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C13';
-import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C13';
-import { CONFIG } from './config.js?v=C13';
-import { replyTo } from './chat-skills.js?v=C13';
-import { loadChat, saveChat } from './chat-store.js?v=C13';
-import { buildWall, addWall, deleteWall } from './walls.js?v=C13';
-import { validateSize } from './room-size.js?v=C13';
-import { scalePlan } from './plan-scale.js?v=C13';
-import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C13';
-import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C13';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C13';
-import * as projects from './project-store.js?v=C13';
-import * as profile from './profile-store.js?v=C13';
-import { saveTemplate, removeTemplate } from './template-store.js?v=C13';
-import { exportFor } from './export.js?v=C13';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C13';
-import { wrapQuarter } from './iso.js?v=C13';
-import { applyFinish, clearFinish } from './finishes.js?v=C13';
-import { READY_PROMPTS } from './config.js?v=C13';
-import { loadTheme } from '../workspace/store.js?v=C13';
+import { parseHash, toHash } from './routes.js?v=C14';
+import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C14';
+import { CONFIG } from './config.js?v=C14';
+import { replyTo } from './chat-skills.js?v=C14';
+import { loadChat, saveChat } from './chat-store.js?v=C14';
+import { buildWall, addWall, deleteWall } from './walls.js?v=C14';
+import { validateSize } from './room-size.js?v=C14';
+import { scalePlan } from './plan-scale.js?v=C14';
+import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C14';
+import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C14';
+import { createState, dispatch, handleKey } from './workspace-state.js?v=C14';
+import * as projects from './project-store.js?v=C14';
+import * as profile from './profile-store.js?v=C14';
+import { saveTemplate, removeTemplate } from './template-store.js?v=C14';
+import { exportFor } from './export.js?v=C14';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C14';
+import { wrapQuarter } from './iso.js?v=C14';
+import { applyFinish, clearFinish } from './finishes.js?v=C14';
+import { READY_PROMPTS } from './config.js?v=C14';
+import { themeForProfile } from './theme.js?v=C14';
 
-// The theme is the one already chosen with the existing switch (dark or light, kept in this browser). No new switch: only the saved choice is applied.
-document.documentElement.setAttribute('data-theme', loadTheme());
+// M10: the look follows the saved profile style (Warm timeless: warm, Dark luxury: dark, otherwise warm). Applied at the start, on every route and after a profile save.
+const applyTheme = () => document.documentElement.setAttribute('data-theme', themeForProfile(profile.getProfile()));
+applyTheme();
 
 const crumbs = document.getElementById('breadcrumb');
 const screen = document.getElementById('app-screen');
@@ -55,6 +56,7 @@ function render() {
   if (!location.hash) { location.replace(toHash({ name: 'home' })); return; }
   route = parseHash(location.hash);
   ui = {};
+  applyTheme();
   if (route.name === 'home' && pendingNotice) ui.notice = pendingNotice;
   pendingNotice = null;
   state = route.name === 'workspace' ? createState(CONFIG) : null;
@@ -105,7 +107,7 @@ function submitProfile() {
   const checked = Array.from(document.querySelectorAll('#profile-form input[name="style"]')).find((r) => r.checked);
   const values = { name: document.getElementById('profile-name').value, style: checked ? checked.value : undefined };
   const made = profile.saveProfile(values);
-  if (made.ok) { ui.profileForm = undefined; ui.profileSaved = true; redraw('#profile-status'); return; }
+  if (made.ok) { ui.profileForm = undefined; ui.profileSaved = true; applyTheme(); redraw('#profile-status'); return; }
   ui.profileSaved = false;
   ui.profileForm = { name: values.name, style: values.style, errors: made.errors };
   redraw(made.errors.name ? '#profile-name' : '#profile-save');

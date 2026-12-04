@@ -35,7 +35,7 @@ test('nothing_changed_under_the_protected_paths', (t) => {
 test('only_docs_app_docs_config_html_tags_tests_and_the_two_logs_changed', (t) => {
   const files = changedFiles();
   if (!files) { t.skip('git or the main ref is not available here'); return; }
-  const allowed = (p) => p.startsWith('docs/app/') || p.startsWith('docs/config/') || p === 'docs/app.html' || p === 'docs/index.html' || p.startsWith('test/') || p === 'STATUS.md' || p === 'KIRO_LOG.md';
+  const allowed = (p) => p === 'docs/tokens.css' /* M10: the warm theme is added to the token file */ || p.startsWith('docs/app/') || p.startsWith('docs/config/') || p === 'docs/app.html' || p === 'docs/index.html' || p.startsWith('test/') || p === 'STATUS.md' || p === 'KIRO_LOG.md';
   assert.deepEqual(files.filter((p) => !allowed(p)), []);
 });
 
