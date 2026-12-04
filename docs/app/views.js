@@ -1,23 +1,24 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C19';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C19';
-import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C19';
-import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C19';
-import { createState, MATERIALS_TABS, getSampleLook } from './workspace-state.js?v=C19';
-import { list as storedProjects, getInspiration } from './project-store.js?v=C19';
-import { getRoomSize, getScene, canUndo, canRedo } from './workspace-scene.js?v=C19';
-import { SAMPLE_LABEL } from './sample-session.js?v=C19';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C19';
-import { build3d, faceShading, wallShading } from './iso.js?v=C19';
-import { categoryOf } from './look.js?v=C19';
-import { outline2d } from './shapes.js?v=C19';
-import { wallLabel } from './walls.js?v=C19';
-import { materialById, materialsOfKind, planPaint, build3dPaint, lookTint, tintInk, tintShade } from './finishes.js?v=C19';
-import { LOOKS, lookOf, viewScene } from './looks.js?v=C19';
-import { listTemplates } from './template-store.js?v=C19';
-import { getProfile, NAME_MAX } from './profile-store.js?v=C19';
-import { FIELDS, sizeLabel } from './room-size.js?v=C19';
-import { roomTotal, whyText, shareText, badgeLine, money, TOTAL_NOTE, BADGE_PANEL_LABEL } from './outcome.js?v=C19';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C20';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C20';
+import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C20';
+import { CONFIG, BUILD_VIEW, TOUR, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C20';
+import { createState, MATERIALS_TABS, getSampleLook } from './workspace-state.js?v=C20';
+import { list as storedProjects, getInspiration } from './project-store.js?v=C20';
+import { getRoomSize, getScene, canUndo, canRedo } from './workspace-scene.js?v=C20';
+import { SAMPLE_LABEL } from './sample-session.js?v=C20';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C20';
+import { build3d, faceShading, wallShading } from './iso.js?v=C20';
+import { build3dFree, tourBox } from './iso-free.js?v=C20';
+import { categoryOf } from './look.js?v=C20';
+import { outline2d } from './shapes.js?v=C20';
+import { wallLabel } from './walls.js?v=C20';
+import { materialById, materialsOfKind, planPaint, build3dPaint, lookTint, tintInk, tintShade } from './finishes.js?v=C20';
+import { LOOKS, lookOf, viewScene } from './looks.js?v=C20';
+import { listTemplates } from './template-store.js?v=C20';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C20';
+import { FIELDS, sizeLabel } from './room-size.js?v=C20';
+import { roomTotal, whyText, shareText, badgeLine, money, TOTAL_NOTE, BADGE_PANEL_LABEL } from './outcome.js?v=C20';
 
 // M13: the scene as drawn. A sample takes its in-memory viewing look (never stored); an own project already has its look in its finishes.
 export const shownScene = (projectId, room) => {
@@ -259,6 +260,75 @@ function planSvg(size, scene, { interactive, selectedId, wallStart = null, gridI
     + `<text id="plan-label" x="${r2((W + 20) / 2)}" y="${r2(L + 35)}" text-anchor="middle" fill="currentColor">${esc(sizeLabel(size))}</text></svg>`;
 }
 
+// M3 + M16: the 3D picture as one inline SVG. `view` is null for the normal quarter-turn view, or { angle, tilt, box } while the Walkthrough is on (iso-free.js).
+function build3dSvg(state, scene, size, view) {
+  const open = state.build3dExpanded;
+  const pct = open ? BUILD_VIEW.expanded : BUILD_VIEW.normal;
+  const model = view ? build3dFree(scene, size, view, view.box) : build3d(scene, size, state.viewTurn);
+  const pts = (list) => list.map((p) => p.join(',')).join(' ');
+  const paint = { ...build3dPaint(scene), ...tintOf(scene) };
+  const shade = faceShading();
+  const wallOpacity = wallShading();
+  const shapes = model.items.map((i) => {
+    if (i.kind === 'wall') {
+      return `<g class="b3-item b3-partition" data-b3-item="${esc(i.id)}" data-depth="${i.depth}"><polygon class="b3-face b3-face-right" points="${pts(i.faces[0])}" fill-opacity="${wallOpacity.right}"/>`
+        + `<polygon class="b3-face b3-face-left" points="${pts(i.faces[1])}" fill-opacity="${wallOpacity.left}"/><polygon class="b3-face b3-face-top" points="${pts(i.top)}" fill-opacity="${wallOpacity.top}"/></g>`;
+    }
+    const label = (stickerById(i.type) || { label: i.type }).label;
+    // The soft shadow on the floor, then the box (one group per part, each with its two sides, its top and the dark shade over its sides) and the label.
+    // M12: a part group draws the shade right after its own faces, so a part drawn later (in front) covers it correctly.
+    const drawn = i.parts.map((part, n) => `<g class="b3-part" data-part="${n}" data-name="${esc(part.name)}"><polygon class="b3-face b3-face-right" points="${pts(part.faces[0])}"/>`
+      + `<polygon class="b3-face b3-face-left" points="${pts(part.faces[1])}"/><polygon class="b3-face b3-face-top" points="${pts(part.top)}"/>`
+      + `<polygon class="b3-shade b3-shade-right" points="${pts(part.faces[0])}" fill-opacity="${shade.right}"/><polygon class="b3-shade b3-shade-left" points="${pts(part.faces[1])}" fill-opacity="${shade.left}"/></g>`).join('');
+    return `<polygon class="b3-shadow" data-for="${esc(i.id)}" points="${pts(i.shadow)}"${view ? '' : ' filter="url(#b3-blur)"'}/>`
+      + `<g class="b3-item" data-b3-item="${esc(i.id)}" data-depth="${i.depth}" data-category="${categoryOf(i.type)}">${drawn}`
+      + `<text x="${i.labelAt[0]}" y="${i.labelAt[1]}" text-anchor="middle" font-size="8" fill="currentColor">${esc(label)}</text></g>`;
+  }).join('');
+  const motion = state.build3dMotion ? ` class="motion-from-${state.build3dMotion}"` : '';
+  const [vx, vy, vw, vh] = model.viewBox.split(' ');
+  const bg = paint.tint ? `<rect class="look-bg" x="${vx}" y="${vy}" width="${vw}" height="${vh}" fill="${esc(paint.tint)}"/>` : '';
+  return `<svg id="build-3d-svg"${motion}${paint.tint ? ` color="${esc(paint.ink)}" data-look-tint="${esc(paint.tint)}"` : ''} viewBox="${model.viewBox}" width="${pct}%" data-turn="${state.viewTurn}"${view ? ' data-tour="on"' : ''} role="img" aria-label="${view ? '3D walkthrough of the room' : `3D view of the room, turned ${state.viewTurn * 90} degrees`}">`
+    + '<defs><filter id="b3-blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter></defs>'
+    + bg
+    + `<polygon id="b3-floor" points="${pts(model.floor)}" fill="${esc(paint.floorFill)}" stroke="currentColor"/>`
+    + (paint.shade ? `<polygon class="b3-look-floor" points="${pts(model.floor)}" fill="${esc(paint.shade)}" fill-opacity="0.25" pointer-events="none"/>` : '')
+    + model.walls.map((w, n) => `<polygon class="b3-wall" data-wall="${n}" points="${pts(w)}" fill="${esc(paint.wallFill)}" fill-opacity="${paint.wallOpacity}" stroke="${esc(paint.wallStroke)}"/>`).join('')
+    + `${shapes}</svg>`;
+}
+
+// M16: the camera of the Walkthrough, or null for the normal quarter-turn view. state.tour is { mode: 'play', angle, tilt } (a moving tour) or
+// { mode: 'still', index } (one of the four fixed views, for reduced motion). Angles are added to the quarter turn the viewer already has. The picture frame is fixed
+// for the whole tour so the room does not change size.
+let boxMemo = { key: '', box: null };
+function tourBoxFor(scene, size) {
+  const tall = Math.max(size.h, ...(scene && Array.isArray(scene.items) ? scene.items.map((i) => i.h || 0) : [0]));
+  const key = `${size.w}|${size.l}|${size.h}|${tall}`;
+  if (boxMemo.key !== key) boxMemo = { key, box: tourBox(scene, size, TOUR.tilt.min, TOUR.tilt.max) };
+  return boxMemo.box;
+}
+export function tourView(state, scene, size) {
+  const t = state.tour;
+  if (!t || !size) return null;
+  const still = t.mode === 'still' ? TOUR.stillViews[t.index] || TOUR.stillViews[0] : null;
+  const angle = state.viewTurn * 90 + (still ? still.angle : t.angle);
+  const tilt = still ? still.tilt : t.tilt;
+  return { angle, tilt, box: tourBoxFor(scene, size) };
+}
+// The Walkthrough buttons: "Walkthrough" when off, "Stop" while on, and under reduced motion also "Next view" with which view of four is showing.
+function tourButtons(state) {
+  const t = state.tour;
+  const toggle = `<button type="button" id="tour-toggle" data-action="tour-toggle" aria-pressed="${Boolean(t)}">${t ? 'Stop' : 'Walkthrough'}</button>`;
+  if (!t || t.mode !== 'still') return toggle;
+  return `${toggle} <button type="button" id="tour-next" data-action="tour-next">Next view</button> <span id="tour-position">View ${t.index + 1} of ${TOUR.stillViews.length}</span>`;
+}
+// One frame of the tour: the 3D picture alone, for the page to put in place of the old one.
+export function tourFrameHtml(state, project, room) {
+  const size = getRoomSize(project, room);
+  const scene = shownScene(project, room);
+  if (!size) throw new Error('no room size');
+  return build3dSvg(state, scene, size, tourView(state, scene, size));
+}
+
 // M3 Build step: a header (2D | 3D, Back to Plan), then the read-only plan or the 3D view. A room with no size gets a message and Back to Plan only.
 function buildHtml(state, plan) {
   const { project, room } = plan;
@@ -280,38 +350,9 @@ function buildHtml(state, plan) {
   if (state.buildView === '2d') return `${header}${extras}<div id="build-2d" data-wall-mode="${Boolean(state.wallMode)}">${planSvg(size, scene, { interactive: false, selectedId: null, wallStart: state.wallStart, gridId: 'build-grid' })}</div>${outcomeHtml(state, plan, 'build')}`;
   const open = state.build3dExpanded;
   const pct = open ? BUILD_VIEW.expanded : BUILD_VIEW.normal;
-  const model = build3d(scene, size, state.viewTurn);
-  const pts = (list) => list.map((p) => p.join(',')).join(' ');
-  const paint = { ...build3dPaint(scene), ...tintOf(scene) };
-  const shade = faceShading();
-  const wallOpacity = wallShading();
-  const shapes = model.items.map((i) => {
-    if (i.kind === 'wall') {
-      return `<g class="b3-item b3-partition" data-b3-item="${esc(i.id)}" data-depth="${i.depth}"><polygon class="b3-face b3-face-right" points="${pts(i.faces[0])}" fill-opacity="${wallOpacity.right}"/>`
-        + `<polygon class="b3-face b3-face-left" points="${pts(i.faces[1])}" fill-opacity="${wallOpacity.left}"/><polygon class="b3-face b3-face-top" points="${pts(i.top)}" fill-opacity="${wallOpacity.top}"/></g>`;
-    }
-    const label = (stickerById(i.type) || { label: i.type }).label;
-    // The soft shadow on the floor, then the box (one group per part, each with its two sides, its top and the dark shade over its sides) and the label.
-    // M12: a part group draws the shade right after its own faces, so a part drawn later (in front) covers it correctly.
-    const drawn = i.parts.map((part, n) => `<g class="b3-part" data-part="${n}" data-name="${esc(part.name)}"><polygon class="b3-face b3-face-right" points="${pts(part.faces[0])}"/>`
-      + `<polygon class="b3-face b3-face-left" points="${pts(part.faces[1])}"/><polygon class="b3-face b3-face-top" points="${pts(part.top)}"/>`
-      + `<polygon class="b3-shade b3-shade-right" points="${pts(part.faces[0])}" fill-opacity="${shade.right}"/><polygon class="b3-shade b3-shade-left" points="${pts(part.faces[1])}" fill-opacity="${shade.left}"/></g>`).join('');
-    return `<polygon class="b3-shadow" data-for="${esc(i.id)}" points="${pts(i.shadow)}" filter="url(#b3-blur)"/>`
-      + `<g class="b3-item" data-b3-item="${esc(i.id)}" data-depth="${i.depth}" data-category="${categoryOf(i.type)}">${drawn}`
-      + `<text x="${i.labelAt[0]}" y="${i.labelAt[1]}" text-anchor="middle" font-size="8" fill="currentColor">${esc(label)}</text></g>`;
-  }).join('');
+  const svg = build3dSvg(state, scene, size, tourView(state, scene, size));
   const tools = '<div class="build-3d-tools"><button type="button" data-action="rotate-view" data-id="left">Rotate left</button> <button type="button" data-action="rotate-view" data-id="right">Rotate right</button> '
-    + `<button type="button" data-action="toggle-build-expand" aria-expanded="${open}">${open ? 'Collapse' : 'Expand'}</button></div>`;
-  const motion = state.build3dMotion ? ` class="motion-from-${state.build3dMotion}"` : '';
-  const [vx, vy, vw, vh] = model.viewBox.split(' ');
-  const bg = paint.tint ? `<rect class="look-bg" x="${vx}" y="${vy}" width="${vw}" height="${vh}" fill="${esc(paint.tint)}"/>` : '';
-  const svg = `<svg id="build-3d-svg"${motion}${paint.tint ? ` color="${esc(paint.ink)}" data-look-tint="${esc(paint.tint)}"` : ''} viewBox="${model.viewBox}" width="${pct}%" data-turn="${state.viewTurn}" role="img" aria-label="3D view of the room, turned ${state.viewTurn * 90} degrees">`
-    + '<defs><filter id="b3-blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter></defs>'
-    + bg
-    + `<polygon id="b3-floor" points="${pts(model.floor)}" fill="${esc(paint.floorFill)}" stroke="currentColor"/>`
-    + (paint.shade ? `<polygon class="b3-look-floor" points="${pts(model.floor)}" fill="${esc(paint.shade)}" fill-opacity="0.25" pointer-events="none"/>` : '')
-    + model.walls.map((w, n) => `<polygon class="b3-wall" data-wall="${n}" points="${pts(w)}" fill="${esc(paint.wallFill)}" fill-opacity="${paint.wallOpacity}" stroke="${esc(paint.wallStroke)}"/>`).join('')
-    + `${shapes}</svg>`;
+    + `<button type="button" data-action="toggle-build-expand" aria-expanded="${open}">${open ? 'Collapse' : 'Expand'}</button> ${tourButtons(state)}</div><p id="tour-message" role="status">${esc(state.tourMessage || '')}</p>`;
   return `${header}${extras}<div id="build-3d" data-size="${open ? 'expanded' : 'normal'}" data-pct="${pct}">${tools}${svg}</div>${outcomeHtml(state, plan, 'build')}`;
 }
 

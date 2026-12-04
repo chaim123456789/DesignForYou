@@ -1,8 +1,8 @@
 // M12 furniture shapes. Each catalogue item has a shape id (docs/config/stickers.json); the shapes are lists of boxes in docs/config/furniture-shapes.json,
 // written as fractions of the item's footprint and height: [u0, v0, u1, v1, z0, z1] with 0 to 1 across the width, the depth and the height.
 // "Front" is the +y side (down on the plan), "back" is -y. An unknown shape id, or a shape that cannot be built, is a plain box. Every function here is pure.
-import shapesRaw from '../config/furniture-shapes.json?v=C19' with { type: 'json' };
-import { stickerById, ROTATIONS } from './scene.js?v=C19';
+import shapesRaw from '../config/furniture-shapes.json?v=C20' with { type: 'json' };
+import { stickerById, ROTATIONS } from './scene.js?v=C20';
 
 const frac = (v) => typeof v === 'number' && Number.isFinite(v) && v >= 0 && v <= 1;
 const goodBox = (b) => Array.isArray(b) && b.length === 6 && b.every(frac) && b[0] < b[2] && b[1] < b[3] && b[4] < b[5];

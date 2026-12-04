@@ -1,9 +1,9 @@
 // C2: #/project/<id> shows that project's rooms only; a room links to #/workspace/<id>/<room>.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { parseHash } from '../docs/app/routes.js?v=C19';
-import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { parseHash } from '../docs/app/routes.js?v=C20';
+import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=C20';
 
 const rooms = (html) => [...html.matchAll(/data-room="(\w+)" href="([^"]*)"><strong>([^<]*)<\/strong>/g)].map((m) => [m[1], m[2], m[3]]);
 

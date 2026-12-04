@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
 
 test('build_without_a_size_asks_for_the_size_and_has_no_3d', async () => {
   const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project;

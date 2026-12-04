@@ -2,13 +2,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C19';
-import * as session from '../docs/app/sample-session.js?v=C19';
-import { resetSampleLooks } from '../docs/app/workspace-state.js?v=C19';
-import { sampleScene } from '../docs/app/data.js?v=C19';
-import { roomTotal } from '../docs/app/outcome.js?v=C19';
-import { LIVE_AI_BANNER } from '../docs/app/chat.js?v=C19';
-import { USAGE } from '../docs/app/wall-command.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import * as session from '../docs/app/sample-session.js?v=C20';
+import { resetSampleLooks } from '../docs/app/workspace-state.js?v=C20';
+import { sampleScene } from '../docs/app/data.js?v=C20';
+import { roomTotal } from '../docs/app/outcome.js?v=C20';
+import { LIVE_AI_BANNER } from '../docs/app/chat.js?v=C20';
+import { USAGE } from '../docs/app/wall-command.js?v=C20';
 
 const say = (app, text) => { app.type('#chat-input', text); app.submit('#chat-form'); return app.$$('#chat-list li').slice(-1)[0].textContent; };
 const fresh = () => { session.resetAllSamples(); resetSampleLooks(); store.resetAll(); };

@@ -1,7 +1,7 @@
 // M3 (C5): validateScene checks version, known types, numeric fields, rotation values, and that every item fits inside the room. The room size is not part of the scene.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { validateScene, emptyScene, clampCentre } from '../docs/app/scene.js?v=C19';
+import { validateScene, emptyScene, clampCentre } from '../docs/app/scene.js?v=C20';
 
 const SIZE = { w: 5, l: 4, h: 2.6 };
 const sofa = (over = {}) => ({ id: 'sofa-1', type: 'sofa', x: 2.5, y: 3, rotation: 0, w: 2, d: 0.9, h: 0.8, ...over });

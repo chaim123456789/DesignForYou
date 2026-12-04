@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { LIVE_AI_BANNER } from '../docs/app/chat.js?v=C19';
+import { LIVE_AI_BANNER } from '../docs/app/chat.js?v=C20';
 
 const TEXT = 'Live AI is OFF in this demo. Replies come from built-in local skills.';
 

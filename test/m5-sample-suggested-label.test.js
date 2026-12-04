@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { saveProfile } from '../docs/app/profile-store.js?v=C19';
-import { resetAll } from '../docs/app/project-store.js?v=C19';
+import { saveProfile } from '../docs/app/profile-store.js?v=C20';
+import { resetAll } from '../docs/app/project-store.js?v=C20';
 
 const labels = (app) => app.$$('#sample-list li').map((li) => [li.attrs['data-sample'], li.querySelectorAll('.suggested-label').map((l) => l.textContent)]);
 

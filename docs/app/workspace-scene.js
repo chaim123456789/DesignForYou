@@ -1,8 +1,8 @@
 // M15: the scene calls the workspace uses. A stored project goes to project-store.js. A sample goes to its in-memory session (sample-session.js).
 // project-store.js itself still refuses every change to a sample; only the page uses this file. No page, no storage, no network.
-import * as store from './project-store.js?v=C19';
-import * as session from './sample-session.js?v=C19';
-import { isSampleId } from './data.js?v=C19';
+import * as store from './project-store.js?v=C20';
+import * as session from './sample-session.js?v=C20';
+import { isSampleId } from './data.js?v=C20';
 
 const pick = (id) => (typeof id === 'string' && isSampleId(id) ? session : store);
 

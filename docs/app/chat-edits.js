@@ -3,8 +3,8 @@
 //   parseEdit(text)                 -> an edit { kind: 'look' | 'cosy' | 'add' | 'remove' | 'undo', ... } or null
 //   applyEdit(scene, edit, size)    -> { scene, changes: [text], changed, text }   (the scene given in is never changed)
 //   findFreeSpot(scene, size, item) -> { x, y } on the 0.1 m grid, or null when there is no free spot inside the room
-import { STICKERS, stickerById, addItem, footprint } from './scene.js?v=C19';
-import { applyLook, lookOf, lookById } from './looks.js?v=C19';
+import { STICKERS, stickerById, addItem, footprint } from './scene.js?v=C20';
+import { applyLook, lookOf, lookById } from './looks.js?v=C20';
 
 const EPS = 1e-6;
 const LEAD = '(?:please )?(?:(?:can|could|would) you )?';

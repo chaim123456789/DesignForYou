@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { faceShading, wallShading } from '../docs/app/iso.js?v=C19';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { addWall } from '../docs/app/walls.js?v=C19';
+import { faceShading, wallShading } from '../docs/app/iso.js?v=C20';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { addWall } from '../docs/app/walls.js?v=C20';
 
 test('the_top_is_the_lightest_and_both_sides_are_darker', () => {
   const s = faceShading();

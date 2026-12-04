@@ -1,8 +1,8 @@
 // M6 (C10) Part B: the history keeps at most 30 steps.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { applyFinish, clearFinish } from '../docs/app/finishes.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { applyFinish, clearFinish } from '../docs/app/finishes.js?v=C20';
 
 test('the_limit_is_30', () => assert.equal(store.HISTORY_LIMIT, 30));
 

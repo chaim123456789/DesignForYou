@@ -1,11 +1,11 @@
 // M15 sample session. A sample (Apartment, Villa, the Home sample) can be edited in memory. The first edit of a room makes a working copy of its scene and size.
 // The copy is never written to storage, never counted and never listed in Your projects. A reload (or "Reset sample") brings the original back.
 // Undo and Redo work on the copy through the same kind of history as a stored project. Pure state in one Map: no page, no storage, no network.
-import { isSampleId, sampleScene, sampleSize } from './data.js?v=C19';
-import { validateScene, clampScene, SCENE_ROOMS } from './scene.js?v=C19';
-import { validateSize } from './room-size.js?v=C19';
-import { firstWallOutside, wallLabel } from './walls.js?v=C19';
-import { scalePlan } from './plan-scale.js?v=C19';
+import { isSampleId, sampleScene, sampleSize } from './data.js?v=C20';
+import { validateScene, clampScene, SCENE_ROOMS } from './scene.js?v=C20';
+import { validateSize } from './room-size.js?v=C20';
+import { firstWallOutside, wallLabel } from './walls.js?v=C20';
+import { scalePlan } from './plan-scale.js?v=C20';
 
 export const SAMPLE_HISTORY_LIMIT = 30;
 export const SAMPLE_LABEL = 'Sample: edits are not saved.';

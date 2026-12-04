@@ -1,8 +1,8 @@
 // M2: a sample has no Delete button, cannot be asked "Delete?", and cannot be removed from the store.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { screenHtml } from '../docs/app/views.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { screenHtml } from '../docs/app/views.js?v=C20';
 
 const samples = (html) => /<section id="sample-projects"[\s\S]*?<\/section>/.exec(html)[0];
 

@@ -3,8 +3,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { parseEdit } from '../docs/app/chat-edits.js?v=C19';
-import { replyTo, matchRule, EXAMPLES, FALLBACK, fallbackReply, RULES } from '../docs/app/chat-skills.js?v=C19';
+import { parseEdit } from '../docs/app/chat-edits.js?v=C20';
+import { replyTo, matchRule, EXAMPLES, FALLBACK, fallbackReply, RULES } from '../docs/app/chat-skills.js?v=C20';
 
 const raw = JSON.parse(readFileSync(new URL('../docs/config/chat-examples.json', import.meta.url), 'utf8'));
 
@@ -48,4 +48,4 @@ test('in_the_page_an_unknown_question_shows_the_fallback_with_the_examples', asy
   for (const e of EXAMPLES) assert.ok(reply.includes(e));
   store_reset();
 });
-function store_reset() { import('../docs/app/project-store.js?v=C19').then((s) => s.resetAll()); }
+function store_reset() { import('../docs/app/project-store.js?v=C20').then((s) => s.resetAll()); }

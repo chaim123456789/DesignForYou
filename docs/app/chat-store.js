@@ -1,6 +1,6 @@
 // M7 chat store. The messages of each project, kept in this browser only (localStorage, key dfy.chat.v1), at most 50 per project.
 // Every storage access is wrapped in try/catch; without storage the messages stay in memory. No outside connections.
-import { capMessages } from './chat.js?v=C19';
+import { capMessages } from './chat.js?v=C20';
 
 export const CHAT_KEY = 'dfy.chat.v1';
 
