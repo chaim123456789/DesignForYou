@@ -3,9 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C15';
-import { AGENT_BADGES } from '../docs/app/config.js?v=C15';
-import { sampleScene } from '../docs/app/data.js?v=C15';
+import * as store from '../docs/app/project-store.js?v=C16';
+import { AGENT_BADGES } from '../docs/app/config.js?v=C16';
+import { sampleScene } from '../docs/app/data.js?v=C16';
 
 test('every_badge_says_it_is_not_active', async () => {
   const app = await loadApp({ hash: '#/workspace/apartment/living' });

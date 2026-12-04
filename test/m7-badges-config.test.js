@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { AGENT_BADGES } from '../docs/app/config.js?v=C15';
+import { AGENT_BADGES } from '../docs/app/config.js?v=C16';
 
 const raw = readFileSync(new URL('../docs/config/agent-badges.json', import.meta.url), 'utf8');
 const list = JSON.parse(raw);

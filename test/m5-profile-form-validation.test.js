@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { validateProfile, NAME_MAX, getProfile } from '../docs/app/profile-store.js?v=C15';
-import { resetAll } from '../docs/app/project-store.js?v=C15';
+import { validateProfile, NAME_MAX, getProfile } from '../docs/app/profile-store.js?v=C16';
+import { resetAll } from '../docs/app/project-store.js?v=C16';
 
 test('validateProfile_rules', () => {
   assert.equal(NAME_MAX, 40);

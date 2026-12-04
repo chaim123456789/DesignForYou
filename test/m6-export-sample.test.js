@@ -1,9 +1,9 @@
 // M6 (C10) Part D: samples export their preset data.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { exportFor } from '../docs/app/export.js?v=C15';
-import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C15';
-import * as store from '../docs/app/project-store.js?v=C15';
+import { exportFor } from '../docs/app/export.js?v=C16';
+import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C16';
 
 test('apartment_and_villa_export_both_rooms_with_their_fixed_sizes_and_preset_scenes_and_finishes', () => {
   for (const sample of PROJECTS) {

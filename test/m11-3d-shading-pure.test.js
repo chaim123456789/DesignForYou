@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { faceShading, wallShading } from '../docs/app/iso.js?v=C15';
-import * as store from '../docs/app/project-store.js?v=C15';
-import { addWall } from '../docs/app/walls.js?v=C15';
+import { faceShading, wallShading } from '../docs/app/iso.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C16';
+import { addWall } from '../docs/app/walls.js?v=C16';
 
 test('the_top_is_the_lightest_and_both_sides_are_darker', () => {
   const s = faceShading();
@@ -38,7 +38,7 @@ test('the_page_draws_the_shading_with_exactly_these_numbers', async () => {
   assert.equal(app.$('.b3-shade-right').attrs['fill-opacity'], String(s.right));
   assert.equal(app.$('.b3-shade-left').attrs['fill-opacity'], String(s.left));
   const box = app.$$('.b3-item').find((g) => g.attrs['data-b3-item'] === 'sofa-1');
-  assert.equal(box.querySelectorAll('.b3-face').length, 3, 'two sides and a top');
+  assert.equal(box.querySelectorAll('.b3-face').length, 3 * box.querySelectorAll('.b3-part').length, 'two sides and a top for every part (M12)');
   const w = wallShading();
   const wall = app.$('.b3-partition');
   assert.deepEqual(['b3-face-right', 'b3-face-left', 'b3-face-top'].map((c) => wall.querySelector(`.${c}`).attrs['fill-opacity']), [String(w.right), String(w.left), String(w.top)]);

@@ -1,19 +1,20 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C15';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C15';
-import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C15';
-import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C15';
-import { createState, MATERIALS_TABS } from './workspace-state.js?v=C15';
-import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C15';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C15';
-import { build3d, faceShading, wallShading } from './iso.js?v=C15';
-import { categoryOf } from './look.js?v=C15';
-import { wallLabel } from './walls.js?v=C15';
-import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C15';
-import { listTemplates } from './template-store.js?v=C15';
-import { canUndo, canRedo } from './project-store.js?v=C15';
-import { getProfile, NAME_MAX } from './profile-store.js?v=C15';
-import { FIELDS, sizeLabel } from './room-size.js?v=C15';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C16';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C16';
+import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C16';
+import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C16';
+import { createState, MATERIALS_TABS } from './workspace-state.js?v=C16';
+import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C16';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C16';
+import { build3d, faceShading, wallShading } from './iso.js?v=C16';
+import { categoryOf } from './look.js?v=C16';
+import { outline2d } from './shapes.js?v=C16';
+import { wallLabel } from './walls.js?v=C16';
+import { materialById, materialsOfKind, planPaint, build3dPaint } from './finishes.js?v=C16';
+import { listTemplates } from './template-store.js?v=C16';
+import { canUndo, canRedo } from './project-store.js?v=C16';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C16';
+import { FIELDS, sizeLabel } from './room-size.js?v=C16';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -184,6 +185,22 @@ function badgesHtml(state) {
 // interactive: items can be picked up (Plan, not a sample). Otherwise they are plain shapes (samples, Build 2D).
 const PLAN_K = 40;
 const PLAN_MARGIN = 10;
+// M12: the 2D shape of an item inside its footprint (a sofa is a seat, a back and arms; a lamp is a circle). Part D: if it cannot be drawn, nothing is added
+// and the labelled rectangle stays as the drawing.
+function itemShape(item) {
+  try {
+    const K = PLAN_K;
+    const r = (n) => Math.round(n * K * 100) / 100;
+    return `<g class="plan-shape">${outline2d(item).map((p) => {
+      if (p.round) return `<ellipse class="plan-part" data-level="${p.level}" cx="${r(p.x + p.w / 2)}" cy="${r(p.y + p.d / 2)}" rx="${r(p.w / 2)}" ry="${r(p.d / 2)}"/>`;
+      const rx = p.rounded ? ` rx="${r(Math.min(p.w, p.d) * 0.2)}"` : '';
+      return `<rect class="plan-part" data-level="${p.level}" x="${r(p.x)}" y="${r(p.y)}" width="${r(p.w)}" height="${r(p.d)}"${rx}/>`;
+    }).join('')}</g>`;
+  } catch {
+    return '';
+  }
+}
+
 function planSvg(size, scene, { interactive, selectedId, wallStart = null, gridId = 'plan-grid' }) {
   const paint = planPaint(scene);
   const r2 = (n) => Math.round(n * 100) / 100;
@@ -198,7 +215,7 @@ function planSvg(size, scene, { interactive, selectedId, wallStart = null, gridI
     const attrs = interactive ? ` data-item="${esc(item.id)}" tabindex="0" role="button" aria-label="${esc(label)}${on ? ', selected' : ''}"` : '';
     return `<g class="plan-item" data-type="${esc(item.type)}" data-category="${categoryOf(item.type)}"${attrs}${on ? ' data-selected="true"' : ''} transform="translate(${r2(PLAN_MARGIN + item.x * PLAN_K)} ${r2(PLAN_MARGIN + item.y * PLAN_K)}) rotate(${item.rotation})">`
       + `<rect x="${r2(-item.w * PLAN_K / 2)}" y="${r2(-item.d * PLAN_K / 2)}" width="${r2(item.w * PLAN_K)}" height="${r2(item.d * PLAN_K)}" data-fw="${fw}" data-fd="${fd}" fill="none" stroke="currentColor" stroke-width="${on ? 3 : 1.5}"/>`
-      + `<text text-anchor="middle" dominant-baseline="middle" font-size="9" fill="currentColor" transform="rotate(${-item.rotation})">${esc(label)}</text></g>`;
+      + `${itemShape(item)}<text text-anchor="middle" dominant-baseline="middle" font-size="9" fill="currentColor" transform="rotate(${-item.rotation})">${esc(label)}</text></g>`;
   }).join('');
   return `<svg id="plan-svg" viewBox="0 0 ${W + 20} ${L + 50}" width="100%" role="${interactive ? 'group' : 'img'}" aria-label="Room plan ${esc(sizeLabel(size))}">`
     + `<defs><pattern id="${gridId}" x="${PLAN_MARGIN}" y="${PLAN_MARGIN}" width="${PLAN_K}" height="${PLAN_K}" patternUnits="userSpaceOnUse"><path class="plan-grid-line" d="M ${PLAN_K} 0 L 0 0 L 0 ${PLAN_K}" fill="none"/></pattern></defs>`
@@ -240,12 +257,14 @@ function buildHtml(state, plan) {
         + `<polygon class="b3-face b3-face-left" points="${pts(i.faces[1])}" fill-opacity="${wallOpacity.left}"/><polygon class="b3-face b3-face-top" points="${pts(i.top)}" fill-opacity="${wallOpacity.top}"/></g>`;
     }
     const label = (stickerById(i.type) || { label: i.type }).label;
-    // Three parts in drawing order: the soft shadow on the floor, the box (two sides, a top and the label), then the dark shade over the two sides.
+    // The soft shadow on the floor, then the box (one group per part, each with its two sides, its top and the dark shade over its sides) and the label.
+    // M12: a part group draws the shade right after its own faces, so a part drawn later (in front) covers it correctly.
+    const drawn = i.parts.map((part, n) => `<g class="b3-part" data-part="${n}" data-name="${esc(part.name)}"><polygon class="b3-face b3-face-right" points="${pts(part.faces[0])}"/>`
+      + `<polygon class="b3-face b3-face-left" points="${pts(part.faces[1])}"/><polygon class="b3-face b3-face-top" points="${pts(part.top)}"/>`
+      + `<polygon class="b3-shade b3-shade-right" points="${pts(part.faces[0])}" fill-opacity="${shade.right}"/><polygon class="b3-shade b3-shade-left" points="${pts(part.faces[1])}" fill-opacity="${shade.left}"/></g>`).join('');
     return `<polygon class="b3-shadow" data-for="${esc(i.id)}" points="${pts(i.shadow)}" filter="url(#b3-blur)"/>`
-      + `<g class="b3-item" data-b3-item="${esc(i.id)}" data-depth="${i.depth}" data-category="${categoryOf(i.type)}"><polygon class="b3-face b3-face-right" points="${pts(i.faces[0])}"/>`
-      + `<polygon class="b3-face b3-face-left" points="${pts(i.faces[1])}"/><polygon class="b3-face b3-face-top" points="${pts(i.top)}"/>`
-      + `<text x="${i.labelAt[0]}" y="${i.labelAt[1]}" text-anchor="middle" font-size="8" fill="currentColor">${esc(label)}</text></g>`
-      + `<g class="b3-shades" data-for="${esc(i.id)}"><polygon class="b3-shade b3-shade-right" points="${pts(i.faces[0])}" fill-opacity="${shade.right}"/><polygon class="b3-shade b3-shade-left" points="${pts(i.faces[1])}" fill-opacity="${shade.left}"/></g>`;
+      + `<g class="b3-item" data-b3-item="${esc(i.id)}" data-depth="${i.depth}" data-category="${categoryOf(i.type)}">${drawn}`
+      + `<text x="${i.labelAt[0]}" y="${i.labelAt[1]}" text-anchor="middle" font-size="8" fill="currentColor">${esc(label)}</text></g>`;
   }).join('');
   const tools = '<div class="build-3d-tools"><button type="button" data-action="rotate-view" data-id="left">Rotate left</button> <button type="button" data-action="rotate-view" data-id="right">Rotate right</button> '
     + `<button type="button" data-action="toggle-build-expand" aria-expanded="${open}">${open ? 'Collapse' : 'Expand'}</button></div>`;

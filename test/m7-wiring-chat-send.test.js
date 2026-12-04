@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C15';
+import * as store from '../docs/app/project-store.js?v=C16';
 
 test('full_flow_dock_prompt_enter_reply_reload_and_clear', async () => {
   store.resetAll();

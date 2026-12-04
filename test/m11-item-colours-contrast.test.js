@@ -3,8 +3,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { categoryOf, CATEGORIES } from '../docs/app/look.js?v=C15';
-import { STICKERS } from '../docs/app/scene.js?v=C15';
+import { categoryOf, CATEGORIES } from '../docs/app/look.js?v=C16';
+import { STICKERS } from '../docs/app/scene.js?v=C16';
 
 const tokens = readFileSync(new URL('../docs/tokens.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
 const css = readFileSync(new URL('../docs/app/app.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');

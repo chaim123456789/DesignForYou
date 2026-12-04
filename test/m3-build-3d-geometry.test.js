@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { build3d, wrapQuarter, turnPoint, iso } from '../docs/app/iso.js?v=C15';
-import { sampleScene } from '../docs/app/data.js?v=C15';
+import { build3d, wrapQuarter, turnPoint, iso } from '../docs/app/iso.js?v=C16';
+import { sampleScene } from '../docs/app/data.js?v=C16';
 import { loadApp } from './helpers/stub-dom.js';
 
 const SIZE = { w: 7.5, l: 5.5, h: 3 };
@@ -83,7 +83,8 @@ test('the_svg_in_the_page_has_one_group_per_item_in_back_to_front_order_and_two_
   assert.deepEqual(depths, [...depths].sort((a, b) => a - b));
   assert.equal(app.$$('.b3-wall').length, 2);
   assert.ok(app.$('#b3-floor'));
-  assert.ok(groups.every((g) => g.querySelectorAll('polygon').length === 3), 'two side faces and a top');
+  // M12: an item is drawn as the parts of its shape; every part has two side faces and a top (and its shade)
+  assert.ok(groups.every((g) => g.querySelectorAll('.b3-part').length >= 1 && g.querySelectorAll('.b3-part').every((part) => part.querySelectorAll('.b3-face').length === 3)), 'two side faces and a top, for every part');
 });
 
 test('no_library_and_no_canvas', () => {

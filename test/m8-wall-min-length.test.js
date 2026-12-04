@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C15';
-import { buildWall, MESSAGES } from '../docs/app/walls.js?v=C15';
+import * as store from '../docs/app/project-store.js?v=C16';
+import { buildWall, MESSAGES } from '../docs/app/walls.js?v=C16';
 
 const size = { w: 5, l: 4, h: 2.6 };
 const mk = () => { const p = store.create({ name: 'Flat', rooms: ['living'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };

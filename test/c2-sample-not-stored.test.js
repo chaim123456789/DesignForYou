@@ -1,10 +1,10 @@
 // C2: "Open sample Living project" is a static sample under the reserved id sample-living. It is never written to the store and cannot be deleted.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore, create, list, get, remove, RESERVED_IDS } from '../docs/app/project-store.js?v=C15';
-import { SAMPLE } from '../docs/app/data.js?v=C15';
-import { parseHash } from '../docs/app/routes.js?v=C15';
-import { screenHtml } from '../docs/app/views.js?v=C15';
+import { createStore, create, list, get, remove, RESERVED_IDS } from '../docs/app/project-store.js?v=C16';
+import { SAMPLE } from '../docs/app/data.js?v=C16';
+import { parseHash } from '../docs/app/routes.js?v=C16';
+import { screenHtml } from '../docs/app/views.js?v=C16';
 
 test('the_sample_has_the_reserved_id_and_opens', () => {
   assert.equal(SAMPLE.id, 'sample-living');
