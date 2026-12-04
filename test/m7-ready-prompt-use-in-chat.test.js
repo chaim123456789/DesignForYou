@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C16';
-import { READY_PROMPTS } from '../docs/app/config.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C17';
+import { READY_PROMPTS } from '../docs/app/config.js?v=C17';
 
 const open = async (hash = '#/workspace/apartment/living') => { const app = await loadApp({ hash }); app.click('[data-action="select-step"][data-id="materials"]'); app.click('[data-action="materials-tab"][data-id="prompts"]'); return app; };
 

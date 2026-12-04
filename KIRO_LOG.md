@@ -772,3 +772,18 @@ One entry per session.
 - **How it was verified:** `npm test`: 2122 tests, 2122 passed, 0 failed (2034 before, plus 88). **No browser test was run:** how the shapes look, their order on a real screen and the label halo are untested.
 - **Credits used:** ___
 - **Next step:** The owner looks at Plan and Build 3D in a browser, with items turned and with the view turned, and merges.
+
+## 2026-12-04, Session 60
+- **Kiro app used:** Web
+- **Kiro feature used:** Repo editing and test runs.
+- **Result:** M13 (C17), branch `track-c/m13-makeover`, cache tag `?v=C17` ([REPO ONLY]). Scope A only. No scene schema change, no new dependency, no 3D library, no network. Walls, Change plan, chat, badges, prices and sharing are untouched. `old-flow.html` keeps `?v=fix-look-2`.
+  - **Looks:** `docs/config/looks.json` (Warm, Dark Luxury, Bright, each with floor, wall, tint). One new wall material, White (`#ffffff`), in `materials.json`; the light floor is the existing Light stone.
+  - **Code:** pure `docs/app/looks.js` (`applyLook` sets finishes only, `lookOf`, `nextLook`, `viewScene`); `lookTint` in `finishes.js`, used for the room background in Plan, Build 2D, Build 3D and the Materials preview, and a floor shade in 3D (SVG attributes only, no inline style).
+  - **Samples:** the look sits in an in-memory map in `workspace-state.js`. It is drawn, never stored, never written to the scene, not exported. A reload restores the original.
+  - **Own projects:** saved through `updateScene`; Undo, Redo and Export include it. Choosing the look already shown adds no history entry.
+  - **UI:** Makeover button and three chips in the top bar on Plan, Build and Materials; the active chip has `aria-pressed`; the row wraps at 390 px; disabled on a room with no size.
+  - **Old assertions changed (approved):** (1) `design-tokens.test.js` layout snapshot: `test/fixtures/layout-main.json` regenerated for the four workspace screens and the three new `#topbar-looks` rules; (2) `m10-text-strings-unchanged.test.js`: allows the Makeover row (text, ids `topbar-looks` and `makeover`, data `makeover`, `look`, `warm`, `dark`, `bright`, `data-look-tint`); (3) `m11-text-strings-unchanged.test.js`: same row and ids; (4) `m4-materials-config.test.js` six floors and seven walls, adds "White"; (5) same file, 12 to 13 materials; (6) `m4-materials-tabs.test.js` 12 to 13 swatches; (7) `m4-finishes-apply.test.js` 6 to 7 wall swatches. Also `?v=C16` to `?v=C17` in the test imports and `cache-tag.test.js`.
+  - **New tests (5 files, 21 tests):** `looks`, `looks-tint`, `looks-sample`, `looks-project`, `looks-ui`.
+- **How it was verified:** `npm test`: 2143 tests, 2143 passed, 0 failed (2122 before, plus 21). **No browser test was run:** how the three looks appear, the 3D shading, the chip wrap at 390 px and the sample reload are untested.
+- **Credits used:** ___
+- **Next step:** The owner checks on a phone (Safari): Makeover cycles three looks on Apartment in Plan, Build 2D and Build 3D; Villa the same; chips work and the active one is marked; it fits at phone width; a reload resets the sample; on an own project the look survives a reload and Undo works.

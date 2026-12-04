@@ -1,9 +1,9 @@
 // B2 workspace state (M2 adds the two Plan side panels, open or closed, and the room size form draft; neither is remembered): ribbon shown or hidden, the chat dock open or closed (closed at the start, never remembered), the open ribbon tab, the current step, and the expanded 3D area.
 // The chat messages live only in memory and are gone when you leave the workspace. Only the ribbon choice is kept in the browser, through the existing "ribbon" preference in workspace/store.js. Expand is never remembered.
-import { createChat, sendMessage, clearChat, MIC_NOTE } from './chat.js?v=C16';
-import { AGENT_BADGES, READY_PROMPTS } from './config.js?v=C16';
-import { wrapQuarter } from './iso.js?v=C16';
-import { loadPrefs, savePrefs } from '../workspace/store.js?v=C16';
+import { createChat, sendMessage, clearChat, MIC_NOTE } from './chat.js?v=C17';
+import { AGENT_BADGES, READY_PROMPTS } from './config.js?v=C17';
+import { wrapQuarter } from './iso.js?v=C17';
+import { loadPrefs, savePrefs } from '../workspace/store.js?v=C17';
 
 // M4: the four tabs of the Materials library, in order.
 export const MATERIALS_TABS = [
@@ -12,6 +12,12 @@ export const MATERIALS_TABS = [
   { id: 'materials', label: 'Materials' },
   { id: 'prompts', label: 'Ready Prompts' },
 ];
+
+// M13: the look a SAMPLE is shown in, kept in memory only (never stored, never written to a scene). A reload empties it.
+const sampleLooks = new Map();
+export const getSampleLook = (projectId, room) => sampleLooks.get(`${projectId}/${room}`) || null;
+export const setSampleLook = (projectId, room, lookId) => { sampleLooks.set(`${projectId}/${room}`, lookId); };
+export const resetSampleLooks = () => { sampleLooks.clear(); };
 
 export function createState(config) {
   return {

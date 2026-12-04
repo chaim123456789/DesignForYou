@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { build3d, wrapQuarter, turnPoint, iso } from '../docs/app/iso.js?v=C16';
-import { sampleScene } from '../docs/app/data.js?v=C16';
+import { build3d, wrapQuarter, turnPoint, iso } from '../docs/app/iso.js?v=C17';
+import { sampleScene } from '../docs/app/data.js?v=C17';
 import { loadApp } from './helpers/stub-dom.js';
 
 const SIZE = { w: 7.5, l: 5.5, h: 3 };

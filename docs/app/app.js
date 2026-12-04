@@ -1,24 +1,26 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash } from './routes.js?v=C16';
-import { breadcrumbHtml, screenHtml, materialsLock } from './views.js?v=C16';
-import { CONFIG } from './config.js?v=C16';
-import { replyTo } from './chat-skills.js?v=C16';
-import { loadChat, saveChat } from './chat-store.js?v=C16';
-import { buildWall, addWall, deleteWall } from './walls.js?v=C16';
-import { validateSize } from './room-size.js?v=C16';
-import { scalePlan } from './plan-scale.js?v=C16';
-import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C16';
-import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C16';
-import { createState, dispatch, handleKey } from './workspace-state.js?v=C16';
-import * as projects from './project-store.js?v=C16';
-import * as profile from './profile-store.js?v=C16';
-import { saveTemplate, removeTemplate } from './template-store.js?v=C16';
-import { exportFor } from './export.js?v=C16';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C16';
-import { wrapQuarter } from './iso.js?v=C16';
-import { applyFinish, clearFinish } from './finishes.js?v=C16';
-import { READY_PROMPTS } from './config.js?v=C16';
-import { themeForProject } from './theme.js?v=C16';
+import { parseHash, toHash } from './routes.js?v=C17';
+import { breadcrumbHtml, screenHtml, materialsLock, currentLookId } from './views.js?v=C17';
+import { CONFIG } from './config.js?v=C17';
+import { replyTo } from './chat-skills.js?v=C17';
+import { loadChat, saveChat } from './chat-store.js?v=C17';
+import { buildWall, addWall, deleteWall } from './walls.js?v=C17';
+import { validateSize } from './room-size.js?v=C17';
+import { scalePlan } from './plan-scale.js?v=C17';
+import { parseChangePlan, USAGE as PLAN_USAGE, SAMPLE_REPLY as PLAN_SAMPLE_REPLY } from './plan-command.js?v=C17';
+import { parseBuildWall, USAGE, SAMPLE_REPLY, BUILT_REPLY } from './wall-command.js?v=C17';
+import { createState, dispatch, handleKey, setSampleLook } from './workspace-state.js?v=C17';
+import * as projects from './project-store.js?v=C17';
+import * as profile from './profile-store.js?v=C17';
+import { saveTemplate, removeTemplate } from './template-store.js?v=C17';
+import { exportFor } from './export.js?v=C17';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C17';
+import { wrapQuarter } from './iso.js?v=C17';
+import { applyFinish, clearFinish } from './finishes.js?v=C17';
+import { READY_PROMPTS } from './config.js?v=C17';
+import { themeForProject } from './theme.js?v=C17';
+import { applyLook, lookOf, nextLook } from './looks.js?v=C17';
+import { isSampleId } from './data.js?v=C17';
 
 // M10: the look follows the saved profile style (Warm timeless: warm, Dark luxury: dark, otherwise warm). Applied on every route and after a profile save. M11: a workspace follows its project.
 function applyTheme() {
@@ -311,6 +313,15 @@ function doExport() {
   const el = document.getElementById('export'); if (el) el.focus({ preventScroll: true });
 }
 
+// ---- M13: Makeover. A sample is shown in the chosen look in memory only; an own project saves the look through updateScene (so Undo, Redo and Export follow). ----
+function setLook(lookId, selector) {
+  if (isSampleId(route.project)) setSampleLook(route.project, route.room, lookId);
+  else if (lookOf(projects.getScene(route.project, route.room)) !== lookId) projects.updateScene(route.project, route.room, (scene) => applyLook(scene, lookId));
+  drawWorkspace();
+  const el = document.querySelector(selector);
+  if (el) el.focus({ preventScroll: true });
+}
+
 // Returns true when the click was a top bar button.
 function topbarClick(event) {
   const el = event.target && event.target.closest ? event.target.closest('[data-action]') : null;
@@ -318,6 +329,8 @@ function topbarClick(event) {
   const action = el.dataset.action;
   if (action === 'undo' || action === 'redo') { if (!el.disabled) doHistory(action); return true; }
   if (action === 'export') { doExport(); return true; }
+  if (action === 'makeover' && !el.disabled) { setLook(nextLook(currentLookId(route.project, route.room)), '#makeover'); return true; }
+  if (action === 'look' && !el.disabled) { setLook(el.dataset.id, `[data-action="look"][data-id="${el.dataset.id}"]`); return true; }
   if (action === 'open-rename') {
     const own = projects.get(route.project); // a sample has no stored record, so it has no Rename
     if (!own) return true;

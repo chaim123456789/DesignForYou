@@ -210,6 +210,7 @@ fieldset label { display: inline-flex; align-items: center; gap: var(--space-2);
 #topbar-name { font-size: var(--text-lead); font-weight: var(--weight-title); }
 #topbar-room { display: inline-block; padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--accent-soft); color: var(--text); }
 #topbar-buttons { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+#topbar-looks { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 #topbar form { flex: 1 1 100%; }
 #agent-badges { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-3); padding: 0; list-style: none; }
 .agent-badge { min-height: var(--badge-size-large); padding: 0 var(--space-3); border-color: var(--line-control); background: var(--accent-soft); color: var(--text); }

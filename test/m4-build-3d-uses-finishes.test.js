@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C16';
-import { build3dPaint, materialById } from '../docs/app/finishes.js?v=C16';
-import { emptyScene } from '../docs/app/scene.js?v=C16';
+import * as store from '../docs/app/project-store.js?v=C17';
+import { build3dPaint, materialById } from '../docs/app/finishes.js?v=C17';
+import { emptyScene } from '../docs/app/scene.js?v=C17';
 
 test('build3dPaint_is_pure_and_defaults_to_the_old_look', () => {
   assert.deepEqual(build3dPaint(emptyScene('living')), { floorFill: 'none', wallFill: 'none', wallOpacity: 1, wallStroke: 'currentColor' });

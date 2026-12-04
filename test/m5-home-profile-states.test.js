@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { saveProfile } from '../docs/app/profile-store.js?v=C16';
-import * as store from '../docs/app/project-store.js?v=C16';
-import { screenHtml } from '../docs/app/views.js?v=C16';
+import { saveProfile } from '../docs/app/profile-store.js?v=C17';
+import * as store from '../docs/app/project-store.js?v=C17';
+import { screenHtml } from '../docs/app/views.js?v=C17';
 
 test('no_profile_shows_start_your_profile_and_no_welcome', () => {
   store.resetAll();
