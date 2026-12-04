@@ -1,9 +1,9 @@
 // M2 (C4): sample sizes are fixed demo values. The form is disabled with a note, "Sample project" is shown, and a sample never waits for size.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { screenHtml } from '../docs/app/views.js?v=C18';
-import { parseHash } from '../docs/app/routes.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { screenHtml } from '../docs/app/views.js?v=C19';
+import { parseHash } from '../docs/app/routes.js?v=C19';
 
 const FIXED = {
   apartment: { living: [5, 4, 2.6], bedroom: [4, 3.5, 2.6] },
@@ -23,16 +23,16 @@ test('a_sample_never_shows_waiting_for_size_and_draws_its_rectangle', () => {
   }
 });
 
-test('the_form_is_disabled_with_the_note', () => {
+test('the_form_is_enabled_on_a_sample_and_shows_the_sample_size', () => { // M15: was the_form_is_disabled_with_the_note
   const html = screenHtml(parseHash('#/workspace/villa/bedroom'));
-  for (const key of ['w', 'l', 'h']) assert.match(html, new RegExp(`id="size-${key}"[^>]*disabled`));
-  assert.match(html, /<button type="submit" id="size-save" disabled>Save size<\/button>/);
-  assert.match(html, /<p id="sample-size-note">Sample sizes are fixed\. Make your own copy to edit\.<\/p>/);
+  for (const key of ['w', 'l', 'h']) assert.doesNotMatch(html, new RegExp(`id="size-${key}"[^>]*disabled`));
+  assert.match(html, /<button type="submit" id="size-save">Save size<\/button>/);
+  assert.doesNotMatch(html, /sample-size-note|Sample sizes are fixed/);
   assert.match(html, /id="size-w"[^>]*value="5"/);
   assert.match(html, /id="size-h"[^>]*value="2.8"/);
 });
 
-test('a_sample_size_cannot_be_saved', () => {
+test('the_store_itself_still_refuses_a_sample_size', () => { // M15: the page saves a sample size in memory (sample-session); the store never does
   const r = store.setRoomSize('apartment', 'living', { w: '9', l: '9', h: '3' });
   assert.equal(r.ok, false);
   assert.equal(r.errors.project, 'Sample sizes are fixed. Make your own copy to edit.');

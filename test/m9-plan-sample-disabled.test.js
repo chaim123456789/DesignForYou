@@ -1,22 +1,24 @@
-// M9 (C13) Part B: Change plan is disabled on samples ("Make my own copy to change the plan") and in a room that is "Waiting for size".
+// M9 (C13) Part B: Change plan is disabled in a room that is "Waiting for size". M15: it is enabled on samples (in memory).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { sampleScene } from '../docs/app/data.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { sampleScene } from '../docs/app/data.js?v=C19';
+import { resetAllSamples } from '../docs/app/sample-session.js?v=C19';
 
 const controls = (app) => [...app.$$('#change-plan-form input'), ...app.$$('#change-plan-form button')];
 
-test('on_every_sample_everything_in_the_panel_is_disabled_with_the_message', async () => {
+test('on_every_sample_the_panel_is_enabled_and_has_no_disabled_message', async () => { // M15: was on_every_sample_everything_in_the_panel_is_disabled_with_the_message
   const before = JSON.stringify(sampleScene('villa', 'living'));
   for (const hash of ['#/workspace/apartment/living', '#/workspace/villa/bedroom', '#/workspace/sample-living/living']) {
+    resetAllSamples();
     const app = await loadApp({ hash });
-    assert.equal(app.$('#plan-change-note').textContent, 'Make my own copy to change the plan', hash);
+    assert.equal(app.$('#plan-change-note'), null, hash);
     assert.equal(controls(app).length, 5);
-    for (const c of controls(app)) assert.equal(c.disabled, true, `${hash} ${c.attrs.id}`);
-    app.fire(app.$('#plan-preview-btn'), 'click'); app.fire(app.$('#plan-apply'), 'click');
-    assert.equal(app.$('#plan-preview').textContent, '');
+    for (const c of controls(app)) if (c.attrs.id !== 'plan-apply') assert.equal(c.disabled, false, `${hash} ${c.attrs.id}`);
+    assert.equal(app.$('#plan-apply').disabled, true, 'Apply waits for a valid preview');
   }
+  resetAllSamples();
   assert.equal(JSON.stringify(sampleScene('villa', 'living')), before);
   assert.deepEqual(store.list(), []);
 });

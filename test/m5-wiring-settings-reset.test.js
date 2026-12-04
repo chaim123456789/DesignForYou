@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
 
 test('full_flow_from_the_home_nav_to_a_cleared_home', async () => {
   store.resetAll();
@@ -43,7 +43,7 @@ test('reset_while_a_sample_copy_exists_removes_the_copy_and_leaves_the_samples_r
   assert.deepEqual(store.list(), []);
   app.go('#/workspace/villa/living');
   assert.ok(app.$('#plan-svg'), 'the sample still opens');
-  assert.equal(app.$('#size-w').disabled, true);
+  assert.equal(app.$('#size-w').disabled, false, 'M15: a sample size can be edited in memory'); // was disabled
 });
 
 test('the_buttons_have_no_effect_on_other_pages', async () => {

@@ -23,5 +23,5 @@ test('no_external_urls', () => {
 
 test('no_new_css_file', () => {
   const css = readFileSync(new URL('../docs/app.html', import.meta.url), 'utf8').match(/href="[^"]*\.css[^"]*"/g);
-  assert.deepEqual(css, ['href="tokens.css?v=C18"', 'href="app/app.css?v=C18"']);
+  assert.deepEqual(css, ['href="tokens.css?v=C19"', 'href="app/app.css?v=C19"']);
 });

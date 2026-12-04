@@ -1,9 +1,9 @@
 // M6 (C10) Part B: every change made through updateScene pushes the previous scene. Undo and Redo restore scenes (finishes too) and add nothing to the history.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { addItem, deleteItem, roomCentre } from '../docs/app/scene.js?v=C18';
-import { applyFinish } from '../docs/app/finishes.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { addItem, deleteItem, roomCentre } from '../docs/app/scene.js?v=C19';
+import { applyFinish } from '../docs/app/finishes.js?v=C19';
 
 const mk = () => { const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };
 const add = (id, type) => store.updateScene(id, 'living', (s) => addItem(s, type, roomCentre({ w: 5, l: 4 }).x, roomCentre({ w: 5, l: 4 }).y, { w: 5, l: 4, h: 2.6 }));

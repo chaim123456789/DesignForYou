@@ -1,7 +1,6 @@
 // M8 chat command: "build wall from 2,0 to 2,3" (metres; "build a wall from ..." too). A small pure parser. No page, no storage, no network.
 // It is checked before the local reply rules. It only reads the text; the page creates the wall through the same code as the Build wall button.
 export const USAGE = 'To build a wall, say: build wall from 2,0 to 2,3 (metres).';
-export const SAMPLE_REPLY = 'Make my own copy to build walls.';
 export const BUILT_REPLY = 'Wall built.';
 
 const NUM = '(-?\\d+(?:\\.\\d+)?)';

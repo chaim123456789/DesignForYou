@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { saveProfile, getProfile } from '../docs/app/profile-store.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { saveProfile, getProfile } from '../docs/app/profile-store.js?v=C19';
 
 const seed = () => { store.resetAll(); store.create({ name: 'Flat', rooms: ['living'] }); saveProfile({ name: 'Lena', style: 'dark-luxury' }); };
 

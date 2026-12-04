@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { sampleScene } from '../docs/app/data.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { sampleScene } from '../docs/app/data.js?v=C19';
 
 const EDIT = '[data-action="add-furniture"], [data-action="apply-finish"], [data-action="clear-finish"], [data-action="rate"]';
 const tabs = ['inspiration', 'furniture', 'materials'];

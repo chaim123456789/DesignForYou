@@ -3,9 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { outline2d } from '../docs/app/shapes.js?v=C18';
-import { stickerById } from '../docs/app/scene.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { outline2d } from '../docs/app/shapes.js?v=C19';
+import { stickerById } from '../docs/app/scene.js?v=C19';
 
 const mk = (rooms = ['living', 'bedroom']) => { const p = store.create({ name: 'Flat', rooms }).project; for (const r of rooms) store.setRoomSize(p.id, r, { w: '6', l: '5', h: '2.6' }); return p; };
 const item = (type) => { const s = stickerById(type); return { type, w: s.w, d: s.d, h: s.h }; };

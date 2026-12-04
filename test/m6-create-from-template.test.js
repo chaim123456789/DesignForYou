@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { saveTemplate } from '../docs/app/template-store.js?v=C18';
-import { sampleScene } from '../docs/app/data.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { saveTemplate } from '../docs/app/template-store.js?v=C19';
+import { sampleScene } from '../docs/app/data.js?v=C19';
 
 const seed = () => saveTemplate({ name: 'Dark bedroom', room: 'bedroom', size: { w: 5, l: 4.5, h: 2.8 }, scene: sampleScene('villa', 'bedroom') }).template;
 
@@ -69,7 +69,7 @@ test('the_project_is_independent_of_the_template_and_not_a_sample', async () => 
   const id = made.project.id;
   store.updateScene(id, 'bedroom', (s) => ({ ...s, finishes: { floor: 'walnut' } }));
   assert.deepEqual(store.getScene(id, 'bedroom').finishes, { floor: 'walnut' });
-  assert.deepEqual((await import('../docs/app/template-store.js?v=C18')).getTemplate(t.id).scene.finishes, { floor: 'dark-stone', wall: 'charcoal' });
+  assert.deepEqual((await import('../docs/app/template-store.js?v=C19')).getTemplate(t.id).scene.finishes, { floor: 'dark-stone', wall: 'charcoal' });
   const app = await loadApp({ hash: `#/workspace/${id}/bedroom` });
   assert.equal(app.$('#topbar-sample'), null);
   assert.equal(app.$('#size-w').disabled, false);

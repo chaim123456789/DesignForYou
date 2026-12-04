@@ -1,21 +1,21 @@
-// M8 (C12) Part B: Build wall is disabled on samples ("Make my own copy to build walls") and in a room that is "Waiting for size".
+// M8 (C12) Part B: Build wall is disabled in a room that is "Waiting for size". M15: it is enabled on samples (in memory).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { resetAllSamples } from '../docs/app/sample-session.js?v=C19';
 
-test('on_every_sample_the_button_is_disabled_with_the_message_and_forced_clicks_do_nothing', async () => {
+test('on_every_sample_the_button_is_enabled_and_there_is_no_disabled_message', async () => { // M15: was on_every_sample_the_button_is_disabled_with_the_message_and_forced_clicks_do_nothing
   for (const hash of ['#/workspace/apartment/living', '#/workspace/villa/bedroom', '#/workspace/sample-living/living']) {
+    resetAllSamples();
     const app = await loadApp({ hash });
     app.click('[data-action="select-step"][data-id="build"]');
-    assert.equal(app.$('#build-wall').disabled, true, hash);
-    assert.equal(app.$('#wall-note').textContent, 'Make my own copy to build walls', hash);
-    app.fire(app.$('#build-wall'), 'click');
-    assert.equal(app.$('#build-wall').attrs['aria-pressed'], 'false', 'a forced click does not start the mode');
-    app.fire(app.$('#build-2d #plan-rect'), 'click', { clientX: 90, clientY: 50 });
-    assert.equal(app.$('#wall-start'), null);
-    assert.equal(app.$$('.plan-wall').length, 0);
+    assert.equal(app.$('#build-wall').disabled, false, hash);
+    assert.equal(app.$('#wall-note'), null, hash);
+    app.click('#build-wall');
+    assert.equal(app.$('#build-wall').attrs['aria-pressed'], 'true', 'the click starts the mode');
   }
+  resetAllSamples();
   assert.deepEqual(store.list(), []);
 });
 

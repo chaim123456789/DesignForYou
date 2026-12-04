@@ -3,11 +3,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { resetSampleLooks } from '../docs/app/workspace-state.js?v=C18';
-import { roomTotal, BADGE_PANEL_LABEL } from '../docs/app/outcome.js?v=C18';
-import { AGENT_BADGES } from '../docs/app/config.js?v=C18';
-import { sampleScene } from '../docs/app/data.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { resetSampleLooks } from '../docs/app/workspace-state.js?v=C19';
+import { roomTotal, BADGE_PANEL_LABEL } from '../docs/app/outcome.js?v=C19';
+import { AGENT_BADGES } from '../docs/app/config.js?v=C19';
+import { sampleScene } from '../docs/app/data.js?v=C19';
 
 const original = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
 const setNavigator = (value) => Object.defineProperty(globalThis, 'navigator', { value, configurable: true, writable: true });

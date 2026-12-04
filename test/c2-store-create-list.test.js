@@ -1,7 +1,7 @@
 // C2: the project store creates and lists projects with the agreed shape.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore, RESERVED_IDS } from '../docs/app/project-store.js?v=C18';
+import { createStore, RESERVED_IDS } from '../docs/app/project-store.js?v=C19';
 
 const fake = () => { const data = new Map(); return { getItem: (k) => (data.has(k) ? data.get(k) : null), setItem: (k, v) => { data.set(k, String(v)); }, data }; };
 

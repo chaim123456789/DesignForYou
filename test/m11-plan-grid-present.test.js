@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
 
 const mk = (w = '5', l = '4') => { const p = store.create({ name: 'Flat', rooms: ['living'] }).project; store.setRoomSize(p.id, 'living', { w, l, h: '2.6' }); return p; };
 

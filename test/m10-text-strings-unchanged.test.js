@@ -3,10 +3,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=C18';
-import { parseHash } from '../docs/app/routes.js?v=C18';
-import * as profile from '../docs/app/profile-store.js?v=C18';
-import * as store from '../docs/app/project-store.js?v=C18';
+import { screenHtml, breadcrumbHtml } from '../docs/app/views.js?v=C19';
+import { parseHash } from '../docs/app/routes.js?v=C19';
+import * as profile from '../docs/app/profile-store.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { stickersFor, STICKERS } from '../docs/app/scene.js?v=C19';
 
 const baseline = JSON.parse(readFileSync(new URL('./fixtures/m10-text-baseline.json', import.meta.url), 'utf8'));
 const text = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -33,16 +34,23 @@ const WITH_PROFILE = {
 };
 
 function check(name, route) {
-  const before = baseline.find((b) => b.name === name);
+  let before = baseline.find((b) => b.name === name);
   assert.ok(before, name);
   const after = now(route);
   // M13: the Makeover row in the top bar (button + 3 chips). M14: the outcome block (Why this works, Total, Share) under the room.
   if (name.startsWith('workspace')) after.text = after.text.replace(' Makeover Warm Dark Bright', '');
+  // M15: a sample workspace has the label "Sample: edits are not saved." and Reset sample, its sticker buttons instead of the note, and no "fixed size" note.
+  const sampleWs = /^workspace-(apartment|villa|sample)/.test(name);
+  if (sampleWs) {
+    const labels = stickersFor(name.endsWith('bedroom') ? 'bedroom' : 'living').map((st) => st.label).join(' ');
+    after.text = after.text.replace(' Sample: edits are not saved. Reset sample', '').replace(` ${labels}`, '').replace('Sample size (not saved)', 'Sample size (fixed)');
+    before = { ...before, text: before.text.replace(' Sample project. Make my own copy to edit.', '').replace(' Sample sizes are fixed. Make your own copy to edit.', '').replace(' Make my own copy to change the plan', '') };
+  }
   assert.equal(after.text, before.text, `${name}: the visible text`);
   // M11 only adds: the grid pattern id and a data-category on each plan item. Nothing is removed or renamed.
-  assert.deepEqual(after.ids.filter((i) => !before.ids.includes(i)), name.startsWith('workspace') ? ['topbar-looks', 'makeover', 'plan-grid'] : [], `${name}: no id was added except the plan grid`);
-  assert.deepEqual(before.ids.filter((i) => !after.ids.includes(i)), [], `${name}: no id was removed`);
-  assert.deepEqual(after.data.filter((d) => !d.startsWith('data-category=') && !d.startsWith('data-level=') && !/^data-action=(makeover|look)$/.test(d) && !/^data-id=(warm|dark|bright)$/.test(d) && !d.startsWith('data-look-tint=')), idless(before.data), `${name}: the data-* attributes (data-category is new)`);
+  assert.deepEqual(after.ids.filter((i) => !before.ids.includes(i)).sort(), (name.startsWith('workspace') ? ['topbar-looks', 'makeover', 'plan-grid', ...(sampleWs ? ['sample-edit-note', 'reset-sample', 'sticker-list'] : [])] : []).sort(), `${name}: no id was added except the plan grid`); // M15: sample-edit-note, reset-sample and sticker-list on samples
+  assert.deepEqual(before.ids.filter((i) => !after.ids.includes(i)), sampleWs ? ['stickers-note', 'sample-size-note', 'plan-change-note'] : [], `${name}: no id was removed`); // M15: a sample has no "edit disabled" notes
+  assert.deepEqual(after.data.filter((d) => !d.startsWith('data-category=') && !d.startsWith('data-level=') && !/^data-action=(makeover|look)$/.test(d) && !/^data-id=(warm|dark|bright)$/.test(d) && !d.startsWith('data-look-tint=') && !(sampleWs && (/^data-action=(reset-sample|add-sticker)$/.test(d) || /^data-(sticker|item)=/.test(d) || STICKERS.some((st) => d === `data-id=${st.id}`)))), idless(before.data), `${name}: the data-* attributes (data-category is new; M15: samples also get Reset sample, sticker and item handles)`);
   if (name.startsWith('home')) assert.deepEqual([before.crumbs, after.crumbs], ['Home', ''], `${name}: only the Home label is gone`);
   else assert.equal(after.crumbs, before.crumbs, `${name}: the breadcrumb`);
 }

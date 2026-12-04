@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import { build3d } from '../docs/app/iso.js?v=C18';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { materialById } from '../docs/app/finishes.js?v=C18';
+import { build3d } from '../docs/app/iso.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { materialById } from '../docs/app/finishes.js?v=C19';
 
 const open = async (hash) => { const app = await loadApp({ hash }); app.click('[data-action="select-step"][data-id="build"]'); app.click('[data-action="build-view"][data-id="3d"]'); return app; };
 

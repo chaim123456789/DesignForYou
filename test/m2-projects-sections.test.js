@@ -1,8 +1,8 @@
 // M2: #/projects has two labelled sections: Your projects (stored only) and Sample projects (Apartment, Villa), each sample with a "Sample" label and an Open button.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { screenHtml } from '../docs/app/views.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { screenHtml } from '../docs/app/views.js?v=C19';
 
 const section = (html, id) => new RegExp(`<section id="${id}"[\\s\\S]*?</section>`).exec(html)[0];
 

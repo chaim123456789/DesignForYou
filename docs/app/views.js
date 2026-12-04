@@ -1,22 +1,23 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
-import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C18';
-import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C18';
-import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C18';
-import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C18';
-import { createState, MATERIALS_TABS, getSampleLook } from './workspace-state.js?v=C18';
-import { list as storedProjects, getRoomSize, getScene, getInspiration } from './project-store.js?v=C18';
-import { stickersFor, stickerById, footprint } from './scene.js?v=C18';
-import { build3d, faceShading, wallShading } from './iso.js?v=C18';
-import { categoryOf } from './look.js?v=C18';
-import { outline2d } from './shapes.js?v=C18';
-import { wallLabel } from './walls.js?v=C18';
-import { materialById, materialsOfKind, planPaint, build3dPaint, lookTint, tintInk, tintShade } from './finishes.js?v=C18';
-import { LOOKS, lookOf, viewScene } from './looks.js?v=C18';
-import { listTemplates } from './template-store.js?v=C18';
-import { canUndo, canRedo } from './project-store.js?v=C18';
-import { getProfile, NAME_MAX } from './profile-store.js?v=C18';
-import { FIELDS, sizeLabel } from './room-size.js?v=C18';
-import { roomTotal, whyText, shareText, badgeLine, money, TOTAL_NOTE, BADGE_PANEL_LABEL } from './outcome.js?v=C18';
+import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C19';
+import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C19';
+import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C19';
+import { CONFIG, BUILD_VIEW, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C19';
+import { createState, MATERIALS_TABS, getSampleLook } from './workspace-state.js?v=C19';
+import { list as storedProjects, getInspiration } from './project-store.js?v=C19';
+import { getRoomSize, getScene, canUndo, canRedo } from './workspace-scene.js?v=C19';
+import { SAMPLE_LABEL } from './sample-session.js?v=C19';
+import { stickersFor, stickerById, footprint } from './scene.js?v=C19';
+import { build3d, faceShading, wallShading } from './iso.js?v=C19';
+import { categoryOf } from './look.js?v=C19';
+import { outline2d } from './shapes.js?v=C19';
+import { wallLabel } from './walls.js?v=C19';
+import { materialById, materialsOfKind, planPaint, build3dPaint, lookTint, tintInk, tintShade } from './finishes.js?v=C19';
+import { LOOKS, lookOf, viewScene } from './looks.js?v=C19';
+import { listTemplates } from './template-store.js?v=C19';
+import { getProfile, NAME_MAX } from './profile-store.js?v=C19';
+import { FIELDS, sizeLabel } from './room-size.js?v=C19';
+import { roomTotal, whyText, shareText, badgeLine, money, TOTAL_NOTE, BADGE_PANEL_LABEL } from './outcome.js?v=C19';
 
 // M13: the scene as drawn. A sample takes its in-memory viewing look (never stored); an own project already has its look in its finishes.
 export const shownScene = (projectId, room) => {
@@ -263,8 +264,7 @@ function buildHtml(state, plan) {
   const { project, room } = plan;
   const size = getRoomSize(project.id, room);
   const back = '<button type="button" data-action="back-to-plan" id="back-to-plan">Back to Plan</button>';
-  const sample = isSampleId(project.id);
-  const wallLock = sample ? 'Make my own copy to build walls' : (!size ? 'Set the room size in Plan first' : null);
+  const wallLock = !size ? 'Set the room size in Plan first' : null;
   const wallButton = `<button type="button" data-action="build-wall" id="build-wall" aria-pressed="${Boolean(state.wallMode)}"${wallLock ? ' disabled' : ''}>Build wall</button>`;
   if (!size) return `<p id="build-waiting">Set the room size in Plan first</p>${wallButton}${back}`;
   const scene = shownScene(project.id, room);
@@ -315,13 +315,13 @@ function buildHtml(state, plan) {
   return `${header}${extras}<div id="build-3d" data-size="${open ? 'expanded' : 'normal'}" data-pct="${pct}">${tools}${svg}</div>${outcomeHtml(state, plan, 'build')}`;
 }
 
-// M6 top bar, above the step bar: project name, current room, Undo, Redo, Save as Template, Export. Samples show "Sample project", no Rename, and Undo and Redo stay disabled.
+// M6 top bar, above the step bar: project name, current room, Undo, Redo, Save as Template, Export. Samples show "Sample project", the label "Sample: edits are not saved.", Reset sample and no Rename; Undo and Redo work on the in-memory copy.
 function topbarHtml(state, plan) {
   const { project, room } = plan;
   const sample = isSampleId(project.id);
   const roomName = (roomById(room) || { name: room }).name;
-  const undo = !sample && canUndo(project.id, room);
-  const redo = !sample && canRedo(project.id, room);
+  const undo = canUndo(project.id, room);
+  const redo = canRedo(project.id, room);
   let name = `<strong id="topbar-name">${esc(project.name)}</strong>`;
   if (sample) name += ' <span id="topbar-sample" class="sample-label">Sample project</span>';
   else if (state.renaming) {
@@ -338,7 +338,8 @@ function topbarHtml(state, plan) {
     ? `<form id="template-form" novalidate aria-label="Save as Template"><label for="template-name">Template name</label> <input type="text" id="template-name" name="name" autocomplete="off" value="${esc(state.templateDraft)}" aria-describedby="template-error"${state.templateError ? ' aria-invalid="true"' : ''}> `
       + `<button type="submit" id="template-save">Save</button> <button type="button" data-action="cancel-template" id="template-cancel">Cancel</button><span class="form-error" id="template-error" role="alert">${esc(state.templateError)}</span></form>`
     : '';
-  return `<div class="topbar" id="topbar" role="group" aria-label="Project actions"><p id="topbar-title">${name} <span id="topbar-room">${esc(roomName)}</span></p><p id="topbar-buttons">${buttons}</p><p id="topbar-looks" role="group" aria-label="Looks">${lookButtons}</p>${tpl}<p id="topbar-status" role="status">${esc(state.topNote)}</p></div>`;
+  const sampleBar = sample ? `<p id="sample-edit-note" class="sample-label">${esc(SAMPLE_LABEL)} <button type="button" data-action="reset-sample" id="reset-sample">Reset sample</button></p>` : '';
+  return `<div class="topbar" id="topbar" role="group" aria-label="Project actions"><p id="topbar-title">${name} <span id="topbar-room">${esc(roomName)}</span></p>${sampleBar}<p id="topbar-buttons">${buttons}</p><p id="topbar-looks" role="group" aria-label="Looks">${lookButtons}</p>${tpl}<p id="topbar-status" role="status">${esc(state.topNote)}</p></div>`;
 }
 
 // M4 Materials step. Why editing is off for this room, or null when it is allowed: a sample, or a room with no size yet.
@@ -406,7 +407,7 @@ function planHtml(state, plan) {
   const size = getRoomSize(project.id, room);
   const form = state.sizeForm && state.sizeForm.room === room ? state.sizeForm : null;
   const errors = form ? form.errors : {};
-  const status = sample ? 'Sample size (fixed)' : (size ? 'Size saved' : 'Waiting for size');
+  const status = sample ? 'Sample size (not saved)' : (size ? 'Size saved' : 'Waiting for size');
   const switchItems = ROOMS.filter((r) => project.rooms.includes(r.id)).map((r) => `<li><a data-room-switch="${esc(r.id)}" href="${esc(toHash({ name: 'workspace', project: project.id, room: r.id }))}"${r.id === room ? ' aria-current="page"' : ''}>${esc(r.name)}</a></li>`).join('');
   const roomSwitch = `<nav class="room-switch" id="room-switch" aria-label="Rooms"><ul>${switchItems}</ul></nav>`;
   const panel = (id, region, title, body) => {
@@ -418,14 +419,14 @@ function planHtml(state, plan) {
   const fields = FIELDS.map((f) => {
     const value = form ? form.values[f.key] : (size ? String(size[f.key]) : '');
     const err = errors[f.key] ? `<p class="form-error" id="err-${f.key}" role="alert">${esc(errors[f.key])}</p>` : `<p class="form-error" id="err-${f.key}" role="alert"></p>`;
-    return `<p><label for="size-${f.key}">${esc(f.label)}</label> <input type="text" inputmode="decimal" id="size-${f.key}" name="${f.key}" autocomplete="off" value="${esc(value)}" aria-describedby="err-${f.key}"${errors[f.key] ? ' aria-invalid="true"' : ''}${sample ? ' disabled' : ''}></p>${err}`;
+    return `<p><label for="size-${f.key}">${esc(f.label)}</label> <input type="text" inputmode="decimal" id="size-${f.key}" name="${f.key}" autocomplete="off" value="${esc(value)}" aria-describedby="err-${f.key}"${errors[f.key] ? ' aria-invalid="true"' : ''}></p>${err}`;
   }).join('');
   const formError = errors.project ? `<p class="form-error" id="err-form" role="alert">${esc(errors.project)}</p>` : '';
-  const sampleText = sample ? '<p id="sample-size-note">Sample sizes are fixed. Make your own copy to edit.</p>' : '';
-  const props = `<form id="room-form" novalidate aria-label="Room size">${fields}${formError}<p><button type="submit" id="size-save"${sample ? ' disabled' : ''}>Save size</button></p></form>${sampleText}<p id="size-status" role="status">${esc(status)}</p>`;
+  const sampleText = '';
+  const props = `<form id="room-form" novalidate aria-label="Room size">${fields}${formError}<p><button type="submit" id="size-save">Save size</button></p></form>${sampleText}<p id="size-status" role="status">${esc(status)}</p>`;
   // M9: the Change plan panel under the room form: new Width, Length, Height, Preview and Apply. Apply needs a valid preview of the same numbers.
   const pc = state.planChange && state.planChange.room === room ? state.planChange : null;
-  const changeLock = sample ? 'Make my own copy to change the plan' : (!size ? 'Set the room size in Plan first' : null);
+  const changeLock = !size ? 'Set the room size in Plan first' : null;
   const cvalues = pc ? pc.values : (size ? { w: String(size.w), l: String(size.l), h: String(size.h) } : { w: '', l: '', h: '' });
   const cerrors = pc ? pc.errors : {};
   const cfields = FIELDS.map((f) => `<p><label for="plan-${f.key}">New ${esc(f.label)}</label> <input type="text" inputmode="decimal" id="plan-${f.key}" name="${f.key}" autocomplete="off" value="${esc(cvalues[f.key])}" aria-describedby="plan-err-${f.key}"${cerrors[f.key] ? ' aria-invalid="true"' : ''}${changeLock ? ' disabled' : ''}></p><p class="form-error" id="plan-err-${f.key}" role="alert">${cerrors[f.key] ? esc(cerrors[f.key]) : ''}</p>`).join('');
@@ -435,14 +436,13 @@ function planHtml(state, plan) {
     + `<p><button type="button" data-action="preview-plan" id="plan-preview-btn"${changeLock ? ' disabled' : ''}>Preview</button> <button type="button" data-action="apply-plan" id="plan-apply"${canApply ? '' : ' disabled'}>Apply</button></p>`
     + `<p id="plan-preview" role="status">${preview ? esc(preview.text) : ''}</p></form>`;
   const scene = shownScene(project.id, room);
-  const selected = !sample && size && state.selectedId && scene ? scene.items.find((i) => i.id === state.selectedId) || null : null;
-  const area = size ? planSvg(size, scene, { interactive: !sample, selectedId: selected ? selected.id : null }) : '<p id="plan-waiting">Waiting for size</p>';
+  const selected = size && state.selectedId && scene ? scene.items.find((i) => i.id === state.selectedId) || null : null;
+  const area = size ? planSvg(size, scene, { interactive: true, selectedId: selected ? selected.id : null }) : '<p id="plan-waiting">Waiting for size</p>';
   const controls = selected
     ? `<div id="item-controls"><p id="item-selected">Selected: ${esc((stickerById(selected.type) || { label: selected.type }).label)}</p>`
       + '<button type="button" data-action="rotate-item" id="item-rotate">Rotate 90°</button> <button type="button" data-action="delete-item" id="item-delete">Delete</button></div>'
     : '';
-  const stickers = sample ? '<p id="stickers-note">Sample project. Make my own copy to edit.</p>'
-    : (!size ? '<p id="stickers-note">Set the room size first</p>'
+  const stickers = (!size ? '<p id="stickers-note">Set the room size first</p>'
       : `<ul id="sticker-list">${stickersFor(room).map((st) => `<li><button type="button" class="sticker" data-sticker="${esc(st.id)}" data-action="add-sticker" data-id="${esc(st.id)}">${esc(st.label)}</button></li>`).join('')}</ul>`);
   return `${roomSwitch}<div class="plan-regions" id="plan-regions">`
     + panel('left', 'stickers', 'Stickers', `${stickers}<div id="stickers-empty" data-placeholder="empty"></div>`)

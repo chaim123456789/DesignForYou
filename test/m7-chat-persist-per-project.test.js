@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { createChatStore, CHAT_KEY } from '../docs/app/chat-store.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { createChatStore, CHAT_KEY } from '../docs/app/chat-store.js?v=C19';
 
 const mk = (name) => { const p = store.create({ name, rooms: ['living'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };
 const say = (app, text) => { app.type('#chat-input', text); app.submit('#chat-form'); };
@@ -49,12 +49,13 @@ test('the_same_chat_works_on_samples_and_both_rooms_of_a_project_share_it', asyn
   store.resetAll();
 });
 
-test('the_samples_themselves_stay_read_only', async () => {
+test('a_sample_chat_changes_nothing_in_storage_except_its_messages', async () => { // M15: was the_samples_themselves_stay_read_only
   store.resetAll();
   const app = await loadApp({ hash: '#/workspace/villa/living' });
   say(app, 'hello');
   assert.deepEqual(store.list(), []);
-  assert.equal(app.$('#size-w').disabled, true);
+  assert.equal(app.$('#size-w').disabled, false, 'a sample size can be edited in memory');
+  assert.deepEqual(JSON.parse(app.storage.getItem('dfy.projects.v1') || '[]'), [], 'no project was stored');
   store.resetAll();
 });
 

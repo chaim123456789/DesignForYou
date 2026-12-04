@@ -1,7 +1,7 @@
 // M12 (C16) Part B: sofa = seat + back + two arms, built from the item's footprint and height, and turned with the item.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parts } from '../docs/app/shapes.js?v=C18';
+import { parts } from '../docs/app/shapes.js?v=C19';
 
 const sofa = (rotation = 0) => ({ id: 'sofa-1', type: 'sofa', x: 2, y: 2, rotation, w: 2, d: 0.9, h: 0.8 });
 const by = (list, name) => list.find((p) => p.name === name);

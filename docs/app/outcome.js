@@ -1,10 +1,10 @@
 // M14 outcome: the total, the "why this works" line, the share text and the eight badge lines. Pure: no page, no storage, no network.
 // Prices are demo estimates (GBP, whole numbers) read from docs/config/stickers.json. The scene schema is unchanged.
-import { stickerById, footprint } from './scene.js?v=C18';
-import { LOOKS, lookOf } from './looks.js?v=C18';
-import { materialById } from './finishes.js?v=C18';
-import { wallLength } from './walls.js?v=C18';
-import { ROOMS, isSampleId } from './data.js?v=C18';
+import { stickerById, footprint } from './scene.js?v=C19';
+import { LOOKS, lookOf } from './looks.js?v=C19';
+import { materialById } from './finishes.js?v=C19';
+import { wallLength } from './walls.js?v=C19';
+import { ROOMS, isSampleId } from './data.js?v=C19';
 
 export const TOTAL_NOTE = '(demo estimate)';
 export const BADGE_PANEL_LABEL = 'Local summary, not live AI';

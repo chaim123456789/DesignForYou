@@ -1,9 +1,9 @@
 // M2 (C3): above the regions a room switch shows only the project's rooms; choosing one goes to #/workspace/<id>/<room>; the current room is marked.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C18';
-import { screenHtml } from '../docs/app/views.js?v=C18';
-import { parseHash } from '../docs/app/routes.js?v=C18';
+import * as store from '../docs/app/project-store.js?v=C19';
+import { screenHtml } from '../docs/app/views.js?v=C19';
+import { parseHash } from '../docs/app/routes.js?v=C19';
 
 const sw = (html) => /<nav class="room-switch"[\s\S]*?<\/nav>/.exec(html)[0];
 const links = (nav) => [...nav.matchAll(/<a data-room-switch="([^"]+)" href="([^"]+)"( aria-current="page")?>([^<]+)<\/a>/g)].map((m) => ({ room: m[1], href: m[2], current: Boolean(m[3]), text: m[4] }));

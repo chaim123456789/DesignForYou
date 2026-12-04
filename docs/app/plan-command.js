@@ -1,7 +1,6 @@
 // M9 chat command: "change plan to 6 x 4.5" or "change plan to 6 x 4.5 x 2.8" (metres). A small pure parser. No page, no storage, no network.
 // It is checked before the local reply rules. Without a height the current height is kept (h is null here).
 export const USAGE = 'To change the plan, say: change plan to 6 x 4.5 (or 6 x 4.5 x 2.8) in metres.';
-export const SAMPLE_REPLY = 'Make my own copy to change the plan.';
 
 const NUM = '(\\d+(?:\\.\\d+)?)';
 const SEP = '\\s*(?:x|×|\\*)\\s*';
