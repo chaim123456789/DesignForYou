@@ -55,7 +55,7 @@ test('the_chat_dock_does_not_show_on_other_routes_and_the_form_submit_there_does
 test('the_input_value_is_kept_when_the_workspace_redraws', async () => {
   const app = await loadApp({ hash: '#/workspace/apartment/living' });
   app.type('#chat-input', 'half typed');
-  app.click('[data-action="toggle-ribbon"]');
+  app.click('[data-action="toggle-chat"]'); // any control that redraws the workspace
   assert.equal(app.$('#chat-input').value, 'half typed');
   store.resetAll();
 });

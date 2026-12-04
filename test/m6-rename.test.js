@@ -51,7 +51,7 @@ test('typing_is_kept_when_the_page_redraws', async () => {
   const p = mk();
   const app = await loadApp({ hash: `#/workspace/${p.id}/living` });
   app.click('#rename-open'); app.type('#rename-input', 'Half typed');
-  app.click('[data-action="toggle-ribbon"]');
+  app.click('[data-action="toggle-chat"]'); // any control that redraws the workspace
   assert.equal(app.$('#rename-input').value, 'Half typed');
   store.remove(p.id);
 });

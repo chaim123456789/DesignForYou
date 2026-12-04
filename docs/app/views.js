@@ -1,7 +1,9 @@
 // B1 screens as HTML text. Every value comes from the fixed lists in data.js and is escaped anyway.
 import { PROJECTS, ROOMS, WORKSPACE_BOXES, PLACEHOLDER_TEXT, SAMPLE, NAV, CARD_TEXT, PROFILE_STYLES, stepNote, isSampleId } from './data.js?v=C20';
 import { breadcrumb, projectById, roomById, toHash } from './routes.js?v=C20';
-import { LIVE_AI_BANNER, MIC_LABEL } from './chat.js?v=C20';
+import { LIVE_AI_BANNER } from './chat.js?v=C20';
+import { GHOST, ghostLine, emptyHtml, copiedHtml } from './ghost.js?v=C20';
+import { isEmptyDismissed } from './ghost-store.js?v=C20';
 import { CONFIG, BUILD_VIEW, TOUR, AGENT_BADGES, INSPIRATION, READY_PROMPTS, RATINGS } from './config.js?v=C20';
 import { createState, MATERIALS_TABS, getSampleLook } from './workspace-state.js?v=C20';
 import { list as storedProjects, getInspiration } from './project-store.js?v=C20';
@@ -61,7 +63,7 @@ function homeHtml(savedProjects, notice) {
     ? `<section id="your-projects" aria-label="${esc(CARD_TEXT.yourProjects)}"><h2>${esc(CARD_TEXT.yourProjects)}</h2><ul class="app-cards">${saved.map((p) => `<li><a class="app-card" href="${esc(toHash({ name: 'project', project: p.id }))}"><strong>${esc(p.name)}</strong></a></li>`).join('')}</ul></section>`
     : '';
   const sample = `<a class="app-button" id="open-sample" href="${toHash({ name: 'workspace', project: SAMPLE.id, room: SAMPLE.room })}">${esc(SAMPLE.label)}</a>`;
-  return `<nav id="top-nav" aria-label="Main"><ul class="top-nav">${nav}</ul></nav><h1 id="screen-heading" tabindex="-1">DesignForYou</h1>\n<p class="lead">Picture the room. We build it.</p>${note}${welcome}${cards}${list}<p>${sample}</p>`;
+  return `<nav id="top-nav" aria-label="Main"><ul class="top-nav">${nav}</ul></nav><h1 id="screen-heading" tabindex="-1">DesignForYou</h1>\n<p class="lead">Picture the room. We build it.</p>${ghostLine('ghost-home', GHOST.home)}${note}${welcome}${cards}${list}<p>${sample}</p>`;
 }
 
 // For the workspace, ctx is { state, config }. Without it the workspace is drawn in its starting state.
@@ -81,7 +83,7 @@ export function screenHtml(route, ctx = {}) {
     const project = projectById(route.project);
     const room = roomById(route.room);
     const sampleNote = isSampleId(project.id) ? '<p id="sample-note" class="sample-label">Sample project</p>' : '';
-    return `<h1 id="screen-heading" tabindex="-1">${esc(project.name)}: ${esc(room.name)}</h1>${sampleNote}${workspaceHtml(state, config, { project, room: route.room })}`;
+    return `<h1 id="screen-heading" tabindex="-1">${esc(project.name)}: ${esc(room.name)}</h1>${sampleNote}${ghostLine('ghost-board', GHOST.board)}${workspaceHtml(state, config, { project, room: route.room })}`;
   }
   const title = route.what === 'project' ? 'Project not found' : 'Page not found';
   return `<h1 id="screen-heading" tabindex="-1">${title}</h1><a class="app-button" href="#/home">Go to Home</a>`;
@@ -126,9 +128,10 @@ function projectsHtml(route, ctx) {
       : `<button type="button" data-act="delete" data-id="${esc(p.id)}" aria-label="Delete ${esc(p.name)}">Delete</button>`;
     return `<li>${link}${ask}</li>`;
   });
-  const listHtml = saved.length ? `<ul class="app-cards" id="project-list">${items.join('')}</ul>` : '<p id="no-projects">No projects yet.</p>';
+  const listHtml = saved.length ? `<ul class="app-cards" id="project-list">${items.join('')}</ul>` : emptyHtml(isEmptyDismissed());
   const create = `<p><a class="app-button" id="create-project" href="${toHash({ name: 'projects', create: true })}">Create</a></p>`;
-  const mine = `<section id="your-projects" aria-label="Your projects"><h2>Your projects</h2>${listHtml}${create}${route.create ? createFormHtml(ctx.form) : ''}</section>`;
+  const copied = ctx.copied ? copiedHtml(toHash({ name: 'project', project: ctx.copied })) : '';
+  const mine = `<section id="your-projects" aria-label="Your projects"><h2>Your projects</h2>${copied}${listHtml}${create}${route.create ? createFormHtml(ctx.form) : ''}</section>`;
   const samples = PROJECTS.map((p) => `<li data-sample="${esc(p.id)}"><div class="sample-card"><strong>${esc(p.name)}</strong><span>${esc(p.style)}</span> <span class="sample-label">Sample</span>${p.id === suggested ? ' <span class="suggested-label">Suggested for your style</span>' : ''}</div>`
     + `<a class="app-button" data-act="open-sample" href="${esc(toHash({ name: 'project', project: p.id }))}" aria-label="Open ${esc(p.name)}">Open</a> `
     + `<button type="button" data-act="copy-sample" data-id="${esc(p.id)}" aria-label="Make my own copy of ${esc(p.name)}">Make my own copy</button></li>`).join('');
@@ -180,11 +183,9 @@ function chatBody(chat) {
   const items = chat.messages.map((m) => (m.who === 'you'
     ? `<li class="msg msg-you"><span class="who">You</span> ${esc(m.text)}</li>`
     : `<li class="msg msg-chat"><span class="who">Chat</span> ${esc(m.text)}<p class="why" hidden></p></li>`));
-  const note = chat.micNote ? esc(chat.micNote) : '';
   return `<h3 id="chat-header">Assistant</h3><p class="chat-label" id="chat-banner" role="note">${esc(LIVE_AI_BANNER)}</p><ul class="chat-list" id="chat-list" aria-live="polite">${items.join('')}</ul>`
-    + `<p class="chat-mic-note" id="chat-mic-note" role="status">${note}</p>`
     + `<form class="chat-form" id="chat-form" novalidate><input type="text" id="chat-input" name="message" maxlength="500" autocomplete="off" aria-label="Type a message" value="${esc(chat.draft)}">`
-    + `<button type="submit" class="chat-send">Send</button><button type="button" class="chat-mic" data-action="mic" aria-label="${esc(MIC_LABEL)}">Mic</button>`
+    + `<button type="submit" class="chat-send">Send</button>`
     + `<button type="button" class="chat-clear" data-action="clear-chat"${chat.messages.length ? '' : ' disabled'}>Clear chat</button></form>`;
 }
 
@@ -505,13 +506,12 @@ export function workspaceHtml(state, config, plan) {
   const lock = state.expanded ? ' inert' : '';
   const box = (id, label, body, extra = '') => `<section class="ws-box ws-${esc(id)}" data-box="${esc(id)}" aria-label="${esc(label)}"${extra}><h2>${esc(label)}</h2>${body}</section>`;
   const boxes = WORKSPACE_BOXES.map((b) => {
-    if (b.id === 'ribbon') return box(b.id, b.label, ribbonBody(state, config), state.ribbonShown ? lock : ' hidden');
+    if (b.id === 'ribbon') return box(b.id, b.label, ribbonBody(state, config), ` hidden${lock}`); // its tabs are dummy names from ribbon.json, so it is never shown and has no toggle
     if (b.id === 'steps') return box(b.id, b.label, `${plan ? `${topbarHtml(state, plan)}${badgesHtml(state, plan)}` : ''}${stepsBody(state, config)}`, lock);
     if (b.id === 'view') return box(b.id, b.label, viewBody(state, config, plan), state.expanded ? ' data-expanded="true"' : '');
     if (b.id === 'chat') return box(b.id, b.label, chatBody(state.chat), ` id="chat-dock" data-dock="${state.chatOpen ? 'open' : 'closed'}"`);
     return box(b.id, b.label, placeholder, lock);
   });
-  const toggle = `<button type="button" class="ribbon-toggle" data-action="toggle-ribbon" aria-expanded="${state.ribbonShown}">${state.ribbonShown ? 'Hide ribbon' : 'Show ribbon'}</button>`;
   const dock = `<button type="button" class="chat-dock-toggle" data-action="toggle-chat" aria-expanded="${state.chatOpen}" aria-controls="chat-dock">${state.chatOpen ? 'Close chat' : 'Chat'}</button>`;
-  return `<div class="workspace-wrap" id="workspace-wrap" data-expanded="${state.expanded}" data-chat="${state.chatOpen ? 'open' : 'closed'}"><div class="ws-tools"${lock}>${toggle}</div><div class="workspace-grid" id="workspace-grid" data-ribbon="${state.ribbonShown ? 'shown' : 'hidden'}">${boxes.join('')}</div>${dock}</div>`;
+  return `<div class="workspace-wrap" id="workspace-wrap"${plan && plan.project && plan.project.id === 'villa' ? ' data-project="villa"' : ''} data-expanded="${state.expanded}" data-chat="${state.chatOpen ? 'open' : 'closed'}"><div class="workspace-grid" id="workspace-grid" data-ribbon="hidden">${boxes.join('')}</div>${dock}</div>`;
 }

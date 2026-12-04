@@ -38,7 +38,7 @@ test('the_reply_code_imports_only_local_files_and_nothing_from_node_or_the_skill
 
 test('local_storage_is_used_only_by_the_four_store_files_and_the_chat_key_is_dfy_prefixed', () => {
   for (const f of ALL) {
-    if (['project-store.js', 'profile-store.js', 'template-store.js', 'chat-store.js'].includes(f)) continue;
+    if (['project-store.js', 'profile-store.js', 'template-store.js', 'chat-store.js', 'ghost-store.js'].includes(f)) continue;
     assert.doesNotMatch(code(f), /localStorage|sessionStorage|indexedDB|document\.cookie/, f);
   }
   assert.match(code('chat-store.js'), /'dfy\.chat\.v1'/);

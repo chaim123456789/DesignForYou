@@ -34,7 +34,8 @@ test('nothing_changed_under_the_protected_paths', (t) => {
 test('only_docs_app_docs_config_html_tags_tests_and_the_two_logs_changed', (t) => {
   const files = changedFiles();
   if (!files) { t.skip('git or the main ref is not available here'); return; }
-  const allowed = (p) => p === 'docs/tokens.css' /* M10: the warm theme is added to the token file */ || p.startsWith('docs/app/') || p.startsWith('docs/config/') || p === 'docs/app.html' || p === 'docs/index.html' || p.startsWith('test/') || p === 'STATUS.md' || p === 'KIRO_LOG.md';
+  const allowed = (p) => p === 'docs/tokens.css' /* M10: the warm theme is added to the token file */ || p.startsWith('docs/app/') || p.startsWith('docs/config/') || p === 'docs/app.html' || p === 'docs/index.html' || p.startsWith('test/') || p === 'STATUS.md' || p === 'KIRO_LOG.md'
+    || p === 'README.md' || p === 'LICENSE' || p === 'package.json' || p.startsWith('.kiro/'); // demo-polish packaging pass: README, MIT LICENSE, package.json license field and .kiro files (owner request, 2026-12-04)
   assert.deepEqual(files.filter((p) => !allowed(p)), []);
 });
 
@@ -53,7 +54,11 @@ test('no_new_dependency_in_package_json', (t) => {
   let before = null;
   for (const ref of ['main', 'origin/main']) { try { before = JSON.parse(git('show', `${ref}:package.json`)); break; } catch { /* next */ } }
   if (!before) { t.diagnostic('main is not available: only the "no dependency keys" check ran'); return; }
-  assert.deepEqual(now, before, 'package.json is the same as on main');
+  // demo-polish packaging pass: the only allowed change is the "license": "MIT" field (owner request, 2026-12-04).
+  const { license, ...rest } = now;
+  assert.ok(license === undefined || license === 'MIT', 'license is MIT');
+  const { license: _old, ...restBefore } = before;
+  assert.deepEqual(rest, restBefore, 'package.json is the same as on main apart from the license field');
 });
 
 test('the_router_is_unchanged_apart_from_the_cache_tag_and_the_profile_and_settings_routes_already_exist', (t) => {

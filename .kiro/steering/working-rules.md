@@ -6,7 +6,7 @@ The owner is a non-coder. Explain in plain language. End every reply with the ex
 ## Public repo rules
 - No future business plans, monetisation ideas, or large-project ideas in any file.
 - No secrets, API keys, or personal data in any file.
-- Do not change `LICENSE` (AGPL-3.0).
+- Do not change `LICENSE` (MIT, changed from AGPL-3.0 by the owner on 2026-12-04).
 - `.kiro` must never be in `.gitignore`. Check this whenever `.gitignore` changes. If no `.gitignore` exists, only create one for standard build folders.
 
 ## How to work

@@ -27,7 +27,7 @@ test('no_window_confirm_alert_or_prompt_in_the_app_files', () => {
 
 test('local_storage_is_used_only_by_the_store_files_and_only_dfy_keys_are_written_by_the_app', () => {
   for (const f of readdirSync(new URL('../docs/app/', import.meta.url)).filter((n) => n.endsWith('.js'))) {
-    if (['project-store.js', 'profile-store.js', 'template-store.js', 'chat-store.js'].includes(f)) continue; // M7: chat-store.js holds the chat messages (dfy.chat.v1) // M6: template-store.js holds the templates (dfy.templates.v1)
+    if (['project-store.js', 'profile-store.js', 'template-store.js', 'chat-store.js', 'ghost-store.js'].includes(f)) continue; // M7: chat-store.js holds the chat messages (dfy.chat.v1) // M6: template-store.js holds the templates (dfy.templates.v1)
     assert.doesNotMatch(code(f), /localStorage|sessionStorage|indexedDB|document\.cookie/, f);
   }
   assert.match(code('profile-store.js'), /'dfy\.profile\.v1'/);

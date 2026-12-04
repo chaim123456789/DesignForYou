@@ -24,6 +24,8 @@ import { READY_PROMPTS } from './config.js?v=C20';
 import { themeForProject } from './theme.js?v=C20';
 import { applyLook, lookOf, nextLook } from './looks.js?v=C20';
 import { isSampleId } from './data.js?v=C20';
+import { GHOST } from './ghost.js?v=C20';
+import { dismissEmpty } from './ghost-store.js?v=C20';
 import { shareText, shareOut, SHARE_NOTES } from './outcome.js?v=C20';
 
 // M10: the look follows the saved profile style (Warm timeless: warm, Dark luxury: dark, otherwise warm). Applied on every route and after a profile save. M11: a workspace follows its project.
@@ -135,7 +137,7 @@ function drawWorkspace() {
 }
 
 function focusAfter(action, id) {
-  const next = { send: '#chat-input', 'mic-note': '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]', 'toggle-chat': '[data-action="toggle-chat"]', 'back-to-plan': '[data-action="select-step"][data-id="plan"]', 'toggle-build-expand': '[data-action="toggle-build-expand"]' }[action]
+  const next = { send: '#chat-input', expand: '[data-action="collapse"]', collapse: '[data-action="expand"]', 'toggle-ribbon': '[data-action="toggle-ribbon"]', 'toggle-chat': '[data-action="toggle-chat"]', 'back-to-plan': '[data-action="select-step"][data-id="plan"]', 'toggle-build-expand': '[data-action="toggle-build-expand"]' }[action]
     || `[data-action="${action}"][data-id="${id}"]`;
   const el = document.querySelector(next);
   if (el) el.focus({ preventScroll: true });
@@ -186,6 +188,7 @@ function projectsClick(event) {
   if (el.dataset.act === 'delete') { ui.confirmDelete = id; redraw(`[data-act="delete-yes"][data-id="${id}"]`); }
   if (el.dataset.act === 'delete-no') { ui.confirmDelete = null; redraw(`[data-act="delete"][data-id="${id}"]`); }
   if (el.dataset.act === 'copy-sample') copySample(id);
+  if (el.dataset.act === 'ghost-dismiss') { dismissEmpty(); redraw('#create-project'); }
   if (el.dataset.act === 'tpl-delete') { ui.confirmTemplate = id; redraw(`[data-act="tpl-delete-yes"][data-id="${id}"]`); }
   if (el.dataset.act === 'tpl-delete-no') { ui.confirmTemplate = null; redraw(`[data-act="tpl-delete"][data-id="${id}"]`); }
   if (el.dataset.act === 'tpl-delete-yes') { removeTemplate(id); ui.confirmTemplate = null; redraw('#my-templates'); }
@@ -219,7 +222,7 @@ function settingsClick(event) {
 // M2: "Make my own copy" makes a stored project from a sample and opens it.
 function copySample(id) {
   const made = projects.copySample(id);
-  if (made.ok) location.hash = toHash({ name: 'project', project: made.project.id });
+  if (made.ok) { ui.copied = made.project.id; redraw('#open-copy'); }
 }
 
 // ---- M9: Change plan. The Plan step panel and the chat command both scale the whole layout to a new size and save it as one history entry. ----
@@ -328,6 +331,7 @@ function wallClick(event) {
 // ---- M6: the top bar. Undo and Redo, Rename, Save as Template and Export. ----
 function afterHistory(made, kind) {
   if (made.ok) {
+    state.topNote = kind === 'undo' ? GHOST.undo : '';
     if (state.selectedId && !made.scene.items.some((i) => i.id === state.selectedId)) state.selectedId = null;
     state.planChange = null; // the Change plan numbers follow the restored size
     drawWorkspace();
@@ -782,7 +786,6 @@ screen.addEventListener('click', (event) => {
   const el = state && event.target.closest ? event.target.closest('[data-action]') : null;
   if (!el) return;
   const action = el.dataset.action;
-  if (action === 'mic') { act({ type: 'mic-note' }); return; }
   if (action === 'clear-chat') { if (!el.disabled && dispatch(state, { type: action }, CONFIG)) { saveChat(route.project, state.chat.messages); drawWorkspace(); focusAfter(action, el.dataset.id); } return; }
   if (dispatch(state, { type: action, id: el.dataset.id }, CONFIG)) { if (action === 'toggle-build-expand') redrawWithMotion(state.build3dExpanded ? 'expand' : 'collapse'); else drawWorkspace(); focusAfter(action, el.dataset.id); }
 });

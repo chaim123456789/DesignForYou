@@ -56,12 +56,14 @@ test('D6: sample-summary.html equals a fresh summary of the design-team sample, 
   assert.doesNotMatch(onDisk.replace(/<[^>]*>/g, ' '), /understand|notice/i);
 });
 
-test('D6 / R12: .kiro is not in .gitignore, LICENSE is unchanged, package.json is unchanged, and the old sample files are kept', () => {
+test('D6 / R12: .kiro is not in .gitignore, LICENSE is MIT, package.json only gained the license field, and the old sample files are kept', () => {
   const ignore = readFileSync(new URL('../.gitignore', import.meta.url), 'utf8');
   assert.doesNotMatch(ignore, /\.kiro/);
   const base = git('merge-base', 'HEAD', 'origin/main').trim();
-  assert.equal(git('diff', base, '--', 'LICENSE'), '', 'LICENSE unchanged');
-  assert.equal(git('diff', base, '--', 'package.json'), '', 'package.json unchanged');
+  // The owner changed LICENSE from AGPL-3.0 to MIT and added "license": "MIT" to package.json on 2026-12-04; nothing else in package.json may change.
+  assert.match(readFileSync(new URL('../LICENSE', import.meta.url), 'utf8'), /^MIT License\n/, 'LICENSE is MIT');
+  const pkgDiff = git('diff', '-U0', base, '--', 'package.json').split('\n').filter((l) => /^[+-](?![+-])/.test(l));
+  assert.ok(pkgDiff.every((l) => l === '+  "license": "MIT",'), 'package.json unchanged apart from the license field');
   assert.equal(git('diff', base, '--', 'src/sample/sample-project.json'), '', 'the old sample data is kept as it was');
   for (const f of ['src/agents/layout/agent.js', 'src/agents/builder/agent.js', 'src/coordinator.js', 'src/sample/run-sample.js']) {
     assert.ok(readFileSync(new URL(`../${f}`, import.meta.url)), `${f} is kept (deleting needs the owner's yes)`);

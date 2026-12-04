@@ -61,10 +61,9 @@ button:focus-visible { outline: var(--focus-width) solid var(--focus); outline-o
 .msg { padding: var(--space-1) 0; overflow-wrap: anywhere; }
 .msg-chat { color: var(--text-muted); }
 .who { font-weight: var(--weight-strong); margin-right: var(--space-1); }
-.chat-mic-note { margin: 0 0 var(--space-1); min-height: 1.5rem; color: var(--text); }
 .chat-form { display: flex; gap: var(--space-2); }
 .chat-form input { flex: 1 1 auto; min-width: 0; min-height: var(--control-height); padding: 0 var(--space-3); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font: inherit; }
-.chat-send, .chat-mic { min-height: var(--control-height); padding: 0 var(--space-4); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.chat-send { min-height: var(--control-height); padding: 0 var(--space-4); border: var(--line-width-strong) solid var(--line-control); border-radius: var(--radius-pill); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
 input:focus-visible { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
 @media (min-width: 56rem) {
   .workspace-grid { height: calc(100dvh - var(--app-chrome)); min-height: 32rem; grid-template-columns: minmax(0, 1fr) var(--view-width) minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 2fr) minmax(0, 1fr); grid-template-areas: "ribbon ribbon ribbon" "steps steps steps" "libraries view agents" "libraries chat agents"; }
@@ -127,6 +126,8 @@ html { scroll-behavior: smooth; }
 
 /* ------------------------------------------------------------------ M10 styling A: the global look. Tokens only: no colour, size, radius or shadow of its own. */
 :focus-visible { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
+/* The page heading takes focus on load so screen readers start there; it is not a control, so it shows no outline. Buttons, links and inputs keep theirs. */
+#screen-heading:focus, #screen-heading:focus-visible { outline: none; }
 a { color: var(--accent); text-underline-offset: var(--space-1); }
 svg, img, textarea, select, input { max-width: 100%; }
 /* Buttons */
@@ -281,12 +282,11 @@ fieldset label { display: inline-flex; align-items: center; gap: var(--space-2);
 .msg-you { align-self: flex-end; background: var(--accent); color: var(--accent-ink); }
 .msg-chat { align-self: flex-start; background: var(--surface-3); color: var(--text); }
 .chat-form { flex-wrap: wrap; align-items: stretch; }
-.chat-mic { min-width: var(--control-height); padding: 0; }
 /* Empty states, notes, inline errors and success messages */
 #plan-waiting, #build-waiting, #preview-waiting, #no-walls, #stickers-empty:not(:empty) { padding: var(--space-4); border: var(--line-width) dashed var(--line-control); border-radius: var(--radius); background: var(--surface-2); color: var(--text-muted); text-align: center; }
 #stickers-note, #materials-note, #wall-note, #plan-change-note, #sample-size-note { margin: 0 0 var(--space-3); padding: var(--space-2) var(--space-3); border: var(--line-width) solid var(--note-line); border-radius: var(--radius-sm); background: var(--note-bg); color: var(--note-text); }
-#size-status, #wall-message, #plan-preview, #topbar-status, #badge-note, #chat-mic-note { margin: var(--space-2) 0; padding: var(--space-1) var(--space-3); border-radius: var(--radius-sm); background: var(--note-bg); color: var(--note-text); }
-#size-status:empty, #wall-message:empty, #plan-preview:empty, #topbar-status:empty, #badge-note:empty, #chat-mic-note:empty { display: none; }
+#size-status, #wall-message, #plan-preview, #topbar-status, #badge-note { margin: var(--space-2) 0; padding: var(--space-1) var(--space-3); border-radius: var(--radius-sm); background: var(--note-bg); color: var(--note-text); }
+#size-status:empty, #wall-message:empty, #plan-preview:empty, #topbar-status:empty, #badge-note:empty { display: none; }
 /* Narrow screens (390 px): panels stack, the top bar and the build header wrap, nothing scrolls sideways */
 @media (max-width: 36rem) {
   #topbar { flex-direction: column; align-items: stretch; }
@@ -301,6 +301,10 @@ fieldset label { display: inline-flex; align-items: center; gap: var(--space-2);
 .materials-regions { display: flex; gap: var(--space-3); align-items: flex-start; }
 .materials-regions > [data-region] { flex: 0 1 auto; min-width: 0; }
 .materials-regions > [data-region="preview"] { flex: 1 1 auto; }
+
+/* Ghost guide: a quiet line, and a soft amber ring on the selected item in the Villa. Tokens only. */
+.ghost-line { margin: var(--space-2) 0; color: var(--text-muted); }
+#workspace-wrap[data-project="villa"] .plan-item[data-selected="true"] rect { stroke: var(--ghost-amber); filter: drop-shadow(0 0 var(--space-1) var(--ghost-amber)); }
 
 /* M2: the three Plan regions sit side by side. Layout only; no look. */
 .plan-regions { display: flex; gap: var(--space-3); align-items: flex-start; }

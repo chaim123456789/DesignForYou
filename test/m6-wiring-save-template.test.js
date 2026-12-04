@@ -63,7 +63,7 @@ test('the_typed_name_survives_a_redraw_of_the_workspace', async () => {
   store.resetAll();
   const app = await loadApp({ hash: '#/workspace/villa/living' });
   app.click('#template-open'); app.type('#template-name', 'Half');
-  app.click('[data-action="toggle-ribbon"]');
+  app.click('[data-action="toggle-chat"]'); // any control that redraws the workspace
   assert.equal(app.$('#template-name').value, 'Half');
   store.resetAll();
 });

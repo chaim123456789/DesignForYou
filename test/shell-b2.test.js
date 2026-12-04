@@ -40,31 +40,16 @@ test('ribbon_tabs_load_from_config', () => {
   assert.deepEqual(buildConfig([{ id: 'a', label: 'A', items: 'x' }, { label: 'no id' }, null, { id: 'a', label: 'dup' }], 'x'), { ribbon: [{ id: 'a', label: 'A', items: [] }], steps: [] });
 });
 
-test('ribbon_hide_show_toggles_and_persists', () => {
-  withStorage((data) => {
+test('the_placeholder_ribbon_is_never_shown_and_has_no_toggle', () => {
+  withStorage(() => {
     const state = createState(CONFIG);
-    assert.equal(state.ribbonShown, true);
-    assert.match(workspaceHtml(state, CONFIG), /Hide ribbon<[\s\S]*data-ribbon="shown"/);
-    dispatch(state, { type: 'toggle-ribbon' }, CONFIG);
-    const hidden = workspaceHtml(state, CONFIG);
-    assert.match(hidden, /data-ribbon="hidden"/);
-    assert.match(hidden, /<section class="ws-box ws-ribbon"[^>]* hidden>/);
-    assert.match(hidden, /Show ribbon/);
-    // Kept in the browser through the existing "ribbon" preference, and a new visit starts hidden.
-    assert.equal(JSON.parse(data.get(PREFS_KEY)).ribbon, false);
-    assert.equal(createState(CONFIG).ribbonShown, false);
+    const html = workspaceHtml(state, CONFIG);
+    // Its tabs are placeholder names, so the ribbon box is always hidden and there is no "Hide ribbon" / "Show ribbon" button.
+    assert.match(html, /data-ribbon="hidden"/);
+    assert.match(html, /<section class="ws-box ws-ribbon"[^>]* hidden>/);
+    assert.doesNotMatch(html, /Hide ribbon|Show ribbon|data-action="toggle-ribbon"/);
     assert.match(screenHtml(route), /data-ribbon="hidden"/);
-    dispatch(state, { type: 'toggle-ribbon' }, CONFIG);
-    assert.equal(JSON.parse(data.get(PREFS_KEY)).ribbon, true);
-    assert.equal(createState(CONFIG).ribbonShown, true);
-    // The other preferences are kept.
-    data.set(PREFS_KEY, JSON.stringify({ ribbon: true, textSize: 'large' }));
-    dispatch(createState(CONFIG), { type: 'toggle-ribbon' }, CONFIG);
-    assert.equal(JSON.parse(data.get(PREFS_KEY)).textSize, 'large');
   });
-  // No storage at all: it still works for this visit.
-  const state = createState(CONFIG);
-  assert.doesNotThrow(() => dispatch(state, { type: 'toggle-ribbon' }, CONFIG));
   // The CSS gives the freed height to the 2D/3D area.
   const css = readDoc('app/app.css');
   assert.match(css, /\.workspace-grid\[data-ribbon="hidden"\][^{]*\{[^}]*grid-template-areas: "steps steps steps" "libraries view agents"/);
@@ -107,7 +92,7 @@ test('expand_enlarges_in_page_without_fullscreen_api', () => {
     assert.match(big, /class="ws-box ws-view"[^>]*data-expanded="true"/);
     assert.match(big, /data-action="collapse" aria-label="Close the expanded view">X</);
     assert.doesNotMatch(big, /data-action="expand"/);
-    assert.ok(count(big, /inert/g) >= 5, 'the other boxes and the toolbar are not reachable while expanded');
+    assert.ok(count(big, /inert/g) >= 4, 'the other boxes are not reachable while expanded'); // the ribbon toggle and its toolbar were removed
   });
   // The expanded box covers the workspace area (its wrapper), not the screen.
   const css = readDoc('app/app.css').replace(/\/\*[\s\S]*?\*\//g, '');

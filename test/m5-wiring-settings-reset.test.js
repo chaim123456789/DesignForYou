@@ -28,7 +28,7 @@ test('full_flow_from_the_home_nav_to_a_cleared_home', async () => {
   assert.deepEqual(store.list(), []);
   assert.match(app.$('#card-create').textContent, /Create your first project/);
   app.go('#/projects');
-  assert.equal(app.$('#no-projects').textContent, 'No projects yet.');
+  assert.match(app.$('#no-projects').textContent, /^No projects yet\./);
   assert.equal(app.$$('#sample-list li').length, 2, 'the samples are fixed data and stay');
 });
 

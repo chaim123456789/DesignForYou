@@ -248,7 +248,7 @@ test('Task 12 accessibility: the stylesheet and the page scripts write no colour
   const used = new Set(themePairs().flatMap(([, fg, bg]) => [fg, bg]));
   const DECORATION = ['--bg-glow', '--line', '--three-slab-edge', '--three-door-edge', '--three-window-edge', '--three-sky', '--three-ground', '--three-warm', '--three-glass', '--three-floor-wood', '--three-floor-wood-dark', '--three-floor-tile', '--three-floor-grout', '--three-neutral',
     '--agent-neutral', '--accent-soft', '--note-line', '--plan-room-fill', '--plan-room-line', '--plan-locked-fill', '--plan-locked-line', '--plan-unsure-fill',
-    '--plan-unsure-line', '--plan-ink', '--three-locked-edge', '--shade-ink' /* M11: the 3D shading ink */];
+    '--plan-unsure-line', '--plan-ink', '--three-locked-edge', '--shade-ink' /* M11: the 3D shading ink */, '--ghost-amber' /* the soft ring on the selected Villa item */];
   for (const theme of ['dark', 'light']) {
     const colours = Object.entries(themeVariables(theme)).filter(([, value]) => /^#[0-9a-fA-F]{6}$/.test(value)).map(([name]) => name);
     const unchecked = colours.filter((name) => !used.has(name) && !DECORATION.includes(name));
@@ -493,13 +493,15 @@ const PROFILE_STORE_FILE = 'app/profile-store.js';
 const TEMPLATE_STORE_FILE = 'app/template-store.js';
 // M7: and docs/app/chat-store.js, for the chat messages only (key dfy.chat.v1).
 const CHAT_STORE_FILE = 'app/chat-store.js';
+// And docs/app/ghost-store.js, for the dismissed empty-projects line only (key dfy.ghost.v1).
+const GHOST_STORE_FILE = 'app/ghost-store.js';
 function privacyProblems(files) {
   const problems = [];
   for (const { name, text } of files) {
     const noComments = name.endsWith('.js') ? text.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1') : text;
     for (const [what, pattern] of PRIVACY_RULES) {
       // In the storage file only the word localStorage is allowed; sessionStorage, indexedDB, cookies and the rest are still searched for.
-      const searched = what === 'browser storage' && (name === STORAGE_FILE || name === PROJECT_STORE_FILE || name === PROFILE_STORE_FILE || name === TEMPLATE_STORE_FILE || name === CHAT_STORE_FILE) ? noComments.replace(/\blocalStorage\b/g, '') : noComments;
+      const searched = what === 'browser storage' && (name === STORAGE_FILE || name === PROJECT_STORE_FILE || name === PROFILE_STORE_FILE || name === TEMPLATE_STORE_FILE || name === CHAT_STORE_FILE || name === GHOST_STORE_FILE) ? noComments.replace(/\blocalStorage\b/g, '') : noComments;
       if (pattern.test(searched)) problems.push(`${name}: ${what}`);
     }
     if (name.endsWith('.js')) {

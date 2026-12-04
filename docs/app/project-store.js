@@ -9,6 +9,7 @@ import { validateSize, cleanSize } from './room-size.js?v=C20';
 import { clearProfileMemory } from './profile-store.js?v=C20';
 import { clearChatFor, clearChatMemory } from './chat-store.js?v=C20';
 import { getTemplate, clearTemplateMemory } from './template-store.js?v=C20';
+import { clearGhostMemory } from './ghost-store.js?v=C20';
 import { INSPIRATION, RATINGS } from './config.js?v=C20';
 import { validateScene, emptyScene, clampScene, SCENE_ROOMS } from './scene.js?v=C20';
 import { firstWallOutside, wallLabel } from './walls.js?v=C20';
@@ -357,6 +358,7 @@ export function resetAll(storage = browserStorage()) {
   store.clearMemory();
   clearProfileMemory();
   clearTemplateMemory();
+  clearGhostMemory();
   clearChatMemory();
   resetAllSamples(); // M15: the in-memory sample copies go too
   return removed;

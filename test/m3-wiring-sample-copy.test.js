@@ -11,7 +11,12 @@ test('make_my_own_copy_creates_the_copy_and_opens_it', async () => {
   const saved = store.list();
   assert.equal(saved.length, 1);
   assert.equal(saved[0].name, 'Copy of Villa');
-  assert.equal(app.location.hash, `#/project/${saved[0].id}`);
+  // The ghost line and an "Open my copy" button show on the Projects page; the copy opens from that button.
+  assert.equal(app.location.hash, '#/projects');
+  assert.equal(app.$('#ghost-copy').textContent.startsWith("It's yours now. No refunds from the afterlife."), true);
+  assert.equal(app.$('#open-copy').textContent, 'Open my copy');
+  assert.equal(app.$('#open-copy').attrs.href, `#/project/${saved[0].id}`);
+  app.go(`#/project/${saved[0].id}`);
   assert.equal(app.$('#screen-heading').textContent, 'Copy of Villa');
   assert.deepEqual(store.getRoomSize(saved[0].id, 'living'), { w: 7.5, l: 5.5, h: 3 });
   assert.equal(app.storage.getItem('dfy.projects.v1').includes('Copy of Villa'), true);
@@ -53,7 +58,7 @@ test('delete_asks_in_place_and_yes_removes_only_the_stored_project', async () =>
   app.click('[data-act="delete"]');
   app.click('[data-act="delete-yes"]');
   assert.deepEqual(store.list(), []);
-  assert.equal(app.$('#no-projects').textContent, 'No projects yet.');
+  assert.match(app.$('#no-projects').textContent, /^No projects yet\./);
   assert.equal(app.$$('#sample-list li').length, 2);
   assert.equal(id.length > 0, true);
 });

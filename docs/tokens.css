@@ -140,6 +140,7 @@
   --accent-ink: #14110e;
   --accent-soft: #221c15;
   --focus: #dcc7a4;
+  --ghost-amber: #d9a441;
   /* M11: the dark ink the 3D view mixes over a face to shade it, and under an item as its soft shadow. Dark in every theme. */
   --shade-ink: #1a1612;
 
@@ -225,6 +226,7 @@
   --accent-ink: #f9f6ee;
   --accent-soft: #e6dac6;
   --focus: #5a3d22;
+  --ghost-amber: #9a5f0a;
   /* M11: the dark ink the 3D view mixes over a face to shade it, and under an item as its soft shadow. Dark in every theme. */
   --shade-ink: #1a1612;
 
@@ -305,6 +307,7 @@
   --accent-ink: #f9f6ee;
   --accent-soft: #e6dac6;
   --focus: #5a3d22;
+  --ghost-amber: #9a5f0a;
   /* M11: the dark ink the 3D view mixes over a face to shade it, and under an item as its soft shadow. Dark in every theme. */
   --shade-ink: #1a1612;
 
