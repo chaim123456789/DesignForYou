@@ -829,3 +829,22 @@ One entry per session.
 - **How it was verified:** `npm test`: 2218 tests, 2218 passed, 0 failed (2174 before, plus 44). **No browser test was run:** touch use of Build wall on a sample, the look of the new label and button, and the 3D view after a chat edit are untested.
 - **Credits used:** ___
 - **Next step:** The owner checks on a phone: (1) On Apartment, type "make it cosier": the room visibly changes and the reply says what changed. (2) "make it brighter" and "make it more luxurious" change the look. (3) "add a bookshelf" adds one in a free spot. (4) Build wall works by touch on a sample. (5) Change plan to 6 x 4.5 works on a sample. (6) Reset sample restores it. (7) Reload also restores it.
+
+## 2026-12-04, Session 63 (M16: Walkthrough)
+- **Branch:** `track-c/m16-walkthrough`, from `main` after M13, M14 and M15 were merged (PR #65 is the latest).
+- **Baseline (Step 0):** `npm test`: 2218 tests, 2218 passed, 0 failed.
+- **What iso.js does:** it only turns in quarter turns (0 to 3) with a fixed projection and has no tilt or tilt limits. The brief's "limits iso.js already allows" did not exist, so the tilt limits (0.42 to 0.58, normal 0.5) were set in `build-view.json` and approved.
+- **Stopped once for approval:** adding the `tour` block to `build-view.json` (as the brief says) broke one old assertion. Approved edit below.
+- **Build (approved):** M16 (C20), cache tag `?v=C20` ([REPO ONLY]). In `docs/app/` and `docs/config/`. No dependency, no network, no backend, no 3D library, no scene schema change; looks, prices, chat and badges untouched.
+  - `docs/app/tour.js` (pure): `tourAngle`, `tourTilt`, `tourDone`, `cleanTilt`, `cleanStills`, `nextStill`.
+  - `docs/app/iso-free.js` (pure): `build3dFree` (any angle and tilt, same model shape as `build3d`) and `tourBox` (one fixed picture frame for the whole tour).
+  - `docs/config/build-view.json`: `tour` block. `config.js` exports `TOUR` with safe fallbacks.
+  - `views.js`: the 3D picture is now `build3dSvg` (same markup as before for the normal view); Walkthrough / Stop, Next view, "View n of 4" and the `#tour-message` status line; `tourFrameHtml` draws one frame.
+  - `app.js`: frame loop, stop rules (button, pointer or touch on the 3D view, Esc, step or 2D/3D change, leaving the room, draw failure), reduced motion check (`matchMedia` or the Settings reduce-motion choice). A tap stops the tour and returns to the starting view.
+  - **New tests (3 files, 23 tests):** `tour-math` (8), `tour-ui` (11), `tour-reduced` (4).
+  - **Old assertion changed (approved), 1:** `m3-build-expand.test.js`, `the_config_has_normal_40_and_expanded_in_the_60_to_70_range`: `assert.deepEqual(file, { normal: 40, expanded: 65 })` is now two checks, `file.normal === 40` and `file.expanded === 65`. Why: the file now also holds the `tour` block, which the brief requires in `build-view.json`. The `BUILD_VIEW` assertion in the same test is unchanged.
+  - **Mechanical:** every `?v=C19` is now `?v=C20` in `docs/` and `test/` (about 210 files); old log lines and comments keep their old tags.
+- **Known and accepted:** the first frame differs from the normal view by 1.5 units of picture height (shadow drawing); a small size jump when the tour ends (fixed frame vs the tight frame); the tilt changes heights a little; shadow blur is off while it plays.
+- **How it was verified:** `npm test`: 2241 tests, 2241 passed, 0 failed (2218 before, plus 23). **No browser test was run:** real `requestAnimationFrame` timing, touch, smoothness on a phone and the look of the turned room are untested. The tests drive the frames by hand.
+- **Credits used:** ___
+- **Next step:** The owner checks on a phone: (1) Walkthrough turns the Apartment room smoothly. (2) A tap stops it. (3) It works on Villa. (4) Makeover during a tour changes the look. (5) Nothing stutters badly on the phone.

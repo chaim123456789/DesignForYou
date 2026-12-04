@@ -1,10 +1,10 @@
 // M2 (C3): the left and right panels each have a collapse / expand button. The regions stay in the page.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { CONFIG } from '../docs/app/config.js?v=C19';
-import { createState, dispatch } from '../docs/app/workspace-state.js?v=C19';
-import { workspaceHtml } from '../docs/app/views.js?v=C19';
-import { projectById } from '../docs/app/routes.js?v=C19';
+import { CONFIG } from '../docs/app/config.js?v=C20';
+import { createState, dispatch } from '../docs/app/workspace-state.js?v=C20';
+import { workspaceHtml } from '../docs/app/views.js?v=C20';
+import { projectById } from '../docs/app/routes.js?v=C20';
 
 const plan = { project: projectById('apartment'), room: 'living' };
 const draw = (state) => workspaceHtml(state, CONFIG, plan);

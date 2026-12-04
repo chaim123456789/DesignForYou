@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { createChatStore, CHAT_KEY } from '../docs/app/chat-store.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { createChatStore, CHAT_KEY } from '../docs/app/chat-store.js?v=C20';
 
 const mk = (name) => { const p = store.create({ name, rooms: ['living'] }).project; store.setRoomSize(p.id, 'living', { w: '5', l: '4', h: '2.6' }); return p; };
 const say = (app, text) => { app.type('#chat-input', text); app.submit('#chat-form'); };

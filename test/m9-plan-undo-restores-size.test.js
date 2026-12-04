@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { addItem } from '../docs/app/scene.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { addItem } from '../docs/app/scene.js?v=C20';
 
 const SIZE = { w: 5, l: 4, h: 2.6 };
 const mk = () => {

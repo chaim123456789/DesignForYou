@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { sampleScene } from '../docs/app/data.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { sampleScene } from '../docs/app/data.js?v=C20';
 
 test('the_store_never_offers_history_for_a_sample', () => {
   for (const id of ['apartment', 'villa', 'sample-living']) {

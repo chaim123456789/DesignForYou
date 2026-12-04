@@ -1,8 +1,8 @@
 // M12 (C16) Part B: every part of every catalogue item stays inside its footprint and its height, after all four rotations. Parts of one item never overlap.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { STICKERS, footprint, ROTATIONS } from '../docs/app/scene.js?v=C19';
-import { parts } from '../docs/app/shapes.js?v=C19';
+import { STICKERS, footprint, ROTATIONS } from '../docs/app/scene.js?v=C20';
+import { parts } from '../docs/app/shapes.js?v=C20';
 
 const EPS = 1e-6;
 const item = (s, rotation) => ({ id: `${s.id}-1`, type: s.id, x: 3, y: 2.5, rotation, w: s.w, d: s.d, h: s.h });

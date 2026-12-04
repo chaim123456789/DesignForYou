@@ -1,4 +1,15 @@
 {
   "normal": 40,
-  "expanded": 65
+  "expanded": 65,
+  "tour": {
+    "durationMs": 12000,
+    "frameMs": 33,
+    "tilt": { "min": 0.42, "base": 0.5, "max": 0.58 },
+    "stillViews": [
+      { "angle": 0, "tilt": 0.5 },
+      { "angle": 90, "tilt": 0.46 },
+      { "angle": 180, "tilt": 0.5 },
+      { "angle": 270, "tilt": 0.54 }
+    ]
+  }
 }

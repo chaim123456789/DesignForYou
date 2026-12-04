@@ -1,10 +1,10 @@
 // M15 (C19): applyEdit returns a new scene and a one-line "what changed" text. findFreeSpot finds a spot on the 0.1 m grid, inside the room, with no overlap.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { applyEdit, findFreeSpot, parseEdit } from '../docs/app/chat-edits.js?v=C19';
-import { sampleScene, sampleSize } from '../docs/app/data.js?v=C19';
-import { validateScene, footprint, STICKERS, emptyScene } from '../docs/app/scene.js?v=C19';
-import { lookOf, applyLook } from '../docs/app/looks.js?v=C19';
+import { applyEdit, findFreeSpot, parseEdit } from '../docs/app/chat-edits.js?v=C20';
+import { sampleScene, sampleSize } from '../docs/app/data.js?v=C20';
+import { validateScene, footprint, STICKERS, emptyScene } from '../docs/app/scene.js?v=C20';
+import { lookOf, applyLook } from '../docs/app/looks.js?v=C20';
 
 const living = () => sampleScene('apartment', 'living');
 const size = () => sampleSize('apartment', 'living');

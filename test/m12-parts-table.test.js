@@ -2,8 +2,8 @@
 // bookshelf = frame + shelf boards; wardrobe = body with a door gap line.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parts } from '../docs/app/shapes.js?v=C19';
-import { stickerById } from '../docs/app/scene.js?v=C19';
+import { parts } from '../docs/app/shapes.js?v=C20';
+import { stickerById } from '../docs/app/scene.js?v=C20';
 
 const make = (type, rotation = 0) => { const s = stickerById(type); return { id: `${type}-1`, type, x: 2, y: 2, rotation, w: s.w, d: s.d, h: s.h }; };
 const by = (list, name) => list.find((p) => p.name === name);

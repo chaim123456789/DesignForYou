@@ -2,11 +2,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C19';
-import { exportFor } from '../docs/app/export.js?v=C19';
-import { LOOKS } from '../docs/app/looks.js?v=C19';
-import { resetSampleLooks } from '../docs/app/workspace-state.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C20';
+import { exportFor } from '../docs/app/export.js?v=C20';
+import { LOOKS } from '../docs/app/looks.js?v=C20';
+import { resetSampleLooks } from '../docs/app/workspace-state.js?v=C20';
 
 const chip = (id) => `[data-action="look"][data-id="${id}"]`;
 

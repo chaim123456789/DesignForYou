@@ -3,10 +3,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { AGENT_BADGES } from '../docs/app/config.js?v=C19';
-import { sampleScene } from '../docs/app/data.js?v=C19';
-import { badgeLine, BADGE_PANEL_LABEL } from '../docs/app/outcome.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { AGENT_BADGES } from '../docs/app/config.js?v=C20';
+import { sampleScene } from '../docs/app/data.js?v=C20';
+import { badgeLine, BADGE_PANEL_LABEL } from '../docs/app/outcome.js?v=C20';
 
 const line = (app) => app.$('#badge-note .badge-line').textContent;
 

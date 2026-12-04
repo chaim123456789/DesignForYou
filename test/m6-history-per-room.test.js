@@ -1,8 +1,8 @@
 // M6 (C10) Part B: history is per project and per room.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { applyFinish } from '../docs/app/finishes.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { applyFinish } from '../docs/app/finishes.js?v=C20';
 
 const mk = () => { const p = store.create({ name: 'Flat', rooms: ['living', 'bedroom'] }).project; for (const r of ['living', 'bedroom']) store.setRoomSize(p.id, r, { w: '5', l: '4', h: '2.6' }); return p; };
 

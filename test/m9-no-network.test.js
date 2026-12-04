@@ -36,7 +36,7 @@ test('the_two_new_files_are_pure_no_page_no_storage_and_import_only_local_files'
 test('no_browser_dialogs_no_new_css_file_and_no_script_tag_added_and_no_new_css_rule', () => {
   for (const f of ALL) assert.doesNotMatch(code(f), /\b(?:window\.)?(?:confirm|alert|prompt)\s*\(/, f);
   const html = read('app.html');
-  assert.deepEqual(html.match(/href="[^"]*\.css[^"]*"/g), ['href="tokens.css?v=C19"', 'href="app/app.css?v=C19"']);
-  assert.deepEqual(html.match(/<script[^>]*>/g), ['<script type="module" src="app/app.js?v=C19">']);
+  assert.deepEqual(html.match(/href="[^"]*\.css[^"]*"/g), ['href="tokens.css?v=C20"', 'href="app/app.css?v=C20"']);
+  assert.deepEqual(html.match(/<script[^>]*>/g), ['<script type="module" src="app/app.js?v=C20">']);
   assert.deepEqual(readdirSync(new URL('../docs/app/', import.meta.url)).filter((f) => f.endsWith('.css')), ['app.css']);
 });

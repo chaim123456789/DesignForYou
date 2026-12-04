@@ -3,10 +3,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import * as store from '../docs/app/project-store.js?v=C19';
-import * as session from '../docs/app/sample-session.js?v=C19';
-import { sampleScene } from '../docs/app/data.js?v=C19';
-import { resetSampleLooks } from '../docs/app/workspace-state.js?v=C19';
+import * as store from '../docs/app/project-store.js?v=C20';
+import * as session from '../docs/app/sample-session.js?v=C20';
+import { sampleScene } from '../docs/app/data.js?v=C20';
+import { resetSampleLooks } from '../docs/app/workspace-state.js?v=C20';
 
 const keys = (app) => JSON.stringify([...Array(app.storage.length)].map((_, i) => app.storage.key(i)).sort());
 const count = (app) => app.$$('.plan-item').length;

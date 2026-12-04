@@ -4,10 +4,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { screenHtml } from '../docs/app/views.js?v=C19';
-import { parseHash } from '../docs/app/routes.js?v=C19';
-import * as store from '../docs/app/project-store.js?v=C19';
-import { stickersFor } from '../docs/app/scene.js?v=C19';
+import { screenHtml } from '../docs/app/views.js?v=C20';
+import { parseHash } from '../docs/app/routes.js?v=C20';
+import * as store from '../docs/app/project-store.js?v=C20';
+import { stickersFor } from '../docs/app/scene.js?v=C20';
 
 const baseline = JSON.parse(readFileSync(new URL('./fixtures/m10-text-baseline.json', import.meta.url), 'utf8'));
 const text = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();

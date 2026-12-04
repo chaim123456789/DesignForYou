@@ -1,9 +1,9 @@
 // M4 (C8) Part B: the sample scenes carry finish presets. Apartment: oak + warm white. Villa: dark stone + charcoal.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { sampleScene, PROJECTS, SAMPLE } from '../docs/app/data.js?v=C19';
-import { validateScene } from '../docs/app/scene.js?v=C19';
-import * as store from '../docs/app/project-store.js?v=C19';
+import { sampleScene, PROJECTS, SAMPLE } from '../docs/app/data.js?v=C20';
+import { validateScene } from '../docs/app/scene.js?v=C20';
+import * as store from '../docs/app/project-store.js?v=C20';
 import { loadApp } from './helpers/stub-dom.js';
 
 test('apartment_has_oak_and_warm_white_in_both_rooms', () => {

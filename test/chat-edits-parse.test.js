@@ -2,8 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { parseEdit } from '../docs/app/chat-edits.js?v=C19';
-import { STICKERS } from '../docs/app/scene.js?v=C19';
+import { parseEdit } from '../docs/app/chat-edits.js?v=C20';
+import { STICKERS } from '../docs/app/scene.js?v=C20';
 
 test('the_cosy_phrases', () => {
   for (const t of ['make it cosier', 'Make it cosier', 'MAKE IT COSIER!', 'cosy', 'make it cosy', 'make it more cosy', 'make it cozier', 'please make it cosier', 'Could you make this room cosier?']) {

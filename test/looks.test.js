@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { LOOKS, applyLook, lookOf, nextLook } from '../docs/app/looks.js?v=C19';
-import { materialById } from '../docs/app/finishes.js?v=C19';
-import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C19';
+import { LOOKS, applyLook, lookOf, nextLook } from '../docs/app/looks.js?v=C20';
+import { materialById } from '../docs/app/finishes.js?v=C20';
+import { sampleScene, PROJECTS } from '../docs/app/data.js?v=C20';
 
 const file = JSON.parse(readFileSync(new URL('../docs/config/looks.json', import.meta.url), 'utf8'));
 const materials = JSON.parse(readFileSync(new URL('../docs/config/materials.json', import.meta.url), 'utf8'));

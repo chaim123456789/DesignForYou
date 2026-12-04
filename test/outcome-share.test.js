@@ -1,8 +1,8 @@
 // M14 (C18): the share text, and the three ways out: the share sheet, the clipboard, the text shown selected. No network.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { shareText, shareOut, roomTotal, whyText, SHARE_NOTES } from '../docs/app/outcome.js?v=C19';
-import { sampleScene } from '../docs/app/data.js?v=C19';
+import { shareText, shareOut, roomTotal, whyText, SHARE_NOTES } from '../docs/app/outcome.js?v=C20';
+import { sampleScene } from '../docs/app/data.js?v=C20';
 
 const villa = { id: 'villa', name: 'Villa' };
 const scene = sampleScene('villa', 'living');

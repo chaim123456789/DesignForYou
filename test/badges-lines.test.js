@@ -1,12 +1,12 @@
 // M14 (C18): every badge gives one real line from the scene. Local only, no live AI.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { badgeLine, BADGE_TOPIC, reviewScene } from '../docs/app/outcome.js?v=C19';
-import { AGENT_BADGES } from '../docs/app/config.js?v=C19';
-import { sampleScene, sampleSize } from '../docs/app/data.js?v=C19';
-import { addItem } from '../docs/app/scene.js?v=C19';
-import { applyLook } from '../docs/app/looks.js?v=C19';
-import { addWall } from '../docs/app/walls.js?v=C19';
+import { badgeLine, BADGE_TOPIC, reviewScene } from '../docs/app/outcome.js?v=C20';
+import { AGENT_BADGES } from '../docs/app/config.js?v=C20';
+import { sampleScene, sampleSize } from '../docs/app/data.js?v=C20';
+import { addItem } from '../docs/app/scene.js?v=C20';
+import { applyLook } from '../docs/app/looks.js?v=C20';
+import { addWall } from '../docs/app/walls.js?v=C20';
 
 const project = { id: 'apartment', name: 'Apartment', roomSizes: { living: { w: 5, l: 4, h: 2.6 } } };
 const lines = (scene, p = project) => Object.fromEntries(AGENT_BADGES.map((b) => [b.id, badgeLine(b.id, p, 'living', scene)]));

@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadApp } from './helpers/stub-dom.js';
-import { BUILD_VIEW } from '../docs/app/config.js?v=C19';
+import { BUILD_VIEW } from '../docs/app/config.js?v=C20';
 
 const file = JSON.parse(readFileSync(new URL('../docs/config/build-view.json', import.meta.url), 'utf8'));
 async function setup() {
@@ -16,7 +16,8 @@ const button = (app) => app.$('[data-action="toggle-build-expand"]');
 const width = (app) => app.$('#build-3d-svg').attrs.width;
 
 test('the_config_has_normal_40_and_expanded_in_the_60_to_70_range', () => {
-  assert.deepEqual(file, { normal: 40, expanded: 65 });
+  assert.equal(file.normal, 40); // M16: the file also has a "tour" block, so only these two keys are checked
+  assert.equal(file.expanded, 65);
   assert.ok(file.expanded >= 60 && file.expanded <= 70);
   assert.ok(file.normal < file.expanded);
   assert.deepEqual(BUILD_VIEW, { normal: 40, expanded: 65 });

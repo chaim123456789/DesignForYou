@@ -1,29 +1,30 @@
 // B1 and B2 shell: reads the hash, draws the breadcrumb and the screen, and handles the ribbon, steps and Expand buttons. No outside connections.
-import { parseHash, toHash, projectById } from './routes.js?v=C19';
-import { breadcrumbHtml, screenHtml, materialsLock, currentLookId, shownScene } from './views.js?v=C19';
-import { CONFIG } from './config.js?v=C19';
-import { replyTo } from './chat-skills.js?v=C19';
-import { loadChat, saveChat } from './chat-store.js?v=C19';
-import { buildWall, addWall, deleteWall } from './walls.js?v=C19';
-import { validateSize } from './room-size.js?v=C19';
-import { scalePlan } from './plan-scale.js?v=C19';
-import { parseChangePlan, USAGE as PLAN_USAGE } from './plan-command.js?v=C19';
-import { parseBuildWall, USAGE, BUILT_REPLY } from './wall-command.js?v=C19';
-import * as scenes from './workspace-scene.js?v=C19';
-import { parseEdit, applyEdit } from './chat-edits.js?v=C19';
-import { createState, dispatch, handleKey, setSampleLook } from './workspace-state.js?v=C19';
-import * as projects from './project-store.js?v=C19';
-import * as profile from './profile-store.js?v=C19';
-import { saveTemplate, removeTemplate } from './template-store.js?v=C19';
-import { exportFor } from './export.js?v=C19';
-import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C19';
-import { wrapQuarter } from './iso.js?v=C19';
-import { applyFinish, clearFinish } from './finishes.js?v=C19';
-import { READY_PROMPTS } from './config.js?v=C19';
-import { themeForProject } from './theme.js?v=C19';
-import { applyLook, lookOf, nextLook } from './looks.js?v=C19';
-import { isSampleId } from './data.js?v=C19';
-import { shareText, shareOut, SHARE_NOTES } from './outcome.js?v=C19';
+import { parseHash, toHash, projectById } from './routes.js?v=C20';
+import { breadcrumbHtml, screenHtml, materialsLock, currentLookId, shownScene, tourFrameHtml } from './views.js?v=C20';
+import { CONFIG, TOUR } from './config.js?v=C20';
+import { tourAngle, tourTilt, tourDone, nextStill } from './tour.js?v=C20';
+import { replyTo } from './chat-skills.js?v=C20';
+import { loadChat, saveChat } from './chat-store.js?v=C20';
+import { buildWall, addWall, deleteWall } from './walls.js?v=C20';
+import { validateSize } from './room-size.js?v=C20';
+import { scalePlan } from './plan-scale.js?v=C20';
+import { parseChangePlan, USAGE as PLAN_USAGE } from './plan-command.js?v=C20';
+import { parseBuildWall, USAGE, BUILT_REPLY } from './wall-command.js?v=C20';
+import * as scenes from './workspace-scene.js?v=C20';
+import { parseEdit, applyEdit } from './chat-edits.js?v=C20';
+import { createState, dispatch, handleKey, setSampleLook } from './workspace-state.js?v=C20';
+import * as projects from './project-store.js?v=C20';
+import * as profile from './profile-store.js?v=C20';
+import { saveTemplate, removeTemplate } from './template-store.js?v=C20';
+import { exportFor } from './export.js?v=C20';
+import { clientToMetres, clampCentre, addItem, roomCentre, moveItem, nudgeItem, rotateItem, deleteItem } from './scene.js?v=C20';
+import { wrapQuarter } from './iso.js?v=C20';
+import { applyFinish, clearFinish } from './finishes.js?v=C20';
+import { READY_PROMPTS } from './config.js?v=C20';
+import { themeForProject } from './theme.js?v=C20';
+import { applyLook, lookOf, nextLook } from './looks.js?v=C20';
+import { isSampleId } from './data.js?v=C20';
+import { shareText, shareOut, SHARE_NOTES } from './outcome.js?v=C20';
 
 // M10: the look follows the saved profile style (Warm timeless: warm, Dark luxury: dark, otherwise warm). Applied on every route and after a profile save. M11: a workspace follows its project.
 function applyTheme() {
@@ -45,7 +46,87 @@ function show(target, markup) {
   target.replaceChildren(...Array.from(doc.body.childNodes).map((n) => document.importNode(n, true)));
 }
 
+// M16 Walkthrough. One frame request at a time (tourRaf). The tour stops when the button is pressed, on a pointer or touch on the 3D view, when the step or the 2D/3D
+// switch changes (checked on every redraw), and when the room is left (render). A frame that cannot be drawn stops it with a message. Reduced motion has no frame loop.
+let tourRaf = 0;
+let tourStart = null;
+let tourLast = -Infinity;
+let tourTapped = false; // the pointerdown that stopped the tour must not also start a drag
+const reducedMotion = () => Boolean(globalThis.matchMedia && globalThis.matchMedia('(prefers-reduced-motion: reduce)').matches)
+  || (document.documentElement && document.documentElement.getAttribute('data-reduce-motion') === 'yes');
+const cancelFrame = () => { if (tourRaf && globalThis.cancelAnimationFrame) globalThis.cancelAnimationFrame(tourRaf); tourRaf = 0; };
+// Ends the tour and forgets the frame request. It does not redraw: the caller does (the view goes back to the quarter turn it had).
+function endTour(message = '') {
+  cancelFrame();
+  tourStart = null; tourLast = -Infinity;
+  if (state) { state.tour = null; state.tourMessage = message; }
+}
+const tourWanted = () => Boolean(state && route.name === 'workspace' && state.currentStep === 'build' && state.buildView === '3d');
+function stopTour(message = '') {
+  if (!state || !state.tour) { cancelFrame(); return false; }
+  endTour(message);
+  drawWorkspace();
+  return true;
+}
+function tourFrame(now) {
+  tourRaf = 0;
+  if (!state || !state.tour || state.tour.mode !== 'play') return;
+  if (!tourWanted()) { stopTour(); return; }
+  if (tourStart === null) tourStart = now;
+  const elapsed = now - tourStart;
+  if (tourDone(elapsed, TOUR.durationMs)) { stopTour(); return; } // back at the starting view
+  if (now - tourLast >= TOUR.frameMs) {
+    tourLast = now;
+    state.tour.angle = tourAngle(elapsed, TOUR.durationMs);
+    state.tour.tilt = tourTilt(elapsed, TOUR.durationMs, TOUR.tilt);
+    try {
+      const old = document.getElementById('build-3d-svg');
+      if (!old) throw new Error('no 3D view');
+      const doc = new DOMParser().parseFromString(tourFrameHtml(state, route.project, route.room), 'text/html');
+      const next = doc.getElementById('build-3d-svg');
+      if (!next) throw new Error('no picture');
+      old.replaceWith(document.importNode(next, true));
+    } catch {
+      stopTour('The walkthrough stopped: the view could not be drawn.');
+      return;
+    }
+  }
+  tourRaf = globalThis.requestAnimationFrame(tourFrame);
+}
+function startTour() {
+  if (!tourWanted() || !scenes.getRoomSize(route.project, route.room)) return;
+  endTour();
+  if (reducedMotion() || !globalThis.requestAnimationFrame) {
+    state.tour = { mode: 'still', index: 0 };
+    drawWorkspace();
+    return;
+  }
+  state.tour = { mode: 'play', angle: 0, tilt: TOUR.tilt.base };
+  drawWorkspace();
+  tourRaf = globalThis.requestAnimationFrame(tourFrame);
+}
+function tourClick(event) {
+  const el = event.target && event.target.closest ? event.target.closest('[data-action="tour-toggle"], [data-action="tour-next"]') : null;
+  if (!el) return false;
+  if (el.dataset.action === 'tour-toggle') {
+    if (state.tour) stopTour(); else startTour();
+  } else if (state.tour && state.tour.mode === 'still') {
+    state.tour.index = nextStill(state.tour.index, TOUR.stillViews.length);
+    drawWorkspace();
+  }
+  const keep = document.getElementById(el.dataset.action === 'tour-next' && state.tour ? 'tour-next' : 'tour-toggle');
+  if (keep) keep.focus({ preventScroll: true });
+  return true;
+}
+// Any pointer or touch on the 3D view stops the tour. (A button press is a click and is handled above.)
+function tourTouch(event) {
+  if (!state || !state.tour || !event.target || !event.target.closest || !event.target.closest('#build-3d-svg')) return;
+  tourTapped = event.type === 'pointerdown';
+  stopTour();
+}
+
 function drawWorkspace() {
+  if (state && state.tour && !tourWanted()) endTour(); // the step or the 2D/3D switch changed
   const wrap = document.getElementById('workspace-wrap');
   const doc = new DOMParser().parseFromString(screenHtml(route, { state, config: CONFIG }), 'text/html');
   wrap.replaceWith(document.importNode(doc.getElementById('workspace-wrap'), true));
@@ -61,6 +142,7 @@ function focusAfter(action, id) {
 }
 
 function render() {
+  endTour();
   if (!location.hash) { location.replace(toHash({ name: 'home' })); return; }
   route = parseHash(location.hash);
   ui = {};
@@ -506,6 +588,7 @@ function materialsClick(event) {
 }
 
 function scenePointerDown(event) {
+  if (tourTapped) { tourTapped = false; return; } // this press only stopped the walkthrough
   if (!state || route.name !== 'workspace' || !event.target || !event.target.closest) return;
   suppressClick = false;
   const sticker = event.target.closest('[data-sticker]');
@@ -679,6 +762,8 @@ screen.addEventListener('submit', (event) => {
   if (state && event.target.id === 'chat-form') sendChat(document.getElementById('chat-input').value);
 });
 
+screen.addEventListener('pointerdown', tourTouch);
+screen.addEventListener('touchstart', tourTouch);
 screen.addEventListener('pointerdown', scenePointerDown);
 screen.addEventListener('pointermove', scenePointerMove);
 screen.addEventListener('pointerup', scenePointerUp);
@@ -687,6 +772,7 @@ screen.addEventListener('pointercancel', scenePointerCancel);
 screen.addEventListener('click', (event) => {
   projectsClick(event);
   settingsClick(event);
+  if (state && tourClick(event)) return;
   if (state && planChangeClick(event)) return;
   if (state && wallClick(event)) return;
   if (state && shareClick(event)) return;
@@ -718,6 +804,7 @@ document.addEventListener('keydown', (event) => {
     sendChat(event.target.value);
     return;
   }
+  if (event.key === 'Escape' && state && state.tour) { stopTour(); return; } // M16: Esc stops the walkthrough
   if (historyKey(event)) return;
   if (sceneKey(event)) return;
   const wasBuildExpanded = Boolean(state && state.build3dExpanded);
